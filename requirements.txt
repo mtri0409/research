@@ -1,0 +1,8 @@
+PyMuPDF==1.28.2
+pymupdf4llm==0.3.4
+openpyxl==3.1.5
+pyspellchecker==0.8.3
+docling==2.156.0
+docling-core==2.109.0
+tiktoken==0.14.0
+psutil==7.2.2

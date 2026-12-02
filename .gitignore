@@ -1,0 +1,22 @@
+# Local data and generated results
+/raw_data/
+/raw_data_one/
+/raw_data_test5/
+/output/
+/raw_data.rar
+/output.rar
+
+# Local Docling dependencies, models, and downloads
+/.docling-artifacts/
+/.docling-cuda/
+/.docling-cuda-download/
+/.docling-deps/
+
+# Python environments and caches
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment variables
+/.env
