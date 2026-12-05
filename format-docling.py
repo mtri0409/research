@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import sys
 from tempfile import NamedTemporaryFile, TemporaryDirectory
+import unicodedata
 
 WORKSPACE = Path(__file__).resolve().parent
 LOCAL_DEPS = WORKSPACE / ".docling-deps"
@@ -29,12 +30,9 @@ COLUMNS = dict(title="Tiêu đề", doi="DOI", authors="Tác giả", year="Năm"
                journal="Tạp chí", keywords="Từ khoá", pdf_file="Tên file PDF")
 DOI = re.compile(r"10\.\d{4,9}/[^\s<>]+", re.I)
 FURNITURE = {"page_header", "page_footer", "page_number"}
-EXCLUDED_SECTIONS = {
-    "references", "bibliography", "acknowledgments", "acknowledgements",
-    "acknowledgment", "acknowledgement", "funding", "conflicts of interest",
-}
 LINE_HYPHEN = re.compile(r"(?<=[^\W\d_])-\r?\n[ \t]*(?=[^\W\d_])")
-CHUNK_SCHEMA = 1
+EQUATION_NUMBER = re.compile(r"\(\s*(?:eq(?:uation)?\.?\s*)?\d+[a-z]?\s*\)", re.I)
+CHUNK_SCHEMA = 2
 
 
 def json_write(path, data):
@@ -82,42 +80,67 @@ def doi(value):
 
 def metadata_for(pdf, source, papers, workbook):
     embedded = source.metadata or {}
-    filename_doi = pdf.stem.casefold()
-    match = re.search(r"\bdoi\s*:\s*(10\.\S+)|https?://doi\.org/(10\.\S+)",
-                      source[0].get_text(), re.I)
-    source_doi = doi(next(filter(None, match.groups()))) if match else None
-    matches = []
-    for line, row in papers:
-        row_doi = doi(row["doi"])
-        if ((row["pdf_file"] or "").casefold() == pdf.name.casefold()
-                or row_doi and (row_doi == source_doi or row_doi.replace("/", "_") == filename_doi)):
-            matches.append((line, row))
+    first_page = source[0].get_text()
+    match = re.search(r"\bdoi\s*:\s*(?:https?://(?:dx\.)?doi\.org/)?(10\.\S+)",
+                      first_page, re.I)
+    source_doi = doi(match[1]) if match else None
+    if not source_doi:
+        page_dois = {doi(value) for value in re.findall(
+            r"^\s*https?://(?:dx\.)?doi\.org/(10\.\S+)\s*$", first_page, re.I | re.M
+        )}
+        if len(page_dois) == 1:
+            source_doi = page_dois.pop()
+    named = [(line, row) for line, row in papers
+             if (row["pdf_file"] or "").casefold() == pdf.name.casefold()
+             or (doi(row["doi"]) or "").replace("/", "_") == pdf.stem.casefold()]
+    by_doi = [(line, row) for line, row in papers if source_doi and doi(row["doi"]) == source_doi]
     fields = {}
     provenance = {}
     issues = []
+    conflicts = [line for line, row in named if source_doi and doi(row["doi"]) not in (None, source_doi)]
+    if conflicts:
+        issues.append(("WARNING", "metadata_doi_conflict", {"workbook_rows": conflicts, "pdf_doi": source_doi}))
+    matches = [entry for entry in named if entry in by_doi] or by_doi or [
+        (line, row) for line, row in named if line not in conflicts
+    ]
     if len(matches) == 1:
         line, row = matches[0]
-        if (source_doi and doi(row["doi"]) not in (None, source_doi)
-                and doi(row["doi"]).replace("/", "_") != filename_doi):
-            issues.append(("WARNING", "metadata_doi_conflict", {"workbook_row": line}))
-        else:
-            for field, value in row.items():
-                if value and field != "pdf_file":
-                    fields[field] = " ".join(value.split())
-                    provenance[field] = {"file": str(workbook), "sheet": "Papers",
-                                         "row": line, "column": COLUMNS[field]}
+        for field, value in row.items():
+            if value and field != "pdf_file":
+                fields[field] = " ".join(value.split())
+                provenance[field] = {"file": str(workbook), "sheet": "Papers",
+                                     "row": line, "column": COLUMNS[field]}
     elif len(matches) > 1:
         issues.append(("WARNING", "metadata_ambiguous", {"rows": [n for n, _ in matches]}))
     fields["doi"] = doi(fields.get("doi"))
+    if not fields["doi"]:
+        provenance.pop("doi", None)
     if not fields["doi"] and source_doi:
         fields["doi"] = source_doi
         provenance["doi"] = {"file": pdf.name, "evidence": "first-page DOI label"}
+    for field, pdf_field in (("title", "title"), ("authors", "author"), ("keywords", "keywords")):
+        value = " ".join((embedded.get(pdf_field) or "").split())
+        if field in fields or not value:
+            continue
+        if field == "authors":
+            front_matter = " ".join(" ".join(page.get_text().split())
+                                    for page in source.pages(0, min(2, len(source)))).casefold()
+            if value.casefold() not in front_matter or value.casefold() in {
+                (embedded.get(key) or "").strip().casefold() for key in ("creator", "producer")
+            }:
+                continue
+        fields[field] = value
+        provenance[field] = {"file": pdf.name, "field": pdf_field}
+    for field, pattern in (
+        ("journal", r"^(?:journal|to appear in)\s*:[ \t\r\n]*([^\r\n]+)"),
+        ("keywords", r"^keywords?\s*:[ \t]*([^\r\n]+)"),
+        ("year", r"^(?:publication date|published|posted date|year)[ \t]*:?[ \t]+[^\r\n]*?\b((?:19|20)\d{2})\b"),
+    ):
+        if field not in fields and (match := re.search(pattern, first_page, re.I | re.M)):
+            fields[field] = match[1].strip()
+            provenance[field] = {"file": pdf.name, "evidence": f"first-page {field} label"}
     if re.fullmatch(r"\d{4}(?:\.0+)?", fields.get("year", "")):
         fields["year"] = int(fields["year"][:4])
-    for field, pdf_field in (("title", "title"), ("authors", "author"), ("keywords", "keywords")):
-        if field not in fields and (embedded.get(pdf_field) or "").strip():
-            fields[field] = " ".join(embedded[pdf_field].split())
-            provenance[field] = {"file": pdf.name, "field": pdf_field}
     return {"source_pdf": pdf.name, **dict.fromkeys(COLUMNS.keys() - {"pdf_file"}),
             **fields, "field_sources": provenance}, issues
 
@@ -132,11 +155,123 @@ def linked_captions(item, doc):
             and clean_text(caption.text)]
 
 
+def continuation_columns(previous, current, doc):
+    if (len(previous.prov) != 1 or len(current.prov) != 1
+            or not previous.data.num_rows or not current.data.num_rows):
+        return None
+    first, second = previous.prov[0], current.prov[0]
+    if second.page_no != first.page_no + 1:
+        return None
+    first_height = doc.pages[first.page_no].size.height
+    second_height = doc.pages[second.page_no].size.height
+    left = first.bbox.to_top_left_origin(first_height)
+    right = second.bbox.to_top_left_origin(second_height)
+    if (left.b < .80 * first_height or right.t > .25 * second_height
+            or max(abs(left.l - right.l), abs(left.r - right.r)) > 12):
+        return None
+    repeated = 0
+    previous_grid = previous.data.grid
+    for header in current.data.grid:
+        if not any(cell.column_header for cell in header):
+            break
+        if (repeated >= len(previous_grid)
+                or [cell.text.strip() for cell in header] !=
+                [cell.text.strip() for cell in previous_grid[repeated]]):
+            return None
+        repeated += 1
+    if repeated == current.data.num_rows:
+        return None
+    tail = previous.data.num_rows - 1
+    # A continuation may fold empty label columns into the same span as the preceding row.
+    columns = [cell for index, cell in enumerate(previous_grid[tail])
+               if cell.start_col_offset_idx == index]
+    if len(columns) != current.data.num_cols:
+        return None
+    offsets = [cell.start_col_offset_idx for cell in columns] + [previous.data.num_cols]
+    for cell in current.data.table_cells:
+        if cell.start_row_offset_idx < repeated:
+            if cell.end_row_offset_idx > repeated:
+                return None
+            continue
+        start, end = cell.start_col_offset_idx, cell.end_col_offset_idx
+        if not cell.text.strip():
+            continue
+        prior = columns[start].bbox
+        if not prior or not cell.bbox or end != start + 1:
+            return None
+        center = (cell.bbox.l + cell.bbox.r) / 2
+        if not prior.l - 12 <= center <= prior.r + 12:
+            return None
+    return offsets, repeated
+
+
 def build_chunks(doc, doc_id, encoder):
     items = [item for item, _ in doc.iterate_items()]
     captions = {item.self_ref: linked_captions(item, doc)
                 for item in items if item.label in {"picture", "table"}}
     attached = {caption.self_ref for group in captions.values() for caption in group}
+    tables = {}
+    formula_tables = {}
+    previous = None
+    for item in items:
+        if item.label in {"title", "section_header"}:
+            previous = None
+        if item.label != "table":
+            continue
+        group = captions[item.self_ref]
+        cells = item.data.table_cells
+        # Display equations can be segmented into cells around a fraction bar.
+        if (not group and not any(cell.column_header for cell in cells)
+                and any("=" in cell.text and any("\U0001d400" <= ch <= "\U0001d7ff" for ch in cell.text)
+                        for cell in cells)):
+            fragments = [cell.text.strip() for cell in cells]
+            for source in item.prov:
+                height = doc.pages[source.page_no].size.height
+                box = source.bbox.to_top_left_origin(height)
+                for candidate in items:
+                    raw = getattr(candidate, "text", "").strip()
+                    if candidate.label != "text" or not (
+                        EQUATION_NUMBER.fullmatch(raw) or raw
+                        and "\U0001d400" <= raw[0] <= "\U0001d7ff"
+                    ):
+                        continue
+                    for prov in candidate.prov:
+                        if prov.page_no != source.page_no:
+                            continue
+                        region = prov.bbox.to_top_left_origin(height)
+                        if (box.l <= region.l and region.r <= box.r
+                                and min(box.b, region.b) - max(box.t, region.t) > (region.b - region.t) / 2):
+                            fragments.append(raw)
+                            attached.add(candidate.self_ref)
+                            break
+            formula_tables[item.self_ref] = sorted({t for t in fragments if EQUATION_NUMBER.fullmatch(t)})
+            previous = None
+            continue
+        if previous and not group and (continuation := continuation_columns(previous, item, doc)):
+            merged = tables[previous.self_ref]
+            offsets, repeated = continuation
+            row = merged.data.num_rows - repeated
+            merged.data.table_cells.extend(cell.model_copy(update={
+                "start_row_offset_idx": cell.start_row_offset_idx + row,
+                "end_row_offset_idx": cell.end_row_offset_idx + row,
+                "start_col_offset_idx": offsets[cell.start_col_offset_idx],
+                "end_col_offset_idx": offsets[cell.end_col_offset_idx],
+                "col_span": offsets[cell.end_col_offset_idx] - offsets[cell.start_col_offset_idx],
+            }) for cell in cells if cell.start_row_offset_idx >= repeated)
+            merged.data.num_rows += item.data.num_rows - repeated
+            merged.prov.extend(item.prov)
+            merged.footnotes.extend(item.footnotes)
+            tables[item.self_ref] = merged
+            attached.add(item.self_ref)
+            previous = item
+        else:
+            table = item.model_copy(update={
+                "data": item.data.model_copy(update={"table_cells": list(cells)}),
+                "prov": list(item.prov), "footnotes": list(item.footnotes),
+                "captions": [caption.get_ref() for caption in group],
+            })
+            tables[item.self_ref] = table
+            previous = item if group and any(cell.column_header for cell in cells) else None
     headings = []
     chunks = []
 
@@ -145,13 +280,11 @@ def build_chunks(doc, doc_id, encoder):
         if label in {"title", "section_header"}:
             level = 0 if label == "title" else item.level
             heading = clean_text(item.text)
-            key = re.sub(r"^\d+(?:\.\d+)*[.)]?\s+", "", heading)
-            key = " ".join(key.strip(" .:").casefold().split())
             while headings and headings[-1][0] >= level:
                 headings.pop()
-            headings.append((level, heading, key in EXCLUDED_SECTIONS))
+            headings.append((level, heading))
             continue
-        if label in FURNITURE or item.self_ref in attached or any(skip for _, _, skip in headings):
+        if label in FURNITURE or item.self_ref in attached:
             continue
 
         context = captions.get(item.self_ref, [])
@@ -159,22 +292,39 @@ def build_chunks(doc, doc_id, encoder):
         if label == "picture":
             content_type = "caption"
             text = "\n\n".join(clean_text(caption.text) for caption in context)
-        elif label == "table":
+        elif label == "table" and item.self_ref in tables:
             content_type = "table"
-            # Include captions recovered from children in the native Markdown serializer.
-            item.captions = [caption.get_ref() for caption in context]
-            text = clean_text(item.export_to_markdown(doc=doc))
-        elif label == "formula":
+            table = tables[item.self_ref]
+            notes = [ref.resolve(doc) for ref in table.footnotes]
+            source_items = [table, *context, *notes]
+            text = clean_text(table.export_to_markdown(doc=doc))
+        elif label == "formula" or item.self_ref in formula_tables:
             content_type = "formula"
-            latex = item.text.strip()
-            text = f"$$\n{latex}\n$$" if latex else clean_text(item.orig)
+            numbers = formula_tables.get(item.self_ref, [])
+            latex = ""
+            if label == "formula":
+                raw = unicodedata.normalize("NFKC", item.orig.strip())
+                latex = item.text.strip()
+                numbers = [match.group() for match in EQUATION_NUMBER.finditer(raw)
+                           if match.start() == 0 or match.end() == len(raw)]
+                raw_body = EQUATION_NUMBER.sub("", raw)
+                latex_body = EQUATION_NUMBER.sub("", re.sub(r"(?<=\d)\s+(?=\d)", "", latex))
+                if (not latex or latex == item.orig or "=" not in latex
+                        or raw and "=" not in raw
+                        or raw and re.findall(r"\d", raw_body) != re.findall(r"\d", latex_body)
+                        or raw.count("%") > latex.count(r"\%")
+                        or "#" in raw and r"\neq" in latex):
+                    latex = ""
+            pages = ", ".join(str(p) for p in sorted({p.page_no for p in item.prov})) or "unknown"
+            equation = f" {' '.join(numbers)}" if numbers else ""
+            text = f"$$\n{latex}\n$$" if latex else f"[Formula{equation} could not be reliably extracted; PDF page {pages}]"
         else:
             content_type = "caption" if label == "caption" else "text"
             text = clean_text(getattr(item, "text", ""))
         if not text:
             continue
 
-        section_path = [heading for _, heading, _ in headings if heading]
+        section_path = [heading for _, heading in headings if heading]
         if section_path:
             text = " > ".join(section_path) + "\n\n" + text
         chunks.append({
@@ -311,6 +461,8 @@ def main():
     import tiktoken
 
     workbook = args.papers or args.input / "papers.xlsx"
+    if args.papers is None and not workbook.is_file():
+        workbook = WORKSPACE / "raw_data" / "papers.xlsx"
     papers = read_papers(workbook) if workbook.is_file() else []
     workbook_hash = sha(workbook) if workbook.is_file() else None
     encoder = tiktoken.get_encoding("cl100k_base")
