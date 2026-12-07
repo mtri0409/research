@@ -32,7 +32,7 @@ DOI = re.compile(r"10\.\d{4,9}/[^\s<>]+", re.I)
 FURNITURE = {"page_header", "page_footer", "page_number"}
 LINE_HYPHEN = re.compile(r"(?<=[^\W\d_])-\r?\n[ \t]*(?=[^\W\d_])")
 EQUATION_NUMBER = re.compile(r"\(\s*(?:eq(?:uation)?\.?\s*)?\d+[a-z]?\s*\)", re.I)
-CHUNK_SCHEMA = 2
+CHUNK_SCHEMA = 3
 
 
 def json_write(path, data):
@@ -205,7 +205,29 @@ def continuation_columns(previous, current, doc):
     return offsets, repeated
 
 
-def build_chunks(doc, doc_id, encoder):
+def formula_pdf_lines(item, doc, source):
+    if len(item.prov) != 1:
+        return []
+    prov = item.prov[0]
+    page = source[prov.page_no - 1]
+    size = doc.pages[prov.page_no].size
+    box = prov.bbox.to_top_left_origin(size.height)
+    scale = pymupdf.Matrix(page.rect.width / size.width, page.rect.height / size.height)
+    clip = pymupdf.Rect(box.l - 1, box.t - 1, box.r + 1, box.b + 1) * scale * page.derotation_matrix
+    return [line.strip() for line in page.get_text(clip=clip).splitlines() if line.strip()]
+
+
+def linear_formula_symbols(text):
+    text = re.sub(r"\s*\(\s*\d+[a-z]?\s*\)\s*$", "", text, flags=re.I)
+    text = re.sub(r"\\(?:left|right|text|mathrm|operatorname|quad|qquad)\b", "", text)
+    text = text.replace(r"\cdot", "*").replace(r"\times", "*")
+    text = unicodedata.normalize("NFKC", text).translate(str.maketrans("−∕⁄⋅×", "-//**"))
+    text = "".join(unicodedata.name(char, "").rsplit(" ", 1)[-1].lower()
+                   if "GREEK" in unicodedata.name(char, "") else char for char in text)
+    return re.sub(r"[^\w=+*/%\-]|_", "", text)
+
+
+def build_chunks(doc, doc_id, encoder, pdf_source):
     items = [item for item, _ in doc.iterate_items()]
     captions = {item.self_ref: linked_captions(item, doc)
                 for item in items if item.label in {"picture", "table"}}
@@ -302,6 +324,7 @@ def build_chunks(doc, doc_id, encoder):
             content_type = "formula"
             numbers = formula_tables.get(item.self_ref, [])
             latex = ""
+            literal = ""
             if label == "formula":
                 raw = unicodedata.normalize("NFKC", item.orig.strip())
                 latex = item.text.strip()
@@ -315,9 +338,33 @@ def build_chunks(doc, doc_id, encoder):
                         or raw.count("%") > latex.count(r"\%")
                         or "#" in raw and r"\neq" in latex):
                     latex = ""
+                lines = formula_pdf_lines(item, doc, pdf_source)
+                numbers = list(dict.fromkeys(numbers + [line for line in lines if EQUATION_NUMBER.fullmatch(line)]))
+                lines = [line for line in lines if not EQUATION_NUMBER.fullmatch(line)]
+                pdf_text = " ".join(lines)
+                pdf_symbols = linear_formula_symbols(pdf_text)
+                latex_symbols = linear_formula_symbols(latex)
+                # Preserve a complete linear equation directly from the PDF text layer.
+                if (len(lines) == 1 and re.fullmatch(r"[^=]+=[^=]+", pdf_text)
+                        and not re.search(r"[\ufffd\x00-\x1f]|\b\w+\s+\w+\s+\w+\s+\w+\b", pdf_text)
+                        and not re.search(r"\\(?:frac|sqrt|sum|prod|int)\b", latex)
+                        and pdf_symbols != latex_symbols):
+                    literal = " ".join([pdf_text, *(number for number in numbers if not pdf_text.endswith(number))])
+                elif latex:
+                    # A recurring variable suffix survives separate numerator/denominator lines.
+                    identifiers = Counter(re.findall(r"\b[A-Z]([a-z]{4,})\b", pdf_text))
+                    compact_latex = re.sub(r"\s+", "", latex)
+                    if (any(count > 1 and name not in compact_latex for name, count in identifiers.items())
+                            or r"\frac" not in latex and pdf_symbols.count("/") > latex_symbols.count("/")):
+                        latex = ""
             pages = ", ".join(str(p) for p in sorted({p.page_no for p in item.prov})) or "unknown"
             equation = f" {' '.join(numbers)}" if numbers else ""
-            text = f"$$\n{latex}\n$$" if latex else f"[Formula{equation} could not be reliably extracted; PDF page {pages}]"
+            if literal:
+                text = literal
+            elif latex:
+                text = f"$$\n{latex}\n$$"
+            else:
+                text = f"[Formula{equation} could not be reliably extracted; PDF page {pages}]"
         else:
             content_type = "caption" if label == "caption" else "text"
             text = clean_text(getattr(item, "text", ""))
@@ -430,15 +477,16 @@ def is_complete(target, pdf_hash, workbook_hash, turns):
         return False
 
 
-def write_article(pdf, target, doc, encoder, papers, workbook, pdf_hash, workbook_hash, turns):
+def write_article(pdf, input_pdf, target, doc, encoder, papers, workbook, pdf_hash, workbook_hash, turns):
     with pymupdf.open(pdf) as source:
         metadata, warnings = metadata_for(pdf, source, papers, workbook)
+    with pymupdf.open(input_pdf) as source:
+        chunks = build_chunks(doc, target.name, encoder, source)
     for _, code, detail in warnings:
         LOG.warning("%s: %s %s", pdf.name, code, detail)
 
     target.mkdir(parents=True, exist_ok=True)
     chunks_path = target / "structural_chunks.json"
-    chunks = build_chunks(doc, target.name, encoder)
     json_write(chunks_path, chunks)
     json_write(target / "metadata.json", {
         **metadata, "document_id": target.name, "pdf_sha256": pdf_hash,
@@ -502,11 +550,12 @@ def main():
                     device = "cpu"
                     converter = converter_for(device, args.threads, args.artifacts)
                     result = converter.convert(input_pdf, raises_on_error=False)
-            if result.status.value not in {"success", "partial_success"}:
-                raise RuntimeError(f"Docling conversion returned {result.status.value}: {result.errors}")
-            if result.status.value == "partial_success":
-                LOG.warning("Partial conversion for %s: %s", pdf.name, result.errors)
-            count = write_article(pdf, target, result.document, encoder, papers, workbook, pdf_hash, workbook_hash, turns)
+                if result.status.value not in {"success", "partial_success"}:
+                    raise RuntimeError(f"Docling conversion returned {result.status.value}: {result.errors}")
+                if result.status.value == "partial_success":
+                    LOG.warning("Partial conversion for %s: %s", pdf.name, result.errors)
+                count = write_article(pdf, input_pdf, target, result.document, encoder,
+                                      papers, workbook, pdf_hash, workbook_hash, turns)
             LOG.info("%s: %d chunks (%s)", pdf.name, count, device)
         except Exception:
             LOG.exception("Failed to convert %s", pdf.name)
