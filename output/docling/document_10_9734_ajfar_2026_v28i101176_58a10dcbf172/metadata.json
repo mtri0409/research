@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.9734_ajfar_2026_v28i101176.pdf",
+  "journal": "Asian Journal of Fisheries and Aquatic Research",
+  "doi": "10.9734/ajfar/2026/v28i101176",
+  "title": "Floating Net Karamba Technology in Aquaculture Fisheries Business in Cirata Reservoir, Margalaksana Village, Cipeundeuy District, West Bandung Regency: A Case Study",
+  "keywords": "fish",
+  "authors": "Asep Agus Handaka Suryana; Nabilah Sani Millatina; Yuli Andriani; Ine Maulina",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 38,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_9734_ajfar_2026_v28i101176_58a10dcbf172",
+  "pdf_sha256": "b36c5d67fdfe6050bd529489c3a630026ea81d7c7dc65920b44e7d85e646679e",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "c516936f370a89094b1370ac09ac750ca070c568181180f553dcb4326167e3bf"
+}

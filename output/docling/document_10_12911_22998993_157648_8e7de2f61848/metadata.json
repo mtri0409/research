@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.12911_22998993_157648.pdf",
+  "journal": "Journal of Ecological Engineering",
+  "doi": "10.12911/22998993/157648",
+  "title": "Organic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)",
+  "keywords": "shrimp by-products",
+  "authors": "Monika Moeder; Otoniel Carranza-Díaz; Gabriela López‐Ángulo; Yesmi Ahumada-Santos; Steffi Schrader; Thorsten Reemtsma; Francisco J. Delgado",
+  "year": 2023,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 20,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_12911_22998993_157648_8e7de2f61848",
+  "pdf_sha256": "e189fc3b340cd44df128338156c670c274ef8c221e9bfc43c34da9caba9aa76d",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "10af72e950365b1f670f2c8f319df43a66ce851ae1449663e6aec065d60b8212"
+}

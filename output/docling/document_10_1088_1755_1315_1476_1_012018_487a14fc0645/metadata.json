@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+  "journal": "IOP Conference Series Earth and Environmental Science",
+  "doi": "10.1088/1755-1315/1476/1/012018",
+  "title": "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay",
+  "keywords": "shrimp by-products",
+  "authors": "Nur Balqis Maulydia; K Khairan; Rinaldi Idroes; Trina Ekawati Tallei",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 48,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645",
+  "pdf_sha256": "c3170fca5c8744009464de2f02813998f44cff440d44d873765534e38ab0c3af",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "a47a9fbebab1f7a4c06e4db0007e64f505b9b178b204efce520f1ea89efce621"
+}

@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_fishes9120490.pdf",
+  "journal": "Fishes",
+  "doi": "10.3390/fishes9120490",
+  "title": "Purification Effect of Fish–Algae Coupling on Nitrogen and Phosphorus in Shrimp Aquaculture Effluent",
+  "keywords": "aquaculture feed",
+  "authors": "Zhiwei Sun; Xiaojuan Hu; Yu Xu; Guoliang Wen; Haochang Su; Zhiheng Pan; Yucheng Cao",
+  "year": 2024,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 41,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_fishes9120490_28fd17c4f44a",
+  "pdf_sha256": "c3ec02dbe871bd50b5c261404a8ab209744c87a0b1a25b1c0d4fde59dec52f26",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "5f14e87dd65ab07798e4ed3b66edfb9ab0074a86482a11191eb8dafff6b62510"
+}

@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3750_aiep_02979.pdf",
+  "journal": "Acta Ichthyologica Et Piscatoria",
+  "doi": "10.3750/aiep/02979",
+  "title": "Assessment of the occurrence of microorganisms and other fish parasites in the freshwater aquaculture of Ukraine in relation to the ambient temperature",
+  "keywords": "fish aquaculture; fish parasites; freshwater aquaculture; air temperature; climate change; fish disease; silver carp; bighead carp; Cyprinus carpio; rainbow trout; brown trout; bacterial infection; epizootiology; water pollution",
+  "authors": "N. Matvienko; Anna Levchenko; О. В. Данчук; Yuriy Kvach",
+  "year": 2020,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 9,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3750_aiep_02979_ef60814423e3",
+  "pdf_sha256": "080cf4566bd2e12fb6dde12ec76dfab559fa8645b7759b3c5f4fbca7d067422d",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "48b41f3d54975bb06f13fdf8a51b8b3eafa0ecc98df01fc3758708ea2cbe80f3"
+}

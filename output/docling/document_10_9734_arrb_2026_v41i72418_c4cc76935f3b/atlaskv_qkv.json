@@ -1,0 +1,1784 @@
+[
+  {
+    "name": "Annual Research & Review in Biology in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of Annual Research & Review in Biology in study 10.9734/arrb/2026/v41i72418",
+    "description": "Volume 41, Issue 7, Page 138-149, 2026; Article no.ARRB.160938"
+  },
+  {
+    "name": "a Department of Aquaculture, Oceanologic Research Centre, Abid: 10.1016/j.arrb.2026.04.002 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of a Department of Aquaculture, Oceanologic Research Centre, Abid: 10.1016/j.arrb.2026.04.002 in study 10.9734/arrb/2026/v41i72418",
+    "description": "a Department of Aquaculture, Oceanologic Research Centre, Abidjan, Ivory Coast."
+  },
+  {
+    "name": "This work was carried out in collaboration among all authors. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "collaboration",
+    "key_string": "collaboration of This work was carried out in collaboration among all authors. in study 10.9734/arrb/2026/v41i72418",
+    "description": "This work was carried out in collaboration among all authors."
+  },
+  {
+    "name": "Author KKS collected data from all the cities and wrote the document. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "data_collection",
+    "key_string": "data_collection of Author KKS collected data from all the cities and wrote the document. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Author KKS collected data from all the cities and wrote the document."
+  },
+  {
+    "name": "Author NKH-J performed the analysis and contributed to the writing. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "analysis",
+    "key_string": "analysis of Author NKH-J performed the analysis and contributed to the writing. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Author NKH-J performed the analysis and contributed to the writing."
+  },
+  {
+    "name": "Author EKR contributed to the writing and translated the document into English. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "translation",
+    "key_string": "translation of Author EKR contributed to the writing and translated the document into English. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Author EKR contributed to the writing and translated the document into English."
+  },
+  {
+    "name": "All authors read and approved the final manuscript. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "manuscript_approval",
+    "key_string": "manuscript_approval of All authors read and approved the final manuscript. in study 10.9734/arrb/2026/v41i72418",
+    "description": "All authors read and approved the final manuscript."
+  },
+  {
+    "name": "DOI: https://doi.org/10.9734/arrb/2026/v41i72418 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of DOI: https://doi.org/10.9734/arrb/2026/v41i72418 in study 10.9734/arrb/2026/v41i72418",
+    "description": "DOI: https://doi.org/10.9734/arrb/2026/v41i72418"
+  },
+  {
+    "name": "This journal follows the Advanced Open Peer Review policy. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "follows",
+    "key_string": "follows of This journal follows the Advanced Open Peer Review policy. in study 10.9734/arrb/2026/v41i72418",
+    "description": "This journal follows the Advanced Open Peer Review policy."
+  },
+  {
+    "name": "Identity of the Reviewers, Editor(s) and additional Reviewers, peer review comments, different versions of the manuscript, comments of the editors, etc are available here: https://pr.sdiarticle5.com/review-history/160938 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "available",
+    "key_string": "available of Identity of the Reviewers, Editor(s) and additional Reviewers, peer review comments, different versions of the manuscript, comments of the editors, etc are available here: https://pr.sdiarticle5.com/review-history/160938 in study 10.9734/arrb/2026/v41i72418",
+    "description": "Identity of the Reviewers, Editor(s) and additional Reviewers, peer review comments, different versions of the manuscript, comments of the editors, etc are available here: https://pr.sdiarticle5.com/review-history/160938"
+  },
+  {
+    "name": "Original Research Article in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of Original Research Article in study 10.9734/arrb/2026/v41i72418",
+    "description": "Original Research Article"
+  },
+  {
+    "name": "Received: 07/05/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of Received: 07/05/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description": "Received: 07/05/2026"
+  },
+  {
+    "name": "Accepted: 03/07/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of Accepted: 03/07/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description": "Accepted: 03/07/2026"
+  },
+  {
+    "name": "Published: 06/07/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is",
+    "key_string": "is of Published: 06/07/2026 in study 10.9734/arrb/2026/v41i72418",
+    "description": "Published: 06/07/2026"
+  },
+  {
+    "name": "Fish remains an important component of household diets in the coastal cities of Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is important component of household diets",
+    "key_string": "is important component of household diets of Fish remains an important component of household diets in the coastal cities of Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "Fish remains an important component of household diets in the coastal cities of Côte d'Ivoire, yet local supply systems face increasing pressure from urban demand, limited capture fisheries, and growing dependence on imported products."
+  },
+  {
+    "name": "local supply systems face increasing pressure from urban demand, limited capture fisheries, and growing dependence on imported products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "face increasing pressure from",
+    "key_string": "face increasing pressure from of local supply systems face increasing pressure from urban demand, limited capture fisheries, and growing dependence on imported products in study 10.9734/arrb/2026/v41i72418",
+    "description": "Fish remains an important component of household diets in the coastal cities of Côte d'Ivoire, yet local supply systems face increasing pressure from urban demand, limited capture fisheries, and growing dependence on imported products."
+  },
+  {
+    "name": "This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities: Adiaké, Bassam, Grand-Béréby, and San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "examined fish consumption patterns and acceptability of aquaculture products",
+    "key_string": "examined fish consumption patterns and acceptability of aquaculture products of This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities: Adiaké, Bassam, Grand-Béréby, and San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities: Adiaké, Bassam, Grand-Béréby, and San Pedro."
+  },
+  {
+    "name": "Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in markets, fish outlets, and surrounding areas in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "collected between April and May 2025",
+    "key_string": "collected between April and May 2025 of Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in markets, fish outlets, and surrounding areas in study 10.9734/arrb/2026/v41i72418",
+    "description": "Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in markets, fish outlets, and surrounding areas."
+  },
+  {
+    "name": "The sample included 74 respondents in Adiaké, 177 in Bassam, 56 in Grand-Béréby, and 150 in San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "sample size per locality; sample size by city",
+    "key_string": "sample size per locality; sample size by city of The sample included 74 respondents in Adiaké, 177 in Bassam, 56 in Grand-Béréby, and 150 in San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description": "The sample included 74 respondents in Adiaké, 177 in Bassam, 56 in Grand-Béréby, and 150 in San Pedro."
+  },
+  {
+    "name": "Descriptive statistics were used to compare purchasing practices, preferred fish types, monthly fish budgets, perceived usefulness of aquaculture, and stated willingness to buy farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "used to compare purchasing practices, preferred fish types, monthly fish budgets, perceived usefulness of aquaculture, and stated willingness to buy farmed fish; used descriptive statistics for comparison",
+    "key_string": "used to compare purchasing practices, preferred fish types, monthly fish budgets, perceived usefulness of aquaculture, and stated willingness to buy farmed fish; used descriptive statistics for comparison of Descriptive statistics were used to compare purchasing practices, preferred fish types, monthly fish budgets, perceived usefulness of aquaculture, and stated willingness to buy farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Descriptive statistics were used to compare purchasing practices, preferred fish types, monthly fish budgets, perceived usefulness of aquaculture, and stated willingness to buy farmed fish."
+  },
+  {
+    "name": "Fish purchasing is frequent and generally involves small quantities per transaction in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "purchasing is frequent and involves small quantities per transaction",
+    "key_string": "purchasing is frequent and involves small quantities per transaction of Fish purchasing is frequent and generally involves small quantities per transaction in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results show that fish purchasing is frequent and generally involves small quantities per transaction."
+  },
+  {
+    "name": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "dominant category across all localities",
+    "key_string": "dominant category across all localities of Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions in study 10.9734/arrb/2026/v41i72418",
+    "description": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions."
+  },
+  {
+    "name": "Pseudotolithus typus was the most preferred marine species, followed by Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "most preferred marine species",
+    "key_string": "most preferred marine species of Pseudotolithus typus was the most preferred marine species, followed by Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pseudotolithus typus was the most preferred marine species, followed by Polydactylus quadrifilis."
+  },
+  {
+    "name": "Freshwater fish preferences varied by locality, with Chrysischthys nigrodigitatus and Lates niloticus being the most frequently mentioned species in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "freshwater fish preferences varied by locality",
+    "key_string": "freshwater fish preferences varied by locality of Freshwater fish preferences varied by locality, with Chrysischthys nigrodigitatus and Lates niloticus being the most frequently mentioned species in study 10.9734/arrb/2026/v41i72418",
+    "description": "Freshwater fish preferences varied by locality, with Chrysischthys nigrodigitatus and Lates niloticus being the most frequently mentioned species."
+  },
+  {
+    "name": "Aquaculture products remained marginal in stated consumption preferences in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "remained marginal in stated consumption preferences",
+    "key_string": "remained marginal in stated consumption preferences of Aquaculture products remained marginal in stated consumption preferences in study 10.9734/arrb/2026/v41i72418",
+    "description": "Aquaculture products remained marginal in stated consumption preferences."
+  },
+  {
+    "name": "Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "willingness to buy farmed fish varied strongly between localities",
+    "key_string": "willingness to buy farmed fish varied strongly between localities of Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description": "Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam."
+  },
+  {
+    "name": "These differences appear to be associated with product visibility, price constraints, familiarity with aquaculture, and consumer perceptions of farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "differences associated with",
+    "key_string": "differences associated with of These differences appear to be associated with product visibility, price constraints, familiarity with aquaculture, and consumer perceptions of farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "These differences appear to be associated with product visibility, price constraints, familiarity with aquaculture, and consumer perceptions of farmed fish."
+  },
+  {
+    "name": "This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "examined fish consumption patterns and acceptability of aquaculture products",
+    "key_string": "examined fish consumption patterns and acceptability of aquaculture products of This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study examined fish consumption patterns and the acceptability of aquaculture products in four coastal cities: Adiaké, Bassam, Grand-Béréby, and San Pedro."
+  },
+  {
+    "name": "Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "collected data between April and May 2025",
+    "key_string": "collected data between April and May 2025 of Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "Data were collected between April and May 2025 through a structured questionnaire administered face to face to 457 consumers in markets, fish outlets, and surrounding areas."
+  },
+  {
+    "name": "fish purchasing in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "frequent",
+    "key_string": "frequent of fish purchasing in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results show that fish purchasing is frequent and generally involves small quantities per transaction. Conditions: frequent."
+  },
+  {
+    "name": "marine fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "dominant category",
+    "key_string": "dominant category of marine fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions. Conditions: dominant category."
+  },
+  {
+    "name": "freshwater fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "secondary position",
+    "key_string": "secondary position of freshwater fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions."
+  },
+  {
+    "name": "imported fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "secondary position",
+    "key_string": "secondary position of imported fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions."
+  },
+  {
+    "name": "farmed products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "secondary position",
+    "key_string": "secondary position of farmed products in study 10.9734/arrb/2026/v41i72418",
+    "description": "Marine fish was the dominant category across all localities, while freshwater fish, imported fish, and farmed products occupied secondary positions."
+  },
+  {
+    "name": "Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "most preferred marine species",
+    "key_string": "most preferred marine species of Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pseudotolithus typus was the most preferred marine species, followed by Polydactylus quadrifilis. Conditions: most preferred marine species."
+  },
+  {
+    "name": "Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "second most preferred marine species",
+    "key_string": "second most preferred marine species of Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pseudotolithus typus was the most preferred marine species, followed by Polydactylus quadrifilis."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "most frequently mentioned freshwater species",
+    "key_string": "most frequently mentioned freshwater species of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Freshwater fish preferences varied by locality, with Chrysischthys nigrodigitatus and Lates niloticus being the most frequently mentioned species."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "second most frequently mentioned freshwater species",
+    "key_string": "second most frequently mentioned freshwater species of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Freshwater fish preferences varied by locality, with Chrysischthys nigrodigitatus and Lates niloticus being the most frequently mentioned species."
+  },
+  {
+    "name": "aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "marginal in stated consumption preferences",
+    "key_string": "marginal in stated consumption preferences of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "Aquaculture products remained marginal in stated consumption preferences. Conditions: marginal in stated consumption preferences."
+  },
+  {
+    "name": "willingness to buy farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "varies strongly between localities",
+    "key_string": "varies strongly between localities of willingness to buy farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam."
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "higher acceptance",
+    "key_string": "higher acceptance of San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description": "Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam. Conditions: higher acceptance."
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "higher acceptance",
+    "key_string": "higher acceptance of Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description": "Willingness to buy farmed fish varied strongly between localities, with higher acceptance in San Pedro and Grand-Béréby and lower acceptance in Adiaké and Bassam. Conditions: higher acceptance."
+  },
+  {
+    "name": "fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "plays a central role in household diets; is one of the main sources of animal protein; is central to household diets",
+    "key_string": "plays a central role in household diets; is one of the main sources of animal protein; is central to household diets of fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Côte d'Ivoire, fish plays a central role in household diets (Niamien, 2019), particularly in coastal cities, where it is one of the main sources of animal protein."
+  },
+  {
+    "name": "coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "depend on wild-caught fish for supply",
+    "key_string": "depend on wild-caught fish for supply of coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description": "The supply of local markets in Ivorian coastal cities still largely depends on wild-caught fish, which provides the bulk of supply for human consumption (FAO, 2022)."
+  },
+  {
+    "name": "coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "face increasing constraints on supply model",
+    "key_string": "face increasing constraints on supply model of coastal cities in study 10.9734/arrb/2026/v41i72418",
+    "description": "However, this supply model is facing increasing constraints."
+  },
+  {
+    "name": "marine fish stocks in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "are under pressure",
+    "key_string": "are under pressure of marine fish stocks in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pressure on marine fish stocks, combined with population growth and the rapid urbanisation of the Ivorian coastline, limits the capacity of the fishing industry to meet demand sustainably."
+  },
+  {
+    "name": "population growth in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limits capacity of fishing industry",
+    "key_string": "limits capacity of fishing industry of population growth in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pressure on marine fish stocks, combined with population growth and the rapid urbanisation of the Ivorian coastline, limits the capacity of the fishing industry to meet demand sustainably."
+  },
+  {
+    "name": "rapid urbanisation of Ivorian coastline in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limits capacity of fishing industry",
+    "key_string": "limits capacity of fishing industry of rapid urbanisation of Ivorian coastline in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pressure on marine fish stocks, combined with population growth and the rapid urbanisation of the Ivorian coastline, limits the capacity of the fishing industry to meet demand sustainably."
+  },
+  {
+    "name": "coastal fisheries systems in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "are ecologically and economically vulnerable",
+    "key_string": "are ecologically and economically vulnerable of coastal fisheries systems in study 10.9734/arrb/2026/v41i72418",
+    "description": "Several studies have highlighted the ecological and economic vulnerability of coastal fisheries systems to these dynamics (Silva et al., 2019)."
+  },
+  {
+    "name": "fish markets in southern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "undergoing gradual restructuring; diversifying supply sources; are diversifying supply sources",
+    "key_string": "undergoing gradual restructuring; diversifying supply sources; are diversifying supply sources of fish markets in southern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "In this context, fish markets in southern Côte d'Ivoire are undergoing gradual restructuring, marked by a diversification of supply sources, including imports and, more recently, aquaculture products."
+  },
+  {
+    "name": "diversification of supply sources in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "includes imports and aquaculture products",
+    "key_string": "includes imports and aquaculture products of diversification of supply sources in study 10.9734/arrb/2026/v41i72418",
+    "description": "In this context, fish markets in southern Côte d'Ivoire are undergoing gradual restructuring, marked by a diversification of supply sources, including imports and, more recently, aquaculture products."
+  },
+  {
+    "name": "aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "key driver of growth in fish production; compensates for stagnation of capture fisheries; is a key driver of growth in fish production",
+    "key_string": "key driver of growth in fish production; compensates for stagnation of capture fisheries; is a key driver of growth in fish production of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "Globally, aquaculture has become a key driver of growth in fish production for human consumption, compensating for the stagnation of capture fisheries (FAO, 2022)."
+  },
+  {
+    "name": "aquaculture's contribution to food security in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "depends on suitable species choices; depends on production systems compatible with environmental and market conditions",
+    "key_string": "depends on suitable species choices; depends on production systems compatible with environmental and market conditions of aquaculture's contribution to food security in study 10.9734/arrb/2026/v41i72418",
+    "description": "Recent trait-based evidence also indicates that aquaculture's contribution to food security depends on suitable species choices and production systems that are compatible with environmental and market conditions (Wong et al., 2024)."
+  },
+  {
+    "name": "aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "strategic option for strengthening food security; strategic option for reducing pressure on natural resources; is presented as a strategic option for food security",
+    "key_string": "strategic option for strengthening food security; strategic option for reducing pressure on natural resources; is presented as a strategic option for food security of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Côte d'Ivoire, it is frequently presented as a strategic option for strengthening food security and reducing pressure on natural resources (Niamien et al., 2017)."
+  },
+  {
+    "name": "farm-level evidence in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "suggests improving access to quality feed and fingerlings improves aquaculture productivity",
+    "key_string": "suggests improving access to quality feed and fingerlings improves aquaculture productivity of farm-level evidence in study 10.9734/arrb/2026/v41i72418",
+    "description": "In southeastern Côte d'Ivoire, farm-level evidence suggests that improving access to quality feed and fingerlings remains important for strengthening aquaculture productivity (Aboua, 2023)."
+  },
+  {
+    "name": "advances in formulated diets in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "relevant to improving reliability of farmed fish supply",
+    "key_string": "relevant to improving reliability of farmed fish supply of advances in formulated diets in study 10.9734/arrb/2026/v41i72418",
+    "description": "At the production stage, advances in formulated diets and species-specific weaning strategies are also relevant to improving the reliability of farmed fish supply (Parry et al., 2025)."
+  },
+  {
+    "name": "species-specific weaning strategies in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "relevant to improving reliability of farmed fish supply",
+    "key_string": "relevant to improving reliability of farmed fish supply of species-specific weaning strategies in study 10.9734/arrb/2026/v41i72418",
+    "description": "At the production stage, advances in formulated diets and species-specific weaning strategies are also relevant to improving the reliability of farmed fish supply (Parry et al., 2025)."
+  },
+  {
+    "name": "aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "does not automatically translate into effective integration into local food systems",
+    "key_string": "does not automatically translate into effective integration into local food systems of aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description": "However, several studies highlight that aquaculture development does not automatically translate into effective integration into local food systems because economic, social, and cultural constraints influence consumption patterns (Atta et al., 2024; Owusu et al., 2025)."
+  },
+  {
+    "name": "coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "depend on wild-caught fish for local markets",
+    "key_string": "depend on wild-caught fish for local markets of coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "The supply of local markets in Ivorian coastal cities still largely depends on wild-caught fish, which provides the bulk of supply for human consumption (FAO, 2022)."
+  },
+  {
+    "name": "coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "face constraints on supply model",
+    "key_string": "face constraints on supply model of coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "However, this supply model is facing increasing constraints."
+  },
+  {
+    "name": "aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "depends on suitable species choices and production systems",
+    "key_string": "depends on suitable species choices and production systems of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "Recent trait-based evidence also indicates that aquaculture's contribution to food security depends on suitable species choices and production systems that are compatible with environmental and market conditions (Wong et al., 2024)."
+  },
+  {
+    "name": "farm-level evidence in southeastern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "shows importance of quality feed and fingerlings",
+    "key_string": "shows importance of quality feed and fingerlings of farm-level evidence in southeastern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "In southeastern Côte d'Ivoire, farm-level evidence suggests that improving access to quality feed and fingerlings remains important for strengthening aquaculture productivity (Aboua, 2023)."
+  },
+  {
+    "name": "production stage advances in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "include formulated diets and species-specific weaning strategies",
+    "key_string": "include formulated diets and species-specific weaning strategies of production stage advances in study 10.9734/arrb/2026/v41i72418",
+    "description": "At the production stage, advances in formulated diets and species-specific weaning strategies are also relevant to improving the reliability of farmed fish supply (Parry et al., 2025)."
+  },
+  {
+    "name": "consumer choices regarding fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "do not depend only on product availability",
+    "key_string": "do not depend only on product availability of consumer choices regarding fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Consumer choices regarding fish do not depend only on product availability."
+  },
+  {
+    "name": "consumer choices regarding fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "result from several factors, including price, perceived freshness, dietary habits, and perceptions associated with production methods",
+    "key_string": "result from several factors, including price, perceived freshness, dietary habits, and perceptions associated with production methods of consumer choices regarding fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "They also result from several factors, including price, perceived freshness, dietary habits, and perceptions associated with production methods."
+  },
+  {
+    "name": "farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "can be accepted by consumers accustomed to wild fish when product attributes are consistent with consumer expectations",
+    "key_string": "can be accepted by consumers accustomed to wild fish when product attributes are consistent with consumer expectations of farmed fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "Evidence from a Malawian consumer study further suggests that farmed fish can be accepted by consumers accustomed to wild fish when product attributes are consistent with consumer expectations (Phiri, 2024)."
+  },
+  {
+    "name": "aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "play a crucial role in acceptability, particularly in contexts where wild-caught fish remains the dominant standard",
+    "key_string": "play a crucial role in acceptability, particularly in contexts where wild-caught fish remains the dominant standard of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "These dimensions play a crucial role in the acceptability of aquaculture products, particularly in contexts where wild-caught fish remains the dominant standard (FAO, 2022)."
+  },
+  {
+    "name": "coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "concentrate both fish supply and urban demand",
+    "key_string": "concentrate both fish supply and urban demand of coastal cities in Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Côte d'Ivoire, these mechanisms remain poorly documented using empirical data, especially in coastal cities, which concentrate both fish supply and urban demand."
+  },
+  {
+    "name": "coastal consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "structure their fish preferences and perceive aquaculture products in relation to price, familiarity, and market visibility",
+    "key_string": "structure their fish preferences and perceive aquaculture products in relation to price, familiarity, and market visibility of coastal consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "However, empirical evidence remains limited on how coastal consumers structure their fish preferences and how they perceive aquaculture products in relation to price, familiarity, and market visibility."
+  },
+  {
+    "name": "coastal consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "lack locality-specific evidence linking fish-purchasing practices, species preferences, price constraints, market visibility, and stated willingness to purchase farmed fish",
+    "key_string": "lack locality-specific evidence linking fish-purchasing practices, species preferences, price constraints, market visibility, and stated willingness to purchase farmed fish of coastal consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "Despite this relevance, the study area lacks locality-specific evidence linking fish-purchasing practices, species preferences, price constraints, market visibility, and stated willingness to purchase farmed fish."
+  },
+  {
+    "name": "this study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "aimed to assess economic opportunities related to production and marketing of specific aquaculture species in Côte d'Ivoire",
+    "key_string": "aimed to assess economic opportunities related to production and marketing of specific aquaculture species in Côte d'Ivoire of this study in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study aimed to assess the economic opportunities related to the production and marketing of specific aquaculture species within the context of diversifying aquaculture production in Côte d'Ivoire."
+  },
+  {
+    "name": "this study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "analysed fish consumption patterns in several coastal cities in southern Côte d'Ivoire and examined consumers' stated acceptance of aquaculture",
+    "key_string": "analysed fish consumption patterns in several coastal cities in southern Côte d'Ivoire and examined consumers' stated acceptance of aquaculture of this study in study 10.9734/arrb/2026/v41i72418",
+    "description": "It analysed fish consumption patterns in several coastal cities in southern Côte d'Ivoire and examined consumers' stated acceptance of aquaculture."
+  },
+  {
+    "name": "this study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "describes fish purchasing practices in different localities",
+    "key_string": "describes fish purchasing practices in different localities of this study in study 10.9734/arrb/2026/v41i72418",
+    "description": "First, it describes fish purchasing practices in different localities."
+  },
+  {
+    "name": "this study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "examines consumption patterns and dominant consumer preferences",
+    "key_string": "examines consumption patterns and dominant consumer preferences of this study in study 10.9734/arrb/2026/v41i72418",
+    "description": "Next, it examines consumption patterns and dominant consumer preferences."
+  },
+  {
+    "name": "this study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "considers economic constraints and stated acceptance of aquaculture to assess conditions for farmed fish products in Ivorian coastal markets",
+    "key_string": "considers economic constraints and stated acceptance of aquaculture to assess conditions for farmed fish products in Ivorian coastal markets of this study in study 10.9734/arrb/2026/v41i72418",
+    "description": "Finally, it considers economic constraints and the stated acceptance of aquaculture to assess the conditions under which farmed fish products could find a place in Ivorian coastal markets."
+  },
+  {
+    "name": "four coastal cities in southern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "located_in",
+    "key_string": "located_in of four coastal cities in southern Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "The study was conducted in four coastal cities in southern Côte d'Ivoire: Adiaké, Bassam, Grand-Béréby, and San Pedro (Fig. 1)."
+  },
+  {
+    "name": "seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "surveyed",
+    "key_string": "surveyed of seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "The data used in this study came from a field survey conducted with seafood consumers between April and May 2025. The survey was carried out using structured questionnaires administered face to face via the KoboCollect tool, primarily in markets, fish outlets, and their immediate surroundings. A total of 457 consumers were surveyed using a non-probability convenience sample targeting individuals directly involved in purchasing fish for household consumption."
+  },
+  {
+    "name": "seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "surveyed",
+    "key_string": "surveyed of seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "This approach, commonly used in exploratory food consumption studies, allows for the collection of detailed information on practices and preferences while minimising logistical constraints related to fieldwork."
+  },
+  {
+    "name": "seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "surveyed",
+    "key_string": "surveyed of seafood consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "The distribution of surveyed consumers by locality is presented in Table 1."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description_type": "Consumers surveyed",
+    "key_string": "Consumers surveyed of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description": "Consumers surveyed of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 3: 74. Source table: Table 1. Distribution of surveyed consumers by locality"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description_type": "Consumers surveyed",
+    "key_string": "Consumers surveyed of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description": "Consumers surveyed of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 3: 177. Source table: Table 1. Distribution of surveyed consumers by locality"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description_type": "Consumers surveyed",
+    "key_string": "Consumers surveyed of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description": "Consumers surveyed of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 3: 56. Source table: Table 1. Distribution of surveyed consumers by locality"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description_type": "Consumers surveyed",
+    "key_string": "Consumers surveyed of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description": "Consumers surveyed of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 3: 150. Source table: Table 1. Distribution of surveyed consumers by locality"
+  },
+  {
+    "name": "Total in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description_type": "Consumers surveyed",
+    "key_string": "Consumers surveyed of Total in study 10.9734/arrb/2026/v41i72418, PDF page 3",
+    "description": "Consumers surveyed of Total in study 10.9734/arrb/2026/v41i72418, PDF page 3: 457. Source table: Table 1. Distribution of surveyed consumers by locality"
+  },
+  {
+    "name": "fish purchasing practices in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of fish purchasing practices in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "consumption preferences in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of consumption preferences in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "economic constraints in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of economic constraints in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "purchasing determinants in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of purchasing determinants in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "stated acceptability of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of stated acceptability of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "willingness to buy locally farmed fish and shellfish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is assessed through",
+    "key_string": "is assessed through of willingness to buy locally farmed fish and shellfish in study 10.9734/arrb/2026/v41i72418",
+    "description": "The survey focused on fish purchasing practices, consumption preferences, economic constraints, purchasing determinants, and the stated acceptability of aquaculture, assessed through willingness to buy locally farmed fish and shellfish."
+  },
+  {
+    "name": "ranked preferences in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were based on",
+    "key_string": "were based on of ranked preferences in study 10.9734/arrb/2026/v41i72418",
+    "description": "Some questions were based on ranked preferences in order of importance."
+  },
+  {
+    "name": "first-ranked choices in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were retained",
+    "key_string": "were retained of first-ranked choices in study 10.9734/arrb/2026/v41i72418",
+    "description": "For the purposes of the analysis, only the first-ranked choices were retained to ensure robust comparisons between localities."
+  },
+  {
+    "name": "five marine species in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were targeted",
+    "key_string": "were targeted of five marine species in study 10.9734/arrb/2026/v41i72418",
+    "description": "The study, which aimed to evaluate opportunities related to promoting species suitable for aquaculture, targeted five marine species and three economically viable freshwater fish species."
+  },
+  {
+    "name": "three economically viable freshwater fish species in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were targeted",
+    "key_string": "were targeted of three economically viable freshwater fish species in study 10.9734/arrb/2026/v41i72418",
+    "description": "The study, which aimed to evaluate opportunities related to promoting species suitable for aquaculture, targeted five marine species and three economically viable freshwater fish species."
+  },
+  {
+    "name": "Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a marine species",
+    "key_string": "is a marine species of Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description": "The marine species were Pseudotolithus typus, Polydactylus quadrifilis, Dentex dentex, Trachinotus teraia, and Mugil cephalus."
+  },
+  {
+    "name": "Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a marine species",
+    "key_string": "is a marine species of Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description": "The marine species were Pseudotolithus typus, Polydactylus quadrifilis, Dentex dentex, Trachinotus teraia, and Mugil cephalus."
+  },
+  {
+    "name": "Dentex dentex in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a marine species",
+    "key_string": "is a marine species of Dentex dentex in study 10.9734/arrb/2026/v41i72418",
+    "description": "The marine species were Pseudotolithus typus, Polydactylus quadrifilis, Dentex dentex, Trachinotus teraia, and Mugil cephalus."
+  },
+  {
+    "name": "Trachinotus teraia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a marine species",
+    "key_string": "is a marine species of Trachinotus teraia in study 10.9734/arrb/2026/v41i72418",
+    "description": "The marine species were Pseudotolithus typus, Polydactylus quadrifilis, Dentex dentex, Trachinotus teraia, and Mugil cephalus."
+  },
+  {
+    "name": "Mugil cephalus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a marine species",
+    "key_string": "is a marine species of Mugil cephalus in study 10.9734/arrb/2026/v41i72418",
+    "description": "The marine species were Pseudotolithus typus, Polydactylus quadrifilis, Dentex dentex, Trachinotus teraia, and Mugil cephalus."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a freshwater fish species",
+    "key_string": "is a freshwater fish species of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "The three freshwater fish species were Chrysischthys nigrodigitatus, Labeo coubia, and Lates niloticus."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a freshwater fish species",
+    "key_string": "is a freshwater fish species of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "The three freshwater fish species were Chrysischthys nigrodigitatus, Labeo coubia, and Lates niloticus."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a freshwater fish species",
+    "key_string": "is a freshwater fish species of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "The three freshwater fish species were Chrysischthys nigrodigitatus, Labeo coubia, and Lates niloticus."
+  },
+  {
+    "name": "descriptive statistics in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were used for data analysis",
+    "key_string": "were used for data analysis of descriptive statistics in study 10.9734/arrb/2026/v41i72418",
+    "description": "Data analysis was based primarily on descriptive statistics."
+  },
+  {
+    "name": "spatial contrasts in consumption practices and preferences in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "were highlighted",
+    "key_string": "were highlighted of spatial contrasts in consumption practices and preferences in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results were analysed across the entire sample and then compared between localities to highlight spatial contrasts in consumption practices and preferences."
+  },
+  {
+    "name": "no econometric modelling in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "was used",
+    "key_string": "was used of no econometric modelling in study 10.9734/arrb/2026/v41i72418",
+    "description": "No econometric modelling was used, as the study's objective was exploratory."
+  },
+  {
+    "name": "fish purchasing practices in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "varies",
+    "key_string": "varies of fish purchasing practices in study 10.9734/arrb/2026/v41i72418",
+    "description": "Fish purchasing practices vary considerably from one locality to another, both in terms of purchase frequency and the quantities bought per transaction."
+  },
+  {
+    "name": "fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "high",
+    "key_string": "high of fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description": "Purchase frequency is high across all sites."
+  },
+  {
+    "name": "fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "daily",
+    "key_string": "daily of fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description": "In San Pedro, more than four out of five consumers (83%) reported buying fish every day."
+  },
+  {
+    "name": "fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "daily",
+    "key_string": "daily of fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Bassam, daily purchases were also dominant (57%), although to a lesser extent."
+  },
+  {
+    "name": "fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "daily; three times a week",
+    "key_string": "daily; three times a week of fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Adiaké, practices were more diverse: 41% of consumers bought fish every day, while a similar proportion made purchases three times a week."
+  },
+  {
+    "name": "fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "three times a week",
+    "key_string": "three times a week of fish purchasing frequency in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Grand-Béréby, the majority of consumers preferred to buy fish three times a week."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "Daily",
+    "key_string": "Daily of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "Daily of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 41. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "3×/week",
+    "key_string": "3×/week of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "3×/week of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 41. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "1×/week",
+    "key_string": "1×/week of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "1×/week of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 18. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "Daily",
+    "key_string": "Daily of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "Daily of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 57. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "3×/week",
+    "key_string": "3×/week of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "3×/week of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 14. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "1×/week",
+    "key_string": "1×/week of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "1×/week of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 29. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "Daily",
+    "key_string": "Daily of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "Daily of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 22. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "3×/week",
+    "key_string": "3×/week of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "3×/week of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 67. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "1×/week",
+    "key_string": "1×/week of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "1×/week of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 11. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "Daily",
+    "key_string": "Daily of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "Daily of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 84. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "3×/week",
+    "key_string": "3×/week of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "3×/week of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 8. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "1×/week",
+    "key_string": "1×/week of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "1×/week of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 8. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "Daily",
+    "key_string": "Daily of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "Daily of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4: 51. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "3×/week",
+    "key_string": "3×/week of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "3×/week of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4: 31. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "1×/week",
+    "key_string": "1×/week of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "1×/week of Moyenne in study 10.9734/arrb/2026/v41i72418, PDF page 4: 18. Source table: Table 2. Frequency of fish purchases by locality (%)"
+  },
+  {
+    "name": "quantities purchased per transaction in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "low",
+    "key_string": "low of quantities purchased per transaction in study 10.9734/arrb/2026/v41i72418",
+    "description": "The quantities purchased per transaction were generally low across all localities."
+  },
+  {
+    "name": "250-50:500 g size category in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "dominant",
+    "key_string": "dominant of 250-50:500 g size category in study 10.9734/arrb/2026/v41i72418",
+    "description": "The 250-500 g size category was dominant in all cities, particularly in San Pedro (58%) and Grand-Béréby (56%)."
+  },
+  {
+    "name": "purchases under 250 g in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "frequent",
+    "key_string": "frequent of purchases under 250 g in study 10.9734/arrb/2026/v41i72418",
+    "description": "Purchases under 250 g remained frequent, especially in Bassam and San Pedro."
+  },
+  {
+    "name": "purchases over 750 g in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "minority",
+    "key_string": "minority of purchases over 750 g in study 10.9734/arrb/2026/v41i72418",
+    "description": "Purchases over 750 g were in the minority and involved a limited segment of consumers, particularly in Bassam and Grand-Béréby."
+  },
+  {
+    "name": "purchases intended for immediate consumption in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reflects",
+    "key_string": "reflects of purchases intended for immediate consumption in study 10.9734/arrb/2026/v41i72418",
+    "description": "This reflects purchases intended for immediate consumption."
+  },
+  {
+    "name": "purchasing practices linked to in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "search for freshness; daily availability of fish in markets; household budget constraints",
+    "key_string": "search for freshness; daily availability of fish in markets; household budget constraints of purchasing practices linked to in study 10.9734/arrb/2026/v41i72418",
+    "description": "These purchasing practices are closely linked to the search for freshness, the daily availability of fish in the markets, and household budget constraints."
+  },
+  {
+    "name": "consumers favour repeated purchases in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "small quantities",
+    "key_string": "small quantities of consumers favour repeated purchases in study 10.9734/arrb/2026/v41i72418",
+    "description": "Consumers favour repeated purchases in small quantities to align spending with available income and limit losses related to storage."
+  },
+  {
+    "name": "repeated purchases align spending with in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "available income",
+    "key_string": "available income of repeated purchases align spending with in study 10.9734/arrb/2026/v41i72418",
+    "description": "Consumers favour repeated purchases in small quantities to align spending with available income and limit losses related to storage."
+  },
+  {
+    "name": "repeated purchases limit losses related to in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "storage",
+    "key_string": "storage of repeated purchases limit losses related to in study 10.9734/arrb/2026/v41i72418",
+    "description": "Consumers favour repeated purchases in small quantities to align spending with available income and limit losses related to storage."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "<250g",
+    "key_string": "<250g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "<250g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 18 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "250 à 500g",
+    "key_string": "250 à 500g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "250 à 500g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 41 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "500 à 750g",
+    "key_string": "500 à 750g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "500 à 750g of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 4: 41 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "<250g",
+    "key_string": "<250g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "<250g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 32 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "250 à 500g",
+    "key_string": "250 à 500g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "250 à 500g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 36 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "500 à 750g",
+    "key_string": "500 à 750g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "500 à 750g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 14 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": ">750 g",
+    "key_string": ">750 g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": ">750 g of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 4: 18 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "<250g",
+    "key_string": "<250g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "<250g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 11 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "250 à 500g",
+    "key_string": "250 à 500g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "250 à 500g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 56 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "500 à 750g",
+    "key_string": "500 à 750g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "500 à 750g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 11 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": ">750 g",
+    "key_string": ">750 g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": ">750 g of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 4: 22 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "<250g",
+    "key_string": "<250g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "<250g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 25 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "250 à 500g",
+    "key_string": "250 à 500g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "250 à 500g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 58 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": "500 à 750g",
+    "key_string": "500 à 750g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": "500 à 750g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 8 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description_type": ">750 g",
+    "key_string": ">750 g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4",
+    "description": ">750 g of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 4: 9 %. Source table: Table 3. Quantities purchased per transaction by location"
+  },
+  {
+    "name": "Fish Purchasing Practices in Coastal Cities in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "E002",
+    "key_string": "E002 of Fish Purchasing Practices in Coastal Cities in study 10.9734/arrb/2026/v41i72418",
+    "description": "Source : our surveys, 2025 Conditions: Source : our surveys, 2025."
+  },
+  {
+    "name": "marine fish in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "dominates",
+    "key_string": "dominates of marine fish in study 10.9734/arrb/2026/v41i72418",
+    "description": "The structure of fish consumption in the coastal towns of Adiaké, Bassam, Grand-Béréby, and San Pedro was dominated by marine fish, which represented 62.2% of consumers' main preferences overall (Table 4)."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Marine",
+    "key_string": "Marine of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Marine of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5: 68. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Fresh water",
+    "key_string": "Fresh water of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Fresh water of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5: 20. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Farming",
+    "key_string": "Farming of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Farming of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5: 4. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Imported",
+    "key_string": "Imported of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Imported of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 5: 8. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Marine",
+    "key_string": "Marine of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Marine of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5: 60. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Fresh water",
+    "key_string": "Fresh water of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Fresh water of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5: 15. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Farming",
+    "key_string": "Farming of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Farming of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5: 6. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Imported",
+    "key_string": "Imported of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Imported of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 5: 19. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Marine",
+    "key_string": "Marine of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Marine of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5: 66. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Fresh water",
+    "key_string": "Fresh water of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Fresh water of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5: 26. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Imported",
+    "key_string": "Imported of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Imported of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 5: 8. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Marine",
+    "key_string": "Marine of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Marine of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5: 55. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Fresh water",
+    "key_string": "Fresh water of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Fresh water of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5: 12. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Farming",
+    "key_string": "Farming of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Farming of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5: 8. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Imported",
+    "key_string": "Imported of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Imported of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 5: 25. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Marine",
+    "key_string": "Marine of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Marine of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5: 62,2. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Fresh water",
+    "key_string": "Fresh water of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Fresh water of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5: 18,3. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Farming",
+    "key_string": "Farming of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Farming of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5: 4,5. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description_type": "Imported",
+    "key_string": "Imported of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5",
+    "description": "Imported of Total in study 10.9734/arrb/2026/v41i72418, PDF page 5: 15. Source table: Table 4. Dominant type of fish consumed by cities (%)"
+  },
+  {
+    "name": "Fish consumed in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "typology",
+    "key_string": "typology of Fish consumed in study 10.9734/arrb/2026/v41i72418",
+    "description": "Source : our surveys, 2025"
+  },
+  {
+    "name": "Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is dominant marine species",
+    "key_string": "is dominant marine species of Pseudotolithus typus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Pseudotolithus typus appeared as the dominant marine species across all sites (Fig. 2)."
+  },
+  {
+    "name": "Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is secondary marine species",
+    "key_string": "is secondary marine species of Polydactylus quadrifilis in study 10.9734/arrb/2026/v41i72418",
+    "description": "It was followed by Polydactylus quadrifilis and other marine species, such as Trachinotus teraia, Mugil cephalus, and Dentex dentex, which occupied more marginal positions."
+  },
+  {
+    "name": "Trachinotus teraia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is less frequently mentioned marine species",
+    "key_string": "is less frequently mentioned marine species of Trachinotus teraia in study 10.9734/arrb/2026/v41i72418",
+    "description": "The presence of less frequently mentioned marine species, including Trachinotus teraia, Mugil cephalus, and Dentex dentex, primarily reflects variations in availability in local markets rather than stable preference."
+  },
+  {
+    "name": "Mugil cephalus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is less frequently mentioned marine species",
+    "key_string": "is less frequently mentioned marine species of Mugil cephalus in study 10.9734/arrb/2026/v41i72418",
+    "description": "The presence of less frequently mentioned marine species, including Trachinotus teraia, Mugil cephalus, and Dentex dentex, primarily reflects variations in availability in local markets rather than stable preference."
+  },
+  {
+    "name": "Dentex dentex in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is less frequently mentioned marine species",
+    "key_string": "is less frequently mentioned marine species of Dentex dentex in study 10.9734/arrb/2026/v41i72418",
+    "description": "The presence of less frequently mentioned marine species, including Trachinotus teraia, Mugil cephalus, and Dentex dentex, primarily reflects variations in availability in local markets rather than stable preference."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is most frequently cited freshwater species",
+    "key_string": "is most frequently cited freshwater species of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Chrysischthys nigrodigitatus was the most frequently cited species in several localities, notably Adiaké and San Pedro, while Lates niloticus was more prominent in Bassam."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is prominent freshwater species",
+    "key_string": "is prominent freshwater species of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Chrysischthys nigrodigitatus was the most frequently cited species in several localities, notably Adiaké and San Pedro, while Lates niloticus was more prominent in Bassam."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "appears variably across sites",
+    "key_string": "appears variably across sites of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "Labeo coubia appeared variably across sites, often in a complementary position (Fig. 3)."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is the most preferred species; accounts for 57% of responses",
+    "key_string": "is the most preferred species; accounts for 57% of responses of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Adiaké, preferences were strongly polarised around Chrysischthys nigrodigitatus, which accounted for 57% of responses, followed by whitebait (29%) and Lates niloticus (14%)."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is the second most preferred species",
+    "key_string": "is the second most preferred species of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Adiaké, preferences were strongly polarised around Chrysischthys nigrodigitatus, which accounted for 57% of responses, followed by whitebait (29%) and Lates niloticus (14%)."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is the third most preferred species",
+    "key_string": "is the third most preferred species of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Adiaké, preferences were strongly polarised around Chrysischthys nigrodigitatus, which accounted for 57% of responses, followed by whitebait (29%) and Lates niloticus (14%)."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 57% of responses",
+    "key_string": "accounts for 57% of responses of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Lates niloticus clearly dominated (57%), ahead of Chrysischthys nigrodigitatus (28%) and Labeo coubia (15%)."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 15% of responses",
+    "key_string": "accounts for 15% of responses of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "Lates niloticus clearly dominated (57%), ahead of Chrysischthys nigrodigitatus (28%) and Labeo coubia (15%)."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 33% of responses",
+    "key_string": "accounts for 33% of responses of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Chrysischthys nigrodigitatus remained the most popular species (33%), but Lates niloticus (22%) and Labeo coubia (22%) held comparable proportions."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 22% of responses",
+    "key_string": "accounts for 22% of responses of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Chrysischthys nigrodigitatus remained the most popular species (33%), but Lates niloticus (22%) and Labeo coubia (22%) held comparable proportions."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 22% of responses",
+    "key_string": "accounts for 22% of responses of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "Chrysischthys nigrodigitatus remained the most popular species (33%), but Lates niloticus (22%) and Labeo coubia (22%) held comparable proportions."
+  },
+  {
+    "name": "Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 42% of responses",
+    "key_string": "accounts for 42% of responses of Chrysischthys nigrodigitatus in study 10.9734/arrb/2026/v41i72418",
+    "description": "In San Pedro, Chrysischthys nigrodigitatus remained the most frequently cited species (42%)."
+  },
+  {
+    "name": "Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 17% of responses",
+    "key_string": "accounts for 17% of responses of Lates niloticus in study 10.9734/arrb/2026/v41i72418",
+    "description": "Lates niloticus (17%) and Labeo coubia (17%) occupied secondary positions."
+  },
+  {
+    "name": "Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "accounts for 17% of responses",
+    "key_string": "accounts for 17% of responses of Labeo coubia in study 10.9734/arrb/2026/v41i72418",
+    "description": "Lates niloticus (17%) and Labeo coubia (17%) occupied secondary positions."
+  },
+  {
+    "name": "23% of consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "did not identify any specific species",
+    "key_string": "did not identify any specific species of 23% of consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "Furthermore, a significant proportion of consumers (23%) who expressed a preference for freshwater fish did not identify any specific species as dominant."
+  },
+  {
+    "name": "24% of consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reported having no specific preference",
+    "key_string": "reported having no specific preference of 24% of consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "As in Grand-Béréby, a significant proportion of consumers reported having no specific preference (24%)."
+  },
+  {
+    "name": "aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "acceptability",
+    "key_string": "acceptability of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "The acceptability of aquaculture products among consumers in coastal cities was assessed through the perceived usefulness of aquaculture and consumers' willingness to buy farmed fish. Conditions: perceived usefulness of aquaculture and consumers' willingness to buy farmed fish."
+  },
+  {
+    "name": "household spending on fish products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "varies",
+    "key_string": "varies of household spending on fish products in study 10.9734/arrb/2026/v41i72418",
+    "description": "The acceptability of aquaculture is likely to vary depending on household spending on fish products."
+  },
+  {
+    "name": "localities in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "significant economic disparities",
+    "key_string": "significant economic disparities of localities in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results highlight significant economic disparities between localities (Table 5)."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "households with a budget of less than 18 USD for fish purchases",
+    "key_string": "households with a budget of less than 18 USD for fish purchases of Adiaké in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Adiaké, households with a budget of less than 18 USD for fish purchases were in the majority (51%)."
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "households with a budget between 18 USD and 44 USD",
+    "key_string": "households with a budget between 18 USD and 44 USD of Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Bassam and Grand-Béréby, intermediate budgets between 18 USD and 44 USD predominated (53% and 55%, respectively)."
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "households with a budget between 18 USD and 44 USD",
+    "key_string": "households with a budget between 18 USD and 44 USD of Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Bassam and Grand-Béréby, intermediate budgets between 18 USD and 44 USD predominated (53% and 55%, respectively)."
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "households with a budget exceeding 44 USD",
+    "key_string": "households with a budget exceeding 44 USD of San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description": "Conversely, San Pedro was characterised by a high proportion of households with budgets exceeding 44 USD (51%)."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "< 18 USD",
+    "key_string": "< 18 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "< 18 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7: 51 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "18 - 44 USD",
+    "key_string": "18 - 44 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "18 - 44 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7: 33 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "> 44 USD",
+    "key_string": "> 44 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "> 44 USD of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7: 16 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "Price is cited as the main constraint",
+    "key_string": "Price is cited as the main constraint of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "Price is cited as the main constraint of Adiaké in study 10.9734/arrb/2026/v41i72418, PDF page 7: 92. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "< 18 USD",
+    "key_string": "< 18 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "< 18 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7: 35 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "18 - 44 USD",
+    "key_string": "18 - 44 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "18 - 44 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7: 53 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "> 44 USD",
+    "key_string": "> 44 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "> 44 USD of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7: 12 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "Price is cited as the main constraint",
+    "key_string": "Price is cited as the main constraint of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "Price is cited as the main constraint of Bassam in study 10.9734/arrb/2026/v41i72418, PDF page 7: 88. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "18 - 44 USD",
+    "key_string": "18 - 44 USD of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "18 - 44 USD of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7: 55 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "> 44 USD",
+    "key_string": "> 44 USD of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "> 44 USD of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7: 45 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "Price is cited as the main constraint",
+    "key_string": "Price is cited as the main constraint of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "Price is cited as the main constraint of Grand-Béréby in study 10.9734/arrb/2026/v41i72418, PDF page 7: 76. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "< 18 USD",
+    "key_string": "< 18 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "< 18 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7: 8 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "18 - 44 USD",
+    "key_string": "18 - 44 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "18 - 44 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7: 41 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "> 44 USD",
+    "key_string": "> 44 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "> 44 USD of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7: 51 %. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description_type": "Price is cited as the main constraint",
+    "key_string": "Price is cited as the main constraint of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7",
+    "description": "Price is cited as the main constraint of San Pedro in study 10.9734/arrb/2026/v41i72418, PDF page 7: 42. Source table: Table 5. Economic constraints and the role of price in purchasing decisions by location"
+  },
+  {
+    "name": "price in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "primary constraint",
+    "key_string": "primary constraint of price in study 10.9734/arrb/2026/v41i72418",
+    "description": "In the first three cities, price was consistently cited as the primary constraint in fish purchasing decisions by at least three-quarters of the consumers interviewed."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "strong territorial differentiation",
+    "key_string": "strong territorial differentiation of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results show a strong territorial differentiation in perceptions regarding the usefulness of local fish farming across the four coastal cities studied (Fig. 4)."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "almost unanimous",
+    "key_string": "almost unanimous of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "In San Pedro, perceived usefulness was almost unanimous."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "predominantly positive (72%); significant proportion undecided (16%)",
+    "key_string": "predominantly positive (72%); significant proportion undecided (16%) of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Grand-Béréby, perceived usefulness was also predominantly positive (72%). A significant proportion of undecided consumers (16%) was also noted."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "predominantly unfavourable",
+    "key_string": "predominantly unfavourable of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "Conversely, Bassam and Adiaké were characterised by a predominantly unfavourable perception of local farming."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "negative responses by far most common; positive responses marginal",
+    "key_string": "negative responses by far most common; positive responses marginal of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "In these two localities, negative responses were by far the most common, while positive responses remained marginal."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "integrated into local perceptions as relevant activity",
+    "key_string": "integrated into local perceptions as relevant activity of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "This suggests that aquaculture is integrated into local perceptions as a relevant activity compatible with the existing fisheries system."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "partially contingent on actual knowledge",
+    "key_string": "partially contingent on actual knowledge of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "However, this support remains partially contingent on actual knowledge of aquaculture practices or their visibility in markets."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "does not benefit from prior social legitimacy; appears out of step with consumption practices",
+    "key_string": "does not benefit from prior social legitimacy; appears out of step with consumption practices of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "In these localities, aquaculture does not benefit from prior social legitimacy and appears out of step with consumption practices strongly structured around artisanal fishing and imported fish."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "in",
+    "key_string": "in of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "Fig. 4. Perceived usefulness of local livestock farming by consumers in the surveyed localities"
+  },
+  {
+    "name": "San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "acceptability",
+    "key_string": "acceptability of San Pedro in study 10.9734/arrb/2026/v41i72418",
+    "description": "In San Pedro, acceptability was reported by all respondents."
+  },
+  {
+    "name": "Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "acceptability",
+    "key_string": "acceptability of Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description": "In Grand-Béréby, acceptability was also high (72%), followed by consumers who did not wish to purchase (16%) and those who were undecided (12%)."
+  },
+  {
+    "name": "Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "acceptability",
+    "key_string": "acceptability of Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description": "Conversely, Bassam (18%) and Adiaké (16%) showed low levels of acceptability."
+  },
+  {
+    "name": "Adiaké in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "acceptability",
+    "key_string": "acceptability of Adiaké in study 10.9734/arrb/2026/v41i72418",
+    "description": "Conversely, Bassam (18%) and Adiaké (16%) showed low levels of acceptability."
+  },
+  {
+    "name": "perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "correlates with",
+    "key_string": "correlates with of perceived usefulness in study 10.9734/arrb/2026/v41i72418",
+    "description": "Figs. 4 and 5 show a strong correlation between perceived usefulness and stated acceptability."
+  },
+  {
+    "name": "stated acceptability in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "correlates with",
+    "key_string": "correlates with of stated acceptability in study 10.9734/arrb/2026/v41i72418",
+    "description": "Figs. 4 and 5 show a strong correlation between perceived usefulness and stated acceptability."
+  },
+  {
+    "name": "purchase intention in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "highest in",
+    "key_string": "highest in of purchase intention in study 10.9734/arrb/2026/v41i72418",
+    "description": "The localities where aquaculture was considered useful were also those where purchase intention was highest, while in localities where usefulness was contested, acceptability remained low."
+  },
+  {
+    "name": "acceptability in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "determined upstream on",
+    "key_string": "determined upstream on of acceptability in study 10.9734/arrb/2026/v41i72418",
+    "description": "The analysis reveals that the acceptability of aquaculture is not determined solely at the point of purchase but is based upstream on social representations of fish farming and its place within the local fisheries system."
+  },
+  {
+    "name": "fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "based on",
+    "key_string": "based on of fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study's results reveal that fish consumption in the coastal cities of Côte d'Ivoire is based on frequent purchases in small quantities and a strong preference for marine fish."
+  },
+  {
+    "name": "Economic constraints in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "are a central factor",
+    "key_string": "are a central factor of Economic constraints in study 10.9734/arrb/2026/v41i72418",
+    "description": "Economic constraints are a central factor in fish purchasing decisions in the coastal cities studied."
+  },
+  {
+    "name": "Income in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is a major determinant",
+    "key_string": "is a major determinant of Income in study 10.9734/arrb/2026/v41i72418",
+    "description": "Research conducted in Africa has confirmed that income is a major determinant of fish consumption."
+  },
+  {
+    "name": "Income in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "influences both the quantity purchased and the type of product preferred",
+    "key_string": "influences both the quantity purchased and the type of product preferred of Income in study 10.9734/arrb/2026/v41i72418",
+    "description": "Income influences both the quantity purchased and the type of product preferred (Gersten, 2023; Owusu et al., 2025)."
+  },
+  {
+    "name": "Higher-income consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "tend to favour processed formats or higher-value species",
+    "key_string": "tend to favour processed formats or higher-value species of Higher-income consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "Higherincome consumers tend to favour processed formats or higher-value species, while households with limited budgets opt for the most affordable and readily available species (Andoh-Odoom et al., 2024; Tran et al., 2022)."
+  },
+  {
+    "name": "Households with limited budgets in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "opt for the most affordable and readily available species",
+    "key_string": "opt for the most affordable and readily available species of Households with limited budgets in study 10.9734/arrb/2026/v41i72418",
+    "description": "Higherincome consumers tend to favour processed formats or higher-value species, while households with limited budgets opt for the most affordable and readily available species (Andoh-Odoom et al., 2024; Tran et al., 2022)."
+  },
+  {
+    "name": "Tran et al. (2022) in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "showed that consumers are willing to pay a premium for food-safe certified products",
+    "key_string": "showed that consumers are willing to pay a premium for food-safe certified products of Tran et al. (2022) in study 10.9734/arrb/2026/v41i72418",
+    "description": "The work of Tran et al. (2022) in Nigeria showed that consumers are willing to pay a premium for food-safe certified products."
+  },
+  {
+    "name": "Perceived quality in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "can partially offset price constraints",
+    "key_string": "can partially offset price constraints of Perceived quality in study 10.9734/arrb/2026/v41i72418",
+    "description": "This finding suggests that perceived quality can partially offset price constraints."
+  },
+  {
+    "name": "Owusu et al. (2025) in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "demonstrated that consumers accept products from unconventional aquaculture systems, such as treated wastewater, if prices are competitive and food safety is guaranteed",
+    "key_string": "demonstrated that consumers accept products from unconventional aquaculture systems, such as treated wastewater, if prices are competitive and food safety is guaranteed of Owusu et al. (2025) in study 10.9734/arrb/2026/v41i72418",
+    "description": "Similarly, Owusu et al. (2025) demonstrated in Ghana that consumers accept products from unconventional aquaculture systems, such as treated wastewater, if prices are competitive and food safety is guaranteed."
+  },
+  {
+    "name": "Economic shocks in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "have highlighted the vulnerability of fisheries supply systems in West Africa",
+    "key_string": "have highlighted the vulnerability of fisheries supply systems in West Africa of Economic shocks in study 10.9734/arrb/2026/v41i72418",
+    "description": "Economic shocks have also highlighted the vulnerability of fisheries supply systems in West Africa."
+  },
+  {
+    "name": "Supply chain disruptions and declining household incomes in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "have led to reduced fish consumption and increased price pressure",
+    "key_string": "have led to reduced fish consumption and increased price pressure of Supply chain disruptions and declining household incomes in study 10.9734/arrb/2026/v41i72418",
+    "description": "Supply chain disruptions and declining household incomes have led to reduced fish consumption and increased price pressure."
+  },
+  {
+    "name": "Developing more resilient local production systems in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is important for maintaining supply during crises",
+    "key_string": "is important for maintaining supply during crises of Developing more resilient local production systems in study 10.9734/arrb/2026/v41i72418",
+    "description": "These observations reinforce the importance of developing more resilient local production systems capable of maintaining supply during crises (Andoh-Odoom et al., 2024)."
+  },
+  {
+    "name": "acceptability of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "significant spatial heterogeneity",
+    "key_string": "significant spatial heterogeneity of acceptability of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "The acceptability of aquaculture products in the studied cities exhibited significant spatial heterogeneity."
+  },
+  {
+    "name": "economic factors in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "contribute to",
+    "key_string": "contribute to of economic factors in study 10.9734/arrb/2026/v41i72418",
+    "description": "This differentiation stems from economic factors, social perceptions of aquaculture, and the perceived legitimacy of aquaculture products within the local fisheries system."
+  },
+  {
+    "name": "social perceptions of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "contribute to",
+    "key_string": "contribute to of social perceptions of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "This differentiation stems from economic factors, social perceptions of aquaculture, and the perceived legitimacy of aquaculture products within the local fisheries system."
+  },
+  {
+    "name": "perceived legitimacy of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "contribute to",
+    "key_string": "contribute to of perceived legitimacy of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "This differentiation stems from economic factors, social perceptions of aquaculture, and the perceived legitimacy of aquaculture products within the local fisheries system."
+  },
+  {
+    "name": "consumers associate freshwater fish with superior taste and nutritional quality in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "perceive",
+    "key_string": "perceive of consumers associate freshwater fish with superior taste and nutritional quality in study 10.9734/arrb/2026/v41i72418",
+    "description": "Research conducted in Turkey, Belgium, Egypt, and other contexts has highlighted that consumers often associate freshwater fish with superior taste and nutritional quality and perceive it as more natural than farmed fish (Abdel-Hady et al., 2025)."
+  },
+  {
+    "name": "consumers perceive freshwater fish as more natural in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "perceive",
+    "key_string": "perceive of consumers perceive freshwater fish as more natural in study 10.9734/arrb/2026/v41i72418",
+    "description": "Research conducted in Turkey, Belgium, Egypt, and other contexts has highlighted that consumers often associate freshwater fish with superior taste and nutritional quality and perceive it as more natural than farmed fish (Abdel-Hady et al., 2025)."
+  },
+  {
+    "name": "negative perceptions of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reinforced by",
+    "key_string": "reinforced by of negative perceptions of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "These negative perceptions are reinforced by concerns regarding the use of antibiotics and chemicals, as well as water quality in aquaculture systems (Tran et al., 2022)."
+  },
+  {
+    "name": "concerns regarding use of antibiotics and chemicals in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reinforce",
+    "key_string": "reinforce of concerns regarding use of antibiotics and chemicals in study 10.9734/arrb/2026/v41i72418",
+    "description": "These negative perceptions are reinforced by concerns regarding the use of antibiotics and chemicals, as well as water quality in aquaculture systems (Tran et al., 2022)."
+  },
+  {
+    "name": "concerns regarding water quality in aquaculture systems in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reinforce",
+    "key_string": "reinforce of concerns regarding water quality in aquaculture systems in study 10.9734/arrb/2026/v41i72418",
+    "description": "These negative perceptions are reinforced by concerns regarding the use of antibiotics and chemicals, as well as water quality in aquaculture systems (Tran et al., 2022)."
+  },
+  {
+    "name": "low visibility of aquaculture products in local markets in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "amplify",
+    "key_string": "amplify of low visibility of aquaculture products in local markets in study 10.9734/arrb/2026/v41i72418",
+    "description": "In the Ivorian context, these perceptions are likely amplified by the low visibility of aquaculture products in local markets and a lack of information on production methods."
+  },
+  {
+    "name": "lack of information on production methods in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "amplify",
+    "key_string": "amplify of lack of information on production methods in study 10.9734/arrb/2026/v41i72418",
+    "description": "In the Ivorian context, these perceptions are likely amplified by the low visibility of aquaculture products in local markets and a lack of information on production methods."
+  },
+  {
+    "name": "acceptability of aquaculture depends on product availability in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "emphasize",
+    "key_string": "emphasize of acceptability of aquaculture depends on product availability in study 10.9734/arrb/2026/v41i72418",
+    "description": "This observation aligns with the findings of Cojocaru et al. (2022) and Asiedu et al. (2017), who emphasise that the acceptability of aquaculture depends not only on product availability but also on how products are presented, labelled, and integrated into local distribution channels."
+  },
+  {
+    "name": "acceptability of aquaculture depends on product presentation in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "emphasize",
+    "key_string": "emphasize of acceptability of aquaculture depends on product presentation in study 10.9734/arrb/2026/v41i72418",
+    "description": "This observation aligns with the findings of Cojocaru et al. (2022) and Asiedu et al. (2017), who emphasise that the acceptability of aquaculture depends not only on product availability but also on how products are presented, labelled, and integrated into local distribution channels."
+  },
+  {
+    "name": "acceptability of aquaculture depends on product labeling in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "emphasize",
+    "key_string": "emphasize of acceptability of aquaculture depends on product labeling in study 10.9734/arrb/2026/v41i72418",
+    "description": "This observation aligns with the findings of Cojocaru et al. (2022) and Asiedu et al. (2017), who emphasise that the acceptability of aquaculture depends not only on product availability but also on how products are presented, labelled, and integrated into local distribution channels."
+  },
+  {
+    "name": "acceptability of aquaculture depends on integration into local distribution channels in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "emphasize",
+    "key_string": "emphasize of acceptability of aquaculture depends on integration into local distribution channels in study 10.9734/arrb/2026/v41i72418",
+    "description": "This observation aligns with the findings of Cojocaru et al. (2022) and Asiedu et al. (2017), who emphasise that the acceptability of aquaculture depends not only on product availability but also on how products are presented, labelled, and integrated into local distribution channels."
+  },
+  {
+    "name": "introduction of convenient and processed formats in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "promote adoption",
+    "key_string": "promote adoption of introduction of convenient and processed formats in study 10.9734/arrb/2026/v41i72418",
+    "description": "Studies conducted in Ghana have shown that the introduction of convenient and processed formats, such as fillets and chilled products, can promote the adoption of aquaculture products, particularly among higher-income consumers (Andoh-Odoom et al., 2024)."
+  },
+  {
+    "name": "higher-income consumers in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "target group for adoption",
+    "key_string": "target group for adoption of higher-income consumers in study 10.9734/arrb/2026/v41i72418",
+    "description": "Studies conducted in Ghana have shown that the introduction of convenient and processed formats, such as fillets and chilled products, can promote the adoption of aquaculture products, particularly among higher-income consumers (Andoh-Odoom et al., 2024)."
+  },
+  {
+    "name": "aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "challenges; opportunities",
+    "key_string": "challenges; opportunities of aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results of this study highlight the challenges and opportunities associated with aquaculture development in coastal cities of Côte d'Ivoire."
+  },
+  {
+    "name": "Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "domestic production coverage",
+    "key_string": "domestic production coverage of Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "With domestic production covering only 12% of local consumption (Niamien, 2024), the country remains heavily dependent on imports and wild catches to meet demand for seafood products."
+  },
+  {
+    "name": "Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "exposure to price volatility; exposure to supply disruptions",
+    "key_string": "exposure to price volatility; exposure to supply disruptions of Côte d'Ivoire in study 10.9734/arrb/2026/v41i72418",
+    "description": "This situation exposes households to the risks of price volatility and supply disruptions (FAO, 2022; Chan et al., 2019)."
+  },
+  {
+    "name": "aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "strategic solution",
+    "key_string": "strategic solution of aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "Aquaculture is frequently presented as a strategic solution to strengthen food security and reduce pressure on wild fish stocks (Ozretich et al., 2022)."
+  },
+  {
+    "name": "continental level in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "protein deficit; nutrient access",
+    "key_string": "protein deficit; nutrient access of continental level in study 10.9734/arrb/2026/v41i72418",
+    "description": "At the continental level, projections indicate that aquaculture will need to play an increasing role in addressing the protein deficit and maintaining access to essential nutrients provided by fishery products (Chan et al., 2019)."
+  },
+  {
+    "name": "Ghana in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "aquaculture expansion; diversified consumption options; strengthened producer-market links",
+    "key_string": "aquaculture expansion; diversified consumption options; strengthened producer-market links of Ghana in study 10.9734/arrb/2026/v41i72418",
+    "description": "Asiedu et al. (2017) documented how the expansion of aquaculture in Ghana has diversified consumption options and strengthened links between producers and urban markets."
+  },
+  {
+    "name": "Brazil in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "consumption patterns",
+    "key_string": "consumption patterns of Brazil in study 10.9734/arrb/2026/v41i72418",
+    "description": "Similar lessons emerge from the Brazilian case, where consumption of aquaculture species is shaped by species-specific habits, retail channels, and consumer familiarity (St."
+  },
+  {
+    "name": "aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "complement to artisanal fishing",
+    "key_string": "complement to artisanal fishing of aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description": "It is also important to emphasise that the development of aquaculture should not be considered a complete substitute for artisanal fishing."
+  },
+  {
+    "name": "aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "diversify supply; secure animal protein supply",
+    "key_string": "diversify supply; secure animal protein supply of aquaculture development in study 10.9734/arrb/2026/v41i72418",
+    "description": "Rather, it should be considered a complement intended to diversify supply and secure the supply of animal protein (FAO, 2022)."
+  },
+  {
+    "name": "fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is oriented towards; is strongly oriented towards marine fish",
+    "key_string": "is oriented towards; is strongly oriented towards marine fish of fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description": "The findings indicate that fish consumption remains strongly oriented towards marine fish, which occupies the main position in household preferences."
+  },
+  {
+    "name": "fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is frequent; is made in small quantities",
+    "key_string": "is frequent; is made in small quantities of fish consumption in study 10.9734/arrb/2026/v41i72418",
+    "description": "Purchases are generally frequent and made in small quantities, reflecting the importance of freshness, daily availability, and household budget constraints."
+  },
+  {
+    "name": "aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "are weakly represented",
+    "key_string": "are weakly represented of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "Imported fish also contributes to supply, while farmed products remain weakly represented in consumer preferences."
+  },
+  {
+    "name": "aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "differ in acceptability across localities",
+    "key_string": "differ in acceptability across localities of aquaculture products in study 10.9734/arrb/2026/v41i72418",
+    "description": "The acceptability of aquaculture products differed substantially across localities."
+  },
+  {
+    "name": "San Pedro and Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "show higher willingness to purchase farmed fish",
+    "key_string": "show higher willingness to purchase farmed fish of San Pedro and Grand-Béréby in study 10.9734/arrb/2026/v41i72418",
+    "description": "San Pedro and Grand-Béréby showed higher willingness to purchase farmed fish, whereas Adiaké and Bassam showed lower levels of acceptance."
+  },
+  {
+    "name": "Adiaké and Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "show lower levels of acceptance",
+    "key_string": "show lower levels of acceptance of Adiaké and Bassam in study 10.9734/arrb/2026/v41i72418",
+    "description": "San Pedro and Grand-Béréby showed higher willingness to purchase farmed fish, whereas Adiaké and Bassam showed lower levels of acceptance."
+  },
+  {
+    "name": "consumer acceptance in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is determined by",
+    "key_string": "is determined by of consumer acceptance in study 10.9734/arrb/2026/v41i72418",
+    "description": "This variation suggests that consumer acceptance is not determined only by availability or price but also by familiarity with aquaculture, perceived usefulness, trust in production methods, and the visibility of farmed products in local markets."
+  },
+  {
+    "name": "expanding aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "requires",
+    "key_string": "requires of expanding aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results therefore indicate that expanding aquaculture in coastal Côte d'Ivoire requires more than increased production."
+  },
+  {
+    "name": "expanding aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "should be supported by",
+    "key_string": "should be supported by of expanding aquaculture in study 10.9734/arrb/2026/v41i72418",
+    "description": "It should be supported by clearer communication, reliable labelling, market integration, and attention to species already valued by consumers."
+  },
+  {
+    "name": "This study has several limitations that should be considered when interpreting the findings. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of This study has several limitations that should be considered when interpreting the findings. in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study has several limitations that should be considered when interpreting the findings."
+  },
+  {
+    "name": "First, the survey was based on a non-probability convenience sample of consumers encountered in markets, fish outlets, and nearby areas. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of First, the survey was based on a non-probability convenience sample of consumers encountered in markets, fish outlets, and nearby areas. in study 10.9734/arrb/2026/v41i72418",
+    "description": "First, the survey was based on a non-probability convenience sample of consumers encountered in markets, fish outlets, and nearby areas."
+  },
+  {
+    "name": "The results therefore describe the respondents surveyed and should not be generalised to all consumers in coastal Côte d'Ivoire without caution. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of The results therefore describe the respondents surveyed and should not be generalised to all consumers in coastal Côte d'Ivoire without caution. in study 10.9734/arrb/2026/v41i72418",
+    "description": "The results therefore describe the respondents surveyed and should not be generalised to all consumers in coastal Côte d'Ivoire without caution."
+  },
+  {
+    "name": "Second, the analysis relied mainly on descriptive statistics and did not include econometric modelling or statistical tests to identify the strength or significance of relationships between variables. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of Second, the analysis relied mainly on descriptive statistics and did not include econometric modelling or statistical tests to identify the strength or significance of relationships between variables. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Second, the analysis relied mainly on descriptive statistics and did not include econometric modelling or statistical tests to identify the strength or significance of relationships between variables."
+  },
+  {
+    "name": "Third, acceptability was assessed through stated willingness to buy farmed fish, which may differ from actual purchasing behaviour in real market conditions. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of Third, acceptability was assessed through stated willingness to buy farmed fish, which may differ from actual purchasing behaviour in real market conditions. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Third, acceptability was assessed through stated willingness to buy farmed fish, which may differ from actual purchasing behaviour in real market conditions."
+  },
+  {
+    "name": "Fourth, the study focused on four coastal cities and did not include inland markets or rural consumers. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of Fourth, the study focused on four coastal cities and did not include inland markets or rural consumers. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Fourth, the study focused on four coastal cities and did not include inland markets or rural consumers."
+  },
+  {
+    "name": "Finally, some responses depended on consumers' ability to recognise fish species and distinguish between wild-caught and farmed products, which may have introduced classification uncertainty. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "limitation",
+    "key_string": "limitation of Finally, some responses depended on consumers' ability to recognise fish species and distinguish between wild-caught and farmed products, which may have introduced classification uncertainty. in study 10.9734/arrb/2026/v41i72418",
+    "description": "Finally, some responses depended on consumers' ability to recognise fish species and distinguish between wild-caught and farmed products, which may have introduced classification uncertainty."
+  },
+  {
+    "name": "Verbal informed consent in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "was obtained",
+    "key_string": "was obtained of Verbal informed consent in study 10.9734/arrb/2026/v41i72418",
+    "description": "Verbal informed consent was obtained from all participants before data collection."
+  },
+  {
+    "name": "Participation in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "was voluntary",
+    "key_string": "was voluntary of Participation in study 10.9734/arrb/2026/v41i72418",
+    "description": "Participation was voluntary, and the information collected was analyzed anonymously and in aggregated form."
+  },
+  {
+    "name": "Information collected in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "was analyzed anonymously and in aggregated form",
+    "key_string": "was analyzed anonymously and in aggregated form of Information collected in study 10.9734/arrb/2026/v41i72418",
+    "description": "Participation was voluntary, and the information collected was analyzed anonymously and in aggregated form."
+  },
+  {
+    "name": "This study in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "is based on a nonclinical field survey with professional actors",
+    "key_string": "is based on a nonclinical field survey with professional actors of This study in study 10.9734/arrb/2026/v41i72418",
+    "description": "This study is based on a nonclinical field survey with professional actors."
+  },
+  {
+    "name": "The manuscript in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "reports aggregated data only and does not disclose personal identifying information",
+    "key_string": "reports aggregated data only and does not disclose personal identifying information of The manuscript in study 10.9734/arrb/2026/v41i72418",
+    "description": "The manuscript reports aggregated data only and does not disclose personal identifying information."
+  },
+  {
+    "name": "This manuscript was prepared through the combined contributions of all author(s), including contributions to the study design, data, content development, results, interpretation, and related scholarly work. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "author_contributions",
+    "key_string": "author_contributions of This manuscript was prepared through the combined contributions of all author(s), including contributions to the study design, data, content development, results, interpretation, and related scholarly work. in study 10.9734/arrb/2026/v41i72418",
+    "description": "This manuscript was prepared through the combined contributions of all author(s), including contributions to the study design, data, content development, results, interpretation, and related scholarly work."
+  },
+  {
+    "name": "The author(s) acknowledge the use of Grammarly and ChatGPT to assist with grammar checking, language refinement, reference formatting. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "ai_tools_used",
+    "key_string": "ai_tools_used of The author(s) acknowledge the use of Grammarly and ChatGPT to assist with grammar checking, language refinement, reference formatting. in study 10.9734/arrb/2026/v41i72418",
+    "description": "The author(s) acknowledge the use of Grammarly and ChatGPT to assist with grammar checking, language refinement, reference formatting."
+  },
+  {
+    "name": "These AI-assisted tools were not used as authors and did not replace the intellectual contributions or scholarly judgment of the author(s). in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "ai_tools_not_authors",
+    "key_string": "ai_tools_not_authors of These AI-assisted tools were not used as authors and did not replace the intellectual contributions or scholarly judgment of the author(s). in study 10.9734/arrb/2026/v41i72418",
+    "description": "These AI-assisted tools were not used as authors and did not replace the intellectual contributions or scholarly judgment of the author(s)."
+  },
+  {
+    "name": "All AI-assisted outputs, including content, references, and interpretations, were carefully reviewed, revised, verified, and approved by the author(s). in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "ai_outputs_reviewed",
+    "key_string": "ai_outputs_reviewed of All AI-assisted outputs, including content, references, and interpretations, were carefully reviewed, revised, verified, and approved by the author(s). in study 10.9734/arrb/2026/v41i72418",
+    "description": "All AI-assisted outputs, including content, references, and interpretations, were carefully reviewed, revised, verified, and approved by the author(s)."
+  },
+  {
+    "name": "The author(s) accept full responsibility for the accuracy, integrity, and final content of the manuscript. in study 10.9734/arrb/2026/v41i72418",
+    "description_type": "author_responsibility",
+    "key_string": "author_responsibility of The author(s) accept full responsibility for the accuracy, integrity, and final content of the manuscript. in study 10.9734/arrb/2026/v41i72418",
+    "description": "The author(s) accept full responsibility for the accuracy, integrity, and final content of the manuscript."
+  }
+]

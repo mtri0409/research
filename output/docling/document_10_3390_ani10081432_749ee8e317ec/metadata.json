@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_ani10081432.pdf",
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani10081432",
+  "title": "Investigation of the Prevalence, Virulence Genes, and Antibiogram of Motile Aeromonads Isolated from Nile Tilapia Fish Farms in Egypt and Assessment of their Water Quality.",
+  "keywords": "slaughterhouse biological enzymatic",
+  "authors": "El-Gohary FA; Zahran E; Abd El-Gawad EA; El-Gohary AH; M Abdelhamid F; El-Mleeh A; Elmahallawy EK; Elsayed MM",
+  "year": 2020,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 31,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_ani10081432_749ee8e317ec",
+  "pdf_sha256": "08523d3362c1fd2224bb2a35b3649a911e5847948780c9376b9801b109fd32ab",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "9332549765354d95a816130e1ce9e3cc5dab7055b3cfc3a2c0fc0a513c8110a5"
+}

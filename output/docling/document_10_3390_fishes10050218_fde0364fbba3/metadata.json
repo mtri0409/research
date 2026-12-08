@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_fishes10050218.pdf",
+  "journal": "Fishes",
+  "doi": "10.3390/fishes10050218",
+  "title": "Integration of Biofloc and Ozone Nanobubbles for Enhanced Pathogen Control in Prenursery of Pacific White Shrimp (Penaeus vannamei)",
+  "keywords": "shrimp by-products",
+  "authors": "Qinlang Liang; Yazhi Luan; Zhengwen Wang; Jiangbo Niu; Yasong Li; Hua Tang; Zhe Li; Songming Zhu; Gang Liu",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 52,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_fishes10050218_fde0364fbba3",
+  "pdf_sha256": "755b6c6a2dee07ed02c7c363f48110af34179cb9dd0af5adc1b53a1cdd17d7dd",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "ab61877cc6d43a856669a9d260fd598761cc90082c33b2cabcae0d6019b39f2e"
+}

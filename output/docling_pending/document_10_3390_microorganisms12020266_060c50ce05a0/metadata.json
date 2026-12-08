@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_microorganisms12020266.pdf",
+  "journal": "Microorganisms",
+  "doi": "10.3390/microorganisms12020266",
+  "title": "Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond.",
+  "keywords": "common carp",
+  "authors": "Yan Y; Zhou J; Du C; Yang Q; Huang J; Wang Z; Xu J; Zhang M",
+  "year": 2024,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 45,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_microorganisms12020266_060c50ce05a0",
+  "pdf_sha256": "7519044612105221fe003a68969560abb14cae7df1f7ec822c95b482ee7cb2d2",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "aa3e23b67fc080b2644330c290482922010e38710c055d704de946b92a27a5b8"
+}

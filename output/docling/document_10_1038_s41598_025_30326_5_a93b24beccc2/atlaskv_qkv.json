@@ -1,0 +1,1466 @@
+[
+  {
+    "name": "Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description": "This study investigates the serum proteome dynamics of male Hilsa (Tenualosa ilisha), a species of immense ecological and economic value, to support its conservation, aquaculture, and long-term sustainability."
+  },
+  {
+    "name": "serum proteome dynamics in study 10.1038/s41598-025-30326-5",
+    "description_type": "investigates",
+    "key_string": "investigates of serum proteome dynamics in study 10.1038/s41598-025-30326-5",
+    "description": "This study investigates the serum proteome dynamics of male Hilsa (Tenualosa ilisha), a species of immense ecological and economic value, to support its conservation, aquaculture, and long-term sustainability."
+  },
+  {
+    "name": "proteome data in study 10.1038/s41598-025-30326-5",
+    "description_type": "submitted to ProteomeXchange Consortium via PRIDE",
+    "key_string": "submitted to ProteomeXchange Consortium via PRIDE of proteome data in study 10.1038/s41598-025-30326-5",
+    "description": "The proteome data were submitted to the ProteomeXchange Consortium via PRIDE."
+  },
+  {
+    "name": "proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "identified across six weight groups",
+    "key_string": "identified across six weight groups of proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Using advanced LC-MS/MS-based proteomic techniques, we identified proteins across six weight groups, with the highest number (817) found in 201-300g individuals."
+  },
+  {
+    "name": "201-300g individuals in study 10.1038/s41598-025-30326-5",
+    "description_type": "had the highest number of proteins",
+    "key_string": "had the highest number of proteins of 201-300g individuals in study 10.1038/s41598-025-30326-5",
+    "description": "Using advanced LC-MS/MS-based proteomic techniques, we identified proteins across six weight groups, with the highest number (817) found in 201-300g individuals."
+  },
+  {
+    "name": "401-500g group in study 10.1038/s41598-025-30326-5",
+    "description_type": "had the lowest number of proteins",
+    "key_string": "had the lowest number of proteins of 401-500g group in study 10.1038/s41598-025-30326-5",
+    "description": "Interestingly, protein counts did not follow a linear trend with body weight; the 401-500g group had the lowest number (84), suggesting complex physiological transitions during development."
+  },
+  {
+    "name": "proteins associated with key immune-related gene ontology (GO) terms in study 10.1038/s41598-025-30326-5",
+    "description_type": "revealed by bioinformatic analysis",
+    "key_string": "revealed by bioinformatic analysis of proteins associated with key immune-related gene ontology (GO) terms in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "proteins associated with enriched KEGG pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "revealed by bioinformatic analysis",
+    "key_string": "revealed by bioinformatic analysis of proteins associated with enriched KEGG pathways in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "Neuroactive ligand-receptor interaction in study 10.1038/s41598-025-30326-5",
+    "description_type": "is an enriched KEGG pathway",
+    "key_string": "is an enriched KEGG pathway of Neuroactive ligand-receptor interaction in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "phagosome in study 10.1038/s41598-025-30326-5",
+    "description_type": "is an enriched KEGG pathway",
+    "key_string": "is an enriched KEGG pathway of phagosome in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description_type": "is an enriched KEGG pathway",
+    "key_string": "is an enriched KEGG pathway of FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "Apelin signaling in study 10.1038/s41598-025-30326-5",
+    "description_type": "is an enriched KEGG pathway",
+    "key_string": "is an enriched KEGG pathway of Apelin signaling in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "herpes simplex virus interaction in study 10.1038/s41598-025-30326-5",
+    "description_type": "is an enriched KEGG pathway",
+    "key_string": "is an enriched KEGG pathway of herpes simplex virus interaction in study 10.1038/s41598-025-30326-5",
+    "description": "Bioinformatic analysis revealed proteins associated with key immune-related gene ontology (GO) terms and enriched KEGG pathways, including Neuroactive ligand-receptor interaction, phagosome, FoxO signaling, Apelin signaling, and herpes simplex virus interaction."
+  },
+  {
+    "name": "immune and inflammation-related proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "show age- and sex-dependent expression patterns",
+    "key_string": "show age- and sex-dependent expression patterns of immune and inflammation-related proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Several immune and inflammation-related proteins showed age- and sex-dependent expression patterns."
+  },
+  {
+    "name": "commonly expressed proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "include Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins",
+    "key_string": "include Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins of commonly expressed proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Comparative analysis of male and female Hilsa at various developmental stages revealed commonly expressed proteins like Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins."
+  },
+  {
+    "name": "male-dominant expression in study 10.1038/s41598-025-30326-5",
+    "description_type": "observed for MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase",
+    "key_string": "observed for MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase of male-dominant expression in study 10.1038/s41598-025-30326-5",
+    "description": "Male-dominant expression was observed for MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase."
+  },
+  {
+    "name": "sex-specific proteomic adaptations in study 10.1038/s41598-025-30326-5",
+    "description_type": "provide critical insights into immune function during freshwater migration; offer a valuable foundation for Hilsa domestication and aquaculture",
+    "key_string": "provide critical insights into immune function during freshwater migration; offer a valuable foundation for Hilsa domestication and aquaculture of sex-specific proteomic adaptations in study 10.1038/s41598-025-30326-5",
+    "description": "These findings provide critical insights into sexspecific proteomic adaptations and immune function during freshwater migration and offer a valuable foundation for future Hilsa, domestication, and aquaculture."
+  },
+  {
+    "name": "Migratory fish undertake movements, either individually or in schools, from their natal habitats to growth regions, optimizing reproductive success. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Migratory fish",
+    "key_string": "Migratory fish of Migratory fish undertake movements, either individually or in schools, from their natal habitats to growth regions, optimizing reproductive success. in study 10.1038/s41598-025-30326-5",
+    "description": "Migratory fish undertake movements, either individually or in schools, from their natal habitats to growth regions, optimizing reproductive success."
+  },
+  {
+    "name": "Typically, these fish return to their place of origin to spawn. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Migratory fish",
+    "key_string": "Migratory fish of Typically, these fish return to their place of origin to spawn. in study 10.1038/s41598-025-30326-5",
+    "description": "Typically, these fish return to their place of origin to spawn."
+  },
+  {
+    "name": "Such migrations play a critical role in regulating population density, expanding species distribution, exploiting diverse food sources, and adapting to changing environmental conditions 1 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Migratory fish",
+    "key_string": "Migratory fish of Such migrations play a critical role in regulating population density, expanding species distribution, exploiting diverse food sources, and adapting to changing environmental conditions 1 . in study 10.1038/s41598-025-30326-5",
+    "description": "Such migrations play a critical role in regulating population density, expanding species distribution, exploiting diverse food sources, and adapting to changing environmental conditions 1 ."
+  },
+  {
+    "name": "Among the significant migratory fish species in the Indo-Pacific region is Tenualosa ilisha (Hilsa), a member of the class Actinopterygii, order Clupeiformes, sub-family Alosinae, and family Clupeidae. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Tenualosa ilisha (Hilsa)",
+    "key_string": "Tenualosa ilisha (Hilsa) of Among the significant migratory fish species in the Indo-Pacific region is Tenualosa ilisha (Hilsa), a member of the class Actinopterygii, order Clupeiformes, sub-family Alosinae, and family Clupeidae. in study 10.1038/s41598-025-30326-5",
+    "description": "Among the significant migratory fish species in the Indo-Pacific region is Tenualosa ilisha (Hilsa), a member of the class Actinopterygii, order Clupeiformes, sub-family Alosinae, and family Clupeidae."
+  },
+  {
+    "name": "The Hilsa is particularly abundant in the waters of Bangladesh and the Indian state of West Bengal, notably in the Hooghly River-part of the Ganges system-and its coastal zones, as well as in the Padma River, the primary distributary of the Ganges in Bangladesh. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Tenualosa ilisha (Hilsa)",
+    "key_string": "Tenualosa ilisha (Hilsa) of The Hilsa is particularly abundant in the waters of Bangladesh and the Indian state of West Bengal, notably in the Hooghly River-part of the Ganges system-and its coastal zones, as well as in the Padma River, the primary distributary of the Ganges in Bangladesh. in study 10.1038/s41598-025-30326-5",
+    "description": "The Hilsa is particularly abundant in the waters of Bangladesh and the Indian state of West Bengal, notably in the Hooghly River-part of the Ganges system-and its coastal zones, as well as in the Padma River, the primary distributary of the Ganges in Bangladesh."
+  },
+  {
+    "name": "Esteemed for its taste, flavour, and culinary qualities, the Hilsa holds significant economic value in these regions 2 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Tenualosa ilisha (Hilsa)",
+    "key_string": "Tenualosa ilisha (Hilsa) of Esteemed for its taste, flavour, and culinary qualities, the Hilsa holds significant economic value in these regions 2 . in study 10.1038/s41598-025-30326-5",
+    "description": "Esteemed for its taste, flavour, and culinary qualities, the Hilsa holds significant economic value in these regions 2 ."
+  },
+  {
+    "name": "Proteins are acknowledged as a key and comprehensive tool for understanding biological systems and are responsible for producing energy, actions, relationships, structure, and cell division 3 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Proteins",
+    "key_string": "Proteins of Proteins are acknowledged as a key and comprehensive tool for understanding biological systems and are responsible for producing energy, actions, relationships, structure, and cell division 3 . in study 10.1038/s41598-025-30326-5",
+    "description": "Proteins are acknowledged as a key and comprehensive tool for understanding biological systems and are responsible for producing energy, actions, relationships, structure, and cell division 3 ."
+  },
+  {
+    "name": "Proteins in a particular biological system are assessed on a large scale using proteomic analysis. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Proteins",
+    "key_string": "Proteins of Proteins in a particular biological system are assessed on a large scale using proteomic analysis. in study 10.1038/s41598-025-30326-5",
+    "description": "Proteins in a particular biological system are assessed on a large scale using proteomic analysis."
+  },
+  {
+    "name": "In addition to figuring out the structure and function of proteins, this study also involves quantifying them and identifying their intracellular location, changes, interactions, and abundance 4 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Proteins",
+    "key_string": "Proteins of In addition to figuring out the structure and function of proteins, this study also involves quantifying them and identifying their intracellular location, changes, interactions, and abundance 4 . in study 10.1038/s41598-025-30326-5",
+    "description": "In addition to figuring out the structure and function of proteins, this study also involves quantifying them and identifying their intracellular location, changes, interactions, and abundance 4 ."
+  },
+  {
+    "name": "It is commonly known that the majority of biological processes are controlled by protein complexes rather than single proteins and that the way these proteins interact may determine a specific biological function 5 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Proteins",
+    "key_string": "Proteins of It is commonly known that the majority of biological processes are controlled by protein complexes rather than single proteins and that the way these proteins interact may determine a specific biological function 5 . in study 10.1038/s41598-025-30326-5",
+    "description": "It is commonly known that the majority of biological processes are controlled by protein complexes rather than single proteins and that the way these proteins interact may determine a specific biological function 5 ."
+  },
+  {
+    "name": "The molecular mechanisms behind these changed proteins or their expressions can be easily interpreted by using pathway analysis to compact a large number of proteins onto a small list of pathways knowledge 6 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "Proteins",
+    "key_string": "Proteins of The molecular mechanisms behind these changed proteins or their expressions can be easily interpreted by using pathway analysis to compact a large number of proteins onto a small list of pathways knowledge 6 . in study 10.1038/s41598-025-30326-5",
+    "description": "The molecular mechanisms behind these changed proteins or their expressions can be easily interpreted by using pathway analysis to compact a large number of proteins onto a small list of pathways knowledge 6 ."
+  },
+  {
+    "name": "Protein-protein interactions are the subject of all of these and experimentally determined or anticipated data regarding protein interactions is placed in a number of interaction databases. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Protein-protein interactions",
+    "key_string": "Protein-protein interactions of Protein-protein interactions are the subject of all of these and experimentally determined or anticipated data regarding protein interactions is placed in a number of interaction databases. in study 10.1038/s41598-025-30326-5",
+    "description": "Protein-protein interactions are the subject of all of these and experimentally determined or anticipated data regarding protein interactions is placed in a number of interaction databases."
+  },
+  {
+    "name": "Fish is a major part of the regular diet in many countries, accounting for almost two-thirds of the world's population and providing roughly 40% of the total protein consumed. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Fish",
+    "key_string": "Fish of Fish is a major part of the regular diet in many countries, accounting for almost two-thirds of the world's population and providing roughly 40% of the total protein consumed. in study 10.1038/s41598-025-30326-5",
+    "description": "Fish is a major part of the regular diet in many countries, accounting for almost two-thirds of the world's population and providing roughly 40% of the total protein consumed."
+  },
+  {
+    "name": "Although all fish species are relevant, only a few have had their physiology thoroughly examined. in study 10.1038/s41598-025-30326-5",
+    "description_type": "Fish",
+    "key_string": "Fish of Although all fish species are relevant, only a few have had their physiology thoroughly examined. in study 10.1038/s41598-025-30326-5",
+    "description": "Although all fish species are relevant, only a few have had their physiology thoroughly examined."
+  },
+  {
+    "name": "Fish serum protein molecular characterisation is now regarded as in study 10.1038/s41598-025-30326-5",
+    "description_type": "Fish serum protein molecular characterisation",
+    "key_string": "Fish serum protein molecular characterisation of Fish serum protein molecular characterisation is now regarded as in study 10.1038/s41598-025-30326-5",
+    "description": "Fish serum protein molecular characterisation is now regarded as"
+  },
+  {
+    "name": "proteome in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of proteome in study 10.1038/s41598-025-30326-5",
+    "description": "1 ICAR-Central Inland Fisheries Research Institute, Barrackpore 700120, West Bengal, India. 2 Department of Fisheries Science, Vidyasagar University, Midnapore 721102, West Bengal, India.  email: basantakumard@gmail.com essential in understanding the function of particular proteins associate in a range of physiological and metabolic processes 7,8 . A vital component of an organism is its proteome, which includes post-transcriptional and post-translational protein expression regulation and provides information on overall gene expression 9 ."
+  },
+  {
+    "name": "Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, author has already published a detailed analysis of female Hilsa serum proteome sequence 19 , which supports us in developing a successful Hilsa protein sequence database submitted to ProteomeXchange Consortium via PRIDE."
+  },
+  {
+    "name": "Central Inland Fisheries Research Institute (ICAR) ethical committee in study 10.1038/s41598-025-30326-5",
+    "description_type": "authorised",
+    "key_string": "authorised of Central Inland Fisheries Research Institute (ICAR) ethical committee in study 10.1038/s41598-025-30326-5",
+    "description": "The Central Inland Fisheries Research Institute (ICAR) ethical committee at Barrackpore, Kolkata 700120, West Bengal, India, authorised this work."
+  },
+  {
+    "name": "Committee on Animal Ethics in study 10.1038/s41598-025-30326-5",
+    "description_type": "approved",
+    "key_string": "approved of Committee on Animal Ethics in study 10.1038/s41598-025-30326-5",
+    "description": "The Committee on Animal Ethics approved this experiment. (Approval date: 10/09/2019; approval code: CIFRI/EC/2019/62) The Institute's defined protocols were followed when handling the fish used in the experiment."
+  },
+  {
+    "name": "Institute's defined protocols in study 10.1038/s41598-025-30326-5",
+    "description_type": "followed",
+    "key_string": "followed of Institute's defined protocols in study 10.1038/s41598-025-30326-5",
+    "description": "The Committee on Animal Ethics approved this experiment. (Approval date: 10/09/2019; approval code: CIFRI/EC/2019/62) The Institute's defined protocols were followed when handling the fish used in the experiment."
+  },
+  {
+    "name": "experimental design, sample collection, and fish sacrifice in study 10.1038/s41598-025-30326-5",
+    "description_type": "conducted",
+    "key_string": "conducted of experimental design, sample collection, and fish sacrifice in study 10.1038/s41598-025-30326-5",
+    "description": "The experimental design, sample collection, and fish sacrifice were conducted in accordance with ethical standards and relevant national guidelines and regulations."
+  },
+  {
+    "name": "all methods reported in this study in study 10.1038/s41598-025-30326-5",
+    "description_type": "comply",
+    "key_string": "comply of all methods reported in this study in study 10.1038/s41598-025-30326-5",
+    "description": "Furthermore, all methods reported in this study comply with the ARRIVE guidelines."
+  },
+  {
+    "name": "Wild male Hilsa (T ilisha) in study 10.1038/s41598-025-30326-5",
+    "description_type": "collected from",
+    "key_string": "collected from of Wild male Hilsa (T ilisha) in study 10.1038/s41598-025-30326-5",
+    "description": "Wild male Hilsa (T ilisha) samples of different size groups (Table 1) were collected from the Ganga River at Farakka, Murshidabad, West Bengal (24°48′1.34″ N; 87°55′21.53″ E) during August to November 2021 using a specially designed lift net."
+  },
+  {
+    "name": "Males in study 10.1038/s41598-025-30326-5",
+    "description_type": "identified by",
+    "key_string": "identified by of Males in study 10.1038/s41598-025-30326-5",
+    "description": "Males, typically smaller than females during the intersex stage, were identified by examining abdominal shape or through dissection and observation."
+  },
+  {
+    "name": "Females in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited",
+    "key_string": "exhibited of Females in study 10.1038/s41598-025-30326-5",
+    "description": "In contrast, females exhibited slightly broader, yellowish lobes, characteristic of developing ovaries."
+  },
+  {
+    "name": "Blood in study 10.1038/s41598-025-30326-5",
+    "description_type": "drawn from",
+    "key_string": "drawn from of Blood in study 10.1038/s41598-025-30326-5",
+    "description": "Blood was drawn from the caudal vasculature using a 2 mL sterile syringe, following the standard protocol outlined by 24 ."
+  },
+  {
+    "name": "Hilsa blood in study 10.1038/s41598-025-30326-5",
+    "description_type": "transferred to",
+    "key_string": "transferred to of Hilsa blood in study 10.1038/s41598-025-30326-5",
+    "description": "Briefly, the Hilsa blood was transferred to 1.5 ml Eppendorf tubes and coagulated for 2-3 hours at room temperature."
+  },
+  {
+    "name": "Serum samples in study 10.1038/s41598-025-30326-5",
+    "description_type": "transported to laboratory",
+    "key_string": "transported to laboratory of Serum samples in study 10.1038/s41598-025-30326-5",
+    "description": "Serum samples were then transported to laboratory in an ice box and stored at -40°C for further analysis."
+  },
+  {
+    "name": "Protein data in study 10.1038/s41598-025-30326-5",
+    "description_type": "used for",
+    "key_string": "used for of Protein data in study 10.1038/s41598-025-30326-5",
+    "description": "For comparative purposes, protein data from female Hilsa, previously reported by 19 , were utilised to examine differences between male and female proteomes with the dataset identifiers PXD054275, PXD054224, PXD054225, and PXD054228, the mass spectrometry proteomics data of female Hilsa (H3, H28, H29, and H34) have been uploaded to the ProteomeXchange Consortium through the PRIDE."
+  },
+  {
+    "name": "ACQUITY UPLC in study 10.1038/s41598-025-30326-5",
+    "description_type": "used_for",
+    "key_string": "used_for of ACQUITY UPLC in study 10.1038/s41598-025-30326-5",
+    "description": "The ACQUITY UPLC apparatus from Waters Corporation in the US was used for liquid chromatography."
+  },
+  {
+    "name": "sample in study 10.1038/s41598-025-30326-5",
+    "description_type": "treated_with",
+    "key_string": "treated_with of sample in study 10.1038/s41598-025-30326-5",
+    "description": "Following dilution with 100 mM NH4HCO3, the sample (100 µg) was subjected to a 1-hour treatment with 250 mM DTT (dithiothreitol) at 95 °C and a 45-minute dark treatment with 250 mM IDA (iminodiacetic acid) at room temperature."
+  },
+  {
+    "name": "sample in study 10.1038/s41598-025-30326-5",
+    "description_type": "digested_with",
+    "key_string": "digested_with of sample in study 10.1038/s41598-025-30326-5",
+    "description": "Samples were digested in trypsin, and a Waters-made ACQUITY UPLC BEH C18 column (150mm X 2.1mm X 1.7m) was used to separate the trypsinised peptide solution."
+  },
+  {
+    "name": "column in study 10.1038/s41598-025-30326-5",
+    "description_type": "used_for",
+    "key_string": "used_for of column in study 10.1038/s41598-025-30326-5",
+    "description": "Samples were digested in trypsin, and a Waters-made ACQUITY UPLC BEH C18 column (150mm X 2.1mm X 1.7m) was used to separate the trypsinised peptide solution."
+  },
+  {
+    "name": "mass_spectrometer in study 10.1038/s41598-025-30326-5",
+    "description_type": "used_for; source",
+    "key_string": "used_for; source of mass_spectrometer in study 10.1038/s41598-025-30326-5",
+    "description": "The chromatographic separation has been completed using a gradient elution procedure with mobile phases A and B (0.1% formic acid in water and acetonitrile, respectively). A SYNAPT G2 QTOF (Waters, USA) equipped with an ESI source was utilised for mass spectrometric detection."
+  },
+  {
+    "name": "acquisition_mass_range in study 10.1038/s41598-025-30326-5",
+    "description_type": "start",
+    "key_string": "start of acquisition_mass_range in study 10.1038/s41598-025-30326-5",
+    "description": "The starting mass is 300,000 Da, and the final mass is 1700,000 Da for the acquisition mass range."
+  },
+  {
+    "name": "database_search_engine in study 10.1038/s41598-025-30326-5",
+    "description_type": "used_for",
+    "key_string": "used_for of database_search_engine in study 10.1038/s41598-025-30326-5",
+    "description": "Protein Lynx Global Server (PLGS) 3.0.2, a database search engine (Fig. 1), was used to handle the raw mass spectrometry data before being sent via PRIDE to the ProteomeXchange Consortium 26-28 ."
+  },
+  {
+    "name": "Proteomics data interpretation in study 10.1038/s41598-025-30326-5",
+    "description_type": "used",
+    "key_string": "used of Proteomics data interpretation in study 10.1038/s41598-025-30326-5",
+    "description": "Advanced techniques for interpreting high-throughput proteomics data were employed to map and annotate mass spectrometry-based proteomics identifiers using the UniProtKB fish proteome sequence database (www. uniprot.org). STRING (https://string-db.org/) was used to analyze protein interaction networks., allowing insights into the functional dynamics of enriched proteins."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "comparative statistical analysis",
+    "key_string": "comparative statistical analysis of male in study 10.1038/s41598-025-30326-5",
+    "description": "Statistical studies were conducted using the R packages (version 4.5.0) to generate violin plots, scatter plots, and Spearman's rank correlation."
+  },
+  {
+    "name": "male groups in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male groups in study 10.1038/s41598-025-30326-5",
+    "description": "Across six male groups, a total of 2,555 non-redundant proteins were identified."
+  },
+  {
+    "name": "2,555 non-redundant proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "identified",
+    "key_string": "identified of 2,555 non-redundant proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Across six male groups, a total of 2,555 non-redundant proteins were identified."
+  },
+  {
+    "name": "81333 (maximum) peptide-matched spectra in study 10.1038/s41598-025-30326-5",
+    "description_type": "found",
+    "key_string": "found of 81333 (maximum) peptide-matched spectra in study 10.1038/s41598-025-30326-5",
+    "description": "Although the number of detected proteins varied slightly by weight class (ranging ≈ 84-691), the overall qualitative composition remained highly conserved. A total of 81333 (maximum) peptide-matched spectra were found in 201-300g male hilsa, these data were further filtered (after removing duplicates) in UniProt mapping and the maximum number of annotated proteomes quantified were 817 (maximum)."
+  },
+  {
+    "name": "817 (maximum) annotated proteomes in study 10.1038/s41598-025-30326-5",
+    "description_type": "quantified",
+    "key_string": "quantified of 817 (maximum) annotated proteomes in study 10.1038/s41598-025-30326-5",
+    "description": "Although the number of detected proteins varied slightly by weight class (ranging ≈ 84-691), the overall qualitative composition remained highly conserved. A total of 81333 (maximum) peptide-matched spectra were found in 201-300g male hilsa, these data were further filtered (after removing duplicates) in UniProt mapping and the maximum number of annotated proteomes quantified were 817 (maximum)."
+  },
+  {
+    "name": "84 (minimum) annotated proteomes in study 10.1038/s41598-025-30326-5",
+    "description_type": "found",
+    "key_string": "found of 84 (minimum) annotated proteomes in study 10.1038/s41598-025-30326-5",
+    "description": "The lowest nos. of annotated proteome (84) were found in 401-500g hilsa."
+  },
+  {
+    "name": "Alpha Macroglobin in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a major identified protein",
+    "key_string": "is a major identified protein of Alpha Macroglobin in study 10.1038/s41598-025-30326-5",
+    "description": "These proteome profiles (Supplementary file. 1) were analysed based on their PLGS score, peptides, coverage (%), molecular weight, etc. The major identified proteins were Alpha Macroglobin, fibulin, MEF2C, complement proteins (C3, C4, C5), albumin, serum response factor (SRF), anaphylatoxin, CD109, MADS-box domain and cytosolic non-specific dipeptidase protein found in male Hilsa."
+  },
+  {
+    "name": "Fibulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a major identified protein",
+    "key_string": "is a major identified protein of Fibulin in study 10.1038/s41598-025-30326-5",
+    "description": "These proteome profiles (Supplementary file. 1) were analysed based on their PLGS score, peptides, coverage (%), molecular weight, etc. The major identified proteins were Alpha Macroglobin, fibulin, MEF2C, complement proteins (C3, C4, C5), albumin, serum response factor (SRF), anaphylatoxin, CD109, MADS-box domain and cytosolic non-specific dipeptidase protein found in male Hilsa."
+  },
+  {
+    "name": "Complement C3-C5 in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a major identified protein",
+    "key_string": "is a major identified protein of Complement C3-C5 in study 10.1038/s41598-025-30326-5",
+    "description": "These proteome profiles (Supplementary file. 1) were analysed based on their PLGS score, peptides, coverage (%), molecular weight, etc. The major identified proteins were Alpha Macroglobin, fibulin, MEF2C, complement proteins (C3, C4, C5), albumin, serum response factor (SRF), anaphylatoxin, CD109, MADS-box domain and cytosolic non-specific dipeptidase protein found in male Hilsa."
+  },
+  {
+    "name": "Serum Response Factor in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a major identified protein",
+    "key_string": "is a major identified protein of Serum Response Factor in study 10.1038/s41598-025-30326-5",
+    "description": "These proteome profiles (Supplementary file. 1) were analysed based on their PLGS score, peptides, coverage (%), molecular weight, etc. The major identified proteins were Alpha Macroglobin, fibulin, MEF2C, complement proteins (C3, C4, C5), albumin, serum response factor (SRF), anaphylatoxin, CD109, MADS-box domain and cytosolic non-specific dipeptidase protein found in male Hilsa."
+  },
+  {
+    "name": "Core male serum proteome in study 10.1038/s41598-025-30326-5",
+    "description_type": "comprises 142 proteins",
+    "key_string": "comprises 142 proteins of Core male serum proteome in study 10.1038/s41598-025-30326-5",
+    "description": "The core male serum proteome, shared across all groups including H22, comprised 142 proteins, dominated by immune and carrier molecules such as Alpha-2-Macroglobulin, Apolipoproteins A-I/A-IV, Complement C3-C5, Fibulin, and Serum Response Factor."
+  },
+  {
+    "name": "Alpha-2-Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a core component of the male serum proteome",
+    "key_string": "is a core component of the male serum proteome of Alpha-2-Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description": "The core male serum proteome, shared across all groups including H22, comprised 142 proteins, dominated by immune and carrier molecules such as Alpha-2-Macroglobulin, Apolipoproteins A-I/A-IV, Complement C3-C5, Fibulin, and Serum Response Factor."
+  },
+  {
+    "name": "Apolipoproteins A-I/A-IV in study 10.1038/s41598-025-30326-5",
+    "description_type": "are core components of the male serum proteome",
+    "key_string": "are core components of the male serum proteome of Apolipoproteins A-I/A-IV in study 10.1038/s41598-025-30326-5",
+    "description": "The core male serum proteome, shared across all groups including H22, comprised 142 proteins, dominated by immune and carrier molecules such as Alpha-2-Macroglobulin, Apolipoproteins A-I/A-IV, Complement C3-C5, Fibulin, and Serum Response Factor."
+  },
+  {
+    "name": "MADS-box proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "are variable proteins",
+    "key_string": "are variable proteins of MADS-box proteins in study 10.1038/s41598-025-30326-5",
+    "description": "These are typical of teleost serum and reflect the essential metabolic and immunological framework. A small number of proteins showed variability in observation frequency, notably in male- MADS-box, cytosolic, and anaphylatoxin which were indicating stage-dependent immune and developmental regulation, also called variable proteins."
+  },
+  {
+    "name": "Cytosolic non-specific dipeptidase in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a variable protein",
+    "key_string": "is a variable protein of Cytosolic non-specific dipeptidase in study 10.1038/s41598-025-30326-5",
+    "description": "These are typical of teleost serum and reflect the essential metabolic and immunological framework. A small number of proteins showed variability in observation frequency, notably in male- MADS-box, cytosolic, and anaphylatoxin which were indicating stage-dependent immune and developmental regulation, also called variable proteins."
+  },
+  {
+    "name": "Anaphylatoxin in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a variable protein",
+    "key_string": "is a variable protein of Anaphylatoxin in study 10.1038/s41598-025-30326-5",
+    "description": "These are typical of teleost serum and reflect the essential metabolic and immunological framework. A small number of proteins showed variability in observation frequency, notably in male- MADS-box, cytosolic, and anaphylatoxin which were indicating stage-dependent immune and developmental regulation, also called variable proteins."
+  },
+  {
+    "name": "Juvenile groups (H80-H42) in study 10.1038/s41598-025-30326-5",
+    "description_type": "express Cytosolic Non-Specific Dipeptidase and MADS-box proteins",
+    "key_string": "express Cytosolic Non-Specific Dipeptidase and MADS-box proteins of Juvenile groups (H80-H42) in study 10.1038/s41598-025-30326-5",
+    "description": "The smaller juvenile groups (H80-H42) expressed Cytosolic Non-Specific Dipeptidase and MADS-box proteins, possibly linked to early growth and cellular differentiation."
+  },
+  {
+    "name": "Intermediate groups (H35-H37) in study 10.1038/s41598-025-30326-5",
+    "description_type": "show higher frequency of Fibulin and CD109",
+    "key_string": "show higher frequency of Fibulin and CD109 of Intermediate groups (H35-H37) in study 10.1038/s41598-025-30326-5",
+    "description": "Intermediate groups (H35-H37) showed a higher frequency of Fibulin and CD109, related to tissue remodelling, while mature males (H4) displayed enrichment of Complement C3C5 and Alpha-2-Macroglobulin, consistent with immune maturation."
+  },
+  {
+    "name": "Mature males (H4) in study 10.1038/s41598-025-30326-5",
+    "description_type": "display enrichment of Complement C3C5 and Alpha-2-Macroglobulin",
+    "key_string": "display enrichment of Complement C3C5 and Alpha-2-Macroglobulin of Mature males (H4) in study 10.1038/s41598-025-30326-5",
+    "description": "Intermediate groups (H35-H37) showed a higher frequency of Fibulin and CD109, related to tissue remodelling, while mature males (H4) displayed enrichment of Complement C3C5 and Alpha-2-Macroglobulin, consistent with immune maturation."
+  },
+  {
+    "name": "Gene Ontology (GO) in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a functional classification system",
+    "key_string": "is a functional classification system of Gene Ontology (GO) in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Gene Ontology (GO) served as a functional classification system, providing detailed insights into the properties of genes and gene products in Hilsa."
+  },
+  {
+    "name": "Gene Ontology (GO) in study 10.1038/s41598-025-30326-5",
+    "description_type": "is categorised into three forms",
+    "key_string": "is categorised into three forms of Gene Ontology (GO) in study 10.1038/s41598-025-30326-5",
+    "description": "This GO technique is categorised into three forms, viz. biological processes, molecular function and cellular components, to complete an understanding of the functionality of regulatory processes."
+  },
+  {
+    "name": "top-hit categories in study 10.1038/s41598-025-30326-5",
+    "description_type": "were filtered and illustrated in Figures 3, 4, and 5",
+    "key_string": "were filtered and illustrated in Figures 3, 4, and 5 of top-hit categories in study 10.1038/s41598-025-30326-5",
+    "description": "The top-hit categories from the assembly annotation were filtered and are illustrated in Figures 3, 4, and 5. The enrichment values, nGenes (No. of genes) and -log 10 (FDR) were also calculated and analysed."
+  },
+  {
+    "name": "top 20 biological functions in study 10.1038/s41598-025-30326-5",
+    "description_type": "were presented in male Hilsa samples",
+    "key_string": "were presented in male Hilsa samples of top 20 biological functions in study 10.1038/s41598-025-30326-5",
+    "description": "The top 20 biological functions were presented in the male Hilsa samples (Fig. 2)."
+  },
+  {
+    "name": "Complement activation in study 10.1038/s41598-025-30326-5",
+    "description_type": "showed the highest -log 10 FDR score; was associated with the maximum number of genes",
+    "key_string": "showed the highest -log 10 FDR score; was associated with the maximum number of genes of Complement activation in study 10.1038/s41598-025-30326-5",
+    "description": "Complement activation showed the highest -log 10 FDR score in most of the samples, except for H37 and H80, and was associated with the maximum number of genes."
+  },
+  {
+    "name": "proteolysis, protein metabolic processes, and regulation of protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited relatively low -log 10 FDR scores",
+    "key_string": "exhibited relatively low -log 10 FDR scores of proteolysis, protein metabolic processes, and regulation of protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description": "In contrast, proteolysis, protein metabolic processes, and regulation of protein metabolic processes exhibited relatively low -log 10 FDR scores (False Discovery Rate = 5.0, respectively)."
+  },
+  {
+    "name": "proteolysis in study 10.1038/s41598-025-30326-5",
+    "description_type": "has -log 10 FDR = 5.0",
+    "key_string": "has -log 10 FDR = 5.0 of proteolysis in study 10.1038/s41598-025-30326-5",
+    "description": "In contrast, proteolysis, protein metabolic processes, and regulation of protein metabolic processes exhibited relatively low -log 10 FDR scores (False Discovery Rate = 5.0, respectively)."
+  },
+  {
+    "name": "protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description_type": "has -log 10 FDR = 5.0",
+    "key_string": "has -log 10 FDR = 5.0 of protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description": "In contrast, proteolysis, protein metabolic processes, and regulation of protein metabolic processes exhibited relatively low -log 10 FDR scores (False Discovery Rate = 5.0, respectively)."
+  },
+  {
+    "name": "regulation of protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description_type": "has -log 10 FDR = 5.0",
+    "key_string": "has -log 10 FDR = 5.0 of regulation of protein metabolic processes in study 10.1038/s41598-025-30326-5",
+    "description": "In contrast, proteolysis, protein metabolic processes, and regulation of protein metabolic processes exhibited relatively low -log 10 FDR scores (False Discovery Rate = 5.0, respectively)."
+  },
+  {
+    "name": "negative regulation of endopeptidase activity in study 10.1038/s41598-025-30326-5",
+    "description_type": "is included in other significant biological processes",
+    "key_string": "is included in other significant biological processes of negative regulation of endopeptidase activity in study 10.1038/s41598-025-30326-5",
+    "description": "Other significant biological processes included negative regulation of endopeptidase activity, included negative regulation of peptidase activity, negative regulation of proteolysis, Humoral immune response etc. (Fig 1)"
+  },
+  {
+    "name": "negative regulation of peptidase activity in study 10.1038/s41598-025-30326-5",
+    "description_type": "is included in other significant biological processes",
+    "key_string": "is included in other significant biological processes of negative regulation of peptidase activity in study 10.1038/s41598-025-30326-5",
+    "description": "Other significant biological processes included negative regulation of endopeptidase activity, included negative regulation of peptidase activity, negative regulation of proteolysis, Humoral immune response etc. (Fig 1)"
+  },
+  {
+    "name": "negative regulation of proteolysis in study 10.1038/s41598-025-30326-5",
+    "description_type": "is included in other significant biological processes",
+    "key_string": "is included in other significant biological processes of negative regulation of proteolysis in study 10.1038/s41598-025-30326-5",
+    "description": "Other significant biological processes included negative regulation of endopeptidase activity, included negative regulation of peptidase activity, negative regulation of proteolysis, Humoral immune response etc. (Fig 1)"
+  },
+  {
+    "name": "Humoral immune response in study 10.1038/s41598-025-30326-5",
+    "description_type": "is included in other significant biological processes",
+    "key_string": "is included in other significant biological processes of Humoral immune response in study 10.1038/s41598-025-30326-5",
+    "description": "Other significant biological processes included negative regulation of endopeptidase activity, included negative regulation of peptidase activity, negative regulation of proteolysis, Humoral immune response etc. (Fig 1)"
+  },
+  {
+    "name": "male hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has biological function",
+    "key_string": "has biological function of male hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 1. Biological function of male hilsa (H4- 501g- above, H22- 401-500g, H37- 301-400g, H35-201-300g, H42-101-200g, H80-50-100g)."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male in study 10.1038/s41598-025-30326-5",
+    "description": "In the molecular function (MF), the male with the dominant -log10 FDR score was negative regulation of endopeptidase activity, negative regulation of peptidase activity, negative regulation of proteolytic activity, negative regulation of hydrolase, regulation of peptidase activity, regulation of proteolysis, protein metabolic process, cellular macromolecule metabolic process, regulation of the primary and metabolic process, regulation of the cellular metabolic process, regulation of nitrogen compound metabolic process, complement activation etc. In overall sample, the first four mentioned above were the highest-log 10 FDR score, and a maximum number of nGenes was noticeable."
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has molecular function",
+    "key_string": "has molecular function of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 2. Molecular function (MF) of male Hilsa (H4- 501g- above, H22- 401-500g, H37- 301-400g, H35-201-300g, H42-101-200g, H80-50-100g)."
+  },
+  {
+    "name": "cellular component (CC) in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of cellular component (CC) in study 10.1038/s41598-025-30326-5",
+    "description": "extracellular space and extracellular region were enriched and mostly found to have the highest -log10 FDR value and a maximum number of nGenes"
+  },
+  {
+    "name": "collagen-containing extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of collagen-containing extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description": "three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples"
+  },
+  {
+    "name": "external encapsulating structure in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of external encapsulating structure in study 10.1038/s41598-025-30326-5",
+    "description": "three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples"
+  },
+  {
+    "name": "extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description": "three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples"
+  },
+  {
+    "name": "KEGG pathway in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of KEGG pathway in study 10.1038/s41598-025-30326-5",
+    "description": "there were nine pathways were enriched"
+  },
+  {
+    "name": "Herpes simplex virus in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of Herpes simplex virus in study 10.1038/s41598-025-30326-5",
+    "description": "four common pathways were enriched in all the samples of Hilsa male, which were Herpes simplex virus, Phagosome, FoxO and Neuroactive ligand-receptor interaction pathway (Fig. 4)"
+  },
+  {
+    "name": "Phagosome in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of Phagosome in study 10.1038/s41598-025-30326-5",
+    "description": "four common pathways were enriched in all the samples of Hilsa male, which were Herpes simplex virus, Phagosome, FoxO and Neuroactive ligand-receptor interaction pathway (Fig. 4)"
+  },
+  {
+    "name": "FoxO in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of FoxO in study 10.1038/s41598-025-30326-5",
+    "description": "four common pathways were enriched in all the samples of Hilsa male, which were Herpes simplex virus, Phagosome, FoxO and Neuroactive ligand-receptor interaction pathway (Fig. 4)"
+  },
+  {
+    "name": "Neuroactive ligand-receptor interaction pathway in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of Neuroactive ligand-receptor interaction pathway in study 10.1038/s41598-025-30326-5",
+    "description": "four common pathways were enriched in all the samples of Hilsa male, which were Herpes simplex virus, Phagosome, FoxO and Neuroactive ligand-receptor interaction pathway (Fig. 4)"
+  },
+  {
+    "name": "larger fish in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of larger fish in study 10.1038/s41598-025-30326-5",
+    "description": "all the pathways were enriched"
+  },
+  {
+    "name": "cellular component in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of cellular component in study 10.1038/s41598-025-30326-5",
+    "description": "In the case of the cellular component (CC), only five samples were found, and extracellular space and extracellular region were enriched and mostly found to have the highest -log10 FDR value and a maximum number of nGenes."
+  },
+  {
+    "name": "extracellular space in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of extracellular space in study 10.1038/s41598-025-30326-5",
+    "description": "In the case of the cellular component (CC), only five samples were found, and extracellular space and extracellular region were enriched and mostly found to have the highest -log10 FDR value and a maximum number of nGenes."
+  },
+  {
+    "name": "extracellular region in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of extracellular region in study 10.1038/s41598-025-30326-5",
+    "description": "In the case of the cellular component (CC), only five samples were found, and extracellular space and extracellular region were enriched and mostly found to have the highest -log10 FDR value and a maximum number of nGenes."
+  },
+  {
+    "name": "collagen-containing extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of collagen-containing extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description": "Except for sample H4, which had a significantly higher weight, and H35 (Fig. 3), with a medium weight, three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples."
+  },
+  {
+    "name": "external encapsulating structure in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of external encapsulating structure in study 10.1038/s41598-025-30326-5",
+    "description": "Except for sample H4, which had a significantly higher weight, and H35 (Fig. 3), with a medium weight, three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples."
+  },
+  {
+    "name": "extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibited low -log10 FDR values",
+    "key_string": "exhibited low -log10 FDR values of extracellular matrix in study 10.1038/s41598-025-30326-5",
+    "description": "Except for sample H4, which had a significantly higher weight, and H35 (Fig. 3), with a medium weight, three additional GO terms-collagen-containing extracellular matrix, external encapsulating structure, and extracellular matrix-exhibited low -log10 FDR values and a minimal number of nGenes in the other three samples."
+  },
+  {
+    "name": "Hilsa male in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched_in_pathways",
+    "key_string": "enriched_in_pathways of Hilsa male in study 10.1038/s41598-025-30326-5",
+    "description": "Among them, four common pathways were enriched in all the samples of Hilsa male, which were Herpes simplex virus, Phagosome, FoxO and Neuroactive ligand-receptor interaction pathway (Fig. 4)."
+  },
+  {
+    "name": "cellular component in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of cellular component in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 3. Cellular component (CC) of male Hilsa (H4- 501g- above, H22- 401-500g, H37- 301-400g, H35-201-300g, H42-101-200g, H80-50-100g)."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "has_more_frequently_observed_serum_proteins_than",
+    "key_string": "has_more_frequently_observed_serum_proteins_than of male in study 10.1038/s41598-025-30326-5",
+    "description": "The results showed that the female (952 nos.) (using the data from Chakraborty et al., 2024), have more frequently observed serum protein than male (817 nos.) through UniProt mapping."
+  },
+  {
+    "name": "female in study 10.1038/s41598-025-30326-5",
+    "description_type": "has_more_frequently_observed_serum_proteins_than",
+    "key_string": "has_more_frequently_observed_serum_proteins_than of female in study 10.1038/s41598-025-30326-5",
+    "description": "The results showed that the female (952 nos.) (using the data from Chakraborty et al., 2024), have more frequently observed serum protein than male (817 nos.) through UniProt mapping."
+  },
+  {
+    "name": "Hilsa males in study 10.1038/s41598-025-30326-5",
+    "description_type": "has_weight_group",
+    "key_string": "has_weight_group of Hilsa males in study 10.1038/s41598-025-30326-5",
+    "description": "In the comparative KEGG pathway study, the highest weight group of Hilsa males comprised all nine pathways."
+  },
+  {
+    "name": "Hilsa females in study 10.1038/s41598-025-30326-5",
+    "description_type": "has_weight_group",
+    "key_string": "has_weight_group of Hilsa females in study 10.1038/s41598-025-30326-5",
+    "description": "In the comparative KEGG pathway study, the highest weight group of Hilsa males comprised all nine pathways."
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "eight clusters"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "larger complement activation cluster (24 genes)"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "alpha-2-macroglobulin family proteins"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "NGF-stimulated transcription"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "Male Hilsa exhibits eight clusters, including a larger complement activation cluster (24 genes), alpha-2-macroglobulin family proteins, and NGF-stimulated transcription, indicating heightened immune activity and stress response mechanisms (Fig. 6A)."
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "ten clusters"
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "acute phase responses"
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "pentraxin-related proteins"
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "interleukin pathways"
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, the number of nodes was 76, average local clustering coefficient - 0.508. In contrast, female Hilsa 19 (Fig. 6B), displays ten clusters, highlighting acute phase responses, pentraxin-related proteins, and interleukin pathways, reflecting a broader serum protein repertoire and readiness for systemic inflammation, additionally, the number of nodes was 45, average local clustering coefficient - 0.421 and both the cases PPI enrichment p-value was same (<1.0e-16)."
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "average local clustering coefficient - 0.421"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "C3"
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "C5"
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male in study 10.1038/s41598-025-30326-5",
+    "description": "Protein-protein interaction (PPI) networks provide critical insights into the molecular mechanisms underlying biological processes."
+  },
+  {
+    "name": "female in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female in study 10.1038/s41598-025-30326-5",
+    "description": "Protein-protein interaction (PPI) networks provide critical insights into the molecular mechanisms underlying biological processes."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibits",
+    "key_string": "exhibits of male in study 10.1038/s41598-025-30326-5",
+    "description": "eight clusters, including a larger complement activation cluster (24 genes), alpha-2-macroglobulin family proteins, and NGF-stimulated transcription, indicating heightened immune activity and stress response mechanisms (Fig. 6A)."
+  },
+  {
+    "name": "female in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibits",
+    "key_string": "exhibits of female in study 10.1038/s41598-025-30326-5",
+    "description": "ten clusters, highlighting acute phase responses, pentraxin-related proteins, and interleukin pathways, reflecting a broader serum protein repertoire and readiness for systemic inflammation, additionally, the number of nodes was 45, average local clustering coefficient - 0.421 and both the cases PPI enrichment p-value was same (<1.0e-16)."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of male in study 10.1038/s41598-025-30326-5",
+    "description": "the number of nodes was 76, average local clustering coefficient - 0.508"
+  },
+  {
+    "name": "female in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of female in study 10.1038/s41598-025-30326-5",
+    "description": "the number of nodes was 45, average local clustering coefficient - 0.421"
+  },
+  {
+    "name": "Both sexes share key proteins such as C3, C5, and alpha-2-macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "share",
+    "key_string": "share of Both sexes share key proteins such as C3, C5, and alpha-2-macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description": "Both sexes share key proteins such as C3, C5, and alpha-2-macroglobulin but differ in interaction density and clustering."
+  },
+  {
+    "name": "Females exhibit additional antigenlike proteins and more diverse interaction networks in study 10.1038/s41598-025-30326-5",
+    "description_type": "exhibit",
+    "key_string": "exhibit of Females exhibit additional antigenlike proteins and more diverse interaction networks in study 10.1038/s41598-025-30326-5",
+    "description": "Females exhibit additional antigenlike proteins and more diverse interaction networks."
+  },
+  {
+    "name": "Males emphasize complement cascade activation in study 10.1038/s41598-025-30326-5",
+    "description_type": "emphasize",
+    "key_string": "emphasize of Males emphasize complement cascade activation in study 10.1038/s41598-025-30326-5",
+    "description": "These findings underscore sex-specific immune strategies, with males emphasizing complement cascade activation and females focusing on acute phase proteins and broader immune modulation."
+  },
+  {
+    "name": "Females focus on acute phase proteins and broader immune modulation in study 10.1038/s41598-025-30326-5",
+    "description_type": "focus",
+    "key_string": "focus of Females focus on acute phase proteins and broader immune modulation in study 10.1038/s41598-025-30326-5",
+    "description": "These findings underscore sex-specific immune strategies, with males emphasizing complement cascade activation and females focusing on acute phase proteins and broader immune modulation."
+  },
+  {
+    "name": "Hilsa male in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of Hilsa male in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 5. Comparative KEGG pathway analysis of male (H4- 501g- above, H22- 401-500g, H37- 301-400g, H35-201-300g, H42-101-200g, H80-50-100g) and female H3- 401-500g, H28- 301-400g, H29- 201-300g, H34- 100-200g 19 ."
+  },
+  {
+    "name": "Hilsa female in study 10.1038/s41598-025-30326-5",
+    "description_type": "has",
+    "key_string": "has of Hilsa female in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 5. Comparative KEGG pathway analysis of male (H4- 501g- above, H22- 401-500g, H37- 301-400g, H35-201-300g, H42-101-200g, H80-50-100g) and female H3- 401-500g, H28- 301-400g, H29- 201-300g, H34- 100-200g 19 ."
+  },
+  {
+    "name": "Hilsa serum proteome in study 10.1038/s41598-025-30326-5",
+    "description_type": "Protein-Protein Interaction",
+    "key_string": "Protein-Protein Interaction of Hilsa serum proteome in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 6. Protein-Protein Interaction of Hilsa serum proteome -A. Male, B. Female 19 ; each color showed one cluster of the network."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "comparing the observer frequency distribution between",
+    "key_string": "comparing the observer frequency distribution between of male in study 10.1038/s41598-025-30326-5",
+    "description": "Fig. 7. (A) Violin plot (B) scatter diagram- comparing the observer frequency distribution between male and female 19 ."
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has higher concentration of observed frequency values",
+    "key_string": "has higher concentration of observed frequency values of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "The distribution is more concentrated around lower observed frequency values and was comparatively narrower for male Hilsa (blue plot)."
+  },
+  {
+    "name": "female Hils: a in study 10.1038/s41598-025-30326-5",
+    "description_type": "has lower concentration of observed frequency values",
+    "key_string": "has lower concentration of observed frequency values of female Hils: a in study 10.1038/s41598-025-30326-5",
+    "description": "The distribution was wider and more dispersed for females (orange plot), indicating higher variability in observed frequencies."
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has more diverse distribution of observed protein frequencies",
+    "key_string": "has more diverse distribution of observed protein frequencies of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "In comparison to males and females had more diverse and expansive distribution of observed protein frequencies."
+  },
+  {
+    "name": "male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has more consistent pattern",
+    "key_string": "has more consistent pattern of male Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "This result implied that whereas males exhibit a more consistent pattern but females had more individual variability in the assessed characteristic. A linear regression analysis (Fig. 7B) was performed to examine the influence of the variable male on the variable female."
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has more individual variability in the assessed characteristic",
+    "key_string": "has more individual variability in the assessed characteristic of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "This result implied that whereas males exhibit a more consistent pattern but females had more individual variability in the assessed characteristic. A linear regression analysis (Fig. 7B) was performed to examine the influence of the variable male on the variable female."
+  },
+  {
+    "name": "female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "explains 79.83% of the variance from male Hilsa; has significant effect on male Hilsa",
+    "key_string": "explains 79.83% of the variance from male Hilsa; has significant effect on male Hilsa of female Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "The regression model showed that the variable female explained 79.83% of the variance from the variable male Hilsa. ANOVA found that the effect was significantly different from zero, F=51.44, p = <.001, R2 = 0.8."
+  },
+  {
+    "name": "male in study 10.1038/s41598-025-30326-5",
+    "description_type": "correlation",
+    "key_string": "correlation of male in study 10.1038/s41598-025-30326-5",
+    "description": "Overall, the scatter plot shows that there was a general correlation between higher observed frequencies in females and higher observed frequencies in males."
+  },
+  {
+    "name": "Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "has_proteome",
+    "key_string": "has_proteome of Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "During this current study, proteomic profile of different weight groups of males and compared male-females of T. ilisha were presented here. Conditions: 817; 19."
+  },
+  {
+    "name": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Pha in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Pha in study 10.1038/s41598-025-30326-5",
+    "description": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Phase Response, and Lipid-Transport processes."
+  },
+  {
+    "name": "Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks. in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks. in study 10.1038/s41598-025-30326-5",
+    "description": "Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks."
+  },
+  {
+    "name": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways. in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways. in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "Insights from the advanced LC-MS/MS technique method can be used to identify proteins that are part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors 33 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "method",
+    "key_string": "method of Insights from the advanced LC-MS/MS technique method can be used to identify proteins that are part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors 33 . in study 10.1038/s41598-025-30326-5",
+    "description": "Insights from the advanced LC-MS/MS technique method can be used to identify proteins that are part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors 33 ."
+  },
+  {
+    "name": "Thus, there is no current information on this MAD Box protein in fish, but in male Hilsa, it was identified and reported for the first time. in study 10.1038/s41598-025-30326-5",
+    "description_type": "identification",
+    "key_string": "identification of Thus, there is no current information on this MAD Box protein in fish, but in male Hilsa, it was identified and reported for the first time. in study 10.1038/s41598-025-30326-5",
+    "description": "Thus, there is no current information on this MAD Box protein in fish, but in male Hilsa, it was identified and reported for the first time."
+  },
+  {
+    "name": "The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "binding",
+    "key_string": "binding of The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 . in study 10.1038/s41598-025-30326-5",
+    "description": "The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 ."
+  },
+  {
+    "name": "There is limited research on the roles of MADS-box genes in stress resistance in animals, and none have been published in fish-related studies. in study 10.1038/s41598-025-30326-5",
+    "description_type": "research",
+    "key_string": "research of There is limited research on the roles of MADS-box genes in stress resistance in animals, and none have been published in fish-related studies. in study 10.1038/s41598-025-30326-5",
+    "description": "There is limited research on the roles of MADS-box genes in stress resistance in animals, and none have been published in fish-related studies."
+  },
+  {
+    "name": "The term \"MADS-box\" refers to four of the initially recognized members of this conserved motif, which is present in the DNA-binding domains of these proteins: MCM1, AG, DEFA, and SRF 35 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "definition",
+    "key_string": "definition of The term \"MADS-box\" refers to four of the initially recognized members of this conserved motif, which is present in the DNA-binding domains of these proteins: MCM1, AG, DEFA, and SRF 35 . in study 10.1038/s41598-025-30326-5",
+    "description": "The term \"MADS-box\" refers to four of the initially recognized members of this conserved motif, which is present in the DNA-binding domains of these proteins: MCM1, AG, DEFA, and SRF 35 ."
+  },
+  {
+    "name": "Furthermore, fish development is significantly influenced by MADS-box transcription factors, especially the Myocyte Enhancer Factor 2 (MEF2) family. MEF2 proteins are necessary for the development of skeletal muscles and the preservation of myofibril structure in zebrafish (Danio rerio) 36 . in study 10.1038/s41598-025-30326-5",
+    "description_type": "influence",
+    "key_string": "influence of Furthermore, fish development is significantly influenced by MADS-box transcription factors, especially the Myocyte Enhancer Factor 2 (MEF2) family. MEF2 proteins are necessary for the development of skeletal muscles and the preservation of myofibril structure in zebrafish (Danio rerio) 36 . in study 10.1038/s41598-025-30326-5",
+    "description": "Furthermore, fish development is significantly influenced by MADS-box transcription factors, especially the Myocyte Enhancer Factor 2 (MEF2) family. MEF2 proteins are necessary for the development of skeletal muscles and the preservation of myofibril structure in zebrafish (Danio rerio) 36 ."
+  },
+  {
+    "name": "According to these results, MADS-box genes are essential for teleost species' growth, reproductive development, and adaption processes. in study 10.1038/s41598-025-30326-5",
+    "description_type": "essentiality",
+    "key_string": "essentiality of According to these results, MADS-box genes are essential for teleost species' growth, reproductive development, and adaption processes. in study 10.1038/s41598-025-30326-5",
+    "description": "According to these results, MADS-box genes are essential for teleost species' growth, reproductive development, and adaption processes."
+  },
+  {
+    "name": "This information is particularly pertinent for comprehending the physiology of migration in species such as Hilsa (Tenualosa ilisha). in study 10.1038/s41598-025-30326-5",
+    "description_type": "pertinence",
+    "key_string": "pertinence of This information is particularly pertinent for comprehending the physiology of migration in species such as Hilsa (Tenualosa ilisha). in study 10.1038/s41598-025-30326-5",
+    "description": "This information is particularly pertinent for comprehending the physiology of migration in species such as Hilsa (Tenualosa ilisha)."
+  },
+  {
+    "name": "Notably, Alpha macroglobin (A2m) was dominant in Hilsa, which may work in disease resistance. in study 10.1038/s41598-025-30326-5",
+    "description_type": "dominance",
+    "key_string": "dominance of Notably, Alpha macroglobin (A2m) was dominant in Hilsa, which may work in disease resistance. in study 10.1038/s41598-025-30326-5",
+    "description": "Notably, Alpha macroglobin (A2m) was dominant in Hilsa, which may work in disease resistance."
+  },
+  {
+    "name": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of KEGG and GO analyses revealed predominant enrichment of immune-related pathways in study 10.1038/s41598-025-30326-5",
+    "description": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Phase Response, and Lipid-Transport processes."
+  },
+  {
+    "name": "Complement and Coagulation Cascades in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of Complement and Coagulation Cascades in study 10.1038/s41598-025-30326-5",
+    "description": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Phase Response, and Lipid-Transport processes."
+  },
+  {
+    "name": "Acute-Phase Response in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of Acute-Phase Response in study 10.1038/s41598-025-30326-5",
+    "description": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Phase Response, and Lipid-Transport processes."
+  },
+  {
+    "name": "Lipid-Transport processes in study 10.1038/s41598-025-30326-5",
+    "description_type": "enrichment",
+    "key_string": "enrichment of Lipid-Transport processes in study 10.1038/s41598-025-30326-5",
+    "description": "KEGG and GO analyses revealed predominant enrichment of immune-related pathways, including Complement and Coagulation Cascades, Acute-Phase Response, and Lipid-Transport processes."
+  },
+  {
+    "name": "Smaller male groups (H80, H42) showed fewer enriched pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "fewer",
+    "key_string": "fewer of Smaller male groups (H80, H42) showed fewer enriched pathways in study 10.1038/s41598-025-30326-5",
+    "description": "Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks."
+  },
+  {
+    "name": "reflecting immature metabolic and immune development in study 10.1038/s41598-025-30326-5",
+    "description_type": "reflecting",
+    "key_string": "reflecting of reflecting immature metabolic and immune development in study 10.1038/s41598-025-30326-5",
+    "description": "Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks."
+  },
+  {
+    "name": "larger groups displayed stronger complement activation and protease-inhibition networks in study 10.1038/s41598-025-30326-5",
+    "description_type": "stronger",
+    "key_string": "stronger of larger groups displayed stronger complement activation and protease-inhibition networks in study 10.1038/s41598-025-30326-5",
+    "description": "Smaller male groups (H80, H42) showed fewer enriched pathways, reflecting immature metabolic and immune development, whereas larger groups displayed stronger complement activation and protease-inhibition networks."
+  },
+  {
+    "name": "The absence of common pathways in smaller males corresponds with limited hepatic maturity in study 10.1038/s41598-025-30326-5",
+    "description_type": "corresponds with",
+    "key_string": "corresponds with of The absence of common pathways in smaller males corresponds with limited hepatic maturity in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "reduced serum protein complexity at juvenile stages in study 10.1038/s41598-025-30326-5",
+    "description_type": "reduced",
+    "key_string": "reduced of reduced serum protein complexity at juvenile stages in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "developmental and physiological changes; complexity increases with maturity and stress response in study 10.1038/s41598-025-30326-5",
+    "description_type": "increases with",
+    "key_string": "increases with of developmental and physiological changes; complexity increases with maturity and stress response in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "smaller fish have limited exposure to pathogens in study 10.1038/s41598-025-30326-5",
+    "description_type": "limited",
+    "key_string": "limited of smaller fish have limited exposure to pathogens in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "less-developed complement and metabolic systems in study 10.1038/s41598-025-30326-5",
+    "description_type": "less-developed",
+    "key_string": "less-developed of less-developed complement and metabolic systems in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "resulting in fewer annotated immune pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "resulting in",
+    "key_string": "resulting in of resulting in fewer annotated immune pathways in study 10.1038/s41598-025-30326-5",
+    "description": "The absence of common pathways in smaller males corresponds with limited hepatic maturity and reduced serum protein complexity at juvenile stages showed that developmental and physiological changes; complexity increases with maturity and stress response 32 , additionally, smaller fish have limited exposure to pathogens and less-developed complement and metabolic systems, resulting in fewer annotated immune pathways."
+  },
+  {
+    "name": "Insights from the advanced LC-MS/MS technique method can be used to identify proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "can be used",
+    "key_string": "can be used of Insights from the advanced LC-MS/MS technique method can be used to identify proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Insights from the advanced LC-MS/MS technique method can be used to identify proteins that are part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors 33 ."
+  },
+  {
+    "name": "part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors in study 10.1038/s41598-025-30326-5",
+    "description_type": "alter their expression",
+    "key_string": "alter their expression of part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors in study 10.1038/s41598-025-30326-5",
+    "description": "Insights from the advanced LC-MS/MS technique method can be used to identify proteins that are part of a particular biological pathway or alter their expression in response to disease, toxicants, or other stressors 33 ."
+  },
+  {
+    "name": "Thus, there is no current information on this MAD Box protein in fish in study 10.1038/s41598-025-30326-5",
+    "description_type": "no current information",
+    "key_string": "no current information of Thus, there is no current information on this MAD Box protein in fish in study 10.1038/s41598-025-30326-5",
+    "description": "Thus, there is no current information on this MAD Box protein in fish, but in male Hilsa, it was identified and reported for the first time."
+  },
+  {
+    "name": "but in male Hilsa, it was identified and reported for the first time in study 10.1038/s41598-025-30326-5",
+    "description_type": "identified and reported",
+    "key_string": "identified and reported of but in male Hilsa, it was identified and reported for the first time in study 10.1038/s41598-025-30326-5",
+    "description": "Thus, there is no current information on this MAD Box protein in fish, but in male Hilsa, it was identified and reported for the first time."
+  },
+  {
+    "name": "The consensus CTA(T/A)4TAG/A sequence in study 10.1038/s41598-025-30326-5",
+    "description_type": "consensus",
+    "key_string": "consensus of The consensus CTA(T/A)4TAG/A sequence in study 10.1038/s41598-025-30326-5",
+    "description": "The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 ."
+  },
+  {
+    "name": "found in the regulatory areas of many muscle-specific and growth-inducible genes in study 10.1038/s41598-025-30326-5",
+    "description_type": "found in",
+    "key_string": "found in of found in the regulatory areas of many muscle-specific and growth-inducible genes in study 10.1038/s41598-025-30326-5",
+    "description": "The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 ."
+  },
+  {
+    "name": "is bound by this protein, which is a family of transcription factors of MEF2 genes in study 10.1038/s41598-025-30326-5",
+    "description_type": "bound by",
+    "key_string": "bound by of is bound by this protein, which is a family of transcription factors of MEF2 genes in study 10.1038/s41598-025-30326-5",
+    "description": "The consensus CTA(T/A)4TAG/A sequence, found in the regulatory areas of many muscle-specific and growth-inducible genes, is bound by this protein, which is a family of transcription factors of MEF2 genes and its encoded proteins, in both homo- and heterodimers 34 ."
+  },
+  {
+    "name": "MADS-box in study 10.1038/s41598-025-30326-5",
+    "description_type": "is a conserved motif",
+    "key_string": "is a conserved motif of MADS-box in study 10.1038/s41598-025-30326-5",
+    "description": "The term \"MADS-box\" refers to four of the initially recognized members of this conserved motif, which is present in the DNA-binding domains of these proteins: MCM1, AG, DEFA, and SRF 35 ."
+  },
+  {
+    "name": "MADS-box transcription factors in study 10.1038/s41598-025-30326-5",
+    "description_type": "significantly influence fish development",
+    "key_string": "significantly influence fish development of MADS-box transcription factors in study 10.1038/s41598-025-30326-5",
+    "description": "Furthermore, fish development is significantly influenced by MADS-box transcription factors, especially the Myocyte Enhancer Factor 2 (MEF2) family. MEF2 proteins are necessary for the development of skeletal muscles and the preservation of myofibril structure in zebrafish (Danio rerio) 36 ."
+  },
+  {
+    "name": "MADS-box genes in study 10.1038/s41598-025-30326-5",
+    "description_type": "essential for teleost species' growth, reproductive development, and adaption processes",
+    "key_string": "essential for teleost species' growth, reproductive development, and adaption processes of MADS-box genes in study 10.1038/s41598-025-30326-5",
+    "description": "According to these results, MADS-box genes are essential for teleost species' growth, reproductive development, and adaption processes."
+  },
+  {
+    "name": "Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description_type": "physiology of migration comprehended via MADS-box genes",
+    "key_string": "physiology of migration comprehended via MADS-box genes of Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description": "This information is particularly pertinent for comprehending the physiology of migration in species such as Hilsa (Tenualosa ilisha)."
+  },
+  {
+    "name": "Alpha macroglobulin (A2m) in study 10.1038/s41598-025-30326-5",
+    "description_type": "dominant in Hilsa, may work in disease resistance",
+    "key_string": "dominant in Hilsa, may work in disease resistance of Alpha macroglobulin (A2m) in study 10.1038/s41598-025-30326-5",
+    "description": "Notably, Alpha macroglobin (A2m) was dominant in Hilsa, which may work in disease resistance."
+  },
+  {
+    "name": "A2M protein in study 10.1038/s41598-025-30326-5",
+    "description_type": "potential marker for diagnosing fish resistance or susceptibility to EUS disease",
+    "key_string": "potential marker for diagnosing fish resistance or susceptibility to EUS disease of A2M protein in study 10.1038/s41598-025-30326-5",
+    "description": "According to 37 , a potential marker found in A2M protein could be used as a molecular marker to diagnose fish resistance or susceptibility to EUS disease, and they might even be able to be included in the marker panel for pilot research and this marker also anticipated in T. Ilisha also."
+  },
+  {
+    "name": "Fibulin and Alpha Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "dominant in controlling innate immunity and preserving structural integrity under stressful condition during migration",
+    "key_string": "dominant in controlling innate immunity and preserving structural integrity under stressful condition during migration of Fibulin and Alpha Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description": "Fibulin and Alpha Macroglobulin in particular were dominant, that play a part in controlling innate immunity and preserving structural integrity under stressful condition during migration."
+  },
+  {
+    "name": "fish growth patterns in study 10.1038/s41598-025-30326-5",
+    "description_type": "control",
+    "key_string": "control of fish growth patterns in study 10.1038/s41598-025-30326-5",
+    "description": "Proteomics study at the molecular level can reveal crucial information on the signaling proteins and transcription factors that control fish growth patterns."
+  },
+  {
+    "name": "KEGG pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "identified",
+    "key_string": "identified of KEGG pathways in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "neuroactive ligand-receptor interactions in study 10.1038/s41598-025-30326-5",
+    "description_type": "prevalent",
+    "key_string": "prevalent of neuroactive ligand-receptor interactions in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "phagosomes in study 10.1038/s41598-025-30326-5",
+    "description_type": "prevalent",
+    "key_string": "prevalent of phagosomes in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description_type": "prevalent",
+    "key_string": "prevalent of FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "Herpes simplex virus infection in study 10.1038/s41598-025-30326-5",
+    "description_type": "prevalent",
+    "key_string": "prevalent of Herpes simplex virus infection in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "viral infections in study 10.1038/s41598-025-30326-5",
+    "description_type": "enriched",
+    "key_string": "enriched of viral infections in study 10.1038/s41598-025-30326-5",
+    "description": "As observed in proteomic studies of other teleosts 38 , the steady enrichment of pathways linked to viral infections (e.g., Herpes simplex virus 1) is intriguing because it was not reflected actual viral exposure but rather emphasize conserved immune and stress-related protein networks in fish."
+  },
+  {
+    "name": "Apelin signaling pathways in study 10.1038/s41598-025-30326-5",
+    "description_type": "important",
+    "key_string": "important of Apelin signaling pathways in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "energy balance regulation in study 10.1038/s41598-025-30326-5",
+    "description_type": "work as",
+    "key_string": "work as of energy balance regulation in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "food intake in study 10.1038/s41598-025-30326-5",
+    "description_type": "work as",
+    "key_string": "work as of food intake in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "immunity regulation in study 10.1038/s41598-025-30326-5",
+    "description_type": "work as",
+    "key_string": "work as of immunity regulation in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "FoxO signaling pathway in study 10.1038/s41598-025-30326-5",
+    "description_type": "plays significant roles",
+    "key_string": "plays significant roles of FoxO signaling pathway in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "stress associated with migration in study 10.1038/s41598-025-30326-5",
+    "description_type": "during",
+    "key_string": "during of stress associated with migration in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "mTOR signaling pathway in study 10.1038/s41598-025-30326-5",
+    "description_type": "found",
+    "key_string": "found of mTOR signaling pathway in study 10.1038/s41598-025-30326-5",
+    "description": "The mTOR (mammalian target of rapamycin) signaling pathway was found in a previous study of female adult Hilsa, which helps in immunology, but in males, it showed in each weight group, that in different life stages of Hilsa, it might work in the development and growth 43 . studied n triploid crucian carp, and it showed that the mTOR signaling pathway helps to regulate embryonic development to rapid growth."
+  },
+  {
+    "name": "embryonic development in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulated",
+    "key_string": "regulated of embryonic development in study 10.1038/s41598-025-30326-5",
+    "description": "The mTOR (mammalian target of rapamycin) signaling pathway was found in a previous study of female adult Hilsa, which helps in immunology, but in males, it showed in each weight group, that in different life stages of Hilsa, it might work in the development and growth 43 . studied n triploid crucian carp, and it showed that the mTOR signaling pathway helps to regulate embryonic development to rapid growth."
+  },
+  {
+    "name": "rapid growth in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulated",
+    "key_string": "regulated of rapid growth in study 10.1038/s41598-025-30326-5",
+    "description": "The mTOR (mammalian target of rapamycin) signaling pathway was found in a previous study of female adult Hilsa, which helps in immunology, but in males, it showed in each weight group, that in different life stages of Hilsa, it might work in the development and growth 43 . studied n triploid crucian carp, and it showed that the mTOR signaling pathway helps to regulate embryonic development to rapid growth."
+  },
+  {
+    "name": "cellular metabolism in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulation",
+    "key_string": "regulation of cellular metabolism in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, in the realm of cellular metabolism 44,45 , regulation of essential biological processes such as cell proliferation, metabolism, differentiation, and survival of fish 46,47 this signaling pathway has received a lot of attention."
+  },
+  {
+    "name": "cell proliferation in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulation",
+    "key_string": "regulation of cell proliferation in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, in the realm of cellular metabolism 44,45 , regulation of essential biological processes such as cell proliferation, metabolism, differentiation, and survival of fish 46,47 this signaling pathway has received a lot of attention."
+  },
+  {
+    "name": "metabolism in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulation",
+    "key_string": "regulation of metabolism in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, in the realm of cellular metabolism 44,45 , regulation of essential biological processes such as cell proliferation, metabolism, differentiation, and survival of fish 46,47 this signaling pathway has received a lot of attention."
+  },
+  {
+    "name": "differentiation in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulation",
+    "key_string": "regulation of differentiation in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, in the realm of cellular metabolism 44,45 , regulation of essential biological processes such as cell proliferation, metabolism, differentiation, and survival of fish 46,47 this signaling pathway has received a lot of attention."
+  },
+  {
+    "name": "survival in study 10.1038/s41598-025-30326-5",
+    "description_type": "regulation",
+    "key_string": "regulation of survival in study 10.1038/s41598-025-30326-5",
+    "description": "Additionally, in the realm of cellular metabolism 44,45 , regulation of essential biological processes such as cell proliferation, metabolism, differentiation, and survival of fish 46,47 this signaling pathway has received a lot of attention."
+  },
+  {
+    "name": "cndp2 genes in study 10.1038/s41598-025-30326-5",
+    "description_type": "associated",
+    "key_string": "associated of cndp2 genes in study 10.1038/s41598-025-30326-5",
+    "description": "In KEGG pathways analysis, a few genes were revealed which was associated with specific pathways like metabolism pathways were regulated by cndp2 genes, sgk1 and sgk3 in signaling pathway (mTOR and FOXo), mef2 in Apeline signaling pathway and c3a.1, c3a.2, c3a.3, c5 was related to immunology like phagosome, Herpes simplex virus 1 infection and Neuroactive ligand-receptor interaction."
+  },
+  {
+    "name": "Proteomics study at the molecular level can reveal crucial information on the signaling proteins and transcription factors that control fish growth patterns. in study 10.1038/s41598-025-30326-5",
+    "description_type": "can reveal",
+    "key_string": "can reveal of Proteomics study at the molecular level can reveal crucial information on the signaling proteins and transcription factors that control fish growth patterns. in study 10.1038/s41598-025-30326-5",
+    "description": "Proteomics study at the molecular level can reveal crucial information on the signaling proteins and transcription factors that control fish growth patterns."
+  },
+  {
+    "name": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups. in study 10.1038/s41598-025-30326-5",
+    "description_type": "were identified",
+    "key_string": "were identified of Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups. in study 10.1038/s41598-025-30326-5",
+    "description": "Nine KEGG pathways were identified via pathway enrichment analysis, with neuroactive ligand-receptor interactions, phagosomes, FoxO signaling, and Herpes simplex virus infection being prevalent in male groups."
+  },
+  {
+    "name": "As observed in proteomic studies of other teleosts 38 , the steady enrichment of pathways linked to viral infections (e.g., Herpes simplex virus 1) is intriguing because it was not reflected actual viral exposure but rather emphasize conserved immune and stress-related protein networks in fish. in study 10.1038/s41598-025-30326-5",
+    "description_type": "is intriguing",
+    "key_string": "is intriguing of As observed in proteomic studies of other teleosts 38 , the steady enrichment of pathways linked to viral infections (e.g., Herpes simplex virus 1) is intriguing because it was not reflected actual viral exposure but rather emphasize conserved immune and stress-related protein networks in fish. in study 10.1038/s41598-025-30326-5",
+    "description": "As observed in proteomic studies of other teleosts 38 , the steady enrichment of pathways linked to viral infections (e.g., Herpes simplex virus 1) is intriguing because it was not reflected actual viral exposure but rather emphasize conserved immune and stress-related protein networks in fish."
+  },
+  {
+    "name": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress. in study 10.1038/s41598-025-30326-5",
+    "description_type": "was present",
+    "key_string": "was present of In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress. in study 10.1038/s41598-025-30326-5",
+    "description": "In this study, Apelin signaling pathways found in both adult male and female (stage I and IV) Hilsa, which was also found in Salmon fish kidney cell line 39 were important in fish many biological functions, work as energy balance regulation, intake of food, immunity regulation 40 , the FoxO signaling pathway was present and plays significant roles during stress associated with migration in Hilsa 41-43 claimed that although FoxO is necessary for numerous unique cellular processes, such as differentiation, apoptosis, autophagy, metabolism, inflammation, and stress tolerance, it also contributes to heat stress."
+  },
+  {
+    "name": "This process was notably intensified in Hilsa at elevated temperatures, suggesting a potential link between modified energy metabolism and thermal adaptation during sea-to-river migration. in study 10.1038/s41598-025-30326-5",
+    "description_type": "was notably intensified",
+    "key_string": "was notably intensified of This process was notably intensified in Hilsa at elevated temperatures, suggesting a potential link between modified energy metabolism and thermal adaptation during sea-to-river migration. in study 10.1038/s41598-025-30326-5",
+    "description": "This process was notably intensified in Hilsa at elevated temperatures, suggesting a potential link between modified energy metabolism and thermal adaptation during sea-to-river migration."
+  },
+  {
+    "name": "Hilsa in study 10.1038/s41598-025-30326-5",
+    "description_type": "is associated with",
+    "key_string": "is associated with of Hilsa in study 10.1038/s41598-025-30326-5",
+    "description": "This study through PPI networking showed several key proteins and their associate neighbour interactor protein linked to the immune system of males (Fig. 6A) and females (Fig. 6B)."
+  },
+  {
+    "name": "Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of Hilsa (Tenualosa ilisha) in study 10.1038/s41598-025-30326-5",
+    "description": "This study represents the first comprehensive shotgun proteomic analysis of Hilsa (Tenualosa ilisha) serum, providing an in-depth overview of its functional proteome profile with the highest enrichment in immunological properties."
+  },
+  {
+    "name": "first comprehensive shotgun proteomic analysis in study 10.1038/s41598-025-30326-5",
+    "description_type": "represents",
+    "key_string": "represents of first comprehensive shotgun proteomic analysis in study 10.1038/s41598-025-30326-5",
+    "description": "This study represents the first comprehensive shotgun proteomic analysis of Hilsa (Tenualosa ilisha) serum, providing an in-depth overview of its functional proteome profile with the highest enrichment in immunological properties."
+  },
+  {
+    "name": "serum in study 10.1038/s41598-025-30326-5",
+    "description_type": "of",
+    "key_string": "of of serum in study 10.1038/s41598-025-30326-5",
+    "description": "This study represents the first comprehensive shotgun proteomic analysis of Hilsa (Tenualosa ilisha) serum, providing an in-depth overview of its functional proteome profile with the highest enrichment in immunological properties."
+  },
+  {
+    "name": "functional proteome profile in study 10.1038/s41598-025-30326-5",
+    "description_type": "with the highest enrichment in immunological properties",
+    "key_string": "with the highest enrichment in immunological properties of functional proteome profile in study 10.1038/s41598-025-30326-5",
+    "description": "This study represents the first comprehensive shotgun proteomic analysis of Hilsa (Tenualosa ilisha) serum, providing an in-depth overview of its functional proteome profile with the highest enrichment in immunological properties."
+  },
+  {
+    "name": "maximum number of annotated proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of maximum number of annotated proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "817 in study 10.1038/s41598-025-30326-5",
+    "description_type": "in 201-300 g individuals",
+    "key_string": "in 201-300 g individuals of 817 in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "other groups in study 10.1038/s41598-025-30326-5",
+    "description_type": "comparative study with female",
+    "key_string": "comparative study with female of other groups in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "non-linear proteome dynamics during growth and sex in study 10.1038/s41598-025-30326-5",
+    "description_type": "reflecting",
+    "key_string": "reflecting of non-linear proteome dynamics during growth and sex in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "core set of 142 proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "formed the conserved proteomic backbone",
+    "key_string": "formed the conserved proteomic backbone of core set of 142 proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "across sexes in study 10.1038/s41598-025-30326-5",
+    "description_type": "with only stagespecific shifts in immune-related proteins",
+    "key_string": "with only stagespecific shifts in immune-related proteins of across sexes in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "MADS-box in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of MADS-box in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "Anaphylatoxin in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of Anaphylatoxin in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "CD109 in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of CD109 in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "no major qualitative sexspecific differences in study 10.1038/s41598-025-30326-5",
+    "description_type": "in",
+    "key_string": "in of no major qualitative sexspecific differences in study 10.1038/s41598-025-30326-5",
+    "description": "Across six weight groups, the maximum number of annotated proteins (817) in 201-300 g individuals, and other groups also comparative study with female reflecting non-linear proteome dynamics during growth and sex. A core set of 142 proteins formed the conserved proteomic backbone across sexes, with only stagespecific shifts in immune-related proteins (MADS-box, Anaphylatoxin, CD109) and no major qualitative sexspecific differences."
+  },
+  {
+    "name": "defence-related genes in study 10.1038/s41598-025-30326-5",
+    "description_type": "and immune pathways",
+    "key_string": "and immune pathways of defence-related genes in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "neuroactive ligand-receptor interaction in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of neuroactive ligand-receptor interaction in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "phagosome in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of phagosome in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of FoxO signaling in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "Apelin signaling in study 10.1038/s41598-025-30326-5",
+    "description_type": "is",
+    "key_string": "is of Apelin signaling in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "varied across developmental stages in study 10.1038/s41598-025-30326-5",
+    "description_type": "in",
+    "key_string": "in of varied across developmental stages in study 10.1038/s41598-025-30326-5",
+    "description": "Functional annotation and network interactions revealed that defence-related genes and immune pathways-including neuroactive ligand-receptor interaction, phagosome, FoxO signaling, and Apelin signaling-varied across developmental stages."
+  },
+  {
+    "name": "Alpha Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "was consistently expressed",
+    "key_string": "was consistently expressed of Alpha Macroglobulin in study 10.1038/s41598-025-30326-5",
+    "description": "Several proteins such as Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins were consistently expressed across groups, whereas MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase displayed male-biased expression, underscoring sex-dependent proteomic adaptations."
+  },
+  {
+    "name": "Fibulin in study 10.1038/s41598-025-30326-5",
+    "description_type": "was consistently expressed",
+    "key_string": "was consistently expressed of Fibulin in study 10.1038/s41598-025-30326-5",
+    "description": "Several proteins such as Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins were consistently expressed across groups, whereas MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase displayed male-biased expression, underscoring sex-dependent proteomic adaptations."
+  },
+  {
+    "name": "MEF2C in study 10.1038/s41598-025-30326-5",
+    "description_type": "was consistently expressed",
+    "key_string": "was consistently expressed of MEF2C in study 10.1038/s41598-025-30326-5",
+    "description": "Several proteins such as Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins were consistently expressed across groups, whereas MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase displayed male-biased expression, underscoring sex-dependent proteomic adaptations."
+  },
+  {
+    "name": "Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins in study 10.1038/s41598-025-30326-5",
+    "description_type": "consistently expressed across groups",
+    "key_string": "consistently expressed across groups of Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins in study 10.1038/s41598-025-30326-5",
+    "description": "Several proteins such as Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins were consistently expressed across groups, whereas MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase displayed male-biased expression, underscoring sex-dependent proteomic adaptations."
+  },
+  {
+    "name": "MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase in study 10.1038/s41598-025-30326-5",
+    "description_type": "displayed male-biased expression",
+    "key_string": "displayed male-biased expression of MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase in study 10.1038/s41598-025-30326-5",
+    "description": "Several proteins such as Alpha Macroglobulin, Fibulin, MEF2C, and complement proteins were consistently expressed across groups, whereas MADS-box, anaphylatoxin, and cytosolic non-specific dipeptidase displayed male-biased expression, underscoring sex-dependent proteomic adaptations."
+  },
+  {
+    "name": "biological molecular and cellular functions of the hilsa proteomics and KEGG pathways and protein-protein interaction networks in study 10.1038/s41598-025-30326-5",
+    "description_type": "helped to understand the physiological plasticity",
+    "key_string": "helped to understand the physiological plasticity of biological molecular and cellular functions of the hilsa proteomics and KEGG pathways and protein-protein interaction networks in study 10.1038/s41598-025-30326-5",
+    "description": "Collectively, biological molecular and cellular functions of the hilsa proteomics and KEGG pathways and protein-protein interaction networks helped to understand the physiological plasticity of this ecologically and commercially important species."
+  },
+  {
+    "name": "proteomic insights into hormonal regulation, ovulation, and migration in study 10.1038/s41598-025-30326-5",
+    "description_type": "offer a strong baseline for manipulation, artificial breeding, and sustainable aquaculture",
+    "key_string": "offer a strong baseline for manipulation, artificial breeding, and sustainable aquaculture of proteomic insights into hormonal regulation, ovulation, and migration in study 10.1038/s41598-025-30326-5",
+    "description": "Considering its high consumer demand and market value, domestication of Hilsa is crucial; proteomic insights into hormonal regulation, ovulation, and migration offer a strong baseline for manipulation, artificial breeding, and sustainable aquaculture of this wild species."
+  },
+  {
+    "name": "The authors in study 10.1038/s41598-025-30326-5",
+    "description_type": "declare no competing interests",
+    "key_string": "declare no competing interests of The authors in study 10.1038/s41598-025-30326-5",
+    "description": "The authors declare no competing interests."
+  },
+  {
+    "name": "Correspondence and requests for materials should be addressed to B.K.D. in study 10.1038/s41598-025-30326-5",
+    "description_type": "correspondence",
+    "key_string": "correspondence of Correspondence and requests for materials should be addressed to B.K.D. in study 10.1038/s41598-025-30326-5",
+    "description": "Correspondence and requests for materials should be addressed to B.K.D."
+  },
+  {
+    "name": "Reprints and permissions information is available at www.nature.com/reprints. in study 10.1038/s41598-025-30326-5",
+    "description_type": "reprints",
+    "key_string": "reprints of Reprints and permissions information is available at www.nature.com/reprints. in study 10.1038/s41598-025-30326-5",
+    "description": "Reprints and permissions information is available at www.nature.com/reprints."
+  },
+  {
+    "name": "© The Author(s) 2026 in study 10.1038/s41598-025-30326-5",
+    "description_type": "copyright",
+    "key_string": "copyright of © The Author(s) 2026 in study 10.1038/s41598-025-30326-5",
+    "description": "© The Author(s) 2026"
+  }
+]

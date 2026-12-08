@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.33263_briac116.1480914824.pdf",
+  "journal": "Biointerface Research in Applied Chemistry",
+  "doi": "10.33263/briac116.1480914824",
+  "title": "Optimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate",
+  "keywords": "shrimp by-products",
+  "authors": "Chee Kuan Ooi; Nazaitulshila Rasit; Wan Rafizah; Wan Nazwanie Wan Abdullah; J Karam; J Nicell; R De Castro; A Ohara; T Nishide; M Bagagli; F Gonalves Dias; H Sato; S Briki; O Hamdi; A Landoulsi; N Yazid; R Barrena; A Snchez; A Iqbal; A Hakim; M Hossain; M Rahman; K Islam; M Azim; J Ahmed; M Assaduzzaman; M Hoq; A Azad; K Pandey; B Singh; A Pandey; I Badruddin; S Pandey; V Mishra; P Jain; P Gurumallesh; K Alagu; B Ramakrishnan; S Muthusamy; A Homaei; F Lavajoo; R Sariri; M Asgher; F Bashir; H Iqbal; R Costa; S De Almeida; E Cavalcanti; D Freire; N Moura-Nunes; M Monteiro; D Perrone; A Pandey; R Singhania; A Patel; C Soccol; A Pandey; C Soccol; E Costa; L Letti; S Karp; A Woiciechowski; L Vandenberghe; L Xiao; L Yang; Y Zhang; Y Gu; L Jiang; B Qin; L Thomas; C Larroche; A Pandey; P Suresh; N Sachindra; N Bhaskar; A Meghavarnam; S Janakiraman; C Farinas; N Bansal; R Tewari; R Soni; S Soni; T Nidheesh; G Pal; P Suresh; F Matkawala; S Nighojkar; A Kumar; A Nighojkar; F Do Nascimento; A De Castro; A Secchi; M Coelho; L Zheng; X Yu; C Wei; L Qiu; C Yu; Q Xing; Y Fan",
+  "year": 2021,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 7,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_33263_briac116_1480914824_5489fe2fbd81",
+  "pdf_sha256": "e7f5a3fbbe91931c04b29dbe300f48957fd04531aaff6365edd9fa9b822b9e04",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "baf44aee1a2a5239de3d7690cc54fdd1b2655275e2093a06a3bc248aae309afd"
+}

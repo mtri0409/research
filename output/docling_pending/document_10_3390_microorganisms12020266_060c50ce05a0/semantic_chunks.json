@@ -1,0 +1,2239 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_3390_microorganisms12020266_060c50ce05a0",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "aa3e23b67fc080b2644330c290482922010e38710c055d704de946b92a27a5b8",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00001",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "Article",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 1,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00002",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00003",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00004",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00005"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00002",
+          "start": 0,
+          "end": 245
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00003",
+          "start": 0,
+          "end": 575
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00004",
+          "start": 0,
+          "end": 219
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00005",
+          "start": 0,
+          "end": 190
+        }
+      ],
+      "section_path": [
+        "Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond"
+      ],
+      "type": "text",
+      "text": "Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\nYifeng Yan 1 , Junbo Zhou 1 , Chenghao Du 1 , Qian Yang 1 , Jinhe Huang 1 , Zhaolei Wang 1 , Jun Xu 2 and Min Zhang 1, *\n\nRelationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\n1 Hubei Provincial Engineering Laboratory for Pond Aquaculture, Engineering Research Center of Green Development for Conventional Aquatic Biological Industry in the Yangtze River Economic Belt, College of Fisheries, Huazhong Agricultural University, Wuhan 430070, China; yanyifeng2@163.com (Y.Y.); 18523377746@163.com (J.Z.); dch128@outlook.com (C.D.); yang123321@foxmail.com (Q.Y.); huangjinhe@webmail.hzau.edu.cn (J.H.); w13483003139@163.com (Z.W.)\n\nRelationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\n2 Institute of Hydrobiology, Chinese Academy of Sciences, Wuhan 430072, China; xujun@ihb.ac.cn\n\nRelationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\nCorrespondence: zhm7875@mail.hzau.edu.cn; Tel.: +86-027-8728-2113",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 343,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00006",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00007"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00006",
+          "start": 0,
+          "end": 881
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00006",
+          "start": 881,
+          "end": 1561
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00007",
+          "start": 0,
+          "end": 270
+        }
+      ],
+      "section_path": [
+        "Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond"
+      ],
+      "type": "text",
+      "text": "Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\nAbstract: Intensive aquaculture in high-density hybrid snakehead [Channa maculata (♀) × Channa argus (♂)] fishponds can lead to toxic conditions for fish. This study investigated nitrogen migration and transformation in these fishponds during different cultivation periods. Using qPCR technology, we analyzed the abundance variation of nitrogen-cycling microorganisms in water and sediment to reveal the nitrogen metabolism characteristics of hybrid snakehead fishponds. The results showed that fish biomass significantly impacts suspended particulate matter (SPM) flux. At the sedimentwater interface, inorganic nitrogen fluxes showed predominant NO3 - -N absorption by sediments and NH4 + -N and NO2 - -N release, especially in later cultivation stages. Sediments were rich in nirS and AMX 16S rRNA genes (ranging from 4.04 × 10 9 to 1.01 × 10 10 and 1.19 × 10 8 to 2.62 × 10 8 copies/g, respectively) with nirS-type denitrifiers potentially dominating the denitrification process. Ammoniaoxidizing bacteria (AOB) were found to dominate the ammonia oxidation process over ammoniaoxidizing archaea (AOA) in both water and sediment. Redundancy analysis revealed a positive correlation between SPM flux, Chlorophyll a (Chl-a), and denitrification genes in the water, and between nitrogen-cycling genes and NH4 + /NO2 - fluxes at the interface. These findings provide a scientific basis for nitrogen control in hybrid snakehead fishponds.\n\nRelationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond\n\nKeywords: nitrogen-cycling genes; freshwater fishponds; sediment-water interface; suspended particulate matter; nitrogen transformation processes",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 410,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00008",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00009",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00010",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00011",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00012",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00013",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00008",
+          "start": 0,
+          "end": 680
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00009",
+          "start": 0,
+          "end": 610
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00010",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00011",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00012",
+          "start": 0,
+          "end": 46
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00013",
+          "start": 0,
+          "end": 119
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00014",
+          "start": 0,
+          "end": 269
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nAquaculture holds a crucial position in meeting the protein demands of the swiftly expanding world population, with particular significance in China [1]. However, intensive aquaculture, while resulting in high production, leads to the release of nutrient-rich aquaculture wastewater, increasing the nutrient load in water bodies and potentially causing eutrophication [2]. Although the use of recirculating aquaculture systems (RAS) can mitigate nutrient release in fish farming, RAS systems have not been widely adopted due to their higher water treatment costs [3]. Consequently, intensive pond aquaculture will continue to be important in developing countries.\n\n1. Introduction\n\nIn China, hybrid snakehead [Channa maculata (♀) × Channa argus (♂)] is one of the species adapted to intensive pond aquaculture. Under an intensive farming model with a six-month culture cycle, production can reach 90,000-112,500 kg/ha, providing significant yields and economic value [4]. Given the implementation of wastewater treatment policies, intensive aquaculture models are expected to continue in China. However, nitrogen pollution from intensive aquaculture can have toxic effects on aquaculture animals, particularly the significant accumulation of ammonia nitrogen and nitrite [5].\n\n1. Introduction\n\nCitation: Yan, Y.; Zhou, J.; Du, C.; Yang, Q.; Huang, J.; Wang, Z.; Xu, J.; Zhang, M. Relationship between Nitrogen Dynamics and Key Microbial Nitrogen-Cycling Genes in an Intensive Freshwater Aquaculture Pond. Microorganisms 2024, 12, 266. https://doi.org/10.3390/\n\n1. Introduction\n\nmicroorganisms12020266\n\n1. Introduction\n\nAcademic Editor: Angel Llamas\n\n1. Introduction\n\nReceived: 6 January 2024 Revised: 23 January 2024 Accepted: 24 January 2024 Published: 26 January 2024\n\n1. Introduction\n\nCopyright: © 2024 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https:// creativecommons.org/licenses/by/ 4.0/).",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 467,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00015",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00015",
+          "start": 0,
+          "end": 736
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00015",
+          "start": 736,
+          "end": 1330
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00016",
+          "start": 0,
+          "end": 1092
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nIn the context of aquaculture water quality management, researchers have directed their attention toward the key factors influencing nitrogen cycling, namely microorganisms, with the aim of mitigating nitrogen pollution. They have studied the abundance, community structure, and reaction efficiency of nitrifying, denitrifying, and anaerobic ammonia-oxidizing (anammox) microorganisms in pond sediments. AOA amoA is more abundant than AOB amoA, and AOA amoA is influenced by factors such as dissolved oxygen (DO) and total organic carbon [6,7]. However, some studies have shown that AOB amoA can be more abundant than AOA amoA, which may be due to differences in aquaculture species and environmental conditions [8,9]. In addition, both AOA and AOB are susceptible to light inhibition, with AOA being more sensitive. Chen et al. [10] discovered that increasing the C/N ratio leads to an elevation in the abundance of denitrification genes and an increase in nitrification rates. In zero water exchange ponds, denitrification rates are positively correlated with sediment nitrate concentrations. Environmental factors primarily influence denitrification rates rather than community structure [11]. Anammox is mainly influenced by factors such as organic carbon content, nitrite, and ammonia concentrations [12,13].\n\n1. Introduction\n\nBeyond analyzing microbial characteristics associated with nitrogen cycling, exploring how nutrients are transported and transformed within pond ecosystems can deepen our knowledge of nitrogen regulatory processes. The aquatic environment is where fish directly reside, and sediments have a significant impact on the nutrient status of water [14]. Depending on environmental conditions, sediments can act as sources or sinks for nutrients, releasing or absorbing them into the water, respectively [15]. Petranich et al. [16] found that nutrient accumulation in aquaculture ponds could promote intense remineralization at the sediment-water interface. It has been observed that disturbance by carp in sediments can enhance nitrogen removal [17]. Furthermore, suspended particulate matter (SPM) plays a crucial role as a link between water and sediment, influencing nutrient exchange and geochemical processes in ponds [18]. An increase in suspended particles may lead to nutrient accumulation of nutrients in sediments and affect denitrification processes in the water [5,19].",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 472,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00017",
+          "start": 0,
+          "end": 1024
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nHowever, many studies have primarily focused on nitrogen-related functional genes in sediments. Rarely has research combined studies of both water columns and sediments, and considered the implications for nutrient transport and transformation in ponds. This comprehensive approach is essential to achieve a more thorough understanding of nitrogencycling processes in freshwater fishponds. Therefore, the objectives of this study were (1) to describe the spatial patterns of nutrient concentrations within the ponds, (2) to quantify the temporal distribution of N cycling genes (AOA amoA, AOB amoA, narG, nirS, nirK, and anammox (AMX) 16S rRNA) in water and sediment, and (3) to investigate the relationships between nutrient concentrations and the abundance of nitrogen-cycling genes in both water and sediment. Finally, this study aims to identify the key factors that may influence the management of fish farms and to propose feasible recommendations to improve the aquatic environment of such fishponds.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 202,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00018",
+          "start": 0,
+          "end": 501
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00018",
+          "start": 501,
+          "end": 1133
+        }
+      ],
+      "section_path": [
+        "2.1. Site Description"
+      ],
+      "type": "text",
+      "text": "2.1. Site Description\n\nThree freshwater ponds, each containing hybrid snakehead [Channa maculata (♀) × Channa argus (♂)] for commercial use, were investigated. These ponds are located in Sanjiao Town (113.41◦ E, 22.65◦ N), Zhongshan City, China. Each sampling pond had a surface area of approximately 5000 m 2 and a depth ranging from 2 to 2.5 m. These ponds were independent of each other, received water from a nearby stream, and were equipped with five aerators to enhance dissolved oxygen levels. Shade nets were placed over the pond in July for the purpose of shading, followed by the addition of white plastic film in October for insulation. The estimated fish densities for pond A1, pond A2, and pond A3 were 96,297, 102,031, and 103,095 individuals per pond, respectively. Fish were fed with commercial floating pellets containing 40% total protein, 5% fat, and 0.8% total phosphorus (Haid Company, Zhuhai City, China). The monthly ration (Kg/month) was determined based on fish biomass and feeding responses. The total feed quantities for pond A1, pond A2, and pond A3 were 69,232 kg, 98,989 kg, and 97,186 kg, respectively.",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 294,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00019",
+          "start": 0,
+          "end": 824
+        }
+      ],
+      "section_path": [
+        "2.2. Sample Collection"
+      ],
+      "type": "text",
+      "text": "2.2. Sample Collection\n\nMid-monthly sampling was executed from June to November in the year 2022. Surface water samples were collected from five points 0.5 m below the water surface using a water sampler and mixed together. They were then placed in sterile plastic bottles and stored in an ice cooler before being transported to the laboratory. One part of the samples was left unfiltered, while the other part was filtered through 0.45 µm membranes and then both sets of samples were frozen at -20 ◦C for analysis; the rest of the water samples for molecular analysis and Chlorophyll a (Chl-a) determination was filtered through 0.22/0.45 µm membranes. The 0.22 µm filters were stored at -80 ◦C until DNA extraction, whereas the 0.45 µm filters were kept at -20 ◦C until the Chl-a concentration measurements were conducted.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 193,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00020",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00021",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00020",
+          "start": 0,
+          "end": 624
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00021",
+          "start": 0,
+          "end": 538
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00022",
+          "start": 0,
+          "end": 533
+        }
+      ],
+      "section_path": [
+        "2.2. Sample Collection"
+      ],
+      "type": "text",
+      "text": "2.2. Sample Collection\n\nOverlying water samples were collected using an in situ benthic chamber [20], constructed from Plexiglas and measuring 20 × 20 × 20 cm. The chamber was carefully placed at the central bottom of each pond, where it was allowed to settle for 30 min. Water samples were then extracted from the chamber using a 100 mL plastic syringe attached to a silicone hose. To assess the inorganic nitrogen fluxes, the device was incubated undisturbed for 24 h, after which another overlying water sample was collected. All samples were filtered through 0.45 µm membranes and preserved at -20 ◦C for later analysis.\n\n2.2. Sample Collection\n\nSPM were collected using sediment traps at five points in each pond bottom for 48 h. The sediment traps were made from cylindrical plastic pipe with a diameter of 9.2 cm and a height of 16 cm. Traps were placed at 10 cm above the sediment. After allowing the collected SPM samples to settle for a duration of 2 h, the supernatant was carefully removed. The samples were then dried at 60 ◦C to a constant weight, then ground and passed through a 150 µm sieve. Finally, they were stored in a desiccator for analysis.\n\n2.2. Sample Collection\n\nSediment samples were collected at the same locations of sedimentary particles from 0 to 10 cm depth using a Peterson grab sampler. An equal amount of the sediment was taken in each pond and mixed together. The collected sediment was immediately placed in a sterile plastic bag. It was then separated into two parts. The first part was dried at 60 ◦C, then ground, passed through a 150 µm sieve, and stored in a desiccator for physicochemical analysis. The second part was frozen at -80 ◦C for DNA extraction.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 395,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00023",
+          "start": 0,
+          "end": 742
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00023",
+          "start": 742,
+          "end": 1121
+        }
+      ],
+      "section_path": [
+        "2.3. Physico-Chemical Parameter Analysis"
+      ],
+      "type": "text",
+      "text": "2.3. Physico-Chemical Parameter Analysis\n\nSurface and overlying water temperature (T), pH, and dissolved oxygen (DO) were measured using a YSI Pro1020 water quality meter (YSI Inc., Yellow Springs, OH, USA), equipped with electrodes for precise measurement of these parameters (https://www.ysi. com/pro1020, accessed on 21 January 2024). Water transparency was measured with a Secchi disk (SD). Chlorophyll a (Chl-a) was determined with the hot ethanol method [21]. The analysis of nitrate (NO3--N), ammonium (NH4 + -N), nitrite (NO2--N), phosphorus (PO4 3--P), total phosphorus (TPw), and total nitrogen (TNw) concentrations in the water column was conducted using the UV-1900i UV-VIS spectrophotometer (SHIMADZU Corporation, Kyoto, Japan). These analyses were performed according to the protocols described in the Monitoring Analysis Method of Water and Wastewater [22]. The same instrument was also used for determining the total nitrogen (TNS) and total phosphorus (TPS) in sediments and total nitrogen (TNSPM) and total phosphorus (TPSPM) in SPM by high-temperature digestion with alkaline potassium persulfate [23].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 283,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00024",
+          "start": 0,
+          "end": 377
+        }
+      ],
+      "section_path": [
+        "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation"
+      ],
+      "type": "text",
+      "text": "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\nInorganic nitrogen fluxes across the sediment-water interface were measured using an in situ benthic chamber. Positive values indicate efflux, whereas negative values represent influx or scavenging from the water column into the sediment particles. Inorganic nitrogen fluxes were calculated using the following equation:",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 73,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00025",
+          "start": 0,
+          "end": 114
+        }
+      ],
+      "section_path": [
+        "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation"
+      ],
+      "type": "formula",
+      "text": "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\n$$\nF = \\frac { \\Delta C \\cdot V } { A \\cdot \\Delta t }\n$$",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 39,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00026",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00026",
+          "start": 0,
+          "end": 346
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00027",
+          "start": 0,
+          "end": 116
+        }
+      ],
+      "section_path": [
+        "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation"
+      ],
+      "type": "text",
+      "text": "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\nwhere F (mg m-2 d-1 ) represents inorganic nitrogen fluxes; V (m 3 ) is the volume of the chamber; A (m 2 ) is the bottom area of the chamber; ∆t (d) is the incubation duration; and ∆C (mg/L) is the change in the concentrations of ammonia, nitrite, and nitrate before and after incubation.\n\n2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\nSPM flux was calculated according to the following formula:",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 129,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00028",
+          "start": 0,
+          "end": 129
+        }
+      ],
+      "section_path": [
+        "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation"
+      ],
+      "type": "formula",
+      "text": "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\n$$\nf & = \\frac { m } { h \\cdot a } \\\\ f _ { x } & = f \\cdot C _ { x }\n$$",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 49,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00029",
+          "start": 0,
+          "end": 331
+        }
+      ],
+      "section_path": [
+        "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation"
+      ],
+      "type": "text",
+      "text": "2.4. Inorganic Nitrogen Fluxes and SPM Flux Calculation\n\nwhere f (g m-2 d-1 ) stands for SPM flux; m (g) is the dry weight of sedimentary particles; h (d) denotes the collection duration; a (m 2 ) is the area of the sampling funnel; fx (mg m-2 d-1 ) represents SPM flux of nutrient element x; Cx (mg/g) is the content of element x.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 101,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00030",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00030",
+          "start": 0,
+          "end": 635
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00031",
+          "start": 0,
+          "end": 497
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00031",
+          "start": 497,
+          "end": 1114
+        }
+      ],
+      "section_path": [
+        "2.5. Total DNA Extraction and Quantitative PCR"
+      ],
+      "type": "text",
+      "text": "2.5. Total DNA Extraction and Quantitative PCR\n\nDNA from water and sediment samples was extracted from 0.22 µm membrane (filtered 50 mL surface water) and 0.3 g sediment (wet weight) using the Water DNA Isolation Kit (Foregene, Chengdu, China) and ALFA-Soil DNA Extraction Mini Kit (Findrop, Guangzhou, China) according to the manufacturer's instructions. The quality of the extracted DNA was verified by electrophoresis in 1% agarose, and the DNA concentration was determined using a Nanodrop 2000 spectrophotometer (Thermo Fisher Scientific, Waltham, MA, USA). The DNA samples were stored at -20 ◦C for subsequent molecular analyses.\n\n2.5. Total DNA Extraction and Quantitative PCR\n\nQuantitative real-time polymerase chain reaction (qPCR) assay was applied to determine the number of copies of bacterial and Crenarchaeota 16S rRNA gene and N-cycling genes (AOA amoA, AOB amoA, narG, nirS, nirK, AMX 16S rRNA). A qTOWER 3 real-time PCR system (Analytikjena, Jena, Germany) was used to perform qPCR measurement. Quantification was based on the fluorescent dye SYBR-Green using 2X SYBR Green Abstart PCR Mix (Sangon, Shanghai, China). The PCR reaction mixture (20 µL) included 2X SYBR Green Abstart PCR Mix (10 µL), forward and reverse primers (0.4 µL), sterile double-distilled H2O (to 20 µL), and DNA template (2 µL). Optimized qPCR thermal profiles and the primers used for target genes and standard curves are listed in Tables 1 and 2. Standard curves were obtained by serial dilution (10-3 to 10-8 ) of the plasmids containing target gene fragments. No template control and standard curve template DNA was amplified in triplicate, on the same plate as the environmental samples. Amplification efficiencies ranged from 76% to 107%, with R 2 > 0.99.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 459,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00032",
+          "start": 0,
+          "end": 1227
+        }
+      ],
+      "section_path": [
+        "2.5. Total DNA Extraction and Quantitative PCR"
+      ],
+      "type": "table",
+      "text": "2.5. Total DNA Extraction and Quantitative PCR\n\nTable 1. The primer and amplification information of function genes in this study.\n\n| Functional Gene   | Primer Name           | Sequence (5′ to 3′ )                      | Thermal Profile                                                                                                                                                                       |\n|-------------------|-----------------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| AOA amoA          | Arch-amoAF Arch-amoAR | STAATGGTCTGGCTTAGACG GCGGCCATCCATCTGTATGT | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 60 ◦C for 30 s, with a touchdown of -1 ◦C by cycle, 72 ◦C for 40 s × 6 cycles; 95 ◦C for 15 s, 55 ◦C for 30 s, 72 ◦C for 40 s × 40 cycles. |\n| AOB amoA          | amoA1F amoA2R         | GGGGTTTCTACTGGTGGT CCCCTCKGSAAAGCCTTCTTC  | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 54 ◦C for 30 s, 72 ◦C for 40 s × 40 cycles.                                                                                                |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 292,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0016"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00033",
+          "start": 0,
+          "end": 2391
+        }
+      ],
+      "section_path": [
+        "2.5. Total DNA Extraction and Quantitative PCR"
+      ],
+      "type": "table",
+      "text": "2.5. Total DNA Extraction and Quantitative PCR\n\nTable 1. Cont.\n\n| Functional Gene            | Primer Name               | Sequence (5′ to 3′ )                          | Thermal Profile                                                                                                                                                                       |\n|----------------------------|---------------------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| narG                       | narG 1960m2f narG 2050m2r | TAYGTSGGGCAGGARAAACTG CGTAGAAGAAGCTGGTGCTGTT  | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 63 ◦C for 30 s, with a touchdown of -1 ◦C by cycle, 72 ◦C for 40 s × 6 cycles; 95 ◦C for 15 s, 58 ◦C for 30 s, 72 ◦C for 40 s × 35 cycles. |\n| nirS                       | nirS1F nirS3R             | CCTAYTGGCCGCCRCART GCCGCCGTCRTGVAGGAA         | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 64 ◦C for 50 s × 40 cycles.                                                                                                                |\n| nirK                       | F1aCu R3Cu                | ATCATGGTSCTGCCGCG GCCTCGATCAGRTTGTGGTT        | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 63 ◦C for 30 s, with a touchdown of -1 ◦C by cycle, 72 ◦C for 40 s × 6 cycles; 95 ◦C for 15 s, 58 ◦C for 30 s, 72 ◦C for 40 s × 35 cycles. |\n| anammox bacterial 16S rRNA | AMX808F AMX1040R          | ARCYGTAAACGATGGGCACTAA CAGCCATGCAACACCTGTRATA | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 54 ◦C for 30 s, 72 ◦C for 30 s × 40 cycles.                                                                                                |\n| bacterial 16S rRNA         | 1055f 1392r               | ATGGCTGTCGTCAGCT ACGGGCGGTGTGTAC              | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 54 ◦C for 30 s, 72 ◦C for 30 s × 35 cycles.                                                                                                |\n| Crenarchaeota 16S rRNA     | 771F 957R                 | ACGGTGAGGGATGAAAGCT CGGCGTTGACTCCAATTG        | 95 ◦C for 5 min × 1 cycle; 95 ◦C for 15 s, 54 ◦C for 30 s, 72 ◦C for 30 s × 40 cycles.                                                                                                |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 683,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00034",
+          "start": 0,
+          "end": 864
+        }
+      ],
+      "section_path": [
+        "2.5. Total DNA Extraction and Quantitative PCR"
+      ],
+      "type": "table",
+      "text": "2.5. Total DNA Extraction and Quantitative PCR\n\nTable 2. The standard curves of target genes.\n\n| Target Gene                | Standard Curve     |   R 2 |   Efficiency % |\n|----------------------------|--------------------|-------|----------------|\n| AOA amoA                   | Y = -3.71X + 34.89 | 0.999 |             86 |\n| AOB amoA                   | Y = -3.48X + 36.66 | 0.998 |             94 |\n| narG                       | Y = -3.66X + 33.93 | 0.999 |             87 |\n| nirS                       | Y = -3.68X + 39.63 | 0.999 |             87 |\n| nirK                       | Y = -3.16X + 30.37 | 0.997 |            107 |\n| anammox bacterial 16S rRNA | Y = -3.27X + 35.07 | 0.999 |            102 |\n| bacterial 16S rRNA         | Y = -3.34X + 38.55 | 0.993 |             99 |\n| Crenarchaeota 16S rRNA     | Y = -4.09X + 44.36 | 0.999 |             76 |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 288,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00035",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00035",
+          "start": 0,
+          "end": 421
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00036",
+          "start": 0,
+          "end": 608
+        }
+      ],
+      "section_path": [
+        "2.6. Statistical Analysis"
+      ],
+      "type": "text",
+      "text": "2.6. Statistical Analysis\n\nData are expressed as mean ± standard deviation. The qPCR data were analyzed using the Analytikjena qPCRsoft 4.1 (Analytikjena, Jena, Germany). Quantitative analysis results were expressed as gene copies mL-1 of water and copies g-1 of wet-weight sediment. Gene abundances were calculated based on standard curves and then converted to gene copy numbers assuming 100% DNA extraction efficiency.\n\n2.6. Statistical Analysis\n\nThe Spearman correlation analysis between environmental parameters was performed using R (version 3.4.1). A one-way analysis of variance (ANOVA) was utilized to assess the differences in physicochemical indicators at various sampling times. A ridge regression analysis was conducted to evaluate the relative contributions of influencing variables to the SPM flux using SPSS 26.0 software. Redundancy analysis (RDA) was performed using CANOCO 5.0 (Biometris Inc., Wageningen, The Netherlands) to reveal the relationship between functional genes and a range of environmental factors.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 223,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00037",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00037",
+          "start": 0,
+          "end": 554
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00038",
+          "start": 0,
+          "end": 178
+        }
+      ],
+      "section_path": [
+        "3.1. Physicochemical Characteristics of the Aquaculture Ponds"
+      ],
+      "type": "text",
+      "text": "3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nFigure 1 and Table 3 show the physicochemical characteristics of the surface water, sediments, overlying water, and SPM. T, pH, DO and SD values of the surface water ranged from 28.8 to 31.6 ◦C, 7.3 to 8.3, 3.1 to 4.8 mg/L, and 17 to 37 cm, respectively. Due to the use of shade nets in July and white plastic film in October, there was relatively little variation in pond water temperature during the cultivation period. Both pH and SD exhibited a Microorganisms 2024, 12, x FOR PEER REVIEW\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nsimultaneous decreasing trend, while Chl-a showed an increasing trend, ranging from 50.7 to 411.73 mg/m 3 . 7 of 17",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 207,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "table_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00039",
+          "start": 0,
+          "end": 422
+        }
+      ],
+      "section_path": [
+        "3.1. Physicochemical Characteristics of the Aquaculture Ponds"
+      ],
+      "type": "caption",
+      "text": "3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nFigure 1. The SPM flux (A), TNSPM flux (B), and TPSPM flux (C) in the hybrid snakehead fishponds during the sampling period. Values are expressed as means with standard deviation. Figure 1. The SPM flux (A), TNSPM flux (B), and TPSPM flux (C) in the hybrid snakehead fishponds during the sampling period. Values are expressed as means with standard deviation.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 112,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0021",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0023",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0040"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00040",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00041",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00042",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00043",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00044",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00040",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00041",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00042",
+          "start": 0,
+          "end": 154
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00043",
+          "start": 0,
+          "end": 158
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00044",
+          "start": 0,
+          "end": 155
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00045",
+          "start": 0,
+          "end": 393
+        }
+      ],
+      "section_path": [
+        "3.1. Physicochemical Characteristics of the Aquaculture Ponds"
+      ],
+      "type": "text",
+      "text": "3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\n3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nVariations of inorganic nitrogen fluxes across the sediment-water interface are\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nshown in Figure 2. Positive values indicate effluxes, while negative values are representa-\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\ntive of influxes. The results showed that the fluxes of NH4 + -N, NO2 - -N, and NO3 - -N ranged\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nfrom -310.79 to 288.55, -57.45 to 190.56, and -569.46 to 450.67 mg m -2 d -1 , respectively.\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nNH4 + -N and NO2 - -N showed influxes in the month of June, indicating that these nutrients Values are the average standard deviation of results. The different letters in the row indicate a significant difference (p < 0.05) based on the analysis of variance. \"O-\" stands physicochemical characteristics of overlying water samples.",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 295,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00046",
+          "start": 0,
+          "end": 3524
+        }
+      ],
+      "section_path": [
+        "3.1. Physicochemical Characteristics of the Aquaculture Ponds"
+      ],
+      "type": "table",
+      "text": "3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nTable 3. Physicochemical characteristics of water and sediment, monthly feeding ration, and fish biomass across different sampling periods in the hybrid snakehead fishponds. The average values of ponds in different sampling times are indicated (mean ± SD, n = 9).\n\n|                        | June           | July             | August          | September        | October          | November          |\n|------------------------|----------------|------------------|-----------------|------------------|------------------|-------------------|\n| pH                     | 8.3 ± 0.2 a    | 8.1 ± 0.1 b      | 7.6 ± 0.1 c     | 7.67 ± 0.2 c     | 7.4 ± 0.1 d      | 7.3 ± 0.1 d       |\n| DO (mg/L)              | 4.5 ± 0.8 ab   | 4.8 ± 1.5 a      | 4.1 ± 1.8 ab    | 3.5 ± 1.7 ab     | 4.5 ± 1.2 a      | 3.1 ± 1.2 b       |\n| T (◦ C)                | 28.8 ± 0.7 d   | 31.6 ± 0.6 a     | 30.9 ± 0.3 b    | 30.8 ± 0.5 b     | 29.5 ± 1 c       | 29.6 ± 0.6 c      |\n| SD (cm)                | 37 ± 4 a       | 28 ± 4 b         | 21 ± 4 c        | 23 ± 2 c         | 18 ± 2 d         | 17 ± 1 d          |\n| TNW (mg/L)             | 10.38 ± 3.53 d | 12.78 ± 3.27 d   | 19.44 ± 10.51 c | 30.55 ± 3.82 b   | 36.94 ± 3.52 a   | 33.89 ± 7.01 ab   |\n| NH4 + -N (mg/L)        | 6.72 ± 4.65 a  | 2.64 ± 1.99 b    | 2.07 ± 1.62 b   | 9.87 ± 5.79 a    | 8.28 ± 6.37 a    | 2.47 ± 1.73 b     |\n| NO2 - -N (mg/L)        | 0.59 ± 0.23 c  | 0.81 ± 0.25 c    | 2.61 ± 2.1 b    | 5.97 ± 2.63 a    | 2.97 ± 1.1 b     | 1.74 ± 0.48 bc    |\n| NO3 - -N (mg/L)        | 2.6 ± 1.64 e   | 6.06 ± 4.56 de   | 11.92 ± 8.09 c  | 10.44 ± 3.44 cd  | 17.76 ± 4.73 b   | 24.34 ± 5.14 a    |\n| TPW (mg/L)             | 2.7 ± 0.31 b   | 2.88 ± 0.25 b    | 3.11 ± 0.36 b   | 3.94 ± 0.77 a    | 3.98 ± 0.9 a     | 2.61 ± 0.34 b     |\n| PO4 3- (mg/L)          | 2.34 ± 0.2 b   | 2.34 ± 0.3 b     | 2.37 ± 0.12 b   | 2.78 ± 0.66 a    | 2.37 ± 0.12 b    | 1.01 ± 0.53 c     |\n| Chl-a (mg/m 3 )        | 50.7 ± 25.12 e | 131.07 ± 78.12 d | 215.41 ± 61.5 c | 277.74 ± 43.92 b | 411.73 ± 59.54 a | 237.69 ± 42.25 bc |\n| TNS (mg/g)             | 3.42 ± 0.25 e  | 3.9 ± 0.24 d     | 3.96 ± 0.26 d   | 4.5 ± 0.51 c     | 5.22 ± 0.24 b    | 6 ± 0.5 a         |\n| TPS (mg/g)             | 3.99 ± 0.26 c  | 4.91 ± 0.71 bc   | 4.07 ± 0.71 c   | 5.59 ± 0.96 ab   | 6.08 ± 1.43 a    | 4.86 ± 1.22 bc    |\n| O-pH                   | 7.9 ± 0.1 a    | 7.9 ± 0.2 ab     | 7.7 ± 0.1 bc    | 7.6 ± 0.3 c      | 7.8 ± 0.08 abc   | 7.3 ± 0.3 d       |\n| O-DO (mg/L)            | 4.2 ± 1.7 a    | 2.01 ± 0.3 bc    | 2.3 ± 1.1 bc    | 2.9 ± 0.4 b      | 2.7 ± 0.5 b      | 1.6 ± 0.2 c       |\n| O-T (◦ C)              | 29.0 ± 0.4 b   | 30.8 ± 0.3 a     | 30.9 ± 0.3 a    | 31.1 ± 0.1 a     | 29.3 ± 0.8 b     | 28.8 ± 0.8 b      |\n| O-NH4 + -N (mg/L)      | 6.51 ± 4.25 ab | 1.57 ± 1.22 c    | 2.72 ± 1.36 bc  | 9.44 ± 5.74 a    | 8.13 ± 6.09 a    | 4.97 ± 5.03 abc   |\n| O-NO2 - -N (mg/L)      | 0.68 ± 0.55 c  | 0.89 ± 0.18 c    | 2.57 ± 2.06 b   | 6.08 ± 2.92 a    | 2.56 ± 1.46 b    | 1.72 ± 0.32 bc    |\n| O-NO3 - -N (mg/L)      | 2.45 ± 2.13 d  | 5.82 ± 3.97 cd   | 11.06 ± 7.02 c  | 10.09 ± 3.33 c   | 17 ± 5.73 b      | 29.31 ± 7.41 a    |\n| feed ration (Kg/month) | 3756 ± 1464 d  | 12,245 ± 2230 c  | 13,568 ± 3444 c | 17,467 ± 3924 b  | 21,087 ± 2981 a  | 20,347 ± 2042 a   |\n| fish biomass (g/m 3 )  | 444 ± 252 f    | 1354 ± 410 e     | 2286 ± 518 d    | 3062 ± 883 c     | 4801 ± 980 b     | 5973 ± 1149 a     |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 1771,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0021",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0023",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0025",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0040",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0041",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0045"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00047",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00047",
+          "start": 0,
+          "end": 540
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00048",
+          "start": 0,
+          "end": 543
+        }
+      ],
+      "section_path": [
+        "3.1. Physicochemical Characteristics of the Aquaculture Ponds"
+      ],
+      "type": "text",
+      "text": "3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nNH4 + -N and NO2--N in surface water both peaked in September, ranging from 2.07 to 9.87 and 0.59 to 5.97 mg/L, respectively. NO3--N and TNW showed a gradual upward trend, ranging from 2.6 to 24.34 and 10.38 to 36.94 mg/L, respectively. The overlying water concentrations of NH4 + -N, NO2 - N, and NO3--N showed a consistent pattern of variation. PO4--P and TPW reached the maximum in September and October (2.78 and 3.98 mg/L) and the minimum in November (1.01 and 2.61 mg/L).\n\n3.1. Physicochemical Characteristics of the Aquaculture Ponds\n\nThe SPM flux showed a significant increase, rising from 239.97 g m-2 d-1 in June to 2398.96 g m-2 d-1 in November. The SPM fluxes of TN (TNSPM flux) and TP (TPSPM flux) also exhibited an increasing trend, ranging from 1.93 to 19.18 and 2.71 to 15.59 g m-2 d-1 , respectively. TNS concentrations peaked in November with values ranging from 3.42 to 6.00 mg/g, while TPS concentrations peaked in October with values ranging from 3.99 to 6.08 mg/g, both indicating a gradual increase.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 336,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00049",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00050",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00051",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00052",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00049",
+          "start": 0,
+          "end": 866
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00050",
+          "start": 0,
+          "end": 157
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00051",
+          "start": 0,
+          "end": 158
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00052",
+          "start": 0,
+          "end": 168
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00053",
+          "start": 0,
+          "end": 155
+        }
+      ],
+      "section_path": [
+        "3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface"
+      ],
+      "type": "text",
+      "text": "3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\nVariations of inorganic nitrogen fluxes across the sediment-water interface are shown in Figure 2. Positive values indicate effluxes, while negative values are representative of influxes. The results showed that the fluxes of NH4 + -N, NO2--N, and NO3--N ranged from -310.79 to 288.55, -57.45 to 190.56, and -569.46 to 450.67 mg m-2 d-1 , respectively. NH4 + - N and NO2--N showed influxes in the month of June, indicating that these nutrients in the overlying water are taken in by the sediments at the beginning of the culture, but showed effluxes in the following months (NH4 + -N changed in July, NO2--N in September). NO3-- N generally showed influxes, with the exception of August (450.67 mg m-2 d-1 ), indicating that NO3--N was absorbed by the sediment from the water column in most months.\n\n3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\nin the overlying water are taken in by the sediments at the beginning of the culture, but\n\n3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\nshowed effluxes in the following months (NH4 + -N changed in July, NO2 - -N in September).\n\n3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\n8of17 NO3 - -N generally showed influxes, with the exception of August (450.67 mg m -2 d -1 ), indi-\n\n3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\ncating that NO3 - -N was absorbed by the sediment from the water column in most months.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 407,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00054",
+          "start": 0,
+          "end": 719
+        }
+      ],
+      "section_path": [
+        "3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface"
+      ],
+      "type": "caption",
+      "text": "3.2. Inorganic Nitrogen Fluxes across the Sediment-Water Interface\n\nFigure 2. Inorganic nitrogen fluxes of NH4 + -N (A), NO2 - -N (B), and NO3 - -N (C) in the sedimentwater interface in the hybrid snakehead ponds. Values are expressed as mean with standard deviation. Positive fluxes indicate nutrient migration from the sediment to the water column, and negative fluxes indicate the opposite. Figure 2. Inorganic nitrogen fluxes of NH4 + -N (A), NO2 - -N (B), and NO3 - -N (C) in the sedimentwater interface in the hybrid snakehead ponds. Values are expressed as mean with standard deviation. Positive fluxes indicate nutrient migration from the sediment to the water column, and negative fluxes indicate the opposite.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 174,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0023",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0026",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0044"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00055",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00056",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00057",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00058",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00059",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00060"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00055",
+          "start": 0,
+          "end": 317
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00056",
+          "start": 0,
+          "end": 124
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00057",
+          "start": 0,
+          "end": 144
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00058",
+          "start": 0,
+          "end": 153
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00059",
+          "start": 0,
+          "end": 150
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00060",
+          "start": 0,
+          "end": 474
+        }
+      ],
+      "section_path": [
+        "3.3. Relationships between Environmental Factors in Fishponds"
+      ],
+      "type": "text",
+      "text": "3.3. Relationships between Environmental Factors in Fishponds\n\nBased on the results of the Spearman correlation analysis performed between water parameters and sediment characteristics (Figure 3), NO3--N flux displayed no significant correlations with other environmental factors. Conversely, NO2--N, NO3--N, TNW, SPM\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nBased on the results of the Spearman correlation analysis performed between water\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nparameters and sediment characteristics (Figure 3), NO3 - -N flux displayed no significant\n\n3.3. Relationships between Environmental Factors in Fishponds\n\ncorrelations with other environmental factors. Conversely, NO2 - -N, NO3 - -N, TNW, SPM\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nflux, TNSPM flux, TPSPM flux, feed ration, NH4 + -N flux, NO2--N flux, TNS, TPS, and Chl-a exhibited significant positive correlations, with the majority showing negative correlations with DO, pH, and SD. flux, TNSPM flux, TPSPM flux, feed ration, NH4 + -N flux, NO2 - -N flux, TNS, TPS, and Chl-a exhibited significant positive correlations, with the majority showing negative correlations with DO, pH, and SD.",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 320,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00061"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00061",
+          "start": 0,
+          "end": 714
+        }
+      ],
+      "section_path": [
+        "3.3. Relationships between Environmental Factors in Fishponds"
+      ],
+      "type": "caption",
+      "text": "3.3. Relationships between Environmental Factors in Fishponds\n\nFigure 3. Spearman's correlations between water column and sediment environmental factors in the hybrid snakehead ponds. Relationships shown are significant (p < 0.05). Circle size represents the correlation coefficient, with blue circles indicating a positive relationship and red circles indicating a negative relationship. Figure 3. Spearman's correlations between water column and sediment environmental factors in the hybrid snakehead ponds. Relationships shown are significant (p < 0.05). Circle size represents the correlation coefficient, with blue circles indicating a positive relationship and red circles indicating a negative relationship.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 125,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0028",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0030",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0040"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00062",
+          "start": 0,
+          "end": 673
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00062",
+          "start": 673,
+          "end": 1283
+        }
+      ],
+      "section_path": [
+        "3.3. Relationships between Environmental Factors in Fishponds"
+      ],
+      "type": "text",
+      "text": "3.3. Relationships between Environmental Factors in Fishponds\n\nUsing feed ration, Chl-a, and fish biomass as independent variables, and SPM flux as the dependent variable, a ridge regression analysis with a K value of 0.13 was performed. The model equation is as follows: SPM flux = -150.768 + 0.009 × feed ration + 0.689 × Chla + 0.309 × fish biomass. The results indicate that fish biomass (t = 8.342, p < 0.01) has a significant positive effect on SPM flux. The relationships between Chl-a (t = 1.130, p = 0.264) and feed ration (t = 0.769, p = 0.445) with SPM flux are not significant, suggesting that their explanatory power for SPM flux is relatively weak (Table 4). Using feed ration, Chl-a, and fish biomass as independent variables, and SPM flux as the dependent variable, a ridge regression analysis with a K value of 0.13 was performed. The model equation is as follows: SPM flux = -150.768 + 0.009 × feed ration + 0.689 × Chl-a + 0.309 × fish biomass. The results indicate that fish biomass (t = 8.342, p < 0.01) has a significant positive effect on SPM flux. The relationships between Chl-a (t = 1.130, p = 0.264) and feed ration (t = 0.769, p = 0.445) with SPM flux are not significant, suggesting that their explanatory power for SPM flux is relatively weak (Table 4).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 364,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0031"
+      ],
+      "table_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0031"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00063"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00063",
+          "start": 0,
+          "end": 1846
+        }
+      ],
+      "section_path": [
+        "3.3. Relationships between Environmental Factors in Fishponds"
+      ],
+      "type": "table",
+      "text": "3.3. Relationships between Environmental Factors in Fishponds\n\nTable 4. The results of the ridge regression analysis.\n\n|              |   Non-Standardized Coefficients - B | Non-Standardized Coefficients - Standard Errors   | Standardized Coefficients - Beta   | t                          | p        | VIF   |\n|--------------|-------------------------------------|---------------------------------------------------|------------------------------------|----------------------------|----------|-------|\n| intercept    |                            -150.768 | 153.733                                           | -                                  | -0.981                     | 0.331    | -     |\n| feed ration  |                               0.009 | 0.012                                             | 0.061                              | 0.769                      | 0.445    | 1.198 |\n| Chl-a        |                               0.689 | 0.609                                             | 0.090                              | 1.130                      | 0.264    | 1.209 |\n| fish biomass |                               0.309 | 0.037                                             | 0.665                              | 8.342                      | 0.000 ** | 1.206 |\n| R 2          |                                     |                                                   | 0.736                              |                            |          |       |\n| adjusted R 2 |                                     |                                                   | 0.720                              |                            |          |       |\n| F            |                                     | F                                                 | (3,50) = 46.527, p = 0.000         | (3,50) = 46.527, p = 0.000 |          |       |",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 336,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0030",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00064",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00065",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00066",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00067",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00068",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00069",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00070",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00071",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00072",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00073",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00074",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00075",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00076"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00064",
+          "start": 0,
+          "end": 104
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00065",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00066",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00067",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00068",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00069",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00070",
+          "start": 0,
+          "end": 66
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00071",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00072",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00073",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00074",
+          "start": 0,
+          "end": 64
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00075",
+          "start": 0,
+          "end": 91
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00076",
+          "start": 0,
+          "end": 104
+        }
+      ],
+      "section_path": [
+        "3.3. Relationships between Environmental Factors in Fishponds"
+      ],
+      "type": "text",
+      "text": "3.3. Relationships between Environmental Factors in Fishponds\n\nDependent variable: SPM flux ** p < 0.01.\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nfish biomass\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n0.309\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n0.037\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n0.665\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n8.342 0.000 ** 1.206\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nR 2\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n0.736\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nadjusted R 2\n\n3.3. Relationships between Environmental Factors in Fishponds\n\n0.720\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nF\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nF (3,50) = 46.527, p = 0.000\n\n3.3. Relationships between Environmental Factors in Fishponds\n\nDependent variable: SPM flux ** p < 0.01.",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 265,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00077"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00077",
+          "start": 0,
+          "end": 703
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00077",
+          "start": 703,
+          "end": 1207
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00077",
+          "start": 1207,
+          "end": 1759
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00077",
+          "start": 1759,
+          "end": 2262
+        }
+      ],
+      "section_path": [
+        "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment"
+      ],
+      "type": "text",
+      "text": "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment\n\nThe variation in the abundance of nitrogen cycle genes at different culture stages is shown in Figure 4. PCR analysis successfully detected the presence of the Crenarchaeota 16S rRNA gene and the AOA amoA gene. However, due to their low concentrations, precise quantification was not possible. In the sediment samples, the abundance of AOB amoA (ranging from 1.2 × 10 7 to 2.6 × 10 7 copies/g) was about one order of magnitude higher than the abundance of AOA amoA (ranging from 9.1 × 10 5 to 1.7 × 10 6 copies/g), indicating that AOB was predominant. The abundance of nirS exceeded that of nirK in all water and sediment samples (approximately nirS is 10 to 100 times more abundant than nirK). The range of variation of narG in water was from 2.9 × 10 4 to 6.7 × 10 4 copies/mL, while in sediment it was from 1.7 × 10 7 to. 4.0 × 10 7 copies/g. The AMX 16S rRNA gene is sparsely distributed in the water column (ranging from 2.3 × 10 3 to 5.2 × 10 3 copies/mL), but abundantly distributed in the sediment (ranging from 1.2 × 10 8 to 2.6 × 10 8 copies/g). The variation in the abundance of nitrogen cycle genes at different culture stages is shown in Figure 4. PCR analysis successfully detected the presence of the Crenarchaeota 16S rRNA gene and the AOA amoA gene. However, due to their low concentrations, precise quantification was not possible. In the sediment samples, the abundance of AOB amoA (ranging from 1.2 × 10 7 to 2.6 × 10 7 copies/g) was about one order of magnitude higher than the abundance of AOA amoA (ranging from 9.1 × 10 5 to 1.7 × 10 6 copies/g), indicating that AOB was predominant. The abundance of nirS exceeded that of nirK in all water and sediment samples (approximately nirS is 10 to 100 times more abundant than nirK). The range of variation of narG in water was from 2.9 × 10 4 to 6.7 × 10 4 copies/mL, while in sediment it was from 1.7 × 10 7 to. 4.0 × 10 7 copies/g. The AMX 16S rRNA gene is sparsely distributed in the water column (ranging from 2.3 × 10 3 to 5.2 × 10 3 copies/mL), but abundantly distributed in the sediment (ranging from 1.2 × 10 8 to 2.6 × 10 8 copies/g).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 680,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00078"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00078",
+          "start": 0,
+          "end": 423
+        }
+      ],
+      "section_path": [
+        "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment"
+      ],
+      "type": "caption",
+      "text": "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment\n\nFigure 4. The abundance of nitrogen cycle genes in water (A) and sediment (B) at different culture stages, and the average abundance of Crenarchaeota, bacterial 16S rRNA, and nitrogen-cycling genes in water (C) and sediment (D). Error bars indicate the standard deviation.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 105,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0033",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0035",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00079",
+          "start": 0,
+          "end": 651
+        }
+      ],
+      "section_path": [
+        "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment"
+      ],
+      "type": "text",
+      "text": "3.4. Variations in the Abundance of Functional Genes in Water and Sediment 3.4. Variations in the Abundance of Functional Genes in Water and Sediment\n\nIn the water column, the average abundance of the bacterial 16S rRNA gene was found to be 7.91 × 10 7 copies/mL, with the nirS gene being the most abundant nitrogen cycle gene with an average of 1.25 × 10 6 copies/mL. In the sediment, the average abundance of the bacterial 16S rRNA gene was 7.63 × 10 10 copies/g, with Crenarchaeota averaging 9.0 × 10 8 copies/g. The nirS gene was the most abundant represented nitrogen cycle gene in the sediment, with an average abundance of 7.03 × 10 9 copies/g.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 182,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00080",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00081",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00082",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00083",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00084"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00080",
+          "start": 0,
+          "end": 334
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00081",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00082",
+          "start": 0,
+          "end": 158
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00083",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00084",
+          "start": 0,
+          "end": 169
+        }
+      ],
+      "section_path": [
+        "3.5. Relationships between Functional Gene Abundance and Environmental Factors"
+      ],
+      "type": "text",
+      "text": "3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\nThe RDA analysis correlating environmental variables with gene abundances in the water column indicated that the first two RDA axes explained 58.64% of the variance aging 9.0 × 10 8 copies/g. The nirS gene was the most abundant represented nitrogen cycle\n\n3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\ngene in the sediment, with an average abundance of 7.03 × 10 9 copies/g.\n\n3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\n3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\n3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\nThe RDA analysis correlating environmental variables with gene abundances in the\n\n3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\nwater column indicated that the first two RDA axes explained 58.64% of the variance (Fig-",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "token_count": 201,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00085"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00085",
+          "start": 0,
+          "end": 794
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00085",
+          "start": 794,
+          "end": 1636
+        }
+      ],
+      "section_path": [
+        "3.5. Relationships between Functional Gene Abundance and Environmental Factors"
+      ],
+      "type": "text",
+      "text": "3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\n(Figure 5A). The Monte Carlo permutation test on the RDA data identified SPM flux (21.2% explained variance), TN (11.9% explained variance), SD (9.5% explained variance), and NO3--N (4.7% explained variance) as the main environmental factors affecting gene distribution (Table S1). AMX 16S rRNA and AOB amoA exhibited negative correlations with T, PO4 3--P, TPW, NH4 + -N, and NO2--N. On the other hand, nirS, nirK, and bacterial 16S rRNA showed positive associations with SPM flux, TNW, and Chl-a. Furthermore, narG showed positive correlations with TP, NH4 + -N, NO2--N, and Chl-a. AOB amoA and AMX 16S rRNA abundances were significantly positively correlated, while both showed negative correlations with narG. Bacterial 16S rRNA, nirS, and nirK were positively correlated. ure 5A). The Monte Carlo permutation test on the RDA data identified SPM flux (21.2% explained variance), TN (11.9% explained variance), SD (9.5% explained variance), and NO3 - -N (4.7% explained variance) as the main environmental factors affecting gene distribution (Table S1). AMX 16S rRNA and AOB amoA exhibited negative correlations with T, PO4 3- -P, TPW, NH4 + -N, and NO2 - -N. On the other hand, nirS, nirK, and bacterial 16S rRNA showed positive associations with SPM flux, TNW, and Chl-a. Furthermore, narG showed positive correlations with TP, NH4 + -N, NO2 - -N, and Chl-a. AOB amoA and AMX 16S rRNA abundances were significantly positively correlated, while both showed negative correlations with narG. Bacterial 16S rRNA, nirS, and nirK were positively correlated.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 453,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0038"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00086"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00086",
+          "start": 0,
+          "end": 469
+        }
+      ],
+      "section_path": [
+        "3.5. Relationships between Functional Gene Abundance and Environmental Factors"
+      ],
+      "type": "caption",
+      "text": "3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\nFigure 5. Redundancy analysis (RDA) shows the relationships between gene abundances and environmental variables of the water column (A) and sediment (B) determined in the hybrid snakehead ponds. Figure 5. Redundancy analysis (RDA) shows the relationships between gene abundances and environmental variables of the water column (A) and sediment (B) determined in the hybrid snakehead ponds.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 98,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0037",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0039",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0044"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00087"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00087",
+          "start": 0,
+          "end": 1122
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00087",
+          "start": 1122,
+          "end": 2147
+        }
+      ],
+      "section_path": [
+        "3.5. Relationships between Functional Gene Abundance and Environmental Factors"
+      ],
+      "type": "text",
+      "text": "3.5. Relationships between Functional Gene Abundance and Environmental Factors\n\nThe RDA analysis of environmental variables and gene abundances in the sediment revealed that the first two RDA axes accounted for 63.5% of the variance (Figure 5B). The Monte Carlo permutation test results for this RDA showed that NH4 + -N flux (20.8% explained variance), NO3 - -N flux (12% explained variance), TNSPM flux (9.3% explained variance), and O-NO3 - -N) (10.3% explained variance) were the main factors influencing gene distribution (Table S2). AOA amoA and AOB amoA exhibited positive correlations with TNSPM flux, TPSPM flux, TNS, TPS, NH4 + -N flux, NO2 - -N flux, O-NH4 + -N, and O-NO3 - -N. nirS, narG, and bacterial 16S rRNA showed positive correlations with NH4 + -N flux, NO2 - -N flux, TPS, and O-NO2 - -N. AMX 16S rRNA and nirK displayed positive correlations with O-NO2 - -N, NH4 + -N flux, and NO2 - N flux, but negative correlations with NO3 - N flux. AOA amoA and AOB amoA were positively correlated, as were AMX 16S rRNA and nirK. AOA amoA exhibited positive correlations with bacterial 16S rRNA, nirS, and narG. The RDA analysis of environmental variables and gene abundances in the sediment revealed that the first two RDA axes accounted for 63.5% of the variance (Figure 5B). The Monte Carlo permutation test results for this RDA showed that NH4 + -N flux (20.8% explained variance), NO3--N flux (12% explained variance), TNSPM flux (9.3% explained variance), and O-NO3--N) (10.3% explained variance) were the main factors influencing gene distribution (Table S2). AOA amoA and AOB amoA exhibited positive correlations with TNSPM flux, TPSPM flux, TNS, TPS, NH4 + -N flux, NO2--N flux, O-NH4 + -N, and O-NO3--N. nirS, narG, and bacterial 16S rRNA showed positive correlations with NH4 + -N flux, NO2--N flux, TPS, and O-NO2--N. AMX 16S rRNA and nirK displayed positive correlations with O-NO2--N, NH4 + -N flux, and NO2--N flux, but negative correlations with NO3--N flux. AOA amoA and AOB amoA were positively correlated, as were AMX 16S rRNA and nirK. AOA amoA exhibited positive correlations with bacterial 16S rRNA, nirS, and narG.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 635,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0038"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00088",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00089",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00090"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00088",
+          "start": 0,
+          "end": 399
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00089",
+          "start": 0,
+          "end": 809
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00089",
+          "start": 809,
+          "end": 1584
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00090",
+          "start": 0,
+          "end": 738
+        }
+      ],
+      "section_path": [
+        "4.1. Distribution Characteristics of Nitrogen in Different Culture Periods"
+      ],
+      "type": "text",
+      "text": "4.1. Distribution Characteristics of Nitrogen in Different Culture Periods\n\nIn aquaculture, the external addition of organic matter to ponds escalates with increasing feed input. Feed ration shows a positive correlation with TNS (r = 0.77, p < 0.05). Fish excreta and a proportion of feed residues settle in the sediment, where nitrogen is degraded and deposited, leading to an increase in TNS [24].\n\n4.1. Distribution Characteristics of Nitrogen in Different Culture Periods\n\nParticles in the water column ultimately enter the sediment through processes of suspension, adsorption, and settling, with the SPM acting as a critical link between suspended particles in the water column and the sediment [18]. Therefore, suspended particle concentrations increase as SPM flux increases. In this study, the increasing trend of SPM flux corresponds to the observed increase in the white seabream pond [25], with both exhibiting significant increases in the later culture stages (Figure 1). As the SPM in the fishpond is mainly derived from phytoplankton, feces, resuspended sediment, and feed ration [26,27], a ridge regression analysis was conducted on SPM flux in relation to Chl-a, feed ration, and fish biomass. Ridge regression analysis within our model framework indicates a significant effect of fish biomass on SPM flux, in contrast to the non-significant role of Chl-a and feed ration (Table 3). These results are consistent with previous research highlighting the integral role of biotic disturbances in modulating SPM dynamics in aquaculture systems [28,29]. Considering that feeding practices in aquaculture are adjusted based on the feeding behavior of the fish, resulting in a significant reduction of uneaten feed, the role of ration in influencing SPM flux may be mainly manifested through fish excretion. Therefore, the significant increase in SPM flux in the later stages of aquaculture may be mainly due to sediment resuspension enhanced by disturbance and fish excretion.\n\n4.1. Distribution Characteristics of Nitrogen in Different Culture Periods\n\nSPM flux shows a positive correlation with TNW (r = 0.76, p < 0.05). Increases in SPM flux are indicative of increased organic matter content in the water body, resulting in increased levels of TNW. The presence of abundant TNW facilitates nitrification processes, culminating in the accumulation of NO3--N (Table 3). Algal growth is regulated by the TN:TP ratio, with nitrogen limitation occurring when the ratio is below 14 [30]. The escalation of TNW concentrations alleviates the nitrogen limitation on algal growth, resulting in a noticeable increase in Chl-a. An increase in both Chl-a and SPM fluxes has an inverse effect on water transparency (Figure 3).",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "token_count": 575,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029"
+      ],
+      "table_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0022",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0029"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00091"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00091",
+          "start": 0,
+          "end": 1124
+        }
+      ],
+      "section_path": [
+        "4.1. Distribution Characteristics of Nitrogen in Different Culture Periods"
+      ],
+      "type": "text",
+      "text": "4.1. Distribution Characteristics of Nitrogen in Different Culture Periods\n\nFish activity creates disturbances that enhance the penetration of dissolved oxygen into the surface sediments, thereby promoting the mineralization of organic matter [31,32]. Rising temperatures enhance the metabolic functions of mineralizing microbes, thereby increasing oxygen demand and consequently decreasing DO levels in the overlying water during the aquaculture process (Table 3). At the same time, temperature increase also enhances the production and release of NH4 + -N in the sediment. Similar to the findings of Seiki, T. [33], there is a positive correlation between T and NH4 + -N flux (r = 0.38, p < 0.05). Elevated temperatures promote the mineralization of organic matter in the sediment, potentially resulting in excess NH4 + -N release to the overlying water, exceeding the nitrification requirements. Furthermore, increasing fish biomass intensifies sediment resuspension, thereby increasing the frequency of sediment-water exchange and leading to the transfer of NH4 + -N from sediment pore water to the overlying water [34].",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 225,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "table_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00092",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00093",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00094"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00092",
+          "start": 0,
+          "end": 864
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00093",
+          "start": 0,
+          "end": 834
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00094",
+          "start": 0,
+          "end": 756
+        }
+      ],
+      "section_path": [
+        "4.2. Distribution and Variation of Nitrogen Cycle Genes in Water and Sediment"
+      ],
+      "type": "text",
+      "text": "4.2. Distribution and Variation of Nitrogen Cycle Genes in Water and Sediment\n\nIn the water column, ammonia-oxidizing archaea (AOA) are present in relatively low abundance compared to ammonia-oxidizing bacteria (AOB). The dominance of AOB may be due to their lower sensitivity to the photoinhibitory effects that affect AOA [6,35]. Specifically, AOB amoA concentrations in the water decrease from July to October, likely due to light exposure and algal growth inhibitory effects [36]. In sediments, AOB amoA are an order of magnitude more abundant than AOA amoA, reflecting trends seen in mandarin fishponds, in contrast to carp fishponds [8,37]. In low oxygen zones, AOA appears to have a competitive advantage [38]. The high-density, benthic habitat of the hybrid snakehead in our study likely causes increased sediment disturbance and oxygenation, favoring AOB.\n\n4.2. Distribution and Variation of Nitrogen Cycle Genes in Water and Sediment\n\nThe spatial distribution of the AMX 16S rRNA gene (Figure 4) reveals its limited presence in surface water but significant abundance in sediment. This pattern suggests that anammox bacteria are adapted to sedimentary environments where they play an important role in nitrogen removal. The abundance of the AMX 16S rRNA gene in the sediment of hybrid snakehead ponds is significantly higher than in estuarine and silver carp pond environments [39,40], possibly due to the high NH4 + -N and NO2--N levels, which provide substrates for anaerobic ammonium oxidation processes [41]. In addition, the sparse representation of anammox bacteria in the water column may be due to competitive interactions with denitrifying bacteria on suspended particulate matter.\n\n4.2. Distribution and Variation of Nitrogen Cycle Genes in Water and Sediment\n\nDenitrifying bacteria, which are distributed throughout both the water column and sediment, show a significantly higher abundance than anammox bacteria (Figure 4). This predominance suggests a critical role for denitrifying bacteria in the nitrogen removal process of the pond. Our results also indicate a significantly higher prevalence of the nirS gene compared to the nirK gene, a finding consistent with different aquatic environments [10,42]. The abundance of the nirS gene in sediments exceeds that found in estuaries [43], shrimp ponds [9], and zero water exchange ponds [11], which may be regulated by the inorganic nitrogen levels in the sedimentary environments [13].",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "token_count": 529,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0034"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00095",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00096",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00097"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00095",
+          "start": 0,
+          "end": 774
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00096",
+          "start": 0,
+          "end": 806
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00097",
+          "start": 0,
+          "end": 751
+        }
+      ],
+      "section_path": [
+        "4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond"
+      ],
+      "type": "text",
+      "text": "4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nThe abundance of nirS and nirK genes was found to be positively correlated with the SPM flux (Figure 5A), indicating a favorable condition for denitrifying bacteria within the SPM of the fishpond. This finding is consistent with observations from different aquatic environments such as the Yellow River [44], Poyang Lake [45], and Hangzhou Bay [42], where an increase in suspended particle concentration was associated with increased denitrification activity. The preference of denitrifying bacteria for anaerobic conditions, often found in suspended particle microenvironments, supports the occurrence of denitrification and coupled nitrification-denitrification processes [19].\n\n4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nIn addition, our study reveals a significant positive correlation between the abundance of narG, nirS, and nirK genes and Chl-a concentration (Figure 5A). This suggests that algal aggregates, which are common during bloom events, provide a favorable environment for denitrifying bacteria. This phenomenon is supported by similar findings in lake studies during algal blooms [46-48]. The anaerobic conditions promoted by gel-like substances from algal aggregates facilitate these processes [49]. However, it is worth noting that ammonium assimilated by algae can be remineralized back into ammonium during the decay phase [50], potentially explaining the ammonia nitrogen peaks observed in September and October.\n\n4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nIn the context of inorganic nitrogen fluxes at the sediment-water interface, our results provide an intuitive representation of nitrogen migration and transformation. During most months of the aquaculture period, NO3--N was absorbed by the sediment from the overlying water. Remarkably, the abundance of denitrification and anammox genes, namely narG, nirS, nirK, and AMX 16S rRNA, displayed a negative correlation with NO3--N flux (Figure 5B). This pattern suggests an important role of nitrification-denitrification and nitrification-anammox processes within the sediment, which may effectively mitigate the accumulation and subsequent release of NO3--N.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 473,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00098",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00099",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00100"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00098",
+          "start": 0,
+          "end": 690
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00099",
+          "start": 0,
+          "end": 722
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00100",
+          "start": 0,
+          "end": 605
+        }
+      ],
+      "section_path": [
+        "4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond"
+      ],
+      "type": "text",
+      "text": "4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nFurthermore, our results indicate a predominant release of NH4 + -N into the overlying water during aquaculture (Figure 2), probably due to the continuous accumulation of organic matter in the sediment that facilitates ammonification. This process often results in an NH4 + -N production exceeding the processing capabilities of ammonia-oxidizing and anammox bacteria, leading to its release. In addition, the release of NO2--N to the overlying water during later stages of aquaculture (Figure 2) suggests limitations in sediment denitrification and anammox processes in managing nitrite levels.\n\n4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nIn support of these observations, we observed strong positive correlations between NH4 + -N and NO2--N fluxes and the abundance of AOA amoA, AOB amoA, nirS, nirK, and narG genes (Figure 5). This finding is consistent with the patterns observed in constructed wetland environments by Xu, L. [51], where increased NH4 + -N levels corresponded with higher abundances of denitrification and nitrification functional genes. The high levels of NH4 + -N produced by ammonification, coupled with the NO2--N from nitrification, provide rich substrates for denitrification and nitrification processes, thereby promoting microbial growth.\n\n4.3. Nitrogen Cycle Process Mediated by Functional Gene and Environmental Factors in Fishpond\n\nOur study also shows a significant positive correlation between the abundance of the AMX 16S rRNA gene and NH4 + /NO2- flux (Figure 5B), highlighting the crucial role of NH4 + -N and NO2--N as regulatory factors for anammox bacteria, as previously reported by Zhu, L. [32] and She, Y. [52]. This suggests that the significant accumulation of NH4 + -N and NO2--N in sedimentary environments not only influences microbial processes but also provides abundant substrates for the proliferation of anammox bacteria.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 446,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0038"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0027",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0038"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00101",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00102"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00101",
+          "start": 0,
+          "end": 727
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00102",
+          "start": 0,
+          "end": 797
+        }
+      ],
+      "section_path": [
+        "4.4. Recommendations on Management of the Intensive Hybrid Snakehead Fish Farm"
+      ],
+      "type": "text",
+      "text": "4.4. Recommendations on Management of the Intensive Hybrid Snakehead Fish Farm\n\nBetween July and October, the aquatic environment of intensive hybrid snakehead fish farms experiences a reduced abundance of nitrifying bacteria, which is likely inhibited by sunlight and algae, thus potentially reducing the water's ability to convert NH4 + -N [36]. The accumulation of organic matter in sediments, under intense mineralization, produces a significant amount of NH4 + -N, which is further enhanced by the bioturbation caused by densely farmed fish, leading to increased release of NH4 + -N into the overlying water. The resulting high levels of NH4 + -N in September and October pose a threat to fish growth and health (Table 3).\n\n4.4. Recommendations on Management of the Intensive Hybrid Snakehead Fish Farm\n\nTo mitigate these potential risks, it is recommended to maintain mechanical aeration during this period to ensure sufficient dissolved oxygen levels in the water, to monitor water quality indicators carefully, and to increase water renewal. The use of mixed nitrifying and denitrifying bacterial preparations during the low light conditions of the evening could also enhance the nitrification capacity of the water body [53]. In addition, setting production limits is crucial for the sustainable development of these high-density fish farms [54]. Setting production limits will help to prevent excessive nitrogen loading, reduce SPM flux resulting from bioturbation, and avoid high levels of toxic nitrogen compounds.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 296,
+      "related_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "table_refs": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0024"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00103",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00104",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00105"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00103",
+          "start": 0,
+          "end": 937
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00104",
+          "start": 0,
+          "end": 797
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00105",
+          "start": 0,
+          "end": 495
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nThis research focuses on the study of nitrogen dynamics and the abundance of nitrogencycling genes at different stages in hybrid snakehead fishponds. During the culture period, peaks in NH4 + -N and NO2--N were observed in September, while Chl-a and NO3--N showed a continuous upward trend. An increase in fish biomass significantly enhanced the SPM flux, resulting in the accumulation of TN in both the water and sediment. The sediment mainly acted as a sink for NO3--N and, in the later stages of cultivation, as a source for NH4 + -N and NO2--N. The SPM and algae in the water, which provide a substrate for coupled nitrification-denitrification processes, together with the abundant presence of denitrifying and anammox bacteria in the sediment, collectively played an important role in both reducing the accumulation of NH4 + -N and NO2--N and minimizing their release, thereby slowing overall nitrogen accumulation.\n\n5. Conclusions\n\nIn summary, high-density fishponds are characterized by a significant influx of organic matter and limited water renewal. This often results in intense mineralization at the sediment-water interface and elevated levels of toxic nitrogen compounds in later culture stages. In this context, it is advisable to explore and implement potential strategies aimed at enhancing the management of high-density fishponds and improving their ecological and chemical conditions. However, this study did not focus on nitrification and denitrification rates or changes in the microbial community structure involved in the nitrogen cycle. Further investigation of the structure of the nitrogen cycle is needed to better understand the nitrogen-cycling processes in high-density aquaculture ponds.\n\n5. Conclusions\n\nSupplementary Materials: The following supporting information can be downloaded at: https://www.mdpi.com/article/10.3390/microorganisms12020266/s1, Table S1: the Monte Carlo permutation test within the redundancy analysis of the relationships between environmental variables and gene abundances in the water column; Table S2: the Monte Carlo permutation test within the redundancy analysis of the relationships between environmental variables and gene abundances in the sediment.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 438,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00106",
+          "start": 0,
+          "end": 577
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nAuthor Contributions: Conceptualization, M.Z. and Y.Y.; methodology, M.Z. and Y.Y.; software, Y.Y., J.Z., C.D., Q.Y, J.H. and Z.W.; validation, M.Z., Y.Y. and J.X.; formal analysis, M.Z., Y.Y. and J.X.; investigation, Y.Y., J.Z., C.D., Q.Y., J.H. and Z.W.; resources, M.Z.; data curation, M.Z. and Y.Y.; writing-original draft preparation, Y.Y.; writing-review and editing, M.Z. and J.X.; visualization, Y.Y.; supervision, M.Z.; project administration, M.Z.; funding acquisition, M.Z. All authors have read and agreed to the published version of the manuscript.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 167,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00107",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00108",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00109",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00110",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00111",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00112",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00113",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00114"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00107",
+          "start": 0,
+          "end": 253
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00108",
+          "start": 0,
+          "end": 232
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00109",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00110",
+          "start": 0,
+          "end": 157
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00111",
+          "start": 0,
+          "end": 257
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00112",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00113",
+          "start": 0,
+          "end": 254
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00114",
+          "start": 0,
+          "end": 254
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAhmad, A.; Abdullah, S.R.S.; Hasan, H.A.; Othman, A.R.; Ismail, N.I. Aquaculture industry: Supply and demand, best practices, effluent and its current issues and treatment technology. J. Environ. Manag. 2021, 287, 112271. [CrossRef] [PubMed]\n\nReferences\n\nCao, L.; Wang, W.; Yang, Y.; Yang, C.; Yuan, Z.; Xiong, S.; Diana, J. Environmental impact of aquaculture and countermeasures to aquaculture pollution in China. Environ. Sci. Pollut. Res. Int. 2007, 14, 452-462. [PubMed]\n\nReferences\n\nNie, X.; Mubashar, M.; Zhang, S.; Qin, Y.; Zhang, X. Current progress, challenges and perspectives in microalgae-based nutrient removal for aquaculture waste: A comprehensive review. J. Clean. Prod. 2020, 277, 124209. [CrossRef]\n\nReferences\n\nLi, X.; Meng, Q.; Xie, N. Snakehead Culture. Aquaculture in China: Success Stories and Modern Trends; Wiley: Hoboken, NJ, USA, 2018; pp. 246-255.\n\nReferences\n\nMoriarty, J.M.; Harris, C.K.; Friedrichs, M.A.; Fennel, K.; Xu, K. Impact of seabed resuspension on oxygen and nitrogen dynamics in the northern Gulf of Mexico: A numerical modeling study. J. Geophys. Res. Ocean. 2018, 123, 7237-7263. [CrossRef]\n\nReferences\n\nLu, S.; Liao, M.; Xie, C.; He, X.; Li, D.; He, L.; Chen, J. Seasonal dynamics of ammonia-oxidizing microorganisms in freshwater aquaculture ponds. Ann. Microbiol. 2015, 65, 651-657. [CrossRef]\n\nReferences\n\nNair, R.R.; Boobal, R.; Vrinda, S.; Bright Singh, I.; Valsamma, J. Ammonia-oxidizing bacterial and archaeal communities in tropical bioaugmented zero water exchange shrimp production systems. J. Soils Sediments 2019, 19, 2126-2142. [CrossRef]\n\nReferences\n\nZhou, Z.; Li, H.; Song, C.; Cao, X.; Zhou, Y. Prevalence of ammonia-oxidizing bacteria over ammonia-oxidizing archaea in sediments as related to nutrient loading in Chinese aquaculture ponds. J. Soils Sediments 2017, 17, 1928-1938. [CrossRef]",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 586,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00115",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00116",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00117",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00118",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00119",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00120",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00121"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00115",
+          "start": 0,
+          "end": 288
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00116",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00117",
+          "start": 0,
+          "end": 298
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00118",
+          "start": 0,
+          "end": 239
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00119",
+          "start": 0,
+          "end": 195
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00120",
+          "start": 0,
+          "end": 247
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00121",
+          "start": 0,
+          "end": 242
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nWei, D.; Zeng, S.; Hou, D.; Zhou, R.; Xing, C.; Deng, X.; Yu, L.; Wang, H.; Deng, Z.; Weng, S. Community diversity and abundance of ammonia-oxidizing archaea and bacteria in shrimp pond sediment at different culture stages. J. Appl. Microbiol. 2021, 130, 1442-1455. [CrossRef]\n\nReferences\n\nChen, R.; Deng, M.; He, X.; Hou, J. Enhancing nitrate removal from freshwater pond by regulating carbon/nitrogen ratio. Front. Microbiol. 2017, 8, 1712. [CrossRef]\n\nReferences\n\nNiu, S.; Zhang, K.; Li, Z.; Wang, G.; Li, H.; Xia, Y.; Tian, J.; Yu, E.; Gong, W.; Xie, J. Nitrification and denitrification processes in a zero-water exchange aquaculture system: Characteristics of the microbial community and potential rates. Front. Mar. Sci. 2023, 10, 720. [CrossRef]\n\nReferences\n\nNair, R.R.; Rangaswamy, B.; Sarojini, B.S.I.; Joseph, V. Anaerobic ammonia-oxidizing bacteria in tropical bioaugmented zero water exchange aquaculture ponds. Environ. Sci. Pollut. Res. 2020, 27, 10541-10552. [CrossRef] [PubMed]\n\nReferences\n\nLiu, X.; Gao, M.; Wang, J.; Gu, Z.; Cheng, G.-f. Characteristics of denitrification and anammox in the sediment of an aquaculture pond. Front. Environ. Sci. 2022, 10, 2152. [CrossRef]\n\nReferences\n\nCheng, X.; Zeng, Y.; Guo, Z.; Zhu, L. Diffusion of nitrogen and phosphorus across the sediment-water interface and in seawater at aquaculture areas of Daya Bay, China. Int. J. Environ. Res. Public Health 2014, 11, 1557-1572. [CrossRef]\n\nReferences\n\nWang, Y.; Ji, Z.; Li, X.; Long, Z.; Pei, Y. Comprehensive analysis of the migration and transformation of nutrients between sediment and overlying water in complex habitat systems. Sci. Total Environ. 2022, 852, 158433. [CrossRef]",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 530,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00122",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00123",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00124",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00125",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00126",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00127",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00128",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00129",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00130",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00131"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00122",
+          "start": 0,
+          "end": 275
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00123",
+          "start": 0,
+          "end": 264
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00124",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00125",
+          "start": 0,
+          "end": 236
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00126",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00127",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00128",
+          "start": 0,
+          "end": 186
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00129",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00130",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00131",
+          "start": 0,
+          "end": 79
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPetranich, E.; Covelli, S.; Acquavita, A.; De Vittor, C.; Faganeli, J.; Contin, M. Benthic nutrient cycling at the sediment-water interface in a lagoon fish farming system (northern Adriatic Sea, Italy). Sci. Total Environ. 2018, 644, 137-149. [CrossRef] [PubMed]\n\nReferences\n\nZhong, D.; Wang, F.; Dong, S.; Khairnar, S.O. Benthic nutrient fluxes influenced by the common carp Cyprinus carpio in pond polyculture with special reference to nitrification, denitrification and nitrate ammonification. Indian J. Fish 2015, 62, 50-57.\n\nReferences\n\nWilliams, J.; Humphery, J.; Hardcastle, P.; Wilson, D. Field observations of hydrodynamic conditions and suspended particulate matter in the southern North Sea. Cont. Shelf Res. 1998, 18, 1215-1233. [CrossRef]\n\nReferences\n\nXia, X.; Jia, Z.; Liu, T.; Zhang, S.; Zhang, L. Coupled nitrification-denitrification caused by suspended sediment (SPS) in rivers: Importance of SPS size and composition. Environ. Sci. Technol. 2017, 51, 212-221. [CrossRef]\n\nReferences\n\nCovelli, S.; Faganeli, J.; De Vittor, C.; Predonzani, S.; Acquavita, A.; Horvat, M. Benthic fluxes of mercury species in a lagoon environment (Grado Lagoon, Northern Adriatic Sea, Italy). Appl. Geochem. 2008, 23, 529-546. [CrossRef]\n\nReferences\n\nPápista, É.; Ács, É.; Böddi, B. Chlorophyll-a determination with ethanol-a critical test. Hydrobiologia 2002, 485, 191-198. [CrossRef]\n\nReferences\n\nMinistry of Environmental Protection of China. Monitoring and Analysis Methods for Water and Wastewater; China Environmental Science Press: Beijing, China, 2002; pp. 232-235.\n\nReferences\n\nJin, X.; Tu, Q. The Standard Methods in Lake Eutrophication Investigation, 2nd ed.; China Environmental Science Press: Beijing, China, 1990.\n\nReferences\n\nFunding: This research was supported by the National Key Research and Development Program of China (No. 2023YFD2400900) and the 2023 Science and Technology Plan of Qingxin District, Qingyuan City, China (No. 20230J01001).\n\nReferences\n\nData Availability Statement: Data are contained within the article.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 593,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00132",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00133",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00134",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00135",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00136",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00137",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00138",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00139"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00132",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00133",
+          "start": 0,
+          "end": 80
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00134",
+          "start": 0,
+          "end": 241
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00135",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00136",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00137",
+          "start": 0,
+          "end": 173
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00138",
+          "start": 0,
+          "end": 232
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00139",
+          "start": 0,
+          "end": 287
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAcknowledgments: We acknowledge the Zhongshan Ronghai Aquaculture Co., Ltd. for the provision of experimental facilities. We also thank Yinghuai Xiong, Xueying Chen, Jiayi Tang, Yingli Lian, and Engineer Xulin Huang for their valuable suggestions.\n\nReferences\n\nConflicts of Interest: The authors declare no conflicts of interest.\n\nReferences\n\nZhang, Z.; Lv, Y.; Zhang, W.; Zhang, Y.; Sun, C.; Marhaba, T. Phosphorus, organic matter and nitrogen distribution characteristics of the surface sediments in Nansi Lake, China. Environ. Earth Sci. 2015, 73, 5669-5675. [CrossRef]\n\nReferences\n\nSerpa, D.; Falcão, M.; Pousão-Ferreira, P.; Vicente, M.; Carvalho, S. Geochemical changes in white seabream (Diplodus sargus) earth ponds during a production cycle. Aquacult. Res. 2007, 38, 1619-1626. [CrossRef]\n\nReferences\n\nRen, Y.; Dong, S.; Wang, F.; Gao, Q.; Tian, X.; Liu, F. Sedimentation and sediment characteristics in sea cucumber Apostichopus japonicus (Selenka) culture ponds. Aquacult. Res. 2010, 42, 14-21. [CrossRef]\n\nReferences\n\nSchumann, M.; Brinker, A. Understanding and managing suspended solids in intensive salmonid aquaculture: A review. Rev. Aquacult. 2020, 12, 2109-2139. [CrossRef]\n\nReferences\n\nJiménez-Montealegre, R.; Verdegem, M.; Zamora, J.E.; Verreth, J. Organic matter sedimentation and resuspension in tilapia (Oreochromis niloticus) ponds during a production cycle. Aquacult. Eng. 2002, 26, 1-12. [CrossRef]\n\nReferences\n\nZheng, X.; Zhang, K.; Yang, T.; He, Z.; Shu, L.; Xiao, F.; Wu, Y.; Wang, B.; Yu, H.; Yan, Q. Sediment resuspension drives protist metacommunity structure and assembly in grass carp (Ctenopharyngodon idella) aquaculture ponds. Sci. Total Environ. 2021, 764, 142840. [CrossRef]",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 532,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00140",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00141",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00142",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00143",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00144",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00145",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00146",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00147"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00140",
+          "start": 0,
+          "end": 271
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00141",
+          "start": 0,
+          "end": 207
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00142",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00143",
+          "start": 0,
+          "end": 178
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00144",
+          "start": 0,
+          "end": 196
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00145",
+          "start": 0,
+          "end": 224
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00146",
+          "start": 0,
+          "end": 227
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00147",
+          "start": 0,
+          "end": 270
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nElser, J.J.; Andersen, T.; Baron, J.S.; Bergström, A.-K.; Jansson, M.; Kyle, M.; Nydick, K.R.; Steger, L.; Hessen, D.O. Shifts in lake N: P stoichiometry and nutrient limitation driven by atmospheric nitrogen deposition. Science 2009, 326, 835-837. [CrossRef]\n\nReferences\n\nKadir, A.; Kundu, R.; Milstein, A.; Wahab, M. Effects of silver carp and small indigenous species on pond ecology and carp polycultures in Bangladesh. Aquaculture 2006, 261, 1065-1076. [CrossRef]\n\nReferences\n\nZhu, L.; Shi, W.; Zhou, J.; Yu, J.; Kong, L.; Qin, B. Strong turbulence accelerates sediment nitrification-denitrification for nitrogen loss in shallow lakes. Sci. Total Environ. 2021, 761, 143210. [CrossRef]\n\nReferences\n\nSeiki, T.; Izawa, H.; Date, E. Benthic nutrient remineralization and oxygen consumption in the coastal area of Hiroshima Bay. Water Res. 1989, 23, 219-228. [CrossRef]\n\nReferences\n\nXu, S.; Lu, J.; Chen, L.; Luo, W.; Zhu, S. Experiment on Sediment Ammonia Nitrogen Release of Chaohu Lake in Varying Hydrodynamic Disturbance. Sustainability 2023, 15, 1581. [CrossRef]\n\nReferences\n\nLu, S.; Liu, X.; Liu, C.; Cheng, G.; Shen, H. Influence of photoinhibition on nitrification by ammonia-oxidizing microorganisms in aquatic ecosystems. Rev. Environ. Sci. Bio/Technol. 2020, 19, 531-542. [CrossRef]\n\nReferences\n\nWu, D.; Cheng, M.; Zhao, S.; Peng, N.; Hu, R.; Hu, J.; Liang, Y. Algal growth enhances light-mediated limitation of bacterial nitrification in an aquaculture system. Water Air Soil Pollut. 2020, 231, 1-9. [CrossRef]\n\nReferences\n\nLu, S.; Liu, X.; Ma, Z.; Liu, Q.; Wu, Z.; Zeng, X.; Shi, X.; Gu, Z. Vertical segregation and phylogenetic characterization of ammonia-oxidizing bacteria and archaea in the sediment of a freshwater aquaculture pond. Front. Microbiol. 2016, 6, 1539. [CrossRef]",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 561,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00148",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00149",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00150",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00151",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00152",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00153",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00154"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00148",
+          "start": 0,
+          "end": 241
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00149",
+          "start": 0,
+          "end": 270
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00150",
+          "start": 0,
+          "end": 258
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00151",
+          "start": 0,
+          "end": 368
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00152",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00153",
+          "start": 0,
+          "end": 94
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00154",
+          "start": 0,
+          "end": 220
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nBouskill, N.J.; Eveillard, D.; Chien, D.; Jayakumar, A.; Ward, B.B. Environmental factors determining ammonia-oxidizing organism distribution and diversity in marine environments. Environ. Microbiol. 2012, 14, 714-729. [CrossRef]\n\nReferences\n\nFu, B.; Liu, J.; Yang, H.; Hsu, T.C.; He, B.; Dai, M.; Kao, S.J.; Zhao, M.; Zhang, X.H. Shift of anammox bacterial community structure along the P earl E stuary and the impact of environmental factors. J. Geophys. Res. Ocean. 2015, 120, 2869-2883. [CrossRef]\n\nReferences\n\nShen, L.-D.; Wu, H.-S.; Gao, Z.-Q.; Ruan, Y.-J.; Xu, X.-H.; Li, J.; Ma, S.-J.; Zheng, P.-H. Evidence for anaerobic ammonium oxidation process in freshwater sediments of aquaculture ponds. Environ. Sci. Pollut. Res. 2016, 23, 1344-1352. [CrossRef]\n\nReferences\n\nDong, L.F.; Smith, C.J.; Papaspyrou, S.; Stott, A.; Osborn, A.M.; Nedwell, D.B. Changes in benthic denitrification, nitrate ammonification, and anammox process rates and nitrate and nitrite reductase gene abundances along an estuarine nutrient gradient (the Colne Estuary, United Kingdom). Appl. Environ. Microbiol. 2009, 75, 3171-3179. [CrossRef] [PubMed]\n\nReferences\n\n42. Zhu, W.; Wang, C.; Hill, J.; He, Y.; Tao, B.; Mao, Z.; Wu, W. A missing link in the estuarine nitrogen cycle? Coupled nitrification-\n\nReferences\n\ndenitrification mediated by suspended particulate matter. Sci. Rep. 2018, 8, 2282.\n\nReferences\n\nMing, H.; Fan, J.; Chen, Q.; Su, J.; Song, J.; Yuan, J.; Shi, T.; Li, B. Diversity and abundance of denitrifying bacteria in the sediment of a eutrophic estuary. Geomicrobiol. J. 2021, 38, 199-209. [CrossRef]",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 529,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0054",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00155",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00156",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00157",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00158",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00159",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00160",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00161"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00155",
+          "start": 0,
+          "end": 239
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00156",
+          "start": 0,
+          "end": 225
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00157",
+          "start": 0,
+          "end": 306
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00158",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00159",
+          "start": 0,
+          "end": 258
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00160",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00161",
+          "start": 0,
+          "end": 269
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nLiu, T.; Xia, X.; Liu, S.; Mou, X.; Qiu, Y. Acceleration of denitrification in turbid rivers due to denitrification occurring on suspended sediment in oxic waters. Environ. Sci. Technol. 2013, 47, 4053-4061. [CrossRef] [PubMed]\n\nReferences\n\nYao, X.; Zhang, L.; Zhang, Y.; Xu, H.; Jiang, X. Denitrification occurring on suspended sediment in a large, shallow, subtropical lake (Poyang Lake, China). Environ. Pollut. 2016, 219, 501-511. [CrossRef] [PubMed]\n\nReferences\n\nSong, H.; Xu, J.; Lavoie, M.; Fan, X.; Liu, G.; Sun, L.; Fu, Z.; Qian, H. Biological and chemical factors driving the temporal distribution of cyanobacteria and heterotrophic bacteria in a eutrophic lake (West Lake, China). Appl. Microbiol. Biotechnol. 2017, 101, 1685-1696. [CrossRef] [PubMed]\n\nReferences\n\nQian, H.; Lu, T.; Song, H.; Lavoie, M.; Xu, J.; Fan, X.; Pan, X. Spatial variability of cyanobacteria and heterotrophic bacteria in Lake Taihu (China). Bull. Environ. Contam. Toxicol. 2017, 99, 380-384. [CrossRef] [PubMed]\n\nReferences\n\nZhang, W.; Gao, Y.; Yi, N.; Wang, C.; Di, P.; Yan, S. Variations in abundance and community composition of denitrifying bacteria during a cyanobacterial bloom in a eutrophic shallow lake in China. J. Freshwater Ecol. 2017, 32, 467-476. [CrossRef]\n\nReferences\n\nPoulson, S.R.; Sullivan, A.B. Assessment of diel chemical and isotopic techniques to investigate biogeochemical cycles in the upper Klamath River, Oregon, USA. Chem. Geol. 2010, 269, 3-11. [CrossRef]\n\nReferences\n\nChen, X.; Jiang, H.; Sun, X.; Zhu, Y.; Yang, L. Nitrification and denitrification by algae-attached and free-living microorganisms during a cyanobacterial bloom in Lake Taihu, a shallow Eutrophic Lake in China. Biogeochemistry 2016, 131, 135-146. [CrossRef]",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 549,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0055",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00162",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00163",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00164",
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00165"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00162",
+          "start": 0,
+          "end": 300
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00163",
+          "start": 0,
+          "end": 251
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00164",
+          "start": 0,
+          "end": 235
+        },
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00165",
+          "start": 0,
+          "end": 142
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nXu, L.; Zhang, B.; Peng, X.; Zhang, X.; Sun, B.; Sun, H.; Jiang, C.; Zhou, S.; Zeng, X.; Bai, Z. Dynamic variations of microbial community structure in Myriophyllum aquaticum constructed wetlands in response to different NH4+-N concentrations. Process Biochem. 2020, 93, 55-62. [CrossRef]\n\nReferences\n\nShe, Y.; Qi, X.; Xin, X.; He, Y.; Wang, W.; Li, Z. Insights into microbial interactive mechanism regulating dissimilatory nitrate reduction processes in riparian freshwater aquaculture sediments. Environ. Res. 2023, 216, 114593. [CrossRef]\n\nReferences\n\nHan, D.; Hu, Z.; Li, D.; Tang, R. Nitrogen Removal of Water and Sediment in Grass Carp Aquaculture Ponds by Mixed Nitrifying and Denitrifying Bacteria and Its Effects on Bacterial Community. Water 2022, 14, 1855. [CrossRef]\n\nReferences\n\nYokoyama, H. Monitoring, assessment and management of fish farm environments in Japan. Rev. Aquacult. 2010, 2, 154-165. [CrossRef]",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 273,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:SEM_0056",
+      "source_chunk_ids": [
+        "document_10_3390_microorganisms12020266_060c50ce05a0:00166"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_microorganisms12020266_060c50ce05a0:00166",
+          "start": 0,
+          "end": 381
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nDisclaimer/Publisher's Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 76,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

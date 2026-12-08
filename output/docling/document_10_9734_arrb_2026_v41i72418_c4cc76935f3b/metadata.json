@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.9734_arrb_2026_v41i72418.pdf",
+  "journal": "Annual Research & Review in Biology",
+  "doi": "10.9734/arrb/2026/v41i72418",
+  "title": "Fish Consumption and Acceptability of Aquaculture in Coastal Cities of Ivory Coast",
+  "keywords": "fish aquaculture; fish consumption; farmed fish; fish species preference; marine fish; freshwater fish; fish imports; coastal cities; Côte d'Ivoire; Nile perch; product visibility; aquaculture development",
+  "authors": "Kouassi Sylvain Konan; Kadjo Henri-Joel NIAMIEN; Essamuah Kyerewa Rebecca",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 54,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_9734_arrb_2026_v41i72418_c4cc76935f3b",
+  "pdf_sha256": "a3410d195c3a466bad72314e34eee35191cca88828c6dc8e9e8e3bafe9905368",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "76f21c481b68e5aef6b91929d9afd9ed20e56f9d05ef67032c61fa4a3631065e"
+}

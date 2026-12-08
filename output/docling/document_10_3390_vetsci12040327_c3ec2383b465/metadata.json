@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_vetsci12040327.pdf",
+  "journal": "Veterinary sciences",
+  "doi": "10.3390/vetsci12040327",
+  "title": "Development of Multiple Real-Time Fluorescent Quantitative PCR for <i>Vibrio</i> Pathogen Detection in Aquaculture.",
+  "keywords": "\"Atlantic salmon\" AND (protein hydrolysate OR peptide OR \"bioactive peptide\")",
+  "authors": "Zhang B; Qiu Y; Shi C; Zhang J",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 57,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_vetsci12040327_c3ec2383b465",
+  "pdf_sha256": "a4e13691c570902b3ad4bb7052cc078ddb6d4df3cc0850c544ad4773361fc490",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "d2a3ac006036314db4140dc6c581488c3bf853e17b6a1412b9b3baa6fb061729"
+}

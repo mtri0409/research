@@ -1,0 +1,3289 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1111_jpn_70086_8c0b3d30ba1a",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "0e1dbdcee61380f8874890473bbc13b99cf8d3e5f2322e13629c1e59b3153f50",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00001",
+          "start": 0,
+          "end": 21
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "ORIGINAL ARTICLE Fish",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 3,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00002",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00003",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00004",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00005"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00002",
+          "start": 0,
+          "end": 491
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00003",
+          "start": 0,
+          "end": 826
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00004",
+          "start": 0,
+          "end": 255
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00005",
+          "start": 0,
+          "end": 272
+        }
+      ],
+      "section_path": [
+        "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia"
+      ],
+      "type": "text",
+      "text": "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\nCristiana Leonor da Silva Carneiro 1,2 | Thaís Pereira da Cruz 2 | Larissa Cassemiro Pacheco Monteiro 3 | Larissa Glugoski 4 | Mariana Vieira Feldhaus 2 | Leandro Cavalcante Lipinski 5 | Marcelo Ricardo Vicari 4 | Viviane Nogaroto 4 | Valéria Rossetto Barriviera 2 | Wilson Massamitu Furuya 1,2\n\nL-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\n1 Postgraduate Program in Animal Science, State University of Maringá, Maringá, Paraná, Brazil | 2 Departament of Animal Science, State University of Ponta Grossa, Postgraduate Program in Animal Science, Ponta Grossa, Paraná, Brazil | 3 Department of Biochemistry and Molecular Biology, Postgraduate Program in Applied Biochemistry, Federal University of Viçosa, Viçosa, Minas Gerais, Brazil | 4 Postgraduate Program in Animal Science, State University of Ponta Grossa, Ponta Grossa, Paraná, Brazil | 5 Department of Medicine, State University of Ponta Grossa, Postgraduate Program in Animal Science, Ponta Grossa, Paraná, Brazil\n\nL-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\nCorrespondence: Wilson Massamitu Furuya (wmfuruya@uepg.br)\n\nL-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\nReceived: 24 March 2025 | Revised: 27 February 2026 | Accepted: 9 June 2026",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 518,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00006",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00007"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00006",
+          "start": 0,
+          "end": 363
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00007",
+          "start": 0,
+          "end": 355
+        }
+      ],
+      "section_path": [
+        "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia"
+      ],
+      "type": "text",
+      "text": "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\nFunding: Conselho Nacional de Desenvolvimento Científico e Tecnológico, Grant/Award Number: 176820/2023-0; Coordenação de Aperfeiçoamento de Pessoal de Nível Superior\n\nL-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia\n\nKeywords: ammonia excretion | anti-inflammatory cytokine | conditionally essential amino acid | gut health and function | microbiome | oxidative stress status",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 188,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00008"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00008",
+          "start": 0,
+          "end": 730
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00008",
+          "start": 730,
+          "end": 1504
+        }
+      ],
+      "section_path": [
+        "ABSTRACT"
+      ],
+      "type": "text",
+      "text": "ABSTRACT\n\nGlutamine (Gln) and glutamic acid (Glu) are the most abundant free amino acids (AAs) in the fish body. Although classified as non-essential AAs, their supplementation can be a strategy to optimize the growth performance and health of fish. This study aimed to investigate the effects of dietary Gln and Glu blend on growth performance, biochemical parameters, gut microbiota composition, short-chain fatty acids (SCFAs) production, digestive enzyme activity, histomorphometry, and liver mRNA levels of glutamine synthetase (GS), peroxisome proliferator-activated receptor alpha (PPAR-α), anti-inflammatory interleukin 10 (IL-10), pro-inflammatory interleukin 1β (IL-1β), and antioxidant status of juvenile Nile tilapia. Fish (n = 216; 0.99 ± 0.01 g) were randomly allocated into eight aquariums containing 27 fish each, in a four-replicate design. Fish were hand-fed a Glu + Gln unsupplemented basal diet (CON) or a basal diet supplemented with 20 g kg -1 Glu + Gln (AMG) six times daily until apparent satiety for 60 days. Relative to fish fed CON diet, fish fed AMG diet exhibited enhanced feed conversion ratio (FCR; -5.6%), energy retention efficiency (+8.20%), and protein retention efficiency (+7.69%), and a trend towards a higher survival rate (+5.9%), suggesting improved nutrient utilization. Although the general structure of the microbiota of fish fed AMG diet remained similar to that of fish fed CON diet, it was observed that Gln + Glu supplementation promoted increased relative",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 359,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00009",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00010",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00009",
+          "start": 0,
+          "end": 1190
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00010",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00011",
+          "start": 0,
+          "end": 110
+        }
+      ],
+      "section_path": [
+        "ABSTRACT"
+      ],
+      "type": "text",
+      "text": "ABSTRACT\n\nAbbreviations: AA, amino acid; ALP, alkaline phosphatase; ALT, alanine aminotransferase; AMG, diet supplemented with a blend of Gln and Glu; AST, aspartate amino­ transferase; BSA, bovine serum albumin; CAT, catalase; CEUA/UEPG, Ethics Committee of the State University of Ponta Grossa; CNDB, chloro-2,4-dinitrobenzene; CNPq, National Council for Scientific and Technological Development; CON, control diet; DMSO, dimethylsulfoxide; FAS, fatty acid synthase; FCR, feed conversion ratio; Gln, glutamine; Glu, glutamic acid; GS, glutamine synthetase; GSH, glutathione; GST, glutathione-S-transferase; HE, hematoxylin-eosin; HPLC, high-performance liquid chromatograph; IGM, immu­ noglobulin; IL-10, interleukin 10; IL-1β, interleukin 1β; MDA, malondialdehyde; MS-222, tricaine methanesulfonate; MTT, 3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyltetrazolium; NMDS, non-metric multidimensional scaling; OTU, operational taxonomic unit; PPAR-α, peroxisome proliferator-activated receptor alpha; RAS, recirculation aquaculture system; SCFA, short-chain fatty acid; SD, standard deviation; SOD, superoxide dismutase; TBARS, thiobarbituric acid reactive substances; TCA, trichloroacetic acid.\n\nABSTRACT\n\nThis is an open access article under the terms of the Creative Commons Attribution License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.\n\nABSTRACT\n\n© 2026 The Author(s). Journal of Animal Physiology and Animal Nutrition published by Wiley-VCH GmbH.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 444,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00012",
+          "start": 0,
+          "end": 968
+        }
+      ],
+      "section_path": [
+        "ABSTRACT"
+      ],
+      "type": "text",
+      "text": "ABSTRACT\n\nabundance of Enterococcus sp., a potential probiotic. Notably, fish fed AMG diet showed higher SCFA production than those fed CON diet, enhancing intestinal fold development. Fish fed AMG diet also exhibited higher liver activity of superoxide dismutase (SOD) and glutathione-S-transferase (GST), resulting in lower malondialdehyde (MDA) concentration and indicating a heal­ thier intestinal mucosal state. Furthermore, fish fed AMG diet showed higher mRNA expression of IL-10 and GS, indicating enhanced anti-inflammatory responses and ammonia metabolism, respectively. In conclusion, 20 g kg -1 dietary Gln plus Glu enhanced FCR, nutrient retention, and survival by favorably modulating the microbiota and improving intestinal function, thereby optimizing antioxidant responses and innate immunity in juvenile Nile tilapia. These findings highlight the potential of Gln and Glu blend to improve profitability and sustainability in Nile tilapia aquaculture.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 198,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00013"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00013",
+          "start": 0,
+          "end": 578
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00013",
+          "start": 578,
+          "end": 1506
+        }
+      ],
+      "section_path": [
+        "1 | Introduction"
+      ],
+      "type": "text",
+      "text": "1 | Introduction\n\nAquaculture faces challenges from environmental stressors and dietary factors promoting chronic inflammation and oxidative stress, which can enable energy and nutrient allocation during critical periods of fish rearing (Dara et al. 2023). Alternatively, amino acids (AAs) such as glutamine (Gln) and glutamic acid (Glu) have gained considerable attention to enhance production effi­ ciency, improve stress management of fish, and promote sustain­ able aquaculture (Caballero-Solares et al. 2015; Fuentes-Quesada et al. 2023; Li et al. 2020; Zhao et al. 2015). These AAs constitute a major portion of free and protein-bound AAs in the body of fish (Li et al. 2020). Their individual or combined supplementation has been linked to improved growth performance and enhanced gut health and function (Carvalho et al. 2023; Macêdo et al. 2021; Wang et al. 2025). Both AAs play crucial roles in protein synthesis and regulation of key metabolic pathways of fish (Li et al. 2009). Gln acts as a direct precursor of peptides to synthesize proteins, purines, pyrimidines, and nucleic acids, and serves as an indirect precursor of arginine (Hoseini et al. 2020) that improves growth and ammonia detoxification in fish (Chen et al. 2016; Hoseini et al. 2019). Gln can be oxidized to form Glu (Li and Fang. 2009), which is then converted to ammonia and subsequently reconverted to Gln by the enzyme glutamine synthetase (GS), helping to reduce ammonia toxicity in fish (Li et al. 2009; Li et al. 2020).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 383,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00014",
+          "start": 0,
+          "end": 624
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00014",
+          "start": 624,
+          "end": 1245
+        }
+      ],
+      "section_path": [
+        "1 | Introduction"
+      ],
+      "type": "text",
+      "text": "1 | Introduction\n\nPeroxisome proliferator-activated receptor alpha (PPAR-α) is a nuclear hormone receptor that acts as a regulatory center of glucose, lipid, and AA metabolism (Kersten 2014). For example, previous study reported that upregulated expression of PPAR-α promoted fatty acid oxidation, glycogen accumulation, and mus­ cle protein synthesis in mice (Makowski et al. 2009). Additionally, PPAR-α has been proven to suppress GS expression in rat liver by inhibiting Gln catabolism, preventing ammonia production, and redirecting ammonia for protein synthesis (Newsholme et al. 2003; Velázquez-Villegas et al. 2016). Thus, evaluating the GS and PPAR-α gene expression in Nile tilapia (Oreochromis ni­ loticus) fed Gln and Glu-supplemented diets could provide valu­ able insights into ammonia detoxication and energy metabolism. A recent study conducted in our laboratory found that Gln and Glu blend used herein up-regulates gene expression of GS and PPAR-α in Nile tilapia fingerlings (Carneiro et al. 2025). However, the mechanisms underlying this regulation should be explored in other Nile tilapia growing phases, considering that the metabolic and ammonia detoxification capacity of fish may vary ontoge­ netically (Gao et al. 2020).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 295,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00015",
+          "start": 0,
+          "end": 571
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00015",
+          "start": 571,
+          "end": 1271
+        }
+      ],
+      "section_path": [
+        "1 | Introduction"
+      ],
+      "type": "text",
+      "text": "1 | Introduction\n\nEarly studies attributed the improvements in growth and intestinal morphology in Nile tilapia to Gln and/or Glu dietary supplementation (Carvalho et al. 2023; Graciano et al. 2014; Macêdo et al. 2021). These benefits stem from the high meta­ bolic demand of enterocytes for these AAs as a primary energy source (McCauley et al. 1998). Furthermore, previous studies have shown that Gln positively modulates the gut microbiota in turbot, Scophthalmus maximus (Gu et al. 2017; Liu et al. 2018), potentially playing a role in maintaining intestinal health. Gut bacteria can ferment complex carbohydrates, responsible for the production of short-chain fatty acids (SCFAs), which play a critical role in favoring gut morphology and function (Cruz et al. 2024). For example, previous studies confirmed that Gln or Glu increased the relative abundance of fermentative bacte­ ria responsible for SCFA production in the gut of pigs (Hu et al. 2019; Yan et al. 2020), which in turn reduces the expres­ sion of inflammatory cytokines in fish, as demonstrated in common carp, Cyprinus carpio (Petit et al. 2022). However, further study is required to elucidate the mechanisms by which Gln and Glu modulate gut microbiota and SCFA production in juvenile Nile tilapia.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 310,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00016",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00016",
+          "start": 0,
+          "end": 746
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00016",
+          "start": 746,
+          "end": 1158
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00017",
+          "start": 0,
+          "end": 1063
+        }
+      ],
+      "section_path": [
+        "1 | Introduction"
+      ],
+      "type": "text",
+      "text": "1 | Introduction\n\nRecent studies have also demonstrated that Gln and/or Glu play a vital role in activating the immune response (Carvalho et al. 2018, 2023; Li et al. 2023) and improving the antioxidant response in Nile tilapia (Carvalho et al. 2023; Wang et al. 2025). Lymphoid organs demand large amounts of Gln to supply energy for lymphocyte proliferation and support macrophage phagocytosis (Calder and Yaqoob 1999), resulting in the pro­ duction of cytokines, particularly pro-inflammatory interleukin-1β (IL-1β) and anti-inflammatory interleukin-10 (IL-10), as previously demonstrated in humans (Coëffier et al. 2001) and also in fish species such as yellow catfish, Pelteobagrus fulvidraco (Jiao et al. 2022) and turbot (Gu et al. 2017). On the other hand, Glu acts as a precursor of glutathione (GSH), a compelling intracellular antioxidant in fish (Li et al. 2020). Consequently, Glu sustains GSH homeostasis and induces the activity of other antioxidant enzymes, including superoxide dismutase (SOD) and catalase (CAT), thereby improving fish antioxidant status (Coutinho et al. 2016), as observed in Nile tilapia juveniles (Carvalho et al. 2023).\n\n1 | Introduction\n\nIn a recent study conducted in our laboratory, it was also found that the Gln and Glu blend increased IL-10 gene expression and modulated oxidative responses in Nile tilapia fingerlings (Carneiro et al. 2025). However, the effects of mixing Gln and Glu on the expression of interleukins IL-10 and IL-1β, as well as on the oxidative status of fish, remain poorly documented in later growth phases, given the marked differences in growth rates across the developmental stages. Therefore, this study extends our previous work on fingerling Nile tilapia (Carneiro et al. 2025) by investigating the effects of dietary Gln and Glu supplementation on growth performance, plasma biochemical parameters, intestinal histomorphometry, digestive enzyme activities, SCFA production, and microbiota composition in juvenile Nile tilapia. Furthermore, the study evaluated the ef­ fects of the Gln-Glu blend on the expression of genes associated with AA metabolism, including GS and PPAR-α, inflammatory cytokines IL-1β and IL-10, and antioxidant status of fish.",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 552,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00018",
+          "start": 0,
+          "end": 769
+        }
+      ],
+      "section_path": [
+        "2.1 | Ethics Statement"
+      ],
+      "type": "text",
+      "text": "2.1 | Ethics Statement\n\nThis research was approved by the Ethics Committee of the State University of Ponta Grossa (CEUA/UEPG) under protocol (23.000022613-5). This study is part of a project to evaluate the effects of Gln and Glu blend dietary supplementation across dif­ ferent growth phases of Nile tilapia: fingerling (Carneiro et al. 2025), juvenile, and adult. For euthanasia, the fish were immersed in a water solution (1 L) containing 400 mg L -1 of tri­ caine methanesulfonate (MS-222; Sigma-Aldrich, São Paulo, Brazil) until total loss of consciousness. Afterward, a qualified person applied the physical penetrating captive bolt method (AVMA 2020). The dosage of MS-222 for euthanasia was estab­ lished as fourfold the dosage used for anesthesia (AVMA 2020).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 198,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00019",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00020",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00019",
+          "start": 0,
+          "end": 363
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00020",
+          "start": 0,
+          "end": 809
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00021",
+          "start": 0,
+          "end": 463
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00021",
+          "start": 463,
+          "end": 946
+        }
+      ],
+      "section_path": [
+        "2.2 | Diet Formulation and Preparation"
+      ],
+      "type": "text",
+      "text": "2.2 | Diet Formulation and Preparation\n\nA basal diet, to be used as the control diet (CON), was formulated to meet the dietary requirements of juvenile Nile tilapia in terms of energy and protein (Abdel-Tawwab et al. 2010), energy/protein ratio (Peres et al. 2022), AAs (Furuya et al. 2023) and phosphorus levels (Yao et al. 2014), as described in Tables 1 and 2.\n\n2.2 | Diet Formulation and Preparation\n\nThe AMG diet was established by supplementing the CON diet with 20 g kg -1 of Gln (L-glutamine) and Glu (L-glutamic acid), supplied as the commercial blend AminoGut (Ajinomoto do Brasil Indústria e Comércio de Alimentos Ltda, Animal Nutrition Business Unit, São Paulo, Brazil). Gln + Glu was added at the expense of L-alanine in the CON diet to obtain isonitrogenous diets. Considering the ana­ lyzed nitrogen levels of L-alanine converted to 610.7 g kg -1 of protein, the commercial product was included at 12.2 g kg -1 , ensuring nitrogen equivalence. AminoGut contains guaranteed minimum levels of 10% L-glutamine and 10% L-glutamic acid and an analyzed nitrogen level equivalent to 993.8 g kg -1 of protein. Silica was subsequently added to complete 1000 g of diet.\n\n2.2 | Diet Formulation and Preparation\n\nAll ingredients were finely ground (0.5 mm) in a centrifugal mill (Vieira MC680B, Tatuí, Brazil) and passed through a sieve. The extrusion of the diets was performed by Alisul Alimentos S. A. - Supra (Maringá, Brazil) in a single-screw extruder (Exteec EX30, Ribeirão Preto, Brazil) coupled to a drying drum with a temperature set at 85°C for 24 min (Model E-62, Ferraz Máquinas e Engenharia LTDA, Ribeirão Preto, Brazil). The pellets of 0.8 mm were stable, so 98% of the pellets floated. The top-coating addition of L-glutamine and L-glutamic acid mixture was performed using a commercial vehicle (Vansil Indústria Comércio e Representações Ltda, Descalvado, SP, Brazil). L-glutamine and L-glutamic acid mixture was dissolved in 28 mL of commercial vehicle and top-sprayed onto each kilogram of extruded diet. The same procedure was performed for the CON diet, with L-alanine used in place of the vehicle.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00022",
+          "start": 0,
+          "end": 2588
+        }
+      ],
+      "section_path": [
+        "2.2 | Diet Formulation and Preparation"
+      ],
+      "type": "table",
+      "text": "2.2 | Diet Formulation and Preparation\n\nTABLE 1 | Ingredients and analyzed composition of experimental diets.\n\n| Ingredient (g kg -1 ; as fed basis)         |   Diet a CON |   AMG |\n|---------------------------------------------|--------------|-------|\n| Soybean meal b                              |          191 |   191 |\n| Fish meal b                                 |          151 |   151 |\n| Rice flour b                                |          123 |   123 |\n| Spray-dried plasma b                        |           40 |    40 |\n| Poultry by-products b                       |          390 |   390 |\n| Soybean oil b                               |           20 |    20 |\n| Corn gluten meal 60 b                       |           60 |    60 |\n| Mineral and vitamin mix c                   |            5 |     5 |\n| L-alanine d                                 |         12.2 |     0 |\n| AminoGut e                                  |            0 |    20 |\n| Inert (Silica) f                            |          7.8 |     0 |\n| Analyzed composition (g kg -1 ; Dry matter) |              |       |\n| Dry matter                                  |        934.6 | 924.8 |\n| Gross energy (MJ kg -1 )                    |         22.3 |  22.9 |\n| Crude protein                               |        472.4 | 477.3 |\n| Crude lipids                                |         80.8 |  80.4 |\n| Crude fiber                                 |         21.1 |  22.6 |\n| Ash                                         |         81.2 |  82.4 |\n| Calcium                                     |         18.6 |  17.4 |\n| Total phosphorus                            |         11.1 |  11.6 |\n\na Diet unsupplemented (CON) or supplemented with blend of L-glutamine and\n\nL-glutamic acid at 20 g kg -1 ;\n\nb Supplied by Alisul Alimentos S.A. Supra, Maringá,Brazil;\n\nc Customized premix (Composition per kilogram of feed (IU or mg kg -1 of diet): Vitamin A, 15,000 IU; vitamin D3, 5000 IU; vitamin E (DL-α-tocopheryl acetate), 100 mg; vitamin K3, 12 mg; vitamin B1, 24 mg; vitamin B2, 24 mg; vitamina B3, 160 mg; vitamina B5, 100 mg; vitamin B6, 34 mg; vitamin B8, 1.8 g; vitamin B9, 8.5 mg; vitamin B12, 24 mg; ascorbic acid, 750 mg; iron, 50 mg; copper, 6 mg; manganese, 20 mg; zinc, 100 mg; iodine, 0.4 mg; selenium, 0.3 mg; butylated hydroxytoluene, 0.2 g; calcium propionate, 1 g;\n\nd Ajinomoto Animal Nutrition Division, São Paulo, Brazil);\n\ne Blend of L-glutamine (minimum 10%) and L-glutamic acid (minimum, 10%) (Ajinomoto Animal Nutrition Division, São Paulo, Brazil);\n\nf Sigma Aldrich, São Paulo, Brazil.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 713,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0012",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0014"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00023",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00024",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00025",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00023",
+          "start": 0,
+          "end": 113
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00024",
+          "start": 0,
+          "end": 71
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00025",
+          "start": 0,
+          "end": 98
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00026",
+          "start": 0,
+          "end": 558
+        }
+      ],
+      "section_path": [
+        "2.2 | Diet Formulation and Preparation"
+      ],
+      "type": "text",
+      "text": "2.2 | Diet Formulation and Preparation\n\na Diet unsupplemented (CON) or supplemented with blend of L-glutamine and\n\n2.2 | Diet Formulation and Preparation\n\nL-glutamic acid at 20 g kg -1 ;\n\n2.2 | Diet Formulation and Preparation\n\nb Supplied by Alisul Alimentos S.A. Supra, Maringá,Brazil;\n\n2.2 | Diet Formulation and Preparation\n\nc Customized premix (Composition per kilogram of feed (IU or mg kg -1 of diet): Vitamin A, 15,000 IU; vitamin D3, 5000 IU; vitamin E (DL-α-tocopheryl acetate), 100 mg; vitamin K3, 12 mg; vitamin B1, 24 mg; vitamin B2, 24 mg; vitamina B3, 160 mg; vitamina B5, 100 mg; vitamin B6, 34 mg; vitamin B8, 1.8 g; vitamin B9, 8.5 mg; vitamin B12, 24 mg; ascorbic acid, 750 mg; iron, 50 mg; copper, 6 mg; manganese, 20 mg; zinc, 100 mg; iodine, 0.4 mg; selenium, 0.3 mg; butylated hydroxytoluene, 0.2 g; calcium propionate, 1 g;",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 301,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00027",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00028",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00027",
+          "start": 0,
+          "end": 98
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00028",
+          "start": 0,
+          "end": 169
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00029",
+          "start": 0,
+          "end": 75
+        }
+      ],
+      "section_path": [
+        "2.2 | Diet Formulation and Preparation"
+      ],
+      "type": "text",
+      "text": "2.2 | Diet Formulation and Preparation\n\nd Ajinomoto Animal Nutrition Division, São Paulo, Brazil);\n\n2.2 | Diet Formulation and Preparation\n\ne Blend of L-glutamine (minimum 10%) and L-glutamic acid (minimum, 10%) (Ajinomoto Animal Nutrition Division, São Paulo, Brazil);\n\n2.2 | Diet Formulation and Preparation\n\nf Sigma Aldrich, São Paulo, Brazil.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 92,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00030",
+          "start": 0,
+          "end": 732
+        }
+      ],
+      "section_path": [
+        "2.3 | Fish and Experimental Design"
+      ],
+      "type": "text",
+      "text": "2.3 | Fish and Experimental Design\n\nThe experiment was conducted at the Aquaculture Laboratory of the State University of Ponta Grossa (Ponta Grossa, Brazil). A total of 50-day-old, all-male masculinized (n = 1000; 0.4 ± 0.08 g; mean ± standard deviation; SD), were purchased from Aqua­ Genetics do Brasil Ltda (Porto Ferreira, Brazil) and acclimatized for 3 weeks in 2-150-L circular fiberglass aquaria kept in re­ circulating aquaculture system (RAS) with constant temperature (28°C ± 1°C), dissolved oxygen supply (6.1 ± 1 mg L -1 ) and mechanical and biological filters. Fish were hand-fed to apparent a Diets were either unsupplemented (CON) or supplemented (AGM) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 202,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00031",
+          "start": 0,
+          "end": 1476
+        }
+      ],
+      "section_path": [
+        "2.3 | Fish and Experimental Design"
+      ],
+      "type": "table",
+      "text": "2.3 | Fish and Experimental Design\n\nTABLE 2 | Analyzed amino acid composition of the experimental diets (g kg -1 dry-matter basis).\n\n| Item                      |   Diet a - CON |   Diet a - AMG |\n|---------------------------|----------------|----------------|\n| Indispensable amino acids |                |                |\n| Arginine                  |           23.4 |           22.2 |\n| Histidine                 |           11.7 |           11.6 |\n| Isoleucine                |           13.2 |           13.4 |\n| Leucine                   |           43.9 |           43.1 |\n| Lysine                    |           21.1 |           21.2 |\n| Methionine                |            9.4 |            9.1 |\n| Phenylalanine             |           21.4 |           20.9 |\n| Threonine                 |           16.3 |           15.8 |\n| Tryptophan                |            4.1 |            3.6 |\n| Valine                    |           22.6 |           22.6 |\n| Dispensable amino acids   |                |                |\n| Alanine                   |           41.4 |           29.8 |\n| Aspartic acid             |           33.4 |           33.0 |\n| Cystine                   |            6.2 |            6.0 |\n| Glutamine + Glutamic acid |           58.0 |           74.6 |\n| Glycine                   |           29.6 |           29.3 |\n| Serine                    |           21.4 |           21.1 |\n| Tyrosine                  |           13.5 |           13.9 |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 389,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0016",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00032",
+          "start": 0,
+          "end": 929
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00032",
+          "start": 929,
+          "end": 1373
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00032",
+          "start": 1373,
+          "end": 1944
+        }
+      ],
+      "section_path": [
+        "2.3 | Fish and Experimental Design"
+      ],
+      "type": "text",
+      "text": "2.3 | Fish and Experimental Design\n\nvisual satiety with the basal diet used in the subsequent experi­ mental trial six times a day and 7 days a week. At the end of the acclimatization period, 216 fish (0.99 ± 0.01 g; mean ± SD) were randomly allocated into eight 100 L rectangular plastic aquariums (40 cm long × 40 cm wide × 62.5 cm high) arranged in another RAS, at a density of 27 fish per aquarium. This RAS, with a water flow rate of 1.4 L min -1 per aquarium, contained a solid waste decanter filter with plastic media, a 55-W UV light filter, a 2000-W heater coupled with digital thermostat, a 1500 L h -1 submerged water pump, and a 0.38-HP centrifugal blower (Sulpesca, Toledo, Brazil) coupled with 1.5-mm silicone airline tubing with porous stones in each aquarium to provide aeration. A microbubble diffused-air system was inserted into the mechanical filter to increase the dissolved oxygen concentration in the RAS. Water quality parameters were daily monitored. Throughout the experiment, the water temperature was kept at 28°C ± 1°C and dissolved oxygen at 6.0 ± 0.3 mg L -1 (YSI MultiParameter Water Quality Meter, YSI Incorporated, Ohio, USA). The pH (TEC-2, Piracicaba, Brazil) and alkalinity (Hanna, HI775, Tamboré, Barueri, Brazil) were kept at 6.8 and 60 mg L -1 , respectively, by adding calcium carbonate and/or phosphoric acid in the RAS as needed. Non-ionized ammonia and nitrite (Alfakit, Florianópolis, Brazil) were kept below 0.05 and 0.5 mg L -1 , respectively, by exchanging the water in the RAS. Fish were hand-fed until apparent visual satiety, six times daily at 8:20, 11:20, 13:20, 14:20, 16:20, and 18:20 h, 7 days a week, for 60 days. Feeding was adjusted to ensure complete feed intake within 120 s (Pedrazzani et al. 2020). Any uneaten feed remaining after 160 s of the feed period was collected with a propylene sieve, dried in a ventilated oven at 55°C for 24 h, and weighed to ascertain the feed intake.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 539,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00033",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00033",
+          "start": 0,
+          "end": 582
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00033",
+          "start": 582,
+          "end": 1375
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00034",
+          "start": 0,
+          "end": 1020
+        }
+      ],
+      "section_path": [
+        "2.4 | Sample Collection"
+      ],
+      "type": "text",
+      "text": "2.4 | Sample Collection\n\nAt the beginning of the feeding trial, approximately 40 fish were randomly sampled to analyze the body composition. On day 60 of the experimental period, fish from each aquarium were fasted for 24 h, weighed in groups, and counted. Fish were then returned to their respective aqua­ riums and fed staggered (Cruz et al. 2024). Then, 4 h after feeding, three fish per aquarium were randomly collected and euthanized. Fish were dissected under aseptic conditions to obtain digesta samples for analysis of microbiota compo­ sition (~750 mg) and SCFA (~750 mg). Digesta samples were obtained from the midgut portion of the intestine by gently compressing and collecting with a micropipette. Then, di­ gesta samples from the three fish were pooled in a 2 mL cryogenic tube and immediately frozen in liquid nitrogen until final storage at -80°C (Brito et al. 2022). For digestive enzyme activity, a 3 cm section of midgut from the same three fish was collected from each fish and pooled in a 2 mL cryogenic tube, immediately frozen in liquid nitrogen, and subsequently stored at -80°C until analysis (Cruz et al. 2024). Finally, liver samples (~0.5 g) from each three fish were collected for gene expression and evaluation of antioxidant status and stored in a 2 mL cryogenic tube, frozen in liquid nitrogen, and subsequently stored at -80°C until analysis.\n\n2.4 | Sample Collection\n\nAfter the first day of sample collection, the remaining fish were fasted for 24 h, then counted and weighed as a group. Subsequently, six fish from each aquarium were randomly collected and euthanazied for analysis of total body composi­ tion and stored at -20°C until analysis. Three other fish from each aquarium were randomly collected and anesthetized for blood sample collection using MS-222 solution at 100 mg L -1 (Osei et al. 2022). Blood (~1 mL) from each of the three fish was gently withdrawn from the caudal vein using 1 mL hep­ arinized syringes, pooled, and centrifuged at 1200g for 10 min using a microcentrifuge (Kasvi-SKU K14-1215, São José dos Pinhais, Brazil). From the same three fish, approximately 1 cm of midgut segment was collected for histomorphometric analysis. For this purpose, the intestinal tissue was fixed in 10% buffered formalin for 24 h. Finally, the weight of the liver and visceral fat of these fish were recorded for the determi­ nation of somatic indices.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 574,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00035",
+          "start": 0,
+          "end": 651
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00035",
+          "start": 651,
+          "end": 1483
+        }
+      ],
+      "section_path": [
+        "2.5 | Chemical Analysis"
+      ],
+      "type": "text",
+      "text": "2.5 | Chemical Analysis\n\nWhole-body and experimental diets were analyzed following standard methods of the Association of Official Analytical Chemists (AOAC 2006). First, moisture content was obtained by oven-drying the samples at 105°C for 72 h. Crude protein (N × 6.25) content was determined following the macro Kjel­ dahl method after acid hydrolysis (Tecnal, MA-036, Piracicaba, Brazil). Crude lipid analysis followed the chloroform: methanol method (Folch et al. 1957). Crude fiber was analyzed following the loss on ignition of dried lipid-free residues, using acid digestion with 1.25% H2SO4 and basic digestion with 1.25% NaOH, respectively. Ash was measured by overnight combus­ tion in a muffle furnace at 550°C (Tecnal, 2000B, Belo Horizonte, Brazil). Calcium and phosphorus contents were determined by using the inductively coupled plasma optical emissions spectrometry (ICP-OES) method using an internally validated analysis method (PerkinElmer 8000, Waltham, USA), as previously established (Schamber et al. 2014). Finally, the gross energy analysis was determined using an adiabatic calorimeter bomb (Parr 6400; Parr Instruments Co., Moline, USA), employing benzoic acid as a calibration standard. All AA contents were determined by using a High-Performance Liquid Chromatograph (HPLC) (Hitachi, Tokyo, Japan) after acid hydrolysis (Rayner 1985). Separately, dietary tryptophan anal­ ysis was determined using the alkaline hydroxylation method with lithium hydroxide.",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "token_count": 373,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00036",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00037",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00038",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00039",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00040",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00041",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00042",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00036",
+          "start": 0,
+          "end": 77
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00037",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00038",
+          "start": 0,
+          "end": 91
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00039",
+          "start": 0,
+          "end": 98
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00040",
+          "start": 0,
+          "end": 71
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00041",
+          "start": 0,
+          "end": 91
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00042",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00043",
+          "start": 0,
+          "end": 212
+        }
+      ],
+      "section_path": [
+        "2.6 | Calculations"
+      ],
+      "type": "text",
+      "text": "2.6 | Calculations\n\nGrowth performance parameters were calculated as follows:\n\n2.6 | Calculations\n\nFinal body weight (g) = total fish weight (g) ÷ number of fish;\n\n2.6 | Calculations\n\nBody weight gain (g) = final body weight (g) - initial body weight (g);\n\n2.6 | Calculations\n\nFish biomass (g) = final body weight of fish × number of fish per aquaria (g);\n\n2.6 | Calculations\n\nAbsolute feed intake (g) = total feed consumed (g);\n\n2.6 | Calculations\n\nFeed conversion ratio (FCR) = feed consumed (g) ÷ body weight gain (g);\n\n2.6 | Calculations\n\nEnergy retention efficiency (%) = {[(final body weight (g) × final body gross energy (kJ)) - (initial body weight (g) × initial body gross energy (kJ))] ÷ gross energy con­ sumed (kJ)} × 100;\n\n2.6 | Calculations\n\nProtein retention efficiency (%) = {[(final body weight (g) × final body crude protein (g)) - (initial body weight (g) × initial body crude protein (g))] ÷ crude protein con­ sumed (g)} × 100;",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 264,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00044",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00045",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00044",
+          "start": 0,
+          "end": 95
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00045",
+          "start": 0,
+          "end": 101
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00046",
+          "start": 0,
+          "end": 89
+        }
+      ],
+      "section_path": [
+        "2.6 | Calculations"
+      ],
+      "type": "text",
+      "text": "2.6 | Calculations\n\nHepatosomatic index (%) = (liver weight (g) ÷ final body weight (g)) × 100;\n\n2.6 | Calculations\n\nVisceral fat ratio (%) = (visceral fat weight (g) ÷ final body weight (g)) × 100;\n\n2.6 | Calculations\n\nSurvival (%) = (final number of fish ÷ initial number of fish) × 100.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 95,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00047",
+          "start": 0,
+          "end": 480
+        }
+      ],
+      "section_path": [
+        "2.7 | Plasmatic Parameters"
+      ],
+      "type": "text",
+      "text": "2.7 | Plasmatic Parameters\n\nPlasma levels of glucose (Cat. 90.017.00), total protein (Cat. 90.019.00), triacylglycerol (Cat. 90.022.00), cholesterol (Cat. 90.021.00), alanine aminotransferase (ALT; Cat. 90.013.00), aspartate aminotransferase (AST; Cat. 90.015.00) and alkaline phosphatase (ALP; Cat. 90.015.00) were determined by spec­ trometry in a semiautomatic biochemical analyzer (BIO-2000 IL, Barueri, Brazil) using commercial kits (Bioclin-Quibasa, Belo Horizonte, Brazil).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 171,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00048",
+          "start": 0,
+          "end": 580
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00048",
+          "start": 580,
+          "end": 1418
+        }
+      ],
+      "section_path": [
+        "2.8 | Gut Microbiota"
+      ],
+      "type": "text",
+      "text": "2.8 | Gut Microbiota\n\nDNA from digesta samples was extracted using the GenElute Soil DNA Isolation Kit (Sigma-Aldrich, St. Louis, USA) following the manufacturer's protocol. Amplification of the V4 hypervariable region of the 16S ribosomal rRNA gene was performed using the universal primers 515 F and 806 R. PCR conditions include an initial denaturation (94°C for 3 min), followed by denaturation (18 cycles of 94°C for 45 s), annealing (50°C for 30 s), and exten­ sion (68°C for 60 s). A final elongation step was performed at 72°C for 10 min to ensure complete amplification. The resulting am­ plicons were sequenced on an Illumina \"MiSeq\" platform (Degnan and Ochman 2012). The reads were processed and analyzed using the QIIME2 (Quantitative Insights Into Microbial Ecology) plat­ form. The process began with the removal of low-quality sequences, followed by filtering and removal of chimeras, and subsequent taxonomic classification of the remaining sequences (Caporaso et al. 2011). Taxonomic assignment (> 97% similarity) was performed by aligning sequences against reference genomes from the SILVA database, version 138.2 (Yilmaz et al. 2014). To ensure robust comparisons, bacterial community classification was conducted using normalized data, preventing taxonomic biases associated with variations in sequencing depth. On average, 15,742 high-quality reading counts per sample were used for the analysis.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 338,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00049",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00050",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00051"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00049",
+          "start": 0,
+          "end": 538
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00050",
+          "start": 0,
+          "end": 633
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00051",
+          "start": 0,
+          "end": 540
+        }
+      ],
+      "section_path": [
+        "2.9 | Activity of Digestive Enzymes"
+      ],
+      "type": "text",
+      "text": "2.9 | Activity of Digestive Enzymes\n\nMidgut samples with digesta were homogenized by cell rupture in a liquid nitrogen bath with subsequent addition of HCl buffer solution, pH 3. The extracts obtained were centrifuged at 14,000g for 30 min at 4°C. The supernatants were collected to determine the total protein concentration and the activities of amylase, total proteases, and lipase. The protein concentration in the samples was determined using bovine serum albumin (BSA) as a standard, following the method proposed by Bradford (1976).\n\n2.9 | Activity of Digestive Enzymes\n\nTotal proteolytic activity was assessed following a casein hydrolysis method (Kunitz 1946) with modifications (Walter 1984). The en­ zymatic reaction used a mixture of 0.25 mL of 1% casein, 0.25 mL of 0.1 M Tris-HCl (pH 7), and 0.1 mL of the enzymatic extract obtained from the samples. The reaction was incubated at 35°C for 30 min, after which 0.6 mL of 8% trichloroacetic acid (TCA) was added to terminate the reaction. Samples were incubated at 2°C for 1 h to allow protein precipitation, then centrifuged at 1800g for 10 min. The absorbance of the resulting solutions was measured at 340 nm.\n\n2.9 | Activity of Digestive Enzymes\n\nEnzymatic activity was quantified using tyrosine as a standard, with 1 unit defined as the amount of enzyme required to catalyze the production of 1 µg min -1 of tyrosine. Amylase and lipase activities were assessed using the commercial kits K046-1.1 and K093-12, respectively (Bioclin Quibasa, Belo Horizonte, Brazil). The analyses were performed following the manufacturer's pro­ tocols, according to the methodologies described by Cherry and Crandall (1932) for amylase and Caraway (1959) for lipase.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 460,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00052",
+          "start": 0,
+          "end": 594
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00052",
+          "start": 594,
+          "end": 1409
+        }
+      ],
+      "section_path": [
+        "2.10 | Digesta pH and SCFAs Concentration"
+      ],
+      "type": "text",
+      "text": "2.10 | Digesta pH and SCFAs Concentration\n\nThe pH of the gut digesta was measured using a portable digital pH meter (Kasvi-ATC-K39-0014PA, São José dos Pinhais, Brazil) inserted directly into the digesta. The gut acetic, propi­ onic, and butyric acid concentrations were determined using a gas chromatograph (Shimadzu GC-2010 Plus chromatograph, Tokyo, Japan) equipped with an automatic injector (AOC-20i) and a flame ionization detector. Before analysis, samples were acidified with 1 M o-phosphoric acid (P.A.) (Ref. 100573, Merck) and a mixture of free volatile acids (Ref. 46975, Supelco). Separation was performed using a Stabilwax-DA capillary column (30 m, 0.25 mm ID, 0.25 μm df, Restek). Afterward, a 1 μL aliquot was injected (40:1) with helium as the carrier gas at a 42 cm s -1 flow rate. The chromatographic run lasted 11.5 min, with a temperature of 250°C and a detector temperature of 300°C. The column temperature program included an initial hold at 40°C, followed by a gradient increase to 120°C at 40°C min -1 , then to 180°C at 10°C min -1 , and finally to 240°C at 120°C min -1 , where it was maintained for 3 min. Calibrated dilutions of the WSFA-2 standard (Ref. 47056, Supelco) and glacial acetic acid (Ref. 33209, Sigma-Aldrich) were analyzed under these conditions. Peak identification and integration were performed using GCsolution software version 2.42.00 (Shimadzu, Kyoto, Japan).",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 404,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00053",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00053",
+          "start": 0,
+          "end": 422
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00054",
+          "start": 0,
+          "end": 421
+        }
+      ],
+      "section_path": [
+        "2.11 | Gut Histomorphometry"
+      ],
+      "type": "text",
+      "text": "2.11 | Gut Histomorphometry\n\nIntestine sections were mounted in paraffin blocks (Prophet 1992) and sectioned transversely to obtain 5 µm thick sections. The sections were stained with hematoxylin-eosin (HE) (Dimitroglou et al. 2010) and mounted on histological slides. Three histological sections per fish were captured using an optical microscope with a Pro-Seires camera (Media Cyber­ techniques, Olympus, Tokyo, Japan).\n\n2.11 | Gut Histomorphometry\n\nThe heights and widths of the intestinal folds were evaluated by measuring 100 undamaged folds of each fish, totaling 1600 measurements per treatment. The measurements were made using the Image-Pro Plus program (version 5.2-CyberMedia). The absorption area of the fold was calculated by multiplying the fold height by the fold width according to the method proposed by Adeshina et al. (2021).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 201,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00055",
+          "start": 0,
+          "end": 601
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00055",
+          "start": 601,
+          "end": 1099
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00055",
+          "start": 1099,
+          "end": 1946
+        }
+      ],
+      "section_path": [
+        "2.12 | Gene Expression"
+      ],
+      "type": "text",
+      "text": "2.12 | Gene Expression\n\nTotal RNA was extracted from the liver tissue using TRIzol reagent (Invitrogen, Life Technologies, Carlsbad, USA) following the manufacturer's instructions. cDNA synthesis was performed using 2 µg of total RNA, reverse transcribed with the GoScript Reverse Transcription System (Promega), according to the manufacturer's protocol. Primer pairs for GS, PPAR-α, IL-1β, IL-10, and 18S ribosomal DNA (rDNA) were designed based on the cDNA nucleotide sequence from O. niloticus, available in GenBank (http://www.ncbi.nlm.nih.gov/pubmed/nucleotide) (Table 3) (Carneiro et al. 2025). Primer efficiency was evaluated using standard curve analysis. For this, a serial dilution of cDNA (starting at 20 ng) was prepared at the following concentrations: ×1, ×0.1, ×0.01, ×0.001, and ×0.0001. Acceptable efficiency values ranged between 90% and 110%, corresponding to a slope between -3.58 and -3.10. The qPCR reaction mixture consisted of ×2 GoTaq qPCR Master Mix (Promega), 0.3 µM of forward and reverse primers, 20 ng µL -1 of cDNA, and nuclease-free water to a final volume of 20 µL. The qRT-PCR protocol included an initial denaturation at 95°C for 10 min, followed by 40 cycles consisting of denaturation at 95°C for 15 s, annealing at 60°C for 30 s, and extension at 72°C for 30 s. The reaction was concluded with a dissociation curve analysis to verify specificity. Quantitative Real Time-Polymerase Chain Reaction (qRT-PCR) was conducted in AriaMx Real-Time PCR System (Agilent Technologies, Santa Clara, CA, USA). Once primer efficiency was confirmed, qRT-PCR was performed in duplicate, using ×2 GoTaq qPCR Master Mix (Promega), 0.3 µM of forward and reverse primers, 20 ng of cDNA, and nuclease-free water to reach a final volume of 20 µL. The thermal cycling conditions were identical to those used for primer efficiency testing. Gene expression levels were normalized to the housekeeping gene 18S ribosomal DNA (18SrDNA).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 520,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0030"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0030"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00056"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00056",
+          "start": 0,
+          "end": 747
+        }
+      ],
+      "section_path": [
+        "2.13 | Antioxidant Activity"
+      ],
+      "type": "text",
+      "text": "2.13 | Antioxidant Activity\n\nThe liver samples were homogenized with phosphate buffer (pH 7.4) containing EDTA. The mixture was centrifuged at 17,800g at 4°C for 10 min, and the supernatant was collected to evaluate the activity of the antioxidant enzymes SOD, CAT, glutathione-S-transferase (GST), as well as to determine the concentration of the product of lipid peroxidation, mal­ ondialdehyde (MDA). The SOD activity was determined ac­ cording to the method described by Dieterich et al. (2000) with minor modifications. For this purpose, 3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyltetrazolium (MTT) and pyrogallic acid were added to the samples. After incubation at 40°C for 15 min, dimethyl sulfoxide (DMSO) was added to the mixture, which was",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 214,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00057"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00057",
+          "start": 0,
+          "end": 624
+        }
+      ],
+      "section_path": [
+        "2.13 | Antioxidant Activity"
+      ],
+      "type": "table",
+      "text": "2.13 | Antioxidant Activity\n\nTABLE 3 | qPCR primers of metabolic and immune genes of juvenile Nile tilapia.\n\n| Gene   | Nucleotide sequence (5′-3′)                          | Eff%    |   Slope |\n|--------|------------------------------------------------------|---------|---------|\n| GS     | F: CAGCAACACATTGGACCTGC R: CTGGCGGATGTAGCCATCTT      | 98.36%  |   -3.36 |\n| PPAR-α | F: ACGGTGTTTACGAAGCCCTC R: TGATAAAGCCTCCACCACGG      | 100.48% |   -3.31 |\n| IL-10  | F: ACTTTGAGACGTACCTGGCTT R: TGATTTGGGTCAGCAGGTCTT    | 90.10%  |   -3.58 |\n| IL-1β  | F: GGACACGGAAAGGATTGACAG R: GTTCGTTATCGGAATTAACCAGAC | 104.39% |   -3.22 |",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 248,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0028",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0029",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00058",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00059"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00058",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00059",
+          "start": 0,
+          "end": 672
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00059",
+          "start": 672,
+          "end": 1279
+        }
+      ],
+      "section_path": [
+        "2.13 | Antioxidant Activity"
+      ],
+      "type": "text",
+      "text": "2.13 | Antioxidant Activity\n\nAbbreviations: 18SrDNA, 18S ribosomal DNA; Eff%, amplification efficiency; GS, glutamine synthase; IL-10, interleukin 10; IL-1β, interleukin 1 beta; PPAR-α, peroxisome proliferator-activated receptor alpha. Carneiro et al. (2025).\n\n2.13 | Antioxidant Activity\n\nthen pipetted into microplates, and a reading was taken at 570 nm. The results were expressed as SOD units per milligram of protein. The CAT activity was determined using the method described by Aebi (1984). For this purpose, hydrogen peroxide was added to the sample, and the absorbance values were measured in a spectro­ photometer 60 s later at 240 nm. The results were expressed in CAT units per milligram of protein. The GST activity was deter­ mined by the method described by Habig et al. (1974), in which 1-chloro-2,4-dinitrobenzene (CNDB) and GSH were added to the sample, and the absorbance at 340 nm was recorded 30 and 90 s later. The GST activity results were expressed in micromoles per minute per gram of tissue units. The MDA quantification was performed using the method described by Buege and Aust (1978). The sample reacted with thiobarbituric acid reactive substances (TBARS) composed of 15% TCA, 0.375% thiobarbituric acid, and 6% hydrochloric acid, and was heated in a water bath (90°C) for 40 min. Subsequently, the mixture was cooled and centrifuged at 14,000g for 5 min. Finally, the supernatant was collected and analyzed using a microplate reader at 535 nm. The result was quantified in micromoles per milligram of protein.",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 418,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00060"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00060",
+          "start": 0,
+          "end": 726
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00060",
+          "start": 726,
+          "end": 1491
+        }
+      ],
+      "section_path": [
+        "2.14 | Statistical Analysis"
+      ],
+      "type": "text",
+      "text": "2.14 | Statistical Analysis\n\nAll data are presented as mean ± standard error (SE). Data nor­ mality was evaluated using the Kolmogorov-Smirnov test, while homogeneity of variance was assessed with Levene's test. Differ­ ences between the two treatments were assessed using Student's t-test at a significance level of p < 0.05 using the statistical package of Minitab Inc., State College, PA, USA. Intestinal microbiota analysis was achieved using the Microbiome Analyst web server and the R package. Data were filtered and normalized for graphical representation. The normality of alpha diversity metrics was eval­ uated using the Kolmogorov-Smirnov test, which confirmed that the data did not follow a Gaussian distribution. Thus, differences in the alpha diversity index were analyzed using the Mann-Whitney test. Beta diversity was analyzed using Bray-Curtis dissimilarities (PERMANOVA) and visualized by non-metric multidimensional scaling (NMDS). The Venn diagram was constructed considering operational taxonomic units (OTUs) found in a treatment, defined as having a value ≥ 2 in at least three replicates. Differential relative abundance analysis at the genus level was performed using DESeq2 with Benjamini-Hochberg FDR correction (Calgaro et al. 2020). Relative gene expression was quantified using the comparative CT method (2 CT ) after validation (Livak and Schmittgen 2001). Statistical significance was set at p < 0.05, whereas p values between 0.05 and 1.00 indicated trends.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 338,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00061"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00061",
+          "start": 0,
+          "end": 562
+        }
+      ],
+      "section_path": [
+        "3.1 | Growth Performance"
+      ],
+      "type": "text",
+      "text": "3.1 | Growth Performance\n\nThe effects of dietary treatments on the growth performance of juvenile Nile tilapia are shown in Table 4. Fish fed the AMG diet displayed a tendency for higher fish biomass (p = 0.052), enhanced FCR (p = 0.015), higher protein retention efficiency (p = 0.022) and energy retention efficiency (p = 0.022), and a tendency for higher survival ratio (p = 0.083) than those fed the CON diet. However, dietary treatments did not affect (p > 0.05) final body weight, body weight gain, feed intake, hepatosomatic index, and visceral fat ratio.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 142,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0036"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0036"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00062",
+          "start": 0,
+          "end": 231
+        }
+      ],
+      "section_path": [
+        "3.2 | Whole-Body Composition"
+      ],
+      "type": "text",
+      "text": "3.2 | Whole-Body Composition\n\nTable 5 shows the effects of dietary treatments on whole-body composition. Dietary treatments did not affect whole-body moisture, gross energy, crude protein, crude lipids, and ash contents (p > 0.05).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 53,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0039"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0039"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00063"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00063",
+          "start": 0,
+          "end": 386
+        }
+      ],
+      "section_path": [
+        "3.3 | Plasma Biochemistry"
+      ],
+      "type": "text",
+      "text": "3.3 | Plasma Biochemistry\n\nThe effects of dietary treatments on plasma biochemical response are shown in Table 6. The activity of ALP was higher (p = 0.019) in fish fed the AMG diet than in those fed the CON diet. Nevertheless, dietary treatments did not affect total protein, glucose, triacylglycerol, and cholesterol concentrations, and the activity of ALT and AST enzymes (p > 0.05).",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 92,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0041",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0036"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0041"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00064"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00064",
+          "start": 0,
+          "end": 1600
+        }
+      ],
+      "section_path": [
+        "3.3 | Plasma Biochemistry"
+      ],
+      "type": "table",
+      "text": "3.3 | Plasma Biochemistry\n\nTABLE 4 | Growth performance of juvenile Nile tilapia fed the experimental diets for 60 days c .\n\n| Parameter                        | Diet d - CON     | Diet d - AMG     |   p value |\n|----------------------------------|------------------|------------------|-----------|\n| Initial body weight (g)          | 0.99 ± 0.01      | 0.99 ± 0.01      |     0.731 |\n| Final body weight (g)            | 93.78 ± 2.04     | 97.37 ± 0.82     |     0.151 |\n| Body weight gain (%)             | 9361.81 ± 151.52 | 9674.80 ± 106.36 |     0.142 |\n| Fish biomass (g)                 | 3961.44 ± 80.31  | 4360.11 ± 144.03 |     0.052 |\n| Absolute feed intake (g)         | 90.58 ± 1.52     | 88.87 ± 0.87     |     0.369 |\n| Feed conversion ratio            | 0.98 ± 0.01 a    | 0.92 ± 0.01 b    |     0.015 |\n| Energy retention efficiency (%)  | 25.24 ± 1.86 b   | 27.31 ± 0.49 a   |     0.022 |\n| Protein retention efficiency (%) | 32.11 ± 0.47 b   | 34.58 ± 0.64 a   |     0.023 |\n| Hepatosomatic index (%)          | 2.75 ± 0.15      | 2.71 ± 0.04      |     0.835 |\n| Visceral fat ratio (%)           | 2.21 ± 0.12      | 2.11 ± 0.13      |     0.582 |\n| Survival (%)                     | 82.85 ± 0.93     | 87.75 ± 2.16     |     0.083 |\n\na-b Different letters in the same row indicate significant differences by t-test (p &lt; 0.05);\n\nc Values are presented as means and standard errors of the means of four replicate aquaria (n = 27 fish per aquarium);\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 549,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0033",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0035",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0037"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00065",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00066",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00067"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00065",
+          "start": 0,
+          "end": 119
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00066",
+          "start": 0,
+          "end": 145
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00067",
+          "start": 0,
+          "end": 153
+        }
+      ],
+      "section_path": [
+        "3.3 | Plasma Biochemistry"
+      ],
+      "type": "text",
+      "text": "3.3 | Plasma Biochemistry\n\na-b Different letters in the same row indicate significant differences by t-test (p < 0.05);\n\n3.3 | Plasma Biochemistry\n\nc Values are presented as means and standard errors of the means of four replicate aquaria (n = 27 fish per aquarium);\n\n3.3 | Plasma Biochemistry\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 111,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00068"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00068",
+          "start": 0,
+          "end": 138
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "text",
+      "text": "3.4 | Gut Microbiota\n\nThe sequencing process produced 372,450 reads, averaging 46,556 reads per sample, with a minimum of 15,742 reads. As",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 39,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0039"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00069"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00069",
+          "start": 0,
+          "end": 633
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "table",
+      "text": "3.4 | Gut Microbiota\n\nTABLE 5 | Whole-body proximate composition (g 100 g -1 wet weight) of juvenile Nile tilapia fed the experimental diets for 60 days a .\n\n| Parameter         | Diet b - CON   | Diet b - AMG   |   p value |\n|-------------------|----------------|----------------|-----------|\n| Moisture          | 73.69 ± 0.53   | 74.02 ± 0.51   |     0.677 |\n| Gross energy (kJ) | 35.98 ± 1.04   | 33.90 ± 0.55   |     0.456 |\n| Crude protein     | 15.22 ± 0.10   | 15.32 ± 0.18   |     0.662 |\n| Crude lipids      | 6.97 ± 0.17    | 6.80 ± 0.13    |     0.475 |\n| Ash               | 3.01 ± 0.40    | 3.55 ± 0.13    |     0.250 |",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 243,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0034",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0038",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00070",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00071",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00072",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00073",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00074",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00075"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00070",
+          "start": 0,
+          "end": 138
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00071",
+          "start": 0,
+          "end": 147
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00072",
+          "start": 0,
+          "end": 205
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00073",
+          "start": 0,
+          "end": 447
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00074",
+          "start": 0,
+          "end": 310
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00075",
+          "start": 0,
+          "end": 416
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "text",
+      "text": "3.4 | Gut Microbiota\n\na Values are presented as means and standard error of the means of four replicate aquaria (n = 6 fish per aquarium).\n\n3.4 | Gut Microbiota\n\nb Diet were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .\n\n3.4 | Gut Microbiota\n\nillustrated, the rarefaction curves reached the saturation pla­ teau, and Good's coverage for all samples was 0.998, confirming sequencing depth (Supporting Information S1: Figure 1).\n\n3.4 | Gut Microbiota\n\nThe impact of dietary treatments on the α-diversity indices is presented in Figure 1. Based on Chao's α-diversity index, no significant differences (p > 0.05) were observed in microbiota richness among fish fed CON and AMG diets (Figure 1a). Similarly, Shannon (Figure 1b) and Simpson (Figure 1c) indices showed no significant differences (p > 0.05) in bacterial com­ munity composition of fish from the different treatments.\n\n3.4 | Gut Microbiota\n\nThe impact of dietary treatments on β-diversity is shown in Figure 2. The PERMANOVA analysis on the Bray-Curtis matrix did not reveal distinct clustering (p > 0.05) of the gut micro­ biotas of fish fed CON and AMG diets, which was also con­ firmed by the NMDS analysis along axes 1 and 2.\n\n3.4 | Gut Microbiota\n\nThe Venn diagram in Figure 3 shows the number of unique and shared OTUs across the dietary treatments. A total of 57 bac­ terial OTUs were found in the samples. Fish fed the CON diet showed 53 distinct taxa, whereas those fed the AMG diet showed 51. Among these, 47 taxa were common to both groups, while 6 were exclusive to fish fed the CON diet, and 4 were exclusive to fish fed the AMG diet.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 442,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0039",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0043",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0044",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0045",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0041"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0043",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0044",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0045"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00076"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00076",
+          "start": 0,
+          "end": 1265
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "table",
+      "text": "3.4 | Gut Microbiota\n\nTABLE 6 | Plasma biochemical responses of juvenile Nile tilapia fed the experimental diets for 60 days c .\n\n| Parameter                            | Diet d - CON   | Diet d - AMG   |   p value |\n|--------------------------------------|----------------|----------------|-----------|\n| Total protein (g dL -1 )             | 2.5 ± 0.0      | 2.5 ± 0.1      |     0.810 |\n| Glucose (mg dL -1 )                  | 79.5 ± 1.0     | 81.0 ± 0.2     |     0.217 |\n| Triacylglycerol (mg dL -1 )          | 388.0 ± 82.8   | 268.5 ± 88.4   |     0.362 |\n| Cholesterol (mg dL -1 )              | 90.7 ± 5.5     | 84.5 ± 4.3     |     0.399 |\n| Alanine aminotransferase (U L -1 )   | 532.3 ± 103.3  | 706.8 ± 95.3   |     0.263 |\n| Aspartate aminotransferase (U L -1 ) | 593.3 ± 138.5  | 1094.8 ± 244.6 |     0.125 |\n| Alkaline phosphatase (U L -1 )       | 633.6 ± 3 b    | 901.3 ± 78.6 a |     0.019 |\n\na-b Different letters in the same row indicate significant differences by t-test (p &lt; 0.05);\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 3 fish per aquarium);\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 449,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0035",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00077",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00078",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00077",
+          "start": 0,
+          "end": 114
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00078",
+          "start": 0,
+          "end": 138
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00079",
+          "start": 0,
+          "end": 158
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "text",
+      "text": "3.4 | Gut Microbiota\n\na-b Different letters in the same row indicate significant differences by t-test (p < 0.05);\n\n3.4 | Gut Microbiota\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 3 fish per aquarium);\n\n3.4 | Gut Microbiota\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 117,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0041",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0043"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00080"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00080",
+          "start": 0,
+          "end": 431
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "caption",
+      "text": "3.4 | Gut Microbiota\n\nFIGURE 1 | Alpha diversity assessed by Chao (a), Shannon (b), and Simpson (c) indices in juvenile Nile tilapia fed diets either without supplementation (CON) or supplemented with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 as AminoGut (AMG), over a 60-day feeding period. Data for each treatment represent the mean of four replicate aquaria. [Color figure can be viewed at wileyonlinelibrary.com]",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 114,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00081"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00081",
+          "start": 0,
+          "end": 539
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "caption",
+      "text": "3.4 | Gut Microbiota\n\nFIGURE 2 | Βeta diversity of juvenile Nile tilapia fed diets either without supplementation (CON) or supplemented with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 as AminoGut (AMG) over a 60-day feeding period, evaluated using PERMANOVA (F-value = 0.819; R-squared = 0.120; p = 0.535) and visualized through a Non metric multidimensional scaling (NMDS) plot. NMDS Stress = 0.078. Data for each treatment represent the mean of four replicate aquaria. [Color figure can be viewed at wileyonlinelibrary.com]",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 155,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00082"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00082",
+          "start": 0,
+          "end": 446
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "caption",
+      "text": "3.4 | Gut Microbiota\n\nFIGURE 3 | Venn diagram showing the number of exclusive and shared operational taxonomic units (OTUs) of juvenile Nile tilapia fed diets either without supplementation (CON) or supplemented with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 as AminoGut (AMG) over a 60-day feeding period. Data for each treatment represent the mean of four replicate aquaria. [Color figure can be viewed at wileyonlinelibrary.com]",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 113,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0040",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0046"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00083"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00083",
+          "start": 0,
+          "end": 735
+        }
+      ],
+      "section_path": [
+        "3.4 | Gut Microbiota"
+      ],
+      "type": "text",
+      "text": "3.4 | Gut Microbiota\n\nThe relative abundance of bacterial phyla and genera in fish fed CON and AMG diets is shown in Figure 4a,b, respectively. Phyla Firmicutes, Proteobacteria, and Actinobacteria had the highest relative abundance in the digesta samples of fish, irre­ spective of the diet (Figure 4a). Firmicutes were primarily composed of bacteria by the genera Romboustia sp. and Bosea sp. Among the Proteobacteria genera, Cetobacterium sp. was the most abundant, while in Actinobacteria, Mycolicibacterium sp. was the most abundant (Figure 4b). However, the only bacterial genus that differed significantly (p = 0.003) in the samples was Enterococcus sp. (Firmicutes), which was more abundant in fish fed the AMG diet (Figure 4c).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 193,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0045"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00084"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00084",
+          "start": 0,
+          "end": 464
+        }
+      ],
+      "section_path": [
+        "3.5 | SCFAs and pH"
+      ],
+      "type": "text",
+      "text": "3.5 | SCFAs and pH\n\nTable 7 shows the effects of dietary treatments on digesta SCFA concentration and pH. Fish fed the AMG diet displayed higher propionic (p = 0.026) and a tendency for higher levels of butyric acid (p = 0.096) concentration than those fed the CON diet. However, dietary treatments did not affect (p > 0.05) the con­ centration of acetic acid. Conversely, fish fed the AMG diet pre­ sented lower digesta pH (p = 0.010) than those fed the CON diet.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 129,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0052"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0052"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00085"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00085",
+          "start": 0,
+          "end": 227
+        }
+      ],
+      "section_path": [
+        "3.6 | Digestive Enzyme Activity"
+      ],
+      "type": "text",
+      "text": "3.6 | Digestive Enzyme Activity\n\nDigestive enzyme activities are shown in Table 8. No significant differences (p > 0.05) in amylase, protease, and lipase activities were observed among fish fed the different dietary treatments.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 55,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0054"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0054"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00086"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00086",
+          "start": 0,
+          "end": 429
+        }
+      ],
+      "section_path": [
+        "3.7 | Gut Histomorphometry"
+      ],
+      "type": "text",
+      "text": "3.7 | Gut Histomorphometry\n\nTable 9 displays the effects of dietary treatments on gut histo­ morphometry of juvenile Nile tilapia fed the experimental diets. Fish fed the AMG diet revealed higher fold height (p = 0.025), a tendency for higher fold width (p = 0.075), and a higher fold height: width ratio (p = 0.008) than those fed the CON. How­ ever, the area of absorption (p = 0.517) remained unaffected by dietary treatments.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 111,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0056"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0056"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00087"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00087",
+          "start": 0,
+          "end": 237
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "text",
+      "text": "3.8 | Gene Expression\n\nThe effects of dietary treatments on gut mRNA levels are pre­ sented in Figure 5. Fish fed AMG diet displayed upregulated a-b Different letters in the same row indicate significant differences by t-test (p < 0.05);",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 56,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0059",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0051"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0059"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00088"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00088",
+          "start": 0,
+          "end": 529
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "caption",
+      "text": "3.8 | Gene Expression\n\nFIGURE 4 | Relative abundance of dominant taxa identified at phylum (a) and genus (b) levels in juvenile Nile tilapia fed diets either without supplementation (CON) or supplemented with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 as AminoGut (AMG) over a 60-day feeding period. Data for each treatment represent the mean of four replicate aquaria. Asterisk (*) above bars indicates significant differences by the DESeq2 method (p < 0.05). [Color figure can be viewed at wileyonlinelibrary.com]",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 133,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0050"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00089"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00089",
+          "start": 0,
+          "end": 753
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "table",
+      "text": "3.8 | Gene Expression\n\nTABLE 7 | Short-chain fatty acids and gut digesta pH of juvenile Nile tilapia fed the experimental diets for 60 days c .\n\n| Parameter                            | Diet d - CON   | Diet d - AMG   |   p value |\n|--------------------------------------|----------------|----------------|-----------|\n| Short-chain fatty acids (nmol L -1 ) |                |                |           |\n| Acetic acid                          | 11.27 ± 0.66   | 12.56 ± 0.31   |     0.131 |\n| Propionic acid                       | 1.37 ± 0.10 b  | 1.70 ± 0.04 a  |     0.026 |\n| Butyric acid                         | 1.17 ± 0.08    | 1.39 ± 0.07    |     0.096 |\n| pH                                   | 7.66 ± 0.04 a  | 7.27 ± 0.07 b  |     0.010 |",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 224,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0047",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0053"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00090",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00091"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00090",
+          "start": 0,
+          "end": 139
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00091",
+          "start": 0,
+          "end": 149
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "text",
+      "text": "3.8 | Gene Expression\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 4 fish per aquarium);\n\n3.8 | Gene Expression\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 79,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0052",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0054"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0054",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00092"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00092",
+          "start": 0,
+          "end": 537
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "table",
+      "text": "3.8 | Gene Expression\n\nTABLE 8 | Digestive enzyme activity of juvenile Nile tilapia fed the experimental diets for 60 days a .\n\n| Activity (U mg - protein -1 )   | Diet b - CON   | Diet b - AMG   |   p value |\n|---------------------------------|----------------|----------------|-----------|\n| Amylase                         | 25.11 ± 0.40   | 25.45 ± 0.20   |     0.478 |\n| Protease                        | 26.77 ± 0.20   | 26.15 ± 0.72   |     0.442 |\n| Lipase                          | 3.66 ± 0.11    | 3.64 ± 0.11    |     0.918 |",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 169,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0048",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0053",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0055"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0055",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00093",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00094"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00093",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00094",
+          "start": 0,
+          "end": 149
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "text",
+      "text": "3.8 | Gene Expression\n\na Values are presented as means and standard errors of the means of four replicate aquaria (n = 4 fish per aquarium);\n\n3.8 | Gene Expression\n\nb Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 79,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0054",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0056"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0056",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00095"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00095",
+          "start": 0,
+          "end": 608
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "table",
+      "text": "3.8 | Gene Expression\n\nTABLE 9 | Intestinal histomorphometry (µm) of juvenile Nile tilapia fed the experimental diets for 60 days c .\n\n| Parameter                  | Diet d - CON    | Diet d - AMG    |   p value |\n|----------------------------|-----------------|-----------------|-----------|\n| Fold height                | 130.92 ± 8.78 b | 157.32 ± 1.30 a |     0.025 |\n| Fold width                 | 55.51 ± 1.43    | 49.52 ± 2.40    |     0.075 |\n| Height: width              | 2.35 ± 0.12 b   | 3.20 ± 0.18 a   |     0.008 |\n| Area of absorption (µm 2 ) | 72.99 ± 626.01  | 7781 ± 314.03   |     0.517 |",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 208,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0049",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0055",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0057"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0057",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00096",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00097",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00098",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00099"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00096",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00097",
+          "start": 0,
+          "end": 139
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00098",
+          "start": 0,
+          "end": 149
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00099",
+          "start": 0,
+          "end": 220
+        }
+      ],
+      "section_path": [
+        "3.8 | Gene Expression"
+      ],
+      "type": "text",
+      "text": "3.8 | Gene Expression\n\na-b Different letters in the same row indicate significant differences by t-test (p < 0.05);\n\n3.8 | Gene Expression\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 3 fish per aquarium);\n\n3.8 | Gene Expression\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .\n\n3.8 | Gene Expression\n\nexpression of GS (p = 0.022) and IL-10 (p = 0.003) genes than those fed CON diet. However, the mRNA levels of PPAR-α (p = 0.198) and IL-1β (p = 0.568) genes were not affected by dietary treatments.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 184,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0056"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0058",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00100"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00100",
+          "start": 0,
+          "end": 386
+        }
+      ],
+      "section_path": [
+        "3.9 | Oxidative Enzymes and MDA"
+      ],
+      "type": "text",
+      "text": "3.9 | Oxidative Enzymes and MDA\n\nTable 10 presents the effects of dietary treatments on the activity of oxidative enzymes and MDA concentration in fish liver. Notably, fish fed diet AMG presented higher activity of SOD (p = 0.003) and GST (p = 0.013) enzymes and lower MDA concentration than those fed diet CON. Conversely, CAT activity (p = 0.483) was unaffected by dietary treatments.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 99,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0060"
+      ],
+      "table_refs": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0060"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0059",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00101"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00101",
+          "start": 0,
+          "end": 638
+        }
+      ],
+      "section_path": [
+        "3.9 | Oxidative Enzymes and MDA"
+      ],
+      "type": "caption",
+      "text": "3.9 | Oxidative Enzymes and MDA\n\nFIGURE 5 | Box plot of the relative mRNA expression of liver glutamine synthetase (GS), peroxisome proliferator-activated receptor-α (PPAR-α), interleukin-1β (IL-1β), and interleukin-10 (IL-10) in juvenile Nile tilapia fed diets either without supplementation (CON) or supplemented with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 as AminoGut (AMG) over a 60-day feeding period. Data for each treatment represent the mean of four replicate aquariums. Means were compared by the Kruskal-Wallis test complemented by Dunn's test (p < 0.05). [Color figure can be viewed at wileyonlinelibrary.com]",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 182,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0050"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0060",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00102"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00102",
+          "start": 0,
+          "end": 1137
+        }
+      ],
+      "section_path": [
+        "3.9 | Oxidative Enzymes and MDA"
+      ],
+      "type": "table",
+      "text": "3.9 | Oxidative Enzymes and MDA\n\nTABLE 10 | Antioxidant activity and malonaldehyde concentration (µM mg protein -1 ) in liver of juvenile Nile tilapia fed the experimental diets for 60 days c .\n\n| Parameter                                     | Diet d - CON     | Diet d - AMG     |   p value |\n|-----------------------------------------------|------------------|------------------|-----------|\n| Superoxide dismutase                          | 9.83 ± 0.39 b    | 13.22 ± 0.57 a   |     0.003 |\n| Catalase                                      | 1288.24 ± 101.61 | 1170.92 ± 119.62 |     0.483 |\n| Glutathione-S-transferase (µmol min -1 g -1 ) | 4.34 ± 0.53 b    | 9.19 ± 1.27 a    |     0.013 |\n| Malonaldehyde                                 | 10.44 ± 1.64 a   | 3.00 ± 1.06 b    |     0.009 |\n\na-b Different letters in the same row indicate significant differences by t-test (p &lt; 0.05);\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 3 fish per aquarium);\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 331,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0058",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0061"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0061",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00103",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00104",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00105"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00103",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00104",
+          "start": 0,
+          "end": 149
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00105",
+          "start": 0,
+          "end": 159
+        }
+      ],
+      "section_path": [
+        "3.9 | Oxidative Enzymes and MDA"
+      ],
+      "type": "text",
+      "text": "3.9 | Oxidative Enzymes and MDA\n\na-b Different letters in the same row indicate significant differences by t-test (p < 0.05);\n\n3.9 | Oxidative Enzymes and MDA\n\nc Values are presented as means and standard error of the means of four replicate aquaria (n = 3 fish per aquarium);\n\n3.9 | Oxidative Enzymes and MDA\n\nd Diets were either unsupplemented (CON) or supplemented (AMG) with a blend of L-glutamine and L-glutamic acid at 20 g kg -1 .",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 129,
+      "related_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0060"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0062",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00106",
+          "start": 0,
+          "end": 718
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00106",
+          "start": 718,
+          "end": 1230
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nThis study showed increased biomass in fish fed a diet supple­ mented with a Gln and Glu blend, aligning with previous results obtained in our laboratory in Nile tilapia fingerlings (Carneiro et al. 2025). The higher survival rate and the numerical increase in body weight gain likely contributed to this key practical parameter response. These improvements can be attributed to the role of these functional AAs in improving intestinal barrier function and strengthening the immune system (Carvalho et al. 2018, 2023; Pereira et al. 2017; Wang et al. 2025), as well as in improving the antioxidant response, as previously reported for juveniles of the species (Carvalho et al. 2023; Wang et al. 2025). These findings are also similar to previous studies conducted in our laboratory, which showed improved growth (Macêdo et al. 2021) and survival (Graciano et al. 2014) in Nile tilapia fingerlings fed the same commercial blend evaluated in this study. Another plausible hypothesis is that Gln and/or Glu modulated the composition of gut microbiota, potentially enhancing diges­ tion and absorption, metabolism, innate immune response, and energy homeostasis of fish (Butt and Volkoff 2019) in the current research.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 281,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0063",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00107"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00107",
+          "start": 0,
+          "end": 557
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00107",
+          "start": 557,
+          "end": 1102
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00107",
+          "start": 1102,
+          "end": 1531
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nRegardless of diet, Firmicutes, Proteobacteria, Actinobacteria, and Fusobacteria, respectively, dominated the gut microbiota of fish herein. Previous studies have reported that these bacterial phyla are traditionally components of the core microbiota of Nile tilapia (Deng et al. 2022; Wang et al. 2025), including fingerlings fed the same commercial product used in the cur­ rent research (Carneiro et al. 2025). However, in fingerlings, Actinobacteria, Firmicutes, Proteobacteria, and Fusobacteria, respectively, dominated gut microbiome. These differences may be attributed to fish size and/or rearing system (Dai et al. 2021; Deng et al. 2022). Considering bacterial genera abundance, fish fed diet with blend of Gln and Glu showed higher abundance of Enterococcus sp. (Firmicutes) in the intestinal microbiota. En­ terococcus sp. are lactic acid bacteria commonly found in the gastrointestinal tract of warmwater fish species, including Nile tilapia (Merrifield et al. 2014). It is a highly diverse genus en­ compassing both probiotic and pathogenic strains (Krishna et al. 2022). The higher relative abundance of Enterococcus sp. resulting from dietary Gln and Glu supplementation is likely related to improvements in the intestinal epithelial barrier, an important factor for the adhesion and multiplication of these bacteria (El Jeni et al. 2020). This assertion is corroborated by the improvement in intestinal SCFA production and histo­ morphometry in fish fed the diet supplemented with Gln + Glu herein.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 355,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0064",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00108"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00108",
+          "start": 0,
+          "end": 628
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00108",
+          "start": 628,
+          "end": 1498
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nThis study found that fish fed a Gln and Glu-containing diet exhibited significantly increased production of acetic acid and propionic acid, with a trend toward higher butyric acid pro­ duction, which reduced intestinal pH. A previous study in our laboratory reported that SCFAs derived from intestinal bacteria fermentation play a crucial role in intestinal health and func­ tion in Nile tilapia (Cruz et al. 2024). Specifically, SCFAs inhibit the growth of potentially pathogenic bacteria by lowering the intestinal pH and providing energy for mucosal cells in fish (Hoseinifar et al. 2017; Tran et al. 2020). Two main mechanisms may explain the enhanced intestinal fold length observed in this study. First, butyric acid serves as an energy source for the development of intestinal cells (Hamer et al. 2008). Second, Gln is deaminated in enterocytes to form glutamate (McCauley et al. 1998), which can be converted to α-ketoglutarate, entering the citric acid cycle to generate ATP as an energy source for enterocytes (DeBerardinis et al. 2007). Although dietary Gln contributed to intestinal gut development in this study, their supplementation did not influence the activity of digestive en­ zymes, suggesting that both CON and AMG diets met the dietary requirements of fish. However, whether Gln and Glu promote the relative abundance of Enterococcus sp. associated with SCFA production remains poorly documented in the literature and should be investigated in future studies.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 326,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0065",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00109"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00109",
+          "start": 0,
+          "end": 542
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00109",
+          "start": 542,
+          "end": 1102
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00109",
+          "start": 1102,
+          "end": 1694
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nUnlike in a previous study conducted in our laboratory in Nile tilapia fingerlings (Carneiro et al. 2025), the expression of PPAR-α gene remained unaffected by dietary treatments herein. In contrast, a previous study reported that Gln supplementation upregulated the expression of PPAR-α gene in the intestine of juvenile grass carp, Ctenopharyngodon idella (Qu et al. 2019). PPAR-α is regarded as a key regulatory gene involved in fatty acid and AA metabolism in fish, as observed in zebrafish, Danio rerio (Li et al. 2020). Notably, PPAR-α activation has been shown to regulate carbohydrate metabolism and modulate energy homeostasis among nutrients, exerting hypolipidemic effects by promoting mitochondrial and peroxisomal fatty acid β-oxidation in Nile tilapia fed a high-lipid diet (Ning et al. 2016). Furthermore, dietary Gln was found to downregulate the ex­ pression of fatty acid synthase (FAS) gene in the liver of Atlantic cod, Gadus morhua, suggesting a metabolic shift favoring β-oxidation of fatty acids over triglyceride storage in the liver (Ingebrigtsen et al. 2014). Although in the present study fish fed a Gln and Glu-containing diet tended to show lower plasmatic triacylglycerol and cholesterol contents and enhanced protein retention efficiency, the expression of PPAR-α remained unaffected. These discrepancies may be related to experimental conditions and fish size used in the present research. However, the plasmatic biochemical parameters and body composition of fish indicate that Gln and/or Glu favored utilization of carbohydrates and lipids as energy sources, thereby reducing AA catabolism for energy purposes while promoting protein synthesis.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 383,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0066",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00110"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00110",
+          "start": 0,
+          "end": 747
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00110",
+          "start": 747,
+          "end": 1307
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00110",
+          "start": 1307,
+          "end": 2011
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nIn the current study, dietary supplementation of Gln and Glu upregulated the expression of GS and IL-10 genes, consistent with previous results found in Nile tilapia fingerlings fed the same commercial AA blend (Carneiro et al. 2025). The increase in the GS gene expression indicated enhanced activity of the GS enzyme, which potentially contributed to ammonia detoxifica­ tion by facilitating its conversion to Gln (Ip 2010; Li et al. 2023). On the other hand, the upregulated expression of antiinflammatory cytokine IL-10 in the intestine of fish confirmed the protective role of these AAs against intestinal inflammation in Nile tilapia, which is in agreement with results previously reported in Jian carp, Cyprinus carpio var. Jian, fed a Glnsupplemented diet (Jiang et al. 2017). IL-10 is an important cytokine produced by immune cells, including monocytes, macrophages, and T cells (Sabat et al. 2010), and develops strong action against inflammatory responses (Fiorentino et al. 1991). Notably, Gln is quantitatively the most important energy source for T cell lymphocytes of mammals (Wasinski et al. 2014) and Nile tilapia (Li et al. 2023). Recent work iden­ tified that Gln plays crucial role in immunological responses of leukocyte function in Nile tilapia (Carvalho et al. 2018). Fur­ thermore, an early study demonstrated that IL-10 enhanced mIgM+ B lymphocyte-mediated phagocytosis of Edwardsiella tarda in flounder, Paralichthys olivaceus (Yang et al. 2019). The role of IL-10, promoting immunoglobulin (IGM) production and activating B cells, has also been demonstrated in Nile tilapia (Wu et al. 2021). However, whether Gln and Glu impact IGM production needs further investigation in Nile tilapia. These may explain the high survival rate in fish fed Gln and Glu-containing diets in the present study. These provide in­ sights into the roles of Gln and Glu in enhancing innate immunity, implicating the evolutionary conservation of this proinflammatory cytokine in Nile tilapia.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 484,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0067",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00111",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00112"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00111",
+          "start": 0,
+          "end": 569
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00111",
+          "start": 569,
+          "end": 1286
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00112",
+          "start": 0,
+          "end": 754
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00112",
+          "start": 754,
+          "end": 1371
+        }
+      ],
+      "section_path": [
+        "4 | Discussion"
+      ],
+      "type": "text",
+      "text": "4 | Discussion\n\nThe current study evidenced that fish fed a Gln and Glu blend showed higher activity of GST and SOD and reduced hepatic MDA concentration. GST activity serves as a valuable bio­ marker to assess the antioxidant status of fish, as this enzyme facilitates the conjugation of GSH with potentially toxic com­ pounds and reactive oxygen species (Ketterer 1998). The increase in the activity of GST in the liver may be associated with higher availability of GSH, composed of glutamate derived from Gln or Glu, cysteine, and glycine (Harington and Mead 1935). An earlier study reported that Glu increased GST activity and attenuated oxidative damage to tight junction and defensin proteins induced by lipopolysaccharide in Jian carp (Jiang et al. 2017). Meanwhile, it has been reported that Gln enhanced SOD activity in saponin-induced enteritis in turbot (Gu et al. 2021). Furthermore, Gln supplementation has been demonstrated to upregulate SOD gene expression and conse­ quently reduce MDA concentration in enteropathy induced by high dietary soybean in turbot (Liu et al. 2015). These results demonstrated that Gln and Glu may enhance the antioxidant response by increasing the activity of GST and SOD enzymes, thereby improving oxidative stress resilience in Nile tilapia.\n\n4 | Discussion\n\nIn the present study, Gln and Glu supplementation increased the plasmatic ALP activity. This finding aligns previous results obtained in chicken (Wu et al. 2021). Higher ALP plays a crucial role in osmoregulation, cellular energy metabolism, and in transportation of AAs, fatty acids, calcium, and phosphorus in the intestine (Sanderson and He 1994). Plasma ALP originates from the liver and generally increases due to bile duct impair­ ment or obstruction (Yong 1967). Recent studies have evidenced more complex functions of ALPs in human, rat, and zebrafish health (Rader 2017). ALP deficiency in the intestine has been directly linked to intestinal inflammation in humans and rats (Tuin et al. 2009) and zebrafish (Bates et al. 2007). It has been hypothesized that the protective role of ALP may include its role in gut microbiome shaping and homeostasis (Malo et al. 2010). These findings highlight the protective role of Gln and Glu against intestinal inflammation, as evidenced in the current study by increased IL-10 expression and microbiomerelated mechanisms. These findings underscore the potential of Gln and Glu as functional AAs in Nile tilapia juveniles, high­ lighting their role in enhancing growth, gut health, and func­ tion, and overall well-being, thereby offering promising benefits for sustainable and efficient production practices.",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "token_count": 595,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0068",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00113"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00113",
+          "start": 0,
+          "end": 443
+        }
+      ],
+      "section_path": [
+        "5 | Conclusions"
+      ],
+      "type": "text",
+      "text": "5 | Conclusions\n\nDietary Gln and Glu supplementation at 20 g kg -1 promoted growth performance and survival of Nile tilapia juveniles by modulating gut microbiota and sustaining the intestinal mucosa development and function. These effects supported improved nutrient metabolism, activation of innate immunity, and increased antioxidant capacity of fish, highlighting the potential of Gln and Glu as functional AAs in Nile tilapia aquaculture.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 88,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0069",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00114"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00114",
+          "start": 0,
+          "end": 451
+        }
+      ],
+      "section_path": [
+        "Acknowledgements"
+      ],
+      "type": "text",
+      "text": "Acknowledgements\n\nWe thank the Coordination for the Improvement of Higher Education Personnel Foundation (CAPES) for its support (code 001) and the National Council for Scientific and Technological Development (CNPq) for funding (Grant number 176820/2023-0). The Article Processing Charge for the publication of this research was funded by the Co­ ordenação de Aperfeiçoamento de Pessoal de Nível Superior - Brasil (CAPES) (ROR identifier: 00x0ma614).",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 108,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0070",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00115"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00115",
+          "start": 0,
+          "end": 451
+        }
+      ],
+      "section_path": [
+        "Ethics Statement"
+      ],
+      "type": "text",
+      "text": "Ethics Statement\n\nThe authors confirm that the ethical policies of the journal, as stated on its author guidelines page, have been followed. Appropriate approval from the ethics review committee was obtained. This research was approved by the Ethics Committee of the State University of Ponta Grossa (CEUA/UEPG) under protocol number 23.000022613-5, in accordance with the guidelines of Normative Resolution CONCEA No. 52, dated May 19, 2021 (Brazil).",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 102,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0071",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00116"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00116",
+          "start": 0,
+          "end": 68
+        }
+      ],
+      "section_path": [
+        "Conflicts of Interest"
+      ],
+      "type": "text",
+      "text": "Conflicts of Interest\n\nThe authors declare no conflicts of interest.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 13,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0072",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00117"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00117",
+          "start": 0,
+          "end": 146
+        }
+      ],
+      "section_path": [
+        "Data Availability Statement"
+      ],
+      "type": "text",
+      "text": "Data Availability Statement\n\nThe data that support the findings of this study are available from the corresponding author upon reasonable request.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0073",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00118",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00119",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00120",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00121",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00122",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00123",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00124"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00118",
+          "start": 0,
+          "end": 351
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00119",
+          "start": 0,
+          "end": 358
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00120",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00121",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00122",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00123",
+          "start": 0,
+          "end": 287
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00124",
+          "start": 0,
+          "end": 254
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAbdel-Tawwab, M., M. H. Ahmad, Y. A. E. Khattab, and A. M. E. Shalaby. 2010. \"Effect of Dietary Protein Level, Initial Body Weight, and Their Interaction on the Growth, Feed Utilization, and Physiological Alterations of Nile Tilapia, Oreochromis niloticus (L.).\" Aquaculture 298: 267-274. https://doi.org/10.1016/j.aquaculture.2009.10.027.\n\nReferences\n\nAdeshina, I., L. O. Tiamiyu, B. U. Akpoilih, A. Jenyo-Oni, and E. K. Ajani. 2021. \"Dietary Mitracarpus scaber Leaves Extract Improved Growth, Antioxidants, Non-Specific Immunity, and Resistance of Nile Tilapia, Oreochromis Niloticus to Gyrodactylus malalai Infestation.\" Aquaculture 535: 736377. https://doi.org/10.1016/j.aquaculture.2021.736377.\n\nReferences\n\nAebi, H. 1984. \"Catalase In Vitro.\" Methods in Enzymology 105: 121-126.\n\nReferences\n\nAOAC. 2006. Official Methods of Analysis. 18th ed. AOAC.\n\nReferences\n\nAVMA. 2020. AVMA Guidelines for the Euthanasia of Animals: 2020 Edition [WWW Document], accessed November 3, 2025. https://www. avma.org/sites/default/files/2020-02/Guidelines-on-Euthanasia-2020.pdf.\n\nReferences\n\nBates, J. M., J. Akerlund, E. Mittge, and K. Guillemin. 2007. \"Intestinal Alkaline Phosphatase Detoxifies Lipopolysaccharide and Prevents Inflammation in Zebrafish in Response to the Gut Microbiota.\" Cell Host & Microbe 2: 371-382. https://doi.org/10.1016/j.chom.2007.10.010.\n\nReferences\n\nBradford, M. M. 1976. \"A Rapid and Sensitive Method for the Quanti­ tation of Microgram Quantities of Protein Utilizing the Principle of Protein-Dye Binding.\" Analytical Biochemistry 72: 248-254. https://doi. org/10.1016/0003-2697(76)90527-3.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 547,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0074",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00125",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00126",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00127",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00128",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00129",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00130",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00131"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00125",
+          "start": 0,
+          "end": 305
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00126",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00127",
+          "start": 0,
+          "end": 180
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00128",
+          "start": 0,
+          "end": 325
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00129",
+          "start": 0,
+          "end": 109
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00130",
+          "start": 0,
+          "end": 261
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00131",
+          "start": 0,
+          "end": 264
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nBrito, J. M., A. V. Urbich, T. P. da Cruz, et al. 2022. \"Xylanase and β-glucanase Improve Growth Performance, Gut Barrier, and Microbiota of Pre-Growout Nile Tilapia, Oreochromis niloticus Fed a VegetableBased Diet.\" Aquaculture 561: 738653. https://doi.org/10.1016/j. aquaculture.2022.738653.\n\nReferences\n\nBuege, J. A., and S. D. Aust. 1978. Microsomal Lipid Peroxidation, in: Methods in Enzymology. pp. 302-310. https://doi.org/10.1088/1742-6596/71/1/012004.\n\nReferences\n\nButt, R. L., and H. Volkoff. 2019. \"Gut Microbiota and Energy Homeostasis in Fish.\" Frontiers in Endocrinology 10: 9134. https://doi. org/10.3389/fendo.2019.00009/full.\n\nReferences\n\nCaballero-Solares, A., I. Viegas, M. C. Salgado, et al. 2015. \"Diets Sup­ plemented With Glutamate or Glutamine Improve Protein Retention and Modulate Gene Expression of Hepatic Metabolism in Gilthead Seabream (Sparus aurata) Juveniles.\" Aquaculture 444: 79-87. https:// doi.org/10.1016/j.aquaculture.2015.03.025.\n\nReferences\n\nCalder, P. C., and P. Yaqoob. 1999. \"Glutamine and the Immune Sys­ tem.\" Amino Acids 17: 227-241.\n\nReferences\n\nCalgaro, M., C. Romualdi, L. Waldron, D. Risso, and N. Vitulo. 2020. \"Assessment of Statistical Methods from Single Cell, Bulk RNA-Seq, and Metagenomics Applied to Microbiome Data.\" Genome Biology 21: 191. https://doi.org/10.1186/S13059-020-02104-1.\n\nReferences\n\nCaporaso, J. G., C. L. Lauber, W. A. Walters, et al. 2011. \"Global Patterns of 16S Rrna Diversity at a Depth of Millions of Sequences Per Sample.\" Proceedings of the National Academy of Sciences 108: 4516-4522. https://doi. org/10.1073/pnas.1000080107.",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0075",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00132",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00133",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00134",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00135",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00136",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00137"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00132",
+          "start": 0,
+          "end": 216
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00133",
+          "start": 0,
+          "end": 344
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00134",
+          "start": 0,
+          "end": 335
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00135",
+          "start": 0,
+          "end": 300
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00136",
+          "start": 0,
+          "end": 340
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00137",
+          "start": 0,
+          "end": 205
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nCaraway, W. T. 1959. \"A Stable Starch Substrate for the Determination of Amylase in Serum and Other Body Fluids.\" American Journal of Clinical Pathology 32: 97-99. https://doi.org/10.1093/ajcp/32.1_ts.97.\n\nReferences\n\nCarneiro, C. L. S., T. P. Cruz, L. P. C. Monteiro, et al. 2025. \"L-Gluta­ mine Plus L-Glutamic Acid Enhances Growth Performance, Ammonia Detoxification, Gut Bacteriome And Expression Of Anti-Inflammatory Cytokine IL-10 in Nile Tilapia Fingerlings.\" Fish & Shellfish Immunology 162: 110314. https://doi.org/10.1016/j.fsi.2025.110314.\n\nReferences\n\nCarvalho, P. L. P. F., W. S. Xavier, M. G. Guimarães, et al. 2023. \"Dietary Glutamine Improves Growth and Intestinal Morphology of Juvenile GIFT Tilapia (Oreochromis niloticus) but has Limited Effects on Innate Immunity and Antioxidant Capacity.\" Aquaculture 563: 738976. https:// doi.org/10.1016/j.aquaculture.2022.738976.\n\nReferences\n\nCarvalho, P. L. P. F., F. Y. Yamamoto, M. M. Barros, and D. M. Gatlin, III. 2018. \"L-Glutamine In Vitro Supplementation Enhances Nile Tilapia Oreochromis niloticus (Linnaeus, 1758) Leu­ kocyte Function.\" Fish & Shellfish Immunology 80: 592-599. https:// doi.org/10.1016/j.fsi.2018.06.043.\n\nReferences\n\nChen, Q., H. Zhao, Y. Huang, et al. 2016. \"Effects of Dietary Arginine Levels on Growth Performance, Body Composition, Serum Biochemical Indices and Resistance Ability Against Ammonia-Nitrogen Stress in Juvenile Yellow Catfish (Pelteobagrus fulvidraco).\" Animal Nutrition 2: 204-210. https://doi.org/10.1016/j.aninu.2016.07.001.\n\nReferences\n\nCherry, I. S., and L. A. Crandall. 1932. \"The Specificity of Pancreatic Lipase: Its Appearance in the Blood After Pancreatic Injury.\" American Journal of Physiology-Legacy Content 100: 266-273.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 573,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0076",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00138",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00139",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00140",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00141",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00142",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00143"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00138",
+          "start": 0,
+          "end": 209
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00139",
+          "start": 0,
+          "end": 392
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00140",
+          "start": 0,
+          "end": 333
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00141",
+          "start": 0,
+          "end": 235
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00142",
+          "start": 0,
+          "end": 309
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00143",
+          "start": 0,
+          "end": 326
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nCoëffier, M., O. Miralles-Barrachina, F. Le Pessot, et al. 2001. \"Influence of Glutamine on Cytokine Production by Human Gut In Vitro.\" Cytokine 13: 148-154. https://doi.org/10.1006/cyto.2000.0813.\n\nReferences\n\nCoutinho, F., C. Castro, E. Rufino-Palomares, et al. 2016. \"Dietary Glutamine Supplementation Effects on Amino Acid Metabolism, Intestinal Nutrient Absorption Capacity and Antioxidant Response of Gilthead Sea Bream (Sparus aurata) Juveniles.\" Comparative Biochemistry and Physiology Part A: Molecular & Integrative Physiology 191: 9-17. https://doi.org/10.1016/j.cbpa.2015.09.012.\n\nReferences\n\nCruz, T. P., B. Wernick, A. Y. K. Kozu, et al. 2024. \"Dietary β-mannanase Supplementation Decreases Digesta Viscosity, Improves Growth and Modulates Gut Microbiota in Juvenile Nile Tilapia, Or­ eochromis niloticus Fed a Soybean Meal-Based Diet.\" Aquaculture 583: 740606. https://doi.org/10.1016/j.aquaculture.2024.740606.\n\nReferences\n\nDai, L., C. Liu, L. Peng, et al. 2021. \"Different Distribution Patterns of Microorganisms Between Aquaculture Pond Sediment And Water.\" Journal of Microbiology 59, no. 4: 376-388. https://doi.org/10.1007/ s12275-021-0635-5.\n\nReferences\n\nDara, M., P. Carbonara, C. La Corte, D. Parrinello, M. Cammarata, and M. G. Parisi. 2023. \"Fish Welfare in Aquaculture: Physiological and Immunological Activities for Diets, Social and Spatial Stress on Medi­ terranean Aqua Cultured Species.\" Fishes 8: 414. https://doi.org/10. 3390/fishes8080414.\n\nReferences\n\nDeBerardinis, R. J., A. Mancuso, E. Daikhin, et al. 2007. \"Beyond Aerobic Glycolysis: Transformed Cells Can Engage in Glutamine Metabolism That Exceeds the Requirement for Protein and Nucleotide Synthesis.\" Proceedings of the National Academy of Sciences 104: 19345-19350. https:// doi.org/10.1073/pnas.0709747104.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0077",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00144",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00145",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00146",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00147",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00148",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00149"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00144",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00145",
+          "start": 0,
+          "end": 293
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00146",
+          "start": 0,
+          "end": 279
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00147",
+          "start": 0,
+          "end": 361
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00148",
+          "start": 0,
+          "end": 238
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00149",
+          "start": 0,
+          "end": 244
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nDegnan, P. H., and H. Ochman. 2012. \"Illumina-Based Analysis of Microbial Community Diversity.\" ISME Journal 6: 183-194. https://doi. org/10.1038/ismej.2011.74.\n\nReferences\n\nDeng, Y., M. C. J. Verdegem, E. Eding, and F. Kokou. 2022. \"Effect of Rearing Systems and Dietary Probiotic Supplementation on the Growth and Gut Microbiota of Nile Tilapia (Oreochromis niloticus) Larvae.\" Aquaculture 546: 737297. https://doi.org/10.1016/j.aquaculture.2021.737297.\n\nReferences\n\nDieterich, S., U. Bieligk, K. Beulich, G. Hasenfuss, and J. Prestle. 2000. \"Gene Expression of Antioxidative Enzymes in the Human Heart: Increased Expression of Catalase in the End-Stage Failing Heart.\" Circulation 101: 33-39. https://doi.org/10.1161/01.cir.101.1.33.\n\nReferences\n\nDimitroglou, A., D. L. Merrifield, P. Spring, J. Sweetman, R. Moate, and S. J. Davies. 2010. \"Effects of Mannan Oligosaccharide (MOS) Supple­ mentation on Growth Performance, Feed Utilisation, Intestinal Histology and Gut Microbiota of Gilthead Sea Bream (Sparus aurata).\" Aquaculture 300: 182-188. https://doi.org/10.1016/j.aquaculture.2010.01.015.\n\nReferences\n\nFiorentino, D. F., A. Zlotnik, T. R. Mosmann, M. Howard, and A. O'garra. 1991. \"IL-10 Inhibits Cytokine Production by Activated Macrophages.\" Journal of Immunology 147: 3815-3822. https://doi.org/ 10.4049/jimmunol.147.11.3815.\n\nReferences\n\nFolch, J., M. Lees, and G. H. S. Stanley. 1957. \"A Simple Method for the Isolation and Purification of Total Lipides From Animal Tissues.\" Journal of Biological Chemistry 226: 497-509. https://doi.org/10.1016/ s0021-9258(18)64849-5.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 561,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0078",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00150",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00151",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00152",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00153",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00154"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00150",
+          "start": 0,
+          "end": 378
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00151",
+          "start": 0,
+          "end": 210
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00152",
+          "start": 0,
+          "end": 332
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00153",
+          "start": 0,
+          "end": 283
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00154",
+          "start": 0,
+          "end": 284
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nFuentes-Quesada, J. P., M. T. Viana, J. A. Mata-Sotres, A. Campos, C. Pohlenz, and J. P. Lazo. 2023. \"Dietary Glutamine Enhances Growth Performance and Gut Integrity of Totoaba Macdonaldi Juveniles Fed Low Fishmeal Diets but has Limited Synergetic Effects in Combination with a Prebiotic.\" Aquaculture 576: 739834. https://doi.org/10.1016/j. aquaculture.2023.739834.\n\nReferences\n\nFuruya, W. M., T. P. Cruz, and D. M. Gatlin, III. 2023. \"Amino Acid Requirements for Nile Tilapia: An Update.\" Animals: An Open Access Journal from MDPI 13: 900. https://doi.org/10.3390/ani13050900.\n\nReferences\n\nGao, J., Y. Zhu, Z. Guo, G. Xu, and P. Xu. 2020. \"Transcriptomic Analysis Reveals Different Responses to Ammonia Stress and Subse­ quent Recovery Between Coilia nasus Larvae and Juveniles.\" Comparative Biochemistry and Physiology Part C: Toxicology & Pharmacology 230: 108710. https://doi.org/10.1016/j.cbpc.2020.108710.\n\nReferences\n\nGraciano, T. S., M. Michelato, D. H. Neu, et al. 2014. \"Desempenho Produtivo E Composição Corporal De Tilápias Do Nilo Alimentadas Com Aminogut No Período De Reversão Sexual.\" Semina: Ciencias Agrarias 35: 2779-2789. https://doi.org/10.5433/1679-0359. 2014v35n4Suplp2779.\n\nReferences\n\nGu, M., N. Bai, B. Xu, X. Xu, Q. Jia, and Z. Zhang. 2017. \"Protective Effect of Glutamine and Arginine Against Soybean Meal-Induced Enteritis in the Juvenile Turbot (Scophthalmus maximus).\" Fish & Shellfish Immunology 70: 95-105. https://doi.org/10.1016/j.fsi.2017.08.048.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 513,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0079",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00155",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00156",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00157"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00155",
+          "start": 0,
+          "end": 327
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00156",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00157",
+          "start": 0,
+          "end": 264
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nGu, M., S. Pan, Q. Li, Z. Qi, W. Deng, and N. Bai. 2021. \"Protective Effects of Glutamine Against Soy Saponins-Induced Enteritis, Tight Junction Disruption, Oxidative Damage and Autophagy in the Intestine of Scophthalmus Maximus L.\" Fish & Shellfish Immunology 114: 49-57. https://doi.org/10.1016/j.fsi.2021.04.013.\n\nReferences\n\nHabig, W., M. Pabst, and W. B. Jakoby. 1974. Glutathione S-Transferases: The First Enzymatic Step in Mercapturic Acid Forma­ tion 249, 7130-7139. https://doi.org/10.1016/S0021-9258(19)42083-8.\n\nReferences\n\nHamer, H. M., D. Jonkers, K. Venema, S. Vanhoutvin, F. J. Troost, and R. J. Brummer. 2008. \"Review Article: The Role of Butyrate on Colonic Function.\" Alimentary Pharmacology & Therapeutics 27: 104-119. https://doi.org/10.1111/j.1365-2036.2007.03562.x.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 294,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0080",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00158",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00159",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00160",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00161",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00162",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00163",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00164"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00158",
+          "start": 0,
+          "end": 114
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00159",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00160",
+          "start": 0,
+          "end": 338
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00161",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00162",
+          "start": 0,
+          "end": 330
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00163",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00164",
+          "start": 0,
+          "end": 173
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nHarington, C. R., and T. H. Mead. 1935. \"Synthesis of Glutathione.\" Biochemical Journal 29: 1602-1611.\n\nReferences\n\nHoseini, S. M., M. Ahmad Khan, M. Yousefi, and B. Costas. 2020. \"Roles of Arginine in Fish Nutrition and Health: Insights for Future Re­ searches.\" Reviews in Aquaculture 12: 2091-2108. https://doi.org/10. 1111/raq.12424.\n\nReferences\n\nHoseini, S. M., Y. A. Vatnikov, E. V. Kulikov, A. K. Petrov, S. H. Hoseinifar, and H. Van Doan. 2019. \"Effects of Dietary Arginine Supplementation on Ureagenesis and Amino Acid Metabolism in Common Carp (Cyprinus carpio) Exposed to Ambient Ammonia.\" Aquaculture 511: 734209. https:// doi.org/10.1016/j.aquaculture.2019.734209.\n\nReferences\n\nHoseinifar, S. H., Y. Z. Sun, and C. M. Caipang. 2017. \"Short-Chain Fatty Acids as Feed Supplements for Sustainable Aquaculture: An Updated View.\" Aquaculture Research 48: 1380-1391. https://doi.org/10. 1111/are.13239.\n\nReferences\n\nHu, C., F. Li, Y. Duan, Y. Yin, and X. Kong. 2019. \"Glutamic Acid Supplementation Reduces Body Fat Weight in Finishing Pigs When Provided Solely or in Combination With Arginine and It Is Associated With Colonic Propionate and Butyrate Concentrations.\" Food & Function 10: 4693-4704. https://doi.org/10.1039/c9fo00520j.\n\nReferences\n\nIngebrigtsen, I. A., G. M. Berge, B. Ruyter, et al. 2014. \"Growth and Quality of Atlantic Cod (Gadus morhua) Fed With High and Low Fat Diets Supplemented With Glutamate.\" Aquaculture 433: 367-376. https://doi.org/10.1016/j.aquaculture.2014.06.036.\n\nReferences\n\nIp, Y. 2010. \"Ammonia Production, Excretion, Toxicity, and Defense in Fish: A Review.\" Frontiers in Physiology 1: 134. https://doi.org/10.3389/ fphys.2010.00134.",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "token_count": 582,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0081",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00165",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00166",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00167",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00168",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00169",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00170",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00171"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00165",
+          "start": 0,
+          "end": 289
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00166",
+          "start": 0,
+          "end": 355
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00167",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00168",
+          "start": 0,
+          "end": 163
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00169",
+          "start": 0,
+          "end": 188
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00170",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00171",
+          "start": 0,
+          "end": 112
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nEl Jeni, R., K. Ghedira, M. El Bour, S. Abdelhak, A. Benkahla, and B. Bouhaouala-Zahar. 2020. \"High-Quality Genome Sequence Assembly of R.A73 Enterococcus faecium Isolated From Freshwater Fish Mucus.\" BMC Microbiology 20, no. 1: 322. https://doi.org/10.1186/s12866-020-01980-8.\n\nReferences\n\nJiang, J., L. Yin, J. Y. Li, et al. 2017. \"Glutamate Attenuates Lipopolysaccharide-Induced Oxidative Damage and mRNA Expression Changes of Tight Junction and Defensin Proteins, Inflammatory and Apoptosis Response Signaling Molecules in the Intestine of Fish.\" Fish & Shellfish Immunology 70: 473-484. https://doi.org/10.1016/j.fsi.2017.09.035.\n\nReferences\n\nJiao, C., J. Zou, Z. Chen, et al. 2022. \"Dietary Glutamine Inclusion Regulates Immune and Antioxidant System, as Well as Programmed Cell Death in Fish to Protect Against Flavobacterium columnare Infec­ tion.\" Antioxidants 11: 44. https://doi.org/10.3390/antiox11010044.\n\nReferences\n\nKersten, S. 2014. \"Integrated Physiology and Systems Biology of PPARα.\" Molecular Metabolism 3: 354-371. https://doi.org/10.1016/j. molmet.2014.02.002.\n\nReferences\n\nKetterer, B. 1998. \"Glutathione S-Transferases and Prevention of Cel­ lular Free Radical Damage.\" Free Radical Research 28: 647-658. https:// doi.org/10.3109/10715769809065820.\n\nReferences\n\nKrishna, K. V., K. Koujalagi, R. U. Surya, M. P. Namratha, and A. Malaviya. 2022. \"Enterococcus species and their Probiotic Potential: Current Status and Future Prospects.\" Journal of Applied Biology & Biotechnology 11: 36-44. https://doi.org/10.7324/jabb.2023.110105-1.\n\nReferences\n\nKunitz, M. 1946. \"Crystalline Soybean Trypsin Inhibitor.\" Journal of General Physiology 29: 149-154.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 559,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0082",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00172",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00173",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00174",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00175",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00176",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00177",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00178"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00172",
+          "start": 0,
+          "end": 224
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00173",
+          "start": 0,
+          "end": 254
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00174",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00175",
+          "start": 0,
+          "end": 218
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00176",
+          "start": 0,
+          "end": 179
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00177",
+          "start": 0,
+          "end": 365
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00178",
+          "start": 0,
+          "end": 250
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nLi, K., X. Wei, X. Jiao, et al. 2023. \"Glutamine Metabolism Underlies the Functional Similarity of T Cells Between Nile Tilapia and Tetrapod.\" Advanced Science 10: 2201164. https://doi.org/10.1002/advs.202201164.\n\nReferences\n\nLi, L. Y., H. B. Lv, Z. Y. Jiang, et al. 2020. \"Peroxisomal ProliferatorActivated Receptor α-b Deficiency Induces the Reprogramming of Nutrient Metabolism in Zebrafish.\" Journal of Physiology 598: 4537-4553. https://doi. org/10.1113/jp279814.\n\nReferences\n\nLi, P., K. Mai, J. Trushenski, and G. Wu. 2009. \"New Developments in Fish Amino Acid Nutrition: Towards Functional and Environmentally Oriented Aquafeeds.\" Amino Acids 37: 43-53. https://doi.org/10.1007/ s00726-008-0171-1.\n\nReferences\n\nLi, R. Y., and H. H. P. Fang. 2009. \"Heterotrophic Photo Fermentative Hydrogen Production.\" Critical Reviews in Environmental Science and Technology 39: 1081-1108. https://doi.org/10.1080/10643380802009835.\n\nReferences\n\nLi, X., S. Zheng, and G. Wu. 2020. \"Nutrition and Metabolism of Glutamate and Glutamine in Fish.\" Amino Acids 52: 671-691. https:// doi.org/10.1007/s00726-020-02851-2.\n\nReferences\n\nLiu, J., K. Mai, W. Xu, Y. Zhang, H. Zhou, and Q. Ai. 2015. \"Effects of Dietary Glutamine on Survival, Growth Performance, Activities of Digestive Enzyme, Antioxidant Status and Hypoxia Stress Resistance of Half-Smooth Tongue Sole (Cynoglossus semilaevis Günther) Post Larvae.\" Aquaculture 446: 48-56. https://doi.org/10.1016/j.aquaculture. 2015.04.012.\n\nReferences\n\nLiu, Y., Z. Chen, J. Dai, et al. 2018. \"The Protective Role of Glutamine on Enteropathy Induced by High Dose of Soybean Meal in Turbot, Scophthalmus maximus L.\" Aquaculture 497: 510-519. https://doi.org/ 10.1016/j.aquaculture.2018.08.021.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 592,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0083",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00179",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00180",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00181",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00182",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00183",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00184"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00179",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00180",
+          "start": 0,
+          "end": 307
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00181",
+          "start": 0,
+          "end": 291
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00182",
+          "start": 0,
+          "end": 207
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00183",
+          "start": 0,
+          "end": 225
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00184",
+          "start": 0,
+          "end": 305
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nLivak, K. J., and T. D. Schmittgen. 2001. \"Analysis of Relative Gene Expression Data Using Real-Time Quantitative PCR and the 2 -ΔΔCT Method.\" Methods 25, no. 4: 402-408. https://doi.org/10.1006/meth. 2001.1262.\n\nReferences\n\nMacêdo, É., T. S. G. Franco, M. R. M. Natali, et al. 2021. \"Dietary Glutamine-Glutamate Supplementation Enhances Growth Performance and Intestinal Villi Development in Cage-Farmed Nile Tilapia Finger­ lings.\" Brazilian Journal of Animal Science 50: 1-10. https://doi.org/10. 37496/rbz5020200010.\n\nReferences\n\nMakowski, L., R. C. Noland, T. R. Koves, et al. 2009. \"Metabolic Profiling of PPARα -/- Mice Reveals Defects in Carnitine and Amino Acid Homeostasis That Are Partially Reversed by Oral Carnitine Supplemen­ tation.\" FASEB Journal 23: 586-604. https://doi.org/10.1096/fj.08-119420.\n\nReferences\n\nMalo, M. S., S. N. Alam, G. Mostafa, et al. 2010. \"Intestinal Alkaline Phosphatase Preserves the Normal Homeostasis of Gut Microbiota.\" Gut 59: 1476-1484. https://doi.org/10.1136/gut.2010.211706.\n\nReferences\n\nMcCauley, R., S. E. Kong, and J. Hall. 1998. \"Review: Glutamine and Nucleotide Metabolism Within Enterocytes.\" Journal of Parenteral and Enteral Nutrition 22: 105-111. https://doi.org/10.1177/ 0148607198022002105.\n\nReferences\n\nMerrifield, D. L., J. L. Balcázar, C. Daniels, et al. 2014. \"Indigenous Lactic Acid Bacteria in Fish and Crustaceans.\" In Aquaculture Nutri­ tion: Gut Health, Probiotics and Prebiotics, edited by D. L. Merrifield, E. Ringø, 128-168. Wiley-Blackwell. https://doi.org/10.1002/ 9781118897263.ch6.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 547,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0084",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00185",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00186",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00187",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00188",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00189",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00190"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00185",
+          "start": 0,
+          "end": 246
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00186",
+          "start": 0,
+          "end": 293
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00187",
+          "start": 0,
+          "end": 316
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00188",
+          "start": 0,
+          "end": 268
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00189",
+          "start": 0,
+          "end": 291
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00190",
+          "start": 0,
+          "end": 261
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nNewsholme, P., J. Procopio, M. M. R. Lima, T. C. Pithon-Curi, and R. Curi. 2003. \"Glutamine and Glutamate - Their Central Role in Cell Metabolism and Function.\" Cell Biochemistry and Function 21: 1-9. https://doi.org/10.1002/cbf.1003.\n\nReferences\n\nNing, L. J., A. Y. He, J. M. Li, et al. 2016. \"Mechanisms and Metabolic Regulation of PPARα Activation in Nile Tilapia (Oreochromis niloticus).\" Biochimica et Biophysica Acta (BBA)-Molecular and Cell Biology of Lipids 1861: 1036-1048. https://doi.org/10.1016/j.bbalip. 2016.06.005.\n\nReferences\n\nOsei, M. D., N. Addai-Kumi, R. Tawiah, et al. 2022. \"Assessing the Efficacy of Tricaine Methanesulfonate (MS-222) on Sedation of Nile Tilapia (Oreochromis niloticus) Fingerlings During Transportation.\" International Journal of Biology Sciences 4: 30-34. https://doi.org/10. 33545/26649926.2022.v4.i2a.72.\n\nReferences\n\nPedrazzani, A. S., M. H. Quintiliano, F. Bolfe, E. C. d O. Sans, and C. F. M. Molento. 2020. \"Tilapia On-Farm Welfare Assessment Protocol for Semi-Intensive Production Systems.\" Frontiers in Veterinary Science: 7. https://doi.org/10.3389/fvets.2020.606388.\n\nReferences\n\nPereira, R. T., P. V. Rosa, and D. M. Gatlin. 2017. \"Glutamine and Arginine in Diets for Nile Tilapia: Effects on Growth, Innate Immune Responses, Plasma Amino Acid Profiles and Whole-Body Composition.\" Aquaculture 473: 135-144. https://doi.org/10.1016/j.aquaculture.2017.01.033.\n\nReferences\n\nPeres, H., J. M. A. Freitas, P. L. P. Carvalho, et al. 2022. \"Growth Performance and Metabolic Responses of Nile Tilapia Fed Diets With Different Protein to Energy Ratios.\" Aquaculture 547: 737493. https:// doi.org/10.1016/j.aquaculture.2021.737493.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0085",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00191"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00191",
+          "start": 0,
+          "end": 266
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPetit, J., I. de Bruijn, M. R. G. Goldman, et al. 2022. \"β-Glucan-Induced Immuno-Modulation: A Role for the Intestinal Microbiota and Short-Chain Fatty Acids in Common Carp.\" Frontiers in Immunology 12: 761820. https:// doi.org/10.3389/fimmu.2021.761820.",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 96,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0086",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00192",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00193",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00194",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00195",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00196",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00197",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00198",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00199"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00192",
+          "start": 0,
+          "end": 150
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00193",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00194",
+          "start": 0,
+          "end": 163
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00195",
+          "start": 0,
+          "end": 185
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00196",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00197",
+          "start": 0,
+          "end": 195
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00198",
+          "start": 0,
+          "end": 342
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00199",
+          "start": 0,
+          "end": 195
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nProphet, E. B., B. Mills, J. B. Arrington, and L. H. Sobin. 1992. Labo­ ratory Methods in Histotechnology. American Register of Pathology.\n\nReferences\n\nQu, F., Z. Liu, Y. Hu, et al. 2019. \"Effects of Dietary Glutamine Supplementation on Growth Performance, Antioxidant Status and Intestinal Function in Juvenile Grass Carp (Ctenopharyngodon idella).\" Aquaculture Nutrition 25: 609-621. https://doi.org/10.1111/ anu.12883.\n\nReferences\n\nRader, B. A. 2017. \"Alkaline Phosphatase, an Unconventional Immune Protein.\" Frontiers in Immunology 8: 897. https://doi.org/10.3389/ fimmu.2017.00897.\n\nReferences\n\nRayner, C. J. 1985. \"Protein Hydrolysis of Animal Feeds for Amino Acid Content.\" Journal of Agricultural and Food Chemistry 33: 722-725. https://doi.org/10.1021/jf00064a039.\n\nReferences\n\nSabat, R., G. Grütz, K. Warszawska, et al. 2010. \"Biology of Interleukin-10.\" Cytokine & Growth Factor Reviews 21: 331-344. https://doi.org/10. 1016/j.cytogfr.2010.09.002.\n\nReferences\n\nSanderson, I. R., and Y. He. 1994. \"Nucleotide Uptake and Metabolism by Intestinal Epithelial Cells.\" Journal of Nutrition 124: 131S-137S. https://doi.org/10.1093/jn/124.suppl_1.131s.\n\nReferences\n\nSchamber, C. R., W. R. Boscolo, M. R. M. Natali, M. Michelato, V. R. B. Furuya, and W. M. Furuya. 2014. \"Growth Performance and Bone Mineralization of Large Nile Tilapia (Oreochromis niloticus) Fed Graded Levels of Available Phosphorus.\" Aquaculture International 22: 1711-1721. https://doi.org/10.1007/S10499-014-9776-4/tables/5.\n\nReferences\n\nTran, N. T., Z. Li, S. Wang, et al. 2020. \"Progress and Perspectives of Short-Chain Fatty Acids in Aquaculture.\" Reviews in Aquaculture 12: 283-298. https://doi.org/10.1111/raq.12317.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 592,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0087",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00200",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00201",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00202",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00203"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00200",
+          "start": 0,
+          "end": 186
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00201",
+          "start": 0,
+          "end": 308
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00202",
+          "start": 0,
+          "end": 174
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00203",
+          "start": 0,
+          "end": 326
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nTuin, A., K. Poelstra, A. De Jager-Krikken, et al. 2009. \"Role of Alkaline Phosphatase in Colitis in Man and Rats.\" Gut 58: 379-387. https://doi. org/10.1136/gut.2007.128868.\n\nReferences\n\nVelázquez-Villegas, L. A., T. Charabati, A. V. Contreras, G. Alemán, N. Torres, and A. R. Tovar. 2016. \"PPAR-α Downregulates Hepatic Glutaminase Expression in Mice Fed Diets With Different Protein: Carbohydrate Ratios.\" Journal of Nutrition 146: 1634-1640. https://doi. org/10.3945/jn.116.232868.\n\nReferences\n\nWalter, H. E. 1984. \"Proteases and Their Inhibitors. 2. 15. 2 Method with Haemoglobin, Casein and Azocoll as Substrate.\" Methods of Enzymatic Analysis 5: 270-277.\n\nReferences\n\nWang, M., E. Li, Y. Huang, et al. 2025. \"Dietary Supplementation With Glutamate Enhanced Antioxidant Capacity, Ammonia Detoxification and Ion Regulation Ability in Nile Tilapia (Oreochromis niloticus) Exposed to Acute Alkalinity Stress.\" Aquaculture 594: 741360. https:// doi.org/10.1016/j.aquaculture.2024.741360.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 352,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0088",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00204",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00205",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00206",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00207",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00208",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00209"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00204",
+          "start": 0,
+          "end": 272
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00205",
+          "start": 0,
+          "end": 314
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00206",
+          "start": 0,
+          "end": 289
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00207",
+          "start": 0,
+          "end": 268
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00208",
+          "start": 0,
+          "end": 266
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00209",
+          "start": 0,
+          "end": 265
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nWasinski, F., M. F. Gregnani, F. H. Ornellas, et al. 2014. \"Lymphocyte Glucose and Glutamine Metabolism as Targets of the Anti-Inflammatory and Immunomodulatory Effects of Exercise.\" Mediators of Inflammation 2014: 326803. https://doi.org/10.1155/ 2014/326803.\n\nReferences\n\nWu, Q. J., C. Jiao, Z. H. Liu, et al. 2021. \"Effect of Glutamine on the Growth Performance, Digestive Enzyme Activity, Absorption Function, and Mrna Expression of Intestinal Transporters in Heat-Stressed Chickens.\" Research in Veterinary Science 134: 51-57. https://doi.org/ 10.1016/j.rvsc.2020.12.002.\n\nReferences\n\nWu, S., C. Duan, L. Kong, et al. 2021. \"Interleukin-10 (IL-10) Par­ ticipates in Host Defense Against Bacterial Pathogens and Promotes IgM Antibody Production in Nile Tilapia (Oreochromis niloticus).\" Aquaculture 531: 735829. https://doi.org/10.1016/j.aquaculture. 2020.735829.\n\nReferences\n\nYan, Y., B. Xu, B. Yin, et al. 2020. \"Modulation of Gut Microbial Com­ munity and Metabolism by Dietary Glycyl-Glutamine Supplementation May Favor Weaning Transition in Piglets.\" Frontiers in Microbiology 10: 3125. https://doi.org/10.3389/fmicb.2019.03125.\n\nReferences\n\nYang, S., X. Tang, X. Sheng, J. Xing, and W. Zhan. 2019. \"Analysis of the Role of IL-10 in the Phagocytosis of MIgM + B Lymphocytes in Flounder (Paralichthys olivaceus).\" Fish & Shellfish Immunology 92: 813-820. https://doi.org/10.1016/j.fsi.2019.06.059.\n\nReferences\n\nYao, Y. F., M. Jiang, H. Wen, F. Wu, W. Liu, J. Tian, et al. 2014. \"Dietary Phosphorus Requirement of GIFT Strain of Nile Tilapia Oreochromis ni­ loticus Reared in Freshwater.\" Aquaculture Nutrition 20, no. 3: 273-280. https://doi.org/10.1111/anu.12075.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 580,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0089",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00210"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00210",
+          "start": 0,
+          "end": 215
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nYilmaz, P., L. W. Parfrey, P. Yarza, et al. 2014. \"The SILVA and \"All-Species Living Tree Project (LTP)\" Taxonomic Frameworks.\" Nucleic Acids Research 42: D643-D648. https://doi.org/10.1093/nar/ gkt1209.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 80,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0090",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00211",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00212"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00211",
+          "start": 0,
+          "end": 151
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00212",
+          "start": 0,
+          "end": 303
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nYong, J. M. 1967. \"Origins of Serum Alkaline Phosphatase.\" Journal of Clinical Pathology 20: 647-653. https://doi.org/10.1136/JCP.20.4.647.\n\nReferences\n\nZhao, Y., Y. Hu, X. Q. Zhou, et al. 2015. \"Effects of Dietary Gluta­ mate Supplementation on Growth, Performance, Digestive Enzyme Activities and Antioxidant Capacity in Intestine of Grass Carp (Ctenopharyngodon idella).\" Aquaculture Nutrition 21: 935-941. https://doi.org/10.1111/anu.12215.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 151,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:SEM_0091",
+      "source_chunk_ids": [
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00213",
+        "document_10_1111_jpn_70086_8c0b3d30ba1a:00214"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00213",
+          "start": 0,
+          "end": 116
+        },
+        {
+          "source_chunk_id": "document_10_1111_jpn_70086_8c0b3d30ba1a:00214",
+          "start": 0,
+          "end": 80
+        }
+      ],
+      "section_path": [
+        "Supporting Information"
+      ],
+      "type": "text",
+      "text": "Supporting Information\n\nAdditional supporting information can be found online in the Supporting Information section.\n\nSupporting Information\n\nSupporting File: jpn70086-sup-0001-Additional_file.docx.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 39,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

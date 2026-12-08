@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_antiox12020406.pdf",
+  "journal": "Antioxidants",
+  "doi": "10.3390/antiox12020406",
+  "title": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery",
+  "keywords": "shrimp by-products",
+  "authors": "Ana Cristina De Aguiar Saldanha Pinheiro; Francisco J. Martí-Quijal; Francisco J. Barba; Ana M. Benítez-González; Antonio J. Meléndez‐Martínez; Juan Manuel Castagnini; Silvia Tappi; Pietro Rocculi",
+  "year": 2023,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 44,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+  "pdf_sha256": "f96abea9d04e26ec0aa0d045acb9e240097d9c502f1b8a63796cec1629ea8ae3",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "a3d4a750122c37d5e054f323b87f82d0ede7a610e16fdc86372215e1a34be272"
+}

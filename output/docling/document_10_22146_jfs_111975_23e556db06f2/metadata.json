@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.22146_jfs.111975.pdf",
+  "journal": "Jurnal Perikanan Universitas Gadjah Mada",
+  "doi": "10.22146/jfs.111975",
+  "title": "Field Testing of Multispecies Probiotics on Health Status, Water Quality, and Productivity of Pacific White Shrimp (Litopenaeus vannamei)",
+  "keywords": "shrimp probiotics; multispecies probiotics; Litopenaeus vannamei; shrimp aquaculture; water quality; production performance; Vibrio parahaemolyticus; molasses; field-scale application",
+  "authors": "Lindah Erlia Safira Siregar; Sinung Rahardjo; Tb. Haeru Rahayu; Putu Angga Wiradana",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 55,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_22146_jfs_111975_23e556db06f2",
+  "pdf_sha256": "0268198c31b4d8bdb1609310576df0778a1a92e5e9eef251e5a50e36c0dd1db6",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "8c636b6a94590aee75ad1c3d7d59da2165f3da0b7cf6d81088614f8ab9512e1e"
+}

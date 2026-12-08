@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1007_s11270-021-05075-6.pdf",
+  "journal": "Water Air & Soil Pollution",
+  "doi": "10.1007/s11270-021-05075-6",
+  "title": "Toxicity of Atrazine to Marine Invertebrates Under Flow-Through Conditions—Eastern Oyster (Crassostrea virginica) and Mysid Shrimp (Americamysis bahia)",
+  "keywords": "shrimp by-products",
+  "authors": "Richard A. Brain; Julie C. Anderson; Mark L. Hanson",
+  "year": 2021,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 58,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1007_s11270_021_05075_6_57a1441035f5",
+  "pdf_sha256": "583bc0d70f9ef54c6a3e862cfa74d0fedfe1b87f9699939cf93981f053d1be18",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "b589ffddd79e97882bf69466795c5a133dd6a1cac2e83327602ca1614e47f5b1"
+}

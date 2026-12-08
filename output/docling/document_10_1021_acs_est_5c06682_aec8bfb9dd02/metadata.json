@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1021_acs.est.5c06682.pdf",
+  "journal": "Environmental science & technology",
+  "doi": "10.1021/acs.est.5c06682",
+  "title": "Shellfish Aquaculture Complements Nutrient Reduction in Mitigating Climate-Exacerbated Coastal Hypoxia.",
+  "keywords": "aquaculture",
+  "authors": "Yu L; Gan J; Li D; Cheng W; Zhang Y; Kung H; Hui C; Chen Z",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 40,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1021_acs_est_5c06682_aec8bfb9dd02",
+  "pdf_sha256": "078adcc3b71d6e88a8a9e5c583488cbd272d168e16ca29a1f4b51db567bd75f3",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "ed4bee3dec0579df4275511afd4aed9bc3c0c1dd6a10bf9518d58dc36adfb022"
+}

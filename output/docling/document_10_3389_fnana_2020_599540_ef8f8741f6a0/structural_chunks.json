@@ -1,0 +1,1616 @@
+[
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00001",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Edited by:"
+    ],
+    "content_type": "text",
+    "text": "Edited by:\n\nYun-Qing Li, Fourth Military Medical University, China",
+    "source_pages": [
+      1
+    ],
+    "token_count": 15
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00002",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Reviewed by:"
+    ],
+    "content_type": "text",
+    "text": "Reviewed by:\n\nJean-Pierre Hornung, University of Lausanne, Switzerland Adhil Bhagwandin, University of Cape Town, South Africa Jing Huang, Fourth Military Medical University,",
+    "source_pages": [
+      1
+    ],
+    "token_count": 38
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00003",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Reviewed by:"
+    ],
+    "content_type": "text",
+    "text": "Reviewed by:\n\nChina",
+    "source_pages": [
+      1
+    ],
+    "token_count": 4
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00004",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "*Correspondence:"
+    ],
+    "content_type": "text",
+    "text": "*Correspondence:\n\nTomoko Soga tomoko.soga@monash.edu",
+    "source_pages": [
+      1
+    ],
+    "token_count": 17
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00005",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "*Correspondence:"
+    ],
+    "content_type": "text",
+    "text": "*Correspondence:\n\nReceived: 27 August 2020",
+    "source_pages": [
+      1
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00006",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "*Correspondence:"
+    ],
+    "content_type": "text",
+    "text": "*Correspondence:\n\nAccepted: 21 December 2020",
+    "source_pages": [
+      1
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00007",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "*Correspondence:"
+    ],
+    "content_type": "text",
+    "text": "*Correspondence:\n\nPublished: 11 March 2021",
+    "source_pages": [
+      1
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00008",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Citation:"
+    ],
+    "content_type": "text",
+    "text": "Citation:\n\nSoga T, Nakajima S and Parhar IS (2021) Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus). Front. Neuroanat. 14:599540.",
+    "source_pages": [
+      1
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00009",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Citation:"
+    ],
+    "content_type": "text",
+    "text": "Citation:\n\ndoi: 10.3389/fnana.2020.599540",
+    "source_pages": [
+      1
+    ],
+    "token_count": 19
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00010",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)"
+    ],
+    "content_type": "text",
+    "text": "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)\n\nTomoko Soga*, Shingo Nakajima and Ishwar S. Parhar",
+    "source_pages": [
+      1
+    ],
+    "token_count": 55
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00011",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)"
+    ],
+    "content_type": "text",
+    "text": "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)\n\nBrain Research Institute Monash Sunway (BRIMS), Jeffery Cheah School of Medicine and Health Sciences, Monash University Malaysia, Selangor, Malaysia",
+    "source_pages": [
+      1
+    ],
+    "token_count": 70
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00012",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)"
+    ],
+    "content_type": "text",
+    "text": "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)\n\nRepressor element-1 silencing transcription factor (REST) is highly expressed in the dorsal raphe where serotonin (5-hydroxytryptamine, 5-HT) neurons are located. REST works as a transcription factor for the 5-HT receptor and tryptophan hydroxylase two-gene expression. We hypothesized that REST is co-expressed in 5-HT neurons, which, if demonstrated, would be useful to understand the mechanism of 5-HT dysfunction-related disorders such as negative emotions and depression. Therefore, the present study was designed to examine the expression of the REST gene in the brain (forebrain, midbrain, and hindbrain) of adult male Nile tilapia (Oreochromis niloticus) using rt-PCR. Besides, using immunocytochemistry, co-localization of the REST gene was examined in 5-HT neurons and with neuronal-/glial-cell markers. We found a high expression of the REST gene in the midbrain region of the dorsal raphe, an area of 5-HT neurons. Double-label immunocytochemistry showed neuron-specific expression of REST co-localized in 5-HT neurons in the dorsal and ventral parts of the periventricular pretectal nucleus, paraventricular organ, and dorsal and medial raphe nucleus. Since midbrain 5-HT neurons express REST, we speculate that REST may control 5-HT neuronal activity related to negative emotions, including depression.",
+    "source_pages": [
+      1
+    ],
+    "token_count": 334
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00013",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)"
+    ],
+    "content_type": "text",
+    "text": "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus)\n\nKeywords: REST, neuron-retrictive silencer factor, serotonin neuron, hindbrain, midbrain area",
+    "source_pages": [
+      1
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00014",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "INTRODUCTION"
+    ],
+    "content_type": "text",
+    "text": "INTRODUCTION\n\nRepressor element 1 silencing transcription factor (REST), also known as neuron-restrictive silencing factor (NRSF), shows gene silencing transcription activities of target genes, which contain the repressor element-1 (RE-1) binding site (Calderone et al., 2003; Bruce et al., 2004; Schiffer et al., 2014). In neurons, REST regulates the transcription of hundreds of neuronal genes, including genes that encode for neurotransmitter receptors, transporters, neurotrophic receptors, and genes that encode for proteins involved in vesicular function, axonal guidance, and ion channels (Bruce et al., 2004). Studies have implicated changes in the expression of REST, as well as REST-dependent genes, in the specific brain regions and several brain diseases, including Alzheimer's disease, Huntington disease, Parkinson's disease, ischemia, epilepsy, and depression (Goswami et al., 2010; Baldelli and Meldolesi, 2015).",
+    "source_pages": [
+      1,
+      2
+    ],
+    "token_count": 211
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00015",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "INTRODUCTION"
+    ],
+    "content_type": "text",
+    "text": "INTRODUCTION\n\nPrevious studies have indicated that REST affords neuroprotective function in several cellular signaling pathways, leading to neuronal cell survival (Song et al., 2017). On the other hand, reduced nuclear REST gene expression in the aging human brain and patients with Alzheimer's disease (Lu et al., 2014; Meyer et al., 2019) induces cell death-related genes and loss of neurons, which leads to cognitive dysfunction and neurodegenerative disease (Hwang and Zukin, 2018).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00016",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "INTRODUCTION"
+    ],
+    "content_type": "text",
+    "text": "INTRODUCTION\n\nThere is growing evidence that alteration of REST gene expression is one of the key components of stress and the pathophysiology of depression, aberrant REST, and REST-associated genes (Otsuki et al., 2010; Soga et al., 2020). Clinical study reports female depressed patients to show higher expression of REST gene in the dorsal raphe neurons (Goswami et al., 2010). In the serotonin (5-hydroxytryptamine, 5-HT) system, REST inhibitory effect regulates 5-HT1A receptor gene expression by binding to the RE-1 site in the 5-HT1A promoter region (Lemonde et al., 2004). Thus, increased REST mRNA levels suppress 5-HT1A expression in the dorsal raphe of patients who suffer from depression (Goswami et al., 2010). Besides, REST regulates the promoter activity of the tryptophan hydroxylase-2 (TPH2) gene in raphe 5-HT biosynthesis (Patel et al., 2007; Gentile et al., 2012; Nawa et al., 2017). Although the cellular localization of REST in neurons and astrocytes has been reported (Abrajano et al., 2009a,b; Prada et al., 2011; Pajarillo et al., 2020), the expression of REST in 5-HT neurons and their cellular function in 5-HT related mental disorders remain poorly understood.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 315
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00017",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "INTRODUCTION"
+    ],
+    "content_type": "text",
+    "text": "INTRODUCTION\n\nThe Nile tilapia, Oreochromis niloticus, is an emerging model for social neuroscience due to its well-characterized behaviors, physiology, and neuroendocrine systems (Meek, 1998; Uchida et al., 2005; Higuchi et al., 2018; Lim et al., 2020). In particular, social behavior in the Nile tilapia is well studied; the change in body color, relative to social rank, triggered by dynamic social interactions is an excellent feature in understanding brain chemistry changes in different social statuses (Ogawa et al., 2006; Lim et al., 2020). In tilapia brain, there are three 5-HT neuronal populations: the paraventricular organ (PVO), the dorsal and ventral periventricular pretectal nuclei (PPd and PPv), and the superior and inferior raphe (SR and IR; Cham et al., 2018; Higuchi et al., 2018).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 210
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00018",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "INTRODUCTION"
+    ],
+    "content_type": "text",
+    "text": "INTRODUCTION\n\nIn this study, we investigated the expression of the REST gene in 5-HT neurons. We first determined the REST gene expression pattern in micro-dissected brain regions (forebrain, midbrain, and hindbrain) of the male Nile tilapia by rt-PCR. Next, we studied whether the REST gene is expressed in neurons or glial cells. Finally, REST-positive cells were localized in the midbrain and co-localized with 5-HT neurons using double-label in situ hybridization (ISH) and immunohistochemistry (ICC). The identification of REST in 5-HT neurons will serve as an initial step for our future study to understand the involvement of serotonergic regulation of negative emotions such as depression and fear.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 150
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00019",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Animals"
+    ],
+    "content_type": "text",
+    "text": "Animals\n\nSexually matured male Nile tilapia fish (Oreochromis niloticus) were used in this experiment (n = 11). All animals were kept in standard fish tanks (size: H90 × W25 × D25 cm) with 10-20 fish per tank under standard housing conditions: lighting (14-h light: 10-h dark cycle), freshwater aquaria maintained at 28 ± 0.5 ◦ C, equipped with circulating water system, and given aeration regularly. Cichlid food pellets [Star feed TP-1, Star Feedmis (M) Sdn Bhd] were given thrice a day. Samples were used for histological studies such as ISH (n = 6) and double ISH and ICC (n = 5). All experimental procedures were approved and conducted according to the guidelines of Monash University Animal Ethics Committee, AEC (approval: MARP/2015/109, MARP/2015/180).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 206
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00020",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Preparation of Brain Samples"
+    ],
+    "content_type": "text",
+    "text": "Preparation of Brain Samples\n\nAdult male fish were anesthetized with 0.02% benzocaine (Sigma-Aldrich, St. Louis, MO, USA), and the brains were collected and immediately frozen in Tissue-Tek® O.C.T. Compound (Sakura Finetek USA, Inc., Torrance, CA, USA) for brain microdissection, then stored at -80 ◦ C until use. Microdissected brain samples were prepared using a cryostat (Cham et al., 2017). Briefly, frozen coronal sections (60 µm) were taken from the cryostat (Leica CM1860) followed by mounting onto microscope slides (Sail Boat Lab Company, Zhejiang, China). Tissues were collected by a 200-µl pipette tip and immersed into TRIzol (Thermo Fisher Scientific, Waltham, MA, USA). Based on our previous studies, brain regions were targeted and collected as follows: telencephalon (∼55 sections), pre-optic area (∼20 sections), optic tectum (∼65 sections), midbrain (∼10 sections), hypothalamus (∼50 sections), cerebellum (∼80 sections), and hindbrain (∼85 sections; Cham et al., 2017).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 274
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00021",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "RNA Extraction and cDNA Synthesis"
+    ],
+    "content_type": "text",
+    "text": "RNA Extraction and cDNA Synthesis\n\nRNA extraction and cDNA preparation were performed according to Higuchi et al. (2018). Briefly, each brain sample was homogenized with 200 µl TRIzol to extract total RNA. Forty microliter of chloroform was added at 1:5 of the original volume of TRIzol. Then, the tube was incubated for 3 min at room temperature (RT) followed by the centrifugation for 15 min at 12,000 g at 4 ◦ C. To precipitate RNA, only the colorless supernatant was moved to a new tube and admixed with 100 µl of isopropyl alcohol. After the incubation for 10 min at RT, the tube was centrifuged for 15 min at 12,000 g at 4 ◦ C. At the final step, the RNA pellet washing step was done twice with 75% ethanol and resolved in 20 µl Ultrapure Milli-Q water after drying. Each RNA sample (1,000 ng/µl) was translated into cDNA with High capacity cDNA Reverse Transcription Kit (Applied Biosystems, Foster City, CA, USA), following the manufacturer's protocol. The PCR conditions for all reactions were as follows: for 10 min at 25 ◦ C; for 120 min at 37 ◦ C, and for 5 min at 85 ◦ C. The cDNA was kept at -20 ◦ C until use.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 319
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00022",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Real-Time PCR"
+    ],
+    "content_type": "text",
+    "text": "Real-Time PCR\n\nThe quantification of REST and β-actin mRNA was performed using forward and reverse primers according to the GenBank sequence (Table 1). Both genes were cloned in the pGEM-T Easy Vector plasmid (Promega, Madison, WI, USA). After cloning, the sequencing of the cloned Nile tilapia REST (92 bp) and β-actin (120 bp) fragment was conducted with BigDye Terminator v3.1 Cycle Sequencing kit (Applied Biosystems, Foster City, CA, USA) in 3310 Genetic Analyzer (Applied Biosystems, Foster City, CA, USA). The PCR was carried out using SensiFAST SYBR Hi-ROX Kit (Bioline, Taunton, MA, USA), and the PCR mixture (10 µl) contained 0.2 µM primers and 1 µl cDNA. The PCR conditions for all reactions were as follows: for 2 min at 95 ◦ C; 40 cycles for 5 s at 95 ◦ C and 30 s at 60 ◦ C, and a final dissociation step for melting curve analysis. The results were analyzed by the ∆∆Ct method using β-actin as the reference gene. The absolute copy number of REST mRNA was also determined. The plasmid comprising the REST gene was diluted continuously to concentrations of 10 9 , 10 8 , 10 7 , 10 6 , 10 5 , 10 4 , and 10 3 copy/µl, which were used as standards for quantification.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 337
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00023",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "RNA Probe Synthesis"
+    ],
+    "content_type": "text",
+    "text": "RNA Probe Synthesis\n\nPrimer design was conducted for RNA probe synthesis as complementary to nucleotides 846-1327 of Nile tilapia REST mRNA from whole-brain cDNA (Supplementary Table 1). pGEM-T Easy Vector was used to clone the Nile tilapia REST gene fragment (482 bp). The fragment sequence was by 3310 Genetic Analyzer. Antisense and sense REST RNA probes were prepared from SalI and NcoI linearized pGEM T-Easy/REST plasmid by T7 and SP6 RNA polymerases, respectively. DIG-RNA labeling mix (Roche Diagnostic, Risch-Rotkreuz, Switzerland) was used for REST riboprobe preparation. The transcription mixture (10 µl) consisted of linearized plasmid (5 µl), T7 or SP6 polymerase (0.5 µl), transcription-optimized 5× buffer (2 µl), 100 mM DTT (1 µl), DIG RNA labeling mix (1 µl), and RNase inhibitor (0.5 µl) which was incubated at 37 ◦ C for 2 h. Labeled probes were purified twice by adding 100% ethanol and was dissolved in 30 µl of ultrapure Milli-Q.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 265
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00024",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "ISH Using DIG-Labeled RNA Probe"
+    ],
+    "content_type": "text",
+    "text": "ISH Using DIG-Labeled RNA Probe\n\nAdult male tilapia fish brain tissues were collected and fixed with 4% paraformaldehyde for 6 h at 4 ◦ C, followed by cryoprotection with 20% sucrose overnight. The brain samples were embedded in a frozen section compound and coronally sectioned in 15-µm slices using a cryostat. Silane-coated slides (Muto Pure Chemicals, Tokyo, Japan) were used for mounting sections. Approximately 160-170 coronal sections (15 µm) were cut, and alternate sections were collected onto a different slide from -0.2 Bregma point (Soga et al., 2012), including the whole midbrain area.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 153
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00025",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "ISH Using DIG-Labeled RNA Probe"
+    ],
+    "content_type": "text",
+    "text": "ISH Using DIG-Labeled RNA Probe\n\nCollected sections were permeabilized with 0.2 M HCl at RT for 10 min, followed by digestion with proteinase K (1 µg/ml) at 37 ◦ C for 15 min. Tissues were hybridized with DIG-labeled probes (0.2 ng/1 ml of hybridization buffer) and incubated in sealed humidity chambers overnight at 50 ◦ C in the dark for hybridization. Next, slides were washed for 20 min in 2× SSC at RT, two times of 2× SSC wash for 20 min at 55 ◦ C, and two times of 0.1× SSC wash for 20 min at 55 ◦ C. A series of SSC washes were followed by blocking with 2% normal sheep serum (NSS) before incubating slides with alkaline phosphatase (AP)-conjugated anti-DIG antibody (1:500 dilution; Roche Diagnostic, Risch-Rotkreuz, Switzerland) to detect DIG-labeled RNA probes. Color change reaction was performed using 4-nitro blue tetrazolium and 5-bromo-4-chloro-3-indolyl-phosphate (NBT/BCIP; Roche Diagnostics, Risch-Rotkreuz, Switzerland). Color formation was stopped in tap water.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 286
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00026",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "ISH Using DIG-Labeled RNA Probe"
+    ],
+    "content_type": "text",
+    "text": "ISH Using DIG-Labeled RNA Probe\n\nA Nikon Eclipse 50i light microscope (Nikon, Tokyo, Japan) was used to confirm ISH signals. Magnified images from each section were taken by a digital cool CCD camera (D5-F1; Nikon), and the whole-view section images were taken using Zeiss MIRAX MIDI Slide Scanner (Carl Zeiss, Oberkochen, Germany) with a Panasonic scanner Nikon-30 Confocal microscope (C1si, Nikon Instruments, Tokyo, Japan). The number of REST mRNA-positive cells was subjectively determined as follows: ++++ (very high), +++ (high), ++ (moderate), + (low) in each area.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 141
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00027",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double ISH and Immunocytochemistry (ICC)"
+    ],
+    "content_type": "text",
+    "text": "Double ISH and Immunocytochemistry (ICC)\n\nAdult male tilapia fish was anesthetized with 0.02% benzocaine, and the brain tissues were prepared according to the procedure above. ICC was performed immediately, followed by the ISH process. After SSC washing steps and blocking with 2% NSS in the ISH process, brain sections were incubated with horseradish peroxidase (HRP)-conjugated anti-DIG antibody (1:500, Roche Diagnostic, Risch-Rotkreuz, Switzerland). The primary antibody was detected with Alexa Fluor 594-Tyramide conjugate (1:100 dilution, T20935, Life Technologies, CA, USA) at RT for 30 min. Then, the brain sections were incubated with three antibodies: primary monoclonal mouse anti-HuC/D antibody (1:500, A21271, RRID: AB_221448, Thermo Fisher Scientific, Waltham, MA, USA), primary polyclonal rabbit anti-Glial Fibrillary Acidic Protein (GFAP) antibody (1:500, Z0334, RRID: AB_10013382, Dako, Glostrup, Denmark), or primary polyclonal rabbit anit-5-HT antibody (1:1,000, 20,080, RRID: AB_572263, Immunostar, Hudson, WI, USA). The solution was prepared in 0.01 M PBS (pH 7.0) with 0.5% Triton-X and 2% normal goat serum and incubated for 24 h (HuC/D, GFAP antibody) or 48 h (anti-5-HT antibody) in sealed humidity chambers at 4 ◦ C. They were further incubated for 30 min at RT with biotinylated anti-mouse IgG (1:200, PK-6102, RRID: AB_2336821, Vectastain ABC Elite Kit, Vector Laboratories, CA, USA), or anti-rabbit IgG (1:200, PK-6101, RRID: AB_2336820, Vectastain ABC Elite Kit, Vector Laboratories, CA, USA) and then incubated with avidin-biotin-HRP reagent (1:50, Vectastain ABC Elite Kit, Vector Laboratories) for 45 min at RT. Sections were visualized by streptavidin-conjugated Alexa Fluor 488 (1:500, S32354, RRID: AB_2315383, Invitrogen Corporation, CA, USA).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 543
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00028",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double ISH and Immunocytochemistry (ICC)"
+    ],
+    "content_type": "caption",
+    "text": "Double ISH and Immunocytochemistry (ICC)\n\nFIGURE 1 | Repressor element-1 silencing transcription factor (REST) gene expression in the brain of adult male Nile tilapia. REST gene expression levels were examined in seven different brain areas, including the telencephalon, pre-optic area, optic tectum, midbrain, hypothalamus, cerebellum, and hindbrain in adult male Nile tilapia. Brain areas collected during microdissection (telencephalon, n = 5; pre-optic area, n = 6; optic tectum, n = 8; midbrain, n = 7; hypothalamus, n = 6; cerebellum, n = 5; and hindbrain, n = 5) for REST gene expression study. The number inside each column shows the sample size in the region. All data are shown as mean ± SEM.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 192
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00029",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double ISH and Immunocytochemistry (ICC)"
+    ],
+    "content_type": "text",
+    "text": "Double ISH and Immunocytochemistry (ICC)\n\nA fluorescence microscope (ECLIPS 90i, Nikon, Tokyo, Japan) equipped with a NIS-Element 3.0 Software was used to confirm double-ISH and ICC signals and take all images. Co-localization was examined using a confocal microscope (Nikon-30, ECRIPS C1si, Nikon, Tokyo, Japan). The images were scanned with XYZ-directions, and 3D confocal data was carefully observed to confirm fluorescence signals' overlap. The percentage of REST-positive 5-HT neurons in PVO, PPd, PPv, DRN, and MRN was determined using scanned images by a confocal microscope. The area of interest for each subject was defined as the area contained at 5-HT-immunoreactive cells. Cell counting of 5-HT neurons was performed manually based on observation from the selected images, which have a maxima 5-HT-immunoreactive cell number per section. A 5-HT neuron (green fluorescence) and REST staining (red fluorescence) in the 5-HT neuron were counted as positive if the cell bodies with well-defined borders contained detectable fluorescence staining. The total number of 5-HT neurons and the percentage of REST-positive 5-HT neurons were calculated. Nomenclature for the brain area was adopted from Ogawa et al. (2016) and Cham et al. (2017, 2018).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 297
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00030",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Data Analysis"
+    ],
+    "content_type": "text",
+    "text": "Data Analysis\n\nThe variations in the expression levels of REST genes were observed using the derived boxplot R-package 1 . Data analysis for real-time PCR was done by IBM SPSS Statistic version 23 (IBM, New York, NY, USA). One-way ANOVA was used to compare differences between different brain areas. Data are presented as means ± SEM. p < 0.05 was considered statistically different.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00031",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Data Analysis"
+    ],
+    "content_type": "text",
+    "text": "Data Analysis\n\n1 http://boxplot.tyerslab.com",
+    "source_pages": [
+      4
+    ],
+    "token_count": 12
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00032",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REST Gene Expression Levels in the Intact Brain"
+    ],
+    "content_type": "text",
+    "text": "REST Gene Expression Levels in the Intact Brain\n\nREST gene expression was examined in seven brain regions of the Nile tilapia: telencephalon, pre-optic area, optic tectum, midbrain, hypothalamus, cerebellum, and hindbrain. All the brain regions showed over 20,000 copy numbers of REST mRNA (telencephalon: 21,406.3 ± 5,436.4; optic tectum: 23,808.3 ± 5,726.4; pre-optic area: 65,319.3 ± 8,680.0; hypothalamus: 31,413.2 ± 9,528.0; cerebellum: 44,558.9 ± 18,721.1; hindbrain: 39,611.0 ± 7,514.4). REST mRNA levels were the highest in the midbrain compared to other brain regions (midbrain: 66,429.0 ± 11,028.2; Figure 1).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 218
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00033",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Localization of REST Positive Cells in the Midbrain"
+    ],
+    "content_type": "text",
+    "text": "Localization of REST Positive Cells in the Midbrain\n\nThe localization of REST-expressing cells was observed in the midbrain by ISH (Figure 2). The tilapia-specific anti-sense REST RNA probe showed clear cell staining in the midbrain, whereas the sense probe did not show hybridization signals",
+    "source_pages": [
+      4
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00034",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Localization of REST Positive Cells in the Midbrain"
+    ],
+    "content_type": "text",
+    "text": "Localization of REST Positive Cells in the Midbrain\n\n(Figures 2Bi,Ci). Furthermore, strong stainings were observed in the optic tectum (OT) mainly located in the stratum periventriculare (SPV), layer 2 of the semicircular torus (TS2), layer 3 of the semicircular torus (TS3), and oculomotor nucleus (NIII). REST-positive cells were also found in the dorsal (DTN) and rostral tegmental nucleus (RT). Besides, REST signals were seen in the perilemniscal nucleus (pL) and medial (MR) and superior nuclei of the nervus oculomotorius (SR; Figure 3). The size of REST-positive cells was 10-20 µm in diameter. Some very dense bigger-size cells (more than 30 µm in diameter) may be motor neurons judging from the morphological feature, at the SPV area in the OT (Figure 3A) and in the NIII (Figure 3G) and medial nucleus (Figure 3H). The distribution of REST-positive cells and the staining density in the midbrain is summarized in Table 1.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 249
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00035",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double Labeling of REST With Neuron-Astrocyte-Cell Markers"
+    ],
+    "content_type": "text",
+    "text": "Double Labeling of REST With Neuron-Astrocyte-Cell Markers\n\nDouble-ISH and ICC showed clear expression of REST co-localized with neuronal marker HuC/D in the dorsal and ventral periventricular pretectal nucleus (PPd and PPv), paraventricular organ nucleus (PVO), and dorsal raphe nucleus (DRN; Figure 4). The REST gene, although not all, was expressed in neuronal cells in the PPd, PPv, PVO, and DRN (Figures 4A,C,E,G). Correspondingly, double-ISH and ICC for REST with astrocyte marker GFAP showed the absence of REST mRNA in astroglial cells in the PPd, PPv, PVO, and DRN (Figures 4B,D,F,H).",
+    "source_pages": [
+      5
+    ],
+    "token_count": 169
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00036",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double Labeling of REST and 5-HT-Positive Cells"
+    ],
+    "content_type": "text",
+    "text": "Double Labeling of REST and 5-HT-Positive Cells\n\nDouble staining with ISH and immunofluorescence showed co-localization of REST mRNA in 5-HT cells in the periventricular region (PPd and PPv), paraventricular organ (PVO), and raphe nucleus (DRN and MRN; Figure 5). Not all 5-HT-positive neurons were REST positive in each nucleus. Our preliminary data of cell counts showed that the highest percentage of REST-positive 5-HT neurons in the raphe region and the lowest percentage of REST-positive 5-HT neurons were present in the PVO (24.8 ± 5.5% in PVO, 57.6 ± 3.3%",
+    "source_pages": [
+      5
+    ],
+    "token_count": 152
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00037",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double Labeling of REST and 5-HT-Positive Cells"
+    ],
+    "content_type": "table",
+    "text": "Double Labeling of REST and 5-HT-Positive Cells\n\nTABLE 1 | Distribution of repressor element-1 silencing transcription factor (REST)-positive cells in the midbrain of Nile tilapia, Oreochromis niloticus.\n\n| Brain region                 | Abbreviation   | REST-positive cells   |\n|------------------------------|----------------|-----------------------|\n| Mesencephalon (midbrain)     |                |                       |\n| Optic tectum                 | OT             | ++++                  |\n| Semicircular torus           |                |                       |\n| Semicircular torus (layer 2) | TS2            | +++                   |\n| Semicircular torus (layer 3) | TS3            | +                     |\n| Tegmentum                    |                |                       |\n| Dorsal tegmental nucleus     | DTN            | +                     |\n| Rostral tegmental nucleus    | RT             | ++                    |\n| Perilemniscal nucleus        | pL             | +                     |\n| Oculomotor nucleus           | NIII           | +++                   |\n| Medial nucleus               | MR             | ++                    |\n| Superior nucleus             | SR             | ++                    |\n\n++++ Very high; +++ high; ++ moderate; + low.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 259
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00038",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double Labeling of REST and 5-HT-Positive Cells"
+    ],
+    "content_type": "text",
+    "text": "Double Labeling of REST and 5-HT-Positive Cells\n\n++++ Very high; +++ high; ++ moderate; + low.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 26
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00039",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Double Labeling of REST and 5-HT-Positive Cells"
+    ],
+    "content_type": "text",
+    "text": "Double Labeling of REST and 5-HT-Positive Cells\n\nin the PPd, 64.0 ± 8.2% in PPv, 67.4 ± 6.9% in the DRN, and 76.1 ± 6.9% in the MRN).",
+    "source_pages": [
+      5
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00040",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Distribution of REST-Positive Cells in the Midbrain"
+    ],
+    "content_type": "text",
+    "text": "Distribution of REST-Positive Cells in the Midbrain\n\nReal-time quantitative analysis showed REST mRNA in all brain regions of the Nile tilapia. In particular, the midbrain expression level was high; therefore, we focused on REST expression in the midbrain in this study. The REST-positive cells were seen throughout the midbrain area. A large number of REST-positive cells are specifically observed in the optic tectum (TeO), layer 2 of the semicircular torus (TS2), and oculomotor nucleus (NIII). These three brain areas are critical processing centers for sensory information. In mammals, the corresponding homologous structures of TeO and TS are known as the superior colliculus and inferior colliculus, respectively (Meek, 1998). The superior colliculus receives visual inputs in the superficial layers, while the inferior colliculus is involved in auditory-somatosensory interaction.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 189
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00041",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Distribution of REST-Positive Cells in the Midbrain"
+    ],
+    "content_type": "text",
+    "text": "Distribution of REST-Positive Cells in the Midbrain\n\nOn the other hand, NIII regulates oculomotor nerve innervation of eye muscles (Ruchalski and Hathout, 2012). In fish, TeO is one of the largest brain structures with various motor functions such as swimming and avoidance behavior (Nevin et al., 2010; Mishra and Devi, 2014). It has been shown that electrical stimulation given to superior colliculus or inferior colliculus of rats induces fear- and anxiety-like behaviors (Melo et al., 1992; Coimbra and Brandão, 1997). There is a contribution of the tectal division of the midbrain (e.g., superior and inferior colliculus) and the periaqueductal gray in anxiety-like behavior (Brandão et al., 2003; Taylor et al., 2019). Furthermore, this midbrain circuitry is related to defensive behavior (Tovote et al., 2016) and locomotion speed (Caggiano et al., 2018). Thus, the presence of REST mRNA and REST-positive cells throughout the midbrain suggest that REST could be involved in the modulation of various functions such as emotional-, anxiety-, and depressive-like behaviors and sensory and motor activities associated with some of the midbrain nuclei. The expression and activities of REST have been shown to be different at specific brain regions in normal and pathological conditions (Kaneko et al., 2014; Lu et al., 2014; Hwang and Zukin, 2018). Besides, the cellular function-regulated REST is neuronal-type-dependent (Hwang and Zukin, 2018).",
+    "source_pages": [
+      5
+    ],
+    "token_count": 349
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00042",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Distribution of REST-Positive Cells in the Midbrain"
+    ],
+    "content_type": "text",
+    "text": "Distribution of REST-Positive Cells in the Midbrain\n\nBesides, the midbrain and hindbrain raphe nuclei are well-known 5-HT neuronal-containing regions in vertebrate species (Adell et al., 2002; Prasad et al., 2015). In teleost, raphe 5-HT neurons project their fibers to TeO, TS2, and NIII brain regions (Kaslin and Panula, 2001), which are highly dense REST areas, suggesting that REST may regulate 5-HT systemrelated responses.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 110
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00043",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nREST expression has been reported in glial cells, including astrocytes, microglia, oligodendrocytes (Abrajano et al., 2009a;",
+    "source_pages": [
+      5
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00044",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "caption",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nFIGURE 2 | Specificity of tilapia REST RNA probe in the midbrain. (A) Schematic diagram of midbrain coronal section in Nile tilapia brain with approximate brain regions. (B) In situ hybridization with anti-sense REST mRNA probe, showing a representative whole midbrain coronal section with approximate brain regions. (Bi) The higher magnification of (B). Arrow indicates REST-positive cells, and arrowhead may show motor neuron from the morphological feature. (C) In situ hybridization with a sense REST mRNA probe, showing a representative whole midbrain coronal section with approximate brain regions. (Ci) The higher magnification of panel (C). OT, optic tectum; EP, epiphysis; TS2, layer 2 of semicircular torus; TS3, layer 3 of semicircular torus; DT, dorsal terminal nucleus of accessory optic tract; MR, medial nucleus; SR, superior nucleus; Fu, nucleus of stria terminalis; RT, rostral tegmental nucleus; nPrGm, medial subdivision of the preglomerular nucleus; nDLL, diffuse nucleus of the lateral lobe; nILL, intermediate nucleus of the lateral lobe. Scale bars: (Bi,Ci); 50 µm.",
+    "source_pages": [
+      6
+    ],
+    "token_count": 275
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00045",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nPrada et al., 2011), in glioma (Ren et al., 2015; Li et al., 2017). The expression of REST in glial cells might depend on the physiological or developmental stage or a pathological condition of the animal, such as glioma in the brain. However, more studies on the cellular functions of REST in glial cells are required.",
+    "source_pages": [
+      6
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00046",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nIn our study, REST was co-localized in cells expressing HuC/D but not in cells expressing GFAP, which shows that REST is exclusively expressed in neurons and not in astrocytes in the brain of tilapia. In mammals, REST",
+    "source_pages": [
+      6
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00047",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nexpression has been reported in neurons in specific brain areas (Lu et al., 2014; Schiffer et al., 2014).",
+    "source_pages": [
+      6
+    ],
+    "token_count": 39
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00048",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nEmerging evidence has linked REST expression in specific neurons to cellular functions (Baldelli and Meldolesi, 2015) Recent studies have shown dopaminergic neurons to express REST, which activates the expression of dopamine-synthesizing enzyme tyrosine hydroxylase and thereby protects neurons against cell toxicity (Kawamura et al., 2019; Pajarillo et al., 2020). Therefore, we speculate that the expression of REST in the midbrain, in our study, might be co-expressed in some subpopulation of dopaminergic neurons. In addition to the midbrain, REST expression in the pre-optic area might be co-localized in gonadotropin hormone-releasing hormone (GnRH)-synthesizing neurons.",
+    "source_pages": [
+      6,
+      7
+    ],
+    "token_count": 169
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00049",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "caption",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nFIGURE 3 | Localization of REST-positive cells in the midbrain of male Nile tilapia. (A-I) High-magnification photomicrographs of REST-positive cells in midbrain regions. Arrow in panels (A-I) Indicates REST-positive cells. (A) The optic tectum. (B) Layer 2 of semicircular torus. (C) Layer 3 of semicircular torus. (D) Dorsal tegmental nucleus. (E) Rostral tegmental nucleus. (F) Perilemniscal nucleus. (G) Oculomotor nucleus. (H) Medial nucleus in oculomotor nerve. (I) Supervisor nucleus in the oculomotor nerve. Arrowhead in panel (A) shows very dense positive cells at the stratum periventriculare (SPV) in the optic tectum, and other arrowheads in panel (G), panel (H) may show motor neuron judging from the morphological feature. Scale bars: (A-I) 50 µm.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 230
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00050",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Expression of REST in Glial Cells and Neurons"
+    ],
+    "content_type": "text",
+    "text": "Expression of REST in Glial Cells and Neurons\n\nIndeed, a recent study has shown REST co-expressed in GnRH neurons, which increases the functional expression of calcium channels and reduces their migratory potential (Antoniotti et al., 2016). The chemical nature of REST-positive neurons in the pre-optic and midbrain areas needs to be identified. This would help to elucidate the cellular function of REST in these neurons.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00051",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nThe expression of REST was seen in many nuclei throughout the midbrain and hindbrain areas as well as co-expression in 5-HT neuronal populations (PPd, PPv, PVO, DRN, and MRN).",
+    "source_pages": [
+      7
+    ],
+    "token_count": 55
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00052",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "caption",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nFIGURE 4 | Double-in situ hybridization and immunocytochemistry of REST and neuronal marker HuC/D or astrocyte marker GFAP. Co-localization was observed in the (A,B) dorsal periventricular pretectal nucleus, (C,D) ventral periventricular pretectal nucleus, (E,F) paraventricular organ nucleus, (G,H) dorsal raphe nucleus, and (I,J) medial raphe nucleus. Neuronal marker HuC/D (Ai, Ci, Ei, Gi, Ii; green), REST-positive cell (Aii, Cii, Eii, Gii, Iii; red), and merged image (Aiii, Ciii, Eiii, Giii, Iiii). Glial marker GFAP (Bi, Di, Fi, Hi, Ji; green), REST-positive cells (Bii, Dii, Eii, Hii, Jii; red), and merged image (Biii, Diii, Eiii, Hiii, Jiii). (Aiv-Jiv) The higher magnification of (Ai-Ji). (Av-Jv) The higher magnification of (Aii-Jii). (Avi-Jvi) The higher magnification of (Aiii-Jiii). Scale bars: (Ai-iii)-(Di-iii), (Gi-iii)-(Ji-iii) 100 µm; (Ei-iii)-(Fi-iii) 50 µm; (Aiv-vi)-(Div-vi), (Giv-vi)-(Jiv-vi) 20 µm, (Eiv-vi)-(Fiv-vi) 10 µm.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 360
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00053",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "caption",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nFIGURE 5 | Double-in situ hybridization and immunocytochemistry of REST and 5-HT immunoreactive cells. Co-localization was examined in the (A) dorsal periventricular pretectal nucleus, (B) ventral periventricular pretectal nucleus, (C) paraventricular organ nucleus, (D) dorsal raphe nucleus, and (E) medial raphe nucleus. 5-HT immunoreactive cell (green), REST-positive cell (red), and merged image (yellow). The scare in low-magnification images (higher panels) enlarges in high magnification images (lower panels). REST-positive 5-HT neurons were indicated by arrows. Scale bars: low-magnification images (higher panels) in (A-D) 100 µm; (E) 50 µm, high-magnification images (lower panels) in (A-D) 20 µm; (E) 10 µm.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 210
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00054",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nThese 5-HT nuclei are widely interconnected with rostral and caudal brain regions to control neuroendocrine and behavioral activities. For instance, in the rainbow trout, the midbrain and the hindbrain are important targets for antidepressant drugs, shown by a region-specific drug impact on neurotransmitter levels of 5-HT, dopamine, and norepinephrine (Melnyk-Lamont et al., 2014). It implies that neuronal REST in these brain areas could alter the neurotransmitter systems, including 5-HT in response to stress.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 122
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00055",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nSeveral 5-HT-related genes have transcriptional regulator REST-binding RE1 sites. REST-dependent transcriptional repression of molecules related to 5-HT synthesis and 5-HT reuptake at the synapses suggest the role of REST in 5-HT synthesis and release (Patel et al., 2007; Albert et al., 2011;",
+    "source_pages": [
+      9
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00056",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nNawa et al., 2017). Numerous reports indicate a close link between a change in molecules related to 5-HT and a reduction of 5-HT in the brain (Gardner et al., 2009; Mineur et al., 2015; Soga et al., 2020), which may be mediated by REST. A previous report shows that approximately 2,000 putative REST target genes (Mortazavi et al., 2006) suggest that novel REST target genes could be involved in 5-HT neuronal functions and regulation.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 126
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00057",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nIn the present study, a higher percentage of REST-positive 5-HT neurons were seen in the DRN and MRN and a lower percentage in the PPd, PPv, and PVO areas. In mammals, 5-HT neurons in DRN and MRN can be differentiated by their location, morphology, and functional properties (Abrams et al., 2004). These subnuclei possess different electrophysiological characteristics and excitatory responses to stressful stimuli (Abrams et al., 2004; Beck et al., 2004). For instance, increased cFos expression, a marker for neuronal activation, is found in 5-HT neurons of the DRN, but not in MRN during stress (Cooper et al., 2009). This suggests that different mechanisms might regulate 5-HT neurons of the DRN and MRN in response to stress. TPH2 promoter activity and 5-HT 1A expression are modulated by REST (Lemonde et al., 2004; Gentile et al., 2012), which suggests that the expression of REST in different subpopulations of 5-HT neurons may be involved in different functions in each population such as 5-HT biosynthesis or autoregulation. Furthermore, a recent in-silico screening study showed that antidepressant and antipsychotic drugs interact with the REST-binding site of the mSin3B PAH1 domain (Kurita et al., 2018), raising the possibility of REST activity in a different 5-HT neuronal population having different pharmacological sensitivity.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 334
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00058",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "Interaction Between REST and 5-HT Neurons"
+    ],
+    "content_type": "text",
+    "text": "Interaction Between REST and 5-HT Neurons\n\nEfferent neuronal connections projecting from the PPd/PPv region to the optic tectum have been shown in zebrafish (Yáñez et al., 2018). Activation of the superior colliculus, a homologous structure of the optic tectum in mammals, can induce fear- and anxiety-like behaviors (Melo et al., 1992; Coimbra and Brandão, 1997), and REST is highly expressed in the optic tectum. These indicate that REST may be involved in stress-coping mechanisms via neuronal connections between PPd/PPv 5-HT neurons and the optic tectum. In mammals, the PVO region has not been formally recognized but several studies suggest its presence in the dorsomedial hypothalamus (DMH) of rodents (Lowry et al., 1996). It has been shown that stress-induced CRH and corticosterone, which is a glucocorticoid hormone, stimulate 5-HT and 5-HIAA accumulation in the DMH (Lowry et al., 2001). Thus, REST expressed in 5-HT neurons of the PVO might have an important role in HPA axis-related stress response. In this study, the percentage of REST-positive 5-HT cells in each neuronal population is 25-75%. This means that some 5-HT neurons are regulated by REST-related signaling in each 5-HT neuronal population, but other 5-HT neurons may be under a different control. REST expression is regulated by several physiological factors such as age, gender, stress, and the endocrine system in different brain regions (Soga et al., 2020). Besides, the expression and activities of REST have been shown to be different at specific brain regions in normal and pathological conditions (Kaneko et al., 2014; Lu et al., 2014; Hwang and Zukin, 2018). Furthermore, the cellular function regulated by REST is neuronal-type-dependent (Hwang and Zukin, 2018). The relationship between the difference of the REST expression pattern in 5-HT neurons and the physiological function may be needed for further study.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 455
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00059",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "CONCLUSION"
+    ],
+    "content_type": "text",
+    "text": "CONCLUSION\n\nOur results show the expression of REST gene in many nuclei throughout the midbrain and hindbrain and co-expression in 5-HT neuronal populations (PPd, PPv, PVO, DRN, and MRN). REST expression in different 5-HT neuronal populations might have other functions in the regulation of 5-HT and could be a potential new therapy against 5-HT dysfunctionrelated disorders.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00060",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "DATA AVAILABILITY STATEMENT"
+    ],
+    "content_type": "text",
+    "text": "DATA AVAILABILITY STATEMENT\n\nThe raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 28
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00061",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "ETHICS STATEMENT"
+    ],
+    "content_type": "text",
+    "text": "ETHICS STATEMENT\n\nThe animal study was reviewed and approved and all animal experimental procedures were approved and conducted according to the guidelines of Monash University Animal Ethics Committee, AEC (approval; MARP/2015/109, MARP/2015/180).",
+    "source_pages": [
+      10
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00062",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "AUTHOR CONTRIBUTIONS"
+    ],
+    "content_type": "text",
+    "text": "AUTHOR CONTRIBUTIONS\n\nTS and IP designed all experiments and edited the manuscript. TS and SN conducted all experiments, wrote the main manuscript and prepared all figures and table. SN and TS analyzed all data together. All authors reviewed the manuscript. All authors contributed to the article and approved the submitted version.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00063",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "FUNDING"
+    ],
+    "content_type": "text",
+    "text": "FUNDING\n\nThis work was supported by a research grant from Brain Research Institute, School of Medicine and Health Sciences Monash University Malaysia.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 28
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00064",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "ACKNOWLEDGMENTS"
+    ],
+    "content_type": "text",
+    "text": "ACKNOWLEDGMENTS\n\nWe would also like to thank the Drug Discovery Platform in Brain Research Institute Monash Sunway for providing the facilities.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 28
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00065",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "SUPPLEMENTARY MATERIAL"
+    ],
+    "content_type": "text",
+    "text": "SUPPLEMENTARY MATERIAL\n\nThe Supplementary Material for this article can be found online at: https://www.frontiersin.org/articles/10.3389/fnana. 2020.599540/full#supplementary-material.",
+    "source_pages": [
+      10
+    ],
+    "token_count": 46
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00066",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAbrajano, J. J., Qureshi, I. A., Gokhan, S., Zheng, D., Bergman, A., and Mehler, M. F. (2009a). Differential deployment of REST and CoREST promotes glial subtype specification and oligodendrocyte lineage maturation. PLoS One 4:e7665. doi: 10.1371/journal.pone.0007665",
+    "source_pages": [
+      11
+    ],
+    "token_count": 94
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00067",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAbrajano, J. J., Qureshi, I. A., Gokhan, S., Zheng, D., Bergman, A., and Mehler, M. F. (2009b). REST and CoREST modulate neuronal subtype specification, maturation and maintenance. PLoS One 4:e7936. doi: 10.1371/journal.pone.0007936",
+    "source_pages": [
+      11
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00068",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAbrams, J. K., Johnson, P. L., Hollis, J. H., and Lowry, C. A. (2004). Anatomic and functional topography of the dorsal raphe nucleus. Ann. N. Y. Acad. Sci. 1018, 46-57. doi: 10.1196/annals.1296.005",
+    "source_pages": [
+      11
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00069",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAdell, A., Celada, P., Abellán, M. T., and Artigas, F. (2002). Origin and functional role of the extracellular serotonin in the midbrain raphe nuclei. Brain Res. Rev. 39, 154-180. doi: 10.1016/s0165-0173(02)00182-0",
+    "source_pages": [
+      11
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00070",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAlbert, P. R., Le François, B., and Millar, A. M. (2011). Transcriptional dysregulation of 5-HT1A autoreceptors in mental illness. Mol. Brain 4:21. doi: 10.1186/1756-6606-4-21",
+    "source_pages": [
+      11
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00071",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nAntoniotti, S., Ruffinatti, F. A., Torriano, S., Luganini, A., D'Alessandro, R., and Lovisolo, D. (2016). REST levels affect the functional expression of voltage dependent calcium channels and the migratory activity in immortalized GnRH neurons. Neurosci. Lett. 629, 19-25. doi: 10.1016/j.neulet.2016. 06.050",
+    "source_pages": [
+      11
+    ],
+    "token_count": 102
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00072",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nBaldelli, P., and Meldolesi, J. (2015). The transcription repressor rest in adult neurons: physiology, pathology, and diseases. eNeuro 2:ENEURO.0010-15.2015. doi: 10.1523/ENEURO.0010-15.2015",
+    "source_pages": [
+      11
+    ],
+    "token_count": 73
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00073",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nBeck, S. G., Pan, Y. Z., Akanwa, A. C., and Kirby, L. G. (2004). Median and dorsal raphe neurons are not electrophysiologically identical. J. Neurophysiol. 91, 994-1005. doi: 10.1152/jn.00744.2003",
+    "source_pages": [
+      11
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00074",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nBrandão, M. L., Troncoso, A. C., de Souza Silva, M. A., and Huston, J. P. (2003). The relevance of neuronal substrates of defense in the midbrain tectum to anxiety and stress: empirical and conceptual considerations. Eur. J. Pharmacol. 463, 225-233. doi: 10.1016/s0014-2999(03)01284-6",
+    "source_pages": [
+      11
+    ],
+    "token_count": 99
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00075",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nBruce, A. W., Donaldson, I. J., Wood, I. C., Yerbury, S. A., Sadowski, M. I., Chapman, M., et al. (2004). Genome-wide analysis of repressor element 1 silencing transcription factor/neuron-restrictive silencing factor (REST/NRSF) target genes. Proc. Natl. Acad. Sci. U S A 101, 10458-10463. doi: 10.1073/pnas.0401827101",
+    "source_pages": [
+      11
+    ],
+    "token_count": 114
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00076",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCaggiano, V., Leiras, R., Goñi-Erro, H., Masini, D., Bellardita, C., Bouvier, J., et al. (2018). Midbrain circuits that set locomotor speed and gait selection. Nature 553, 455-460. doi: 10.1038/nature25448",
+    "source_pages": [
+      11
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00077",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCalderone, A., Jover, T., Noh, K. M., Tanaka, H., Yokota, H., Lin, Y., et al. (2003). Ischemic insults derepress the gene silencer REST in neurons destined to die. J. Neurosci. 23, 2112-2121. doi: 10.1523/JNEUROSCI.23-06-02112.2003",
+    "source_pages": [
+      11
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00078",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCham, K. L., Soga, T., and Parhar, I. S. (2017). RING finger protein 38 is a neuronal protein in the brain of Nile tilapia, Oreochromis niloticus. Front. Neuroanat. 11:72. doi: 10.3389/fnana.2017.00072",
+    "source_pages": [
+      11
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00079",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCham, K. L., Soga, T., and Parhar, I. S. (2018). Expression of RING finger protein 38 in serotonergic neurons in the brain of Nile tilapia, Oreochromis niloticus. Front. Neuroanat. 12:109. doi: 10.3389/fnana.2018.00109",
+    "source_pages": [
+      11
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00080",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCoimbra, N. C., and Brandão, M. L. (1997). Effects of 5-HT2 receptors blockade on fear-induced analgesia elicited by electrical stimulation of the deep layers of the superior colliculus and dorsal periaqueductal gray. Behav. Brain Res. 87, 97-103. doi: 10.1016/s0166-4328(96)02267-x",
+    "source_pages": [
+      11
+    ],
+    "token_count": 93
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00081",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCooper, M. A., Grober, M. S., Nicholas, C. R., and Huhman, K. L. (2009). Aggressive encounters alter the activation of serotonergic neurons and the expression of 5-HT1A mRNA in the hamster dorsal raphe nucleus. Neuroscience 161, 680-690. doi: 10.1016/j.neuroscience.2009.03.084",
+    "source_pages": [
+      11
+    ],
+    "token_count": 92
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00082",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nGardner, K. L., Hale, M. W., Oldfield, S., Lightman, S. L., Plotsky, P. M., and Lowry, C. A. (2009). Adverse experience during early life and adulthood interact to elevate tph2 mRNA expression in serotonergic neurons within the dorsal raphe nucleus. Neuroscience 163, 991-1001. doi: 10.1016/j.neuroscience. 2009.07.055",
+    "source_pages": [
+      11
+    ],
+    "token_count": 104
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00083",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nGentile, M. T., Nawa, Y., Lunardi, G., Florio, T., Matsui, H., and ColucciD'Amato, L. (2012). Tryptophan hydroxylase 2 (TPH2) in a neuronal cell line: modulation by cell differentiation and NRSF/rest activity. J. Neurochem. 123, 963-970. doi: 10.1111/jnc.12004",
+    "source_pages": [
+      11
+    ],
+    "token_count": 101
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00084",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nGoswami, D. B., May, W. L., Stockmeier, C. A., and Austin, M. C. (2010). Transcriptional expression of serotonergic regulators in laser-captured microdissected dorsal raphe neurons of subjects with major depressive disorder: sex-specific differences. J. Neurochem. 112, 397-409. doi: 10.1111/j. 1471-4159.2009.06462.x",
+    "source_pages": [
+      11
+    ],
+    "token_count": 103
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00085",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nHiguchi, Y., Soga, T., and Parhar, I. S. (2018). Social defeat stress decreases mRNA for monoamine oxidase a and increases 5-HT turnover in the brain of male Nile tilapia (Oreochromis niloticus). Front. Pharmacol. 9:1549. doi: 10.3389/fphar. 2018.01549",
+    "source_pages": [
+      11
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00086",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nHwang, J. Y., and Zukin, R. S. (2018). REST, a master transcriptional regulator in neurodegenerative disease. Curr. Opin. Neurobiol. 48, 193-200. doi: 10.1016/j. conb.2017.12.008",
+    "source_pages": [
+      11
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00087",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nKaneko, N., Hwang, J.-Y., Gertner, M., Pontarelli, F., and Zukin, R. S. (2014). Casein kinase 1 suppresses activation of REST in insulted hippocampal neurons and halts ischemia-induced neuronal death. J. Neurosci. 34, 6030-6039. doi: 10.1523/JNEUROSCI.4045-13.2014",
+    "source_pages": [
+      11
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00088",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nKaslin, J., and Panula, P. (2001). Comparative anatomy of the histaminergic and other aminergic systems in zebrafish (Danio rerio). J. Comp. Neurol. 440, 342-377. doi: 10.1002/cne.1390",
+    "source_pages": [
+      11
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00089",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nKawamura, M., Sato, S., Matsumoto, G., Fukuda, T., Shiba-Fukushima, K., Noda, S., et al. (2019). Loss of nuclear REST/NRSF in aged-dopaminergic neurons in Parkinson's disease patients. Neurosci. Lett. 699, 59-63. doi: 10.1016/j.neulet.2019.01.042",
+    "source_pages": [
+      11
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00090",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nKurita, J.-I., Hirao, Y., Nakano, H., Fukunishi, Y., and Nishimura, Y. (2018). Sertraline, chlorprothixene, and chlorpromazine characteristically interact with the REST-binding site of the corepressor mSin3, showing medulloblastoma cell growth inhibitory activities. Sci. Rep. 8:13763. doi: 10.1038/s41598-018-31852-1",
+    "source_pages": [
+      11
+    ],
+    "token_count": 108
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00091",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLemonde, S., Rogaeva, A., and Albert, P. R. (2004). Cell type-dependent recruitment of trichostatin A-sensitive repression of the human 5-HT1A receptor gene. J. Neurochem. 88, 857-868. doi: 10.1046/j.1471-4159.2003. 02223.x",
+    "source_pages": [
+      11
+    ],
+    "token_count": 83
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00092",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLi, C., Wang, Z., Tang, X., Zeng, L., Fan, X., and Li, Z. (2017). Molecular mechanisms and potential prognostic effects of REST and REST4 in glioma (Review). Mol. Med. Rep. 16, 3707-3712. doi: 10.3892/mmr.2017.7071",
+    "source_pages": [
+      11
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00093",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLim, C. H., Soga, T., Levavi-Sivan, B., and Parhar, I. S. (2020). Chronic social defeat stress up-regulates spexin in the brain of Nile tilapia (Oreochromis niloticus). Sci. Rep. 10:7666. doi: 10.1038/s41598-020-64639-4",
+    "source_pages": [
+      11
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00094",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLowry, C. A., Burke, K. A., Renner, K. J., Moore, F. L., and Orchinik, M. (2001). Rapid changes in monoamine levels following administration of corticotropin-releasing factor or corticosterone are localized in the dorsomedial hypothalamus. Horm. Behav. 39, 195-205. doi: 10.1006/hbeh. 2001.1646",
+    "source_pages": [
+      11
+    ],
+    "token_count": 99
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00095",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLowry, C. A., Renner, K. J., and Moore, F. L. (1996). Catecholamines and indoleamines in the central nervous system of a urodele amphibian: a microdissection study with emphasis on the distribution of epinephrine. Brain Behav. Evol. 48, 70-93. doi: 10.1159/000113187",
+    "source_pages": [
+      11
+    ],
+    "token_count": 92
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00096",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nLu, T., Aron, L., Zullo, J., Pan, Y., Kim, H., Chen, Y., et al. (2014). REST and stress resistance in ageing and Alzheimer's disease. Nature 507, 448-454. doi: 10.1038/nature13163",
+    "source_pages": [
+      11
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00097",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMeek, N. R. Jr. (1998). ''Holosteans and teleosts,'' in The Central Nervous System of Vertebrates, eds R. Nieuwenhuys, H. J. ten Donkelaar, and C. Nicholson (Berlin, Heidelberg, New York, NY: Springer Verlag), 759-937.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00098",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMelnyk-Lamont, N., Best, C., Gesto, M., and Vijayan, M. M. (2014). The antidepressant venlafaxine disrupts brain monoamine levels and neuroendocrine responses to stress in rainbow trout. Environ. Sci. Technol. 48, 13434-13442. doi: 10.1021/es504331n",
+    "source_pages": [
+      11
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00099",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMelo, L. L., Cardoso, S. H., and Brandão, M. L. (1992). Antiaversive action of benzodiazepines on escape behavior induced by electrical stimulation of the inferior colliculus. Physiol. Behav. 51, 557-562. doi: 10.1016/0031-9384(92)90179-6",
+    "source_pages": [
+      11
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00100",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMeyer, K., Feldman, H. M., Lu, T., Drake, D., Lim, E. T., Ling, K. H., et al. (2019). REST and neural gene network dysregulation in iPSC models of Alzheimer's disease. Cell Rep. 26, 1112.e9-1127.e9. doi: 10.1016/j.celrep.2019.01.023",
+    "source_pages": [
+      11
+    ],
+    "token_count": 93
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00101",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMineur, Y. S., Einstein, E. B., Bentham, M. P., Wigestrand, M. B., Blakeman, S., Newbold, S. A., et al. (2015). Expression of the 5-HT1A serotonin receptor in the hippocampus is required for social stress resilience and the antidepressant-like effects induced by the nicotinic partial agonist cytisine. Neuropsychopharmacology 40, 938-946. doi: 10.1038/npp.2014.269",
+    "source_pages": [
+      11
+    ],
+    "token_count": 116
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00102",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMishra, A., and Devi, Y. (2014). Histopathological alterations in the brain (optic tectum) of the fresh water teleost Channa punctatus in response to acute and subchronic exposure to the pesticide Chlorpyrifos. Acta Histochem. 116, 176-181. doi: 10.1016/j.acthis.2013.07.001",
+    "source_pages": [
+      12
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00103",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nMortazavi, A., Leeper Thompson, E. C., Garcia, S. T., Myers, R. M., and Wold, B. (2006). Comparative genomics modeling of the NRSF/REST repressor network: from single conserved sites to genome-wide repertoire. Genome Res. 16, 1208-1221. doi: 10.1101/gr.4997306",
+    "source_pages": [
+      12
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00104",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nNawa, Y., Kaneko, H., Oda, M., Tsubonoya, M., Hiroi, T., Gentile, M. T., et al. (2017). Functional characterization of the neuron-restrictive silencer element in the human tryptophan hydroxylase 2 gene expression. J. Neurochem. 142, 827-840. doi: 10.1111/jnc.14060",
+    "source_pages": [
+      12
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00105",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nNevin, L. M., Robles, E., Baier, H., and Scott, E. K. (2010). Focusing on optic tectum circuitry through the lens of genetics. BMC Biol. 8:126. doi: 10.1186/1741-7007-8-126",
+    "source_pages": [
+      12
+    ],
+    "token_count": 70
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00106",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nOgawa, S., Akiyama, G., Kato, S., Soga, T., Sakuma, Y., and Parhar, I. S. (2006). Immunoneutralization of gonadotropin-releasing hormone type-III suppresses male reproductive behavior of cichlids. Neurosci. Lett. 403, 201-205. doi: 10.1016/j.neulet.2006.02.041",
+    "source_pages": [
+      12
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00107",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nOgawa, S., Sivalingam, M., Biran, J., Golan, M., Anthonysamy, R. S., LevaviSivan, B., et al. (2016). Distribution of LPXRFa, a gonadotropin-inhibitory hormone ortholog peptide and LPXRFa receptor in the brain and pituitary of the tilapia. J. Comp. Neurol. 524, 2753-2775. doi: 10.1002/cne.23990",
+    "source_pages": [
+      12
+    ],
+    "token_count": 115
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00108",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nOtsuki, K., Uchida, S., Wakabayashi, Y., Matsubara, T., Hobara, T., Funato, H., et al. (2010). Aberrant REST-mediated transcriptional regulation in major depressive disorder. J. Psychiatr. Res. 44, 378-384. doi: 10.1016/j.jpsychires. 2009.09.009",
+    "source_pages": [
+      12
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00109",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nPajarillo, E., Rizor, A., Son, D. S., Aschner, M., and Lee, E. (2020). The transcription factor REST up-regulates tyrosine hydroxylase and antiapoptotic genes and protects dopaminergic neurons against manganese toxicity. J. Biol. Chem. 295, 3040-3054. doi: 10.1074/jbc.RA119.011446",
+    "source_pages": [
+      12
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00110",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nPatel, P. D., Bochar, D. A., Turner, D. L., Meng, F., Mueller, H. M., and Pontrello, C. G. (2007). Regulation of tryptophan hydroxylase-2 gene expression by a bipartite RE-1 silencer of transcription/neuron restrictive silencing factor (REST/NRSF) binding motif. J. Biol. Chem. 282, 26717-26724. doi: 10.1074/jbc.M705120200",
+    "source_pages": [
+      12
+    ],
+    "token_count": 114
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00111",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nPrada, I., Marchaland, J., Podini, P., Magrassi, L., D'Alessandro, R., Bezzi, P., et al. (2011). REST/NRSF governs the expression of dense-core vesicle gliosecretion in astrocytes. J. Cell Biol. 193, 537-549. doi: 10.1083/jcb.201010126",
+    "source_pages": [
+      12
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00112",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nPrasad, P., Ogawa, S., and Parhar, I. S. (2015). Role of serotonin in fish reproduction. Front. Neurosci. 9:195. doi: 10.3389/fnins.2015. 00195",
+    "source_pages": [
+      12
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00113",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nRen, H., Gao, Z., Wu, N., Zeng, L., Tang, X., Chen, X., et al. (2015). Expression of REST4 in human gliomas in vivo and influence of pioglitazone on REST in vitro. Biochem. Biophys. Res. Commun. 463, 504-509. doi: 10.1016/j.bbrc. 2015.05.058",
+    "source_pages": [
+      12
+    ],
+    "token_count": 94
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00114",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nRuchalski, K., and Hathout, G. M. (2012). A medley of midbrain maladies: a brief review of midbrain anatomy and syndromology for radiologists. Radiol. Res. Pract. 2012:258524. doi: 10.1155/2012/258524",
+    "source_pages": [
+      12
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00115",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nSchiffer, D., Caldera, V., Mellai, M., Conforti, P., Cattaneo, E., and Zuccato, C. (2014). Repressor element-1 silencing transcription factor (REST) is present in human control and Huntington's disease neurones. Neuropathol. Appl. Neurobiol. 40, 899-910. doi: 10.1111/nan.12137",
+    "source_pages": [
+      12
+    ],
+    "token_count": 97
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00116",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nSoga, T., Dalpatadu, S. L., Wong, D. W., and Parhar, I. S. (2012). Neonatal dexamethasone exposure down-regulates GnRH expression through the GnIH pathway in female mice. Neuroscience 218, 56-64. doi: 10.1016/j.neuroscience. 2012.05.023",
+    "source_pages": [
+      12
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00117",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nSoga, T., Nakajima, S., Kawaguchi, M., and Parhar, I. S. (2020). Repressor element 1 silencing transcription factor/neuron-restrictive silencing factor (REST/NRSF) in social stress and depression. Prog. Neuropsychopharmacol. Biol. Psychiatry 104:110053. doi: 10.1016/j.pnpbp.2020.110053",
+    "source_pages": [
+      12
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00118",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nSong, Z., Yang, W., Zhou, X., Yang, L., and Zhao, D. (2017). Lithium alleviates neurotoxic prion peptide-induced synaptic damage and neuronal death partially by the upregulation of nuclear target REST and the restoration of Wnt signaling. Neuropharmacology 123, 332-348. doi: 10.1016/j.neuropharm.2017. 05.021",
+    "source_pages": [
+      12
+    ],
+    "token_count": 93
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00119",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nTaylor, N. E., Pei, J., Zhang, J., Vlasov, K. Y., Davis, T., Taylor, E., et al. (2019). The role of glutamatergic and dopaminergic neurons in the periaqueductal gray/dorsal raphe: separating analgesia and anxiety. eNeuro 6:ENEURO.0018-18.2019. doi: 10.1523/ENEURO.0018-18.2019",
+    "source_pages": [
+      12
+    ],
+    "token_count": 111
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00120",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nTovote, P., Esposito, M. S., Botta, P., Chaudun, F., Fadok, J. P., Markovic, M., et al. (2016). Midbrain circuits for defensive behaviour. Nature 534, 206-212. doi: 10.1038/nature17996",
+    "source_pages": [
+      12
+    ],
+    "token_count": 74
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00121",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nUchida, H., Ogawa, S., Harada, M., Matushita, M., Iwata, M., Sakuma, Y., et al. (2005). The olfactory organ modulates gonadotropin-releasing hormone types and nest-building behavior in the tilapia Oreochromis niloticus. J. Neurobiol. 65, 1-11. doi: 10.1002/neu.20156",
+    "source_pages": [
+      12
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00122",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nYáñez, J., Suárez, T., Quelle, A., Folgueira, M., and Anadán, R. (2018). Neural connections of the pretectum in zebrafish (Danio rerio). J. Comp. Neurol. 526, 1017-1040. doi: 10.1002/cne.24388",
+    "source_pages": [
+      12
+    ],
+    "token_count": 84
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00123",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nConflict of Interest: The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+    "source_pages": [
+      12
+    ],
+    "token_count": 34
+  },
+  {
+    "chunk_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0:00124",
+    "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+    "section_path": [
+      "REFERENCES"
+    ],
+    "content_type": "text",
+    "text": "REFERENCES\n\nCopyright © 2021 Soga, Nakajima and Parhar. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY). The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the original publication in this journal is cited, in accordance with accepted academic practice. No use, distribution or reproduction is permitted which does not comply with these terms.",
+    "source_pages": [
+      12
+    ],
+    "token_count": 97
+  }
+]

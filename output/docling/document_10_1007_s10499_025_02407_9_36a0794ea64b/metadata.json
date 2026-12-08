@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1007_s10499-025-02407-9.pdf",
+  "journal": "Aquaculture International",
+  "doi": "10.1007/s10499-025-02407-9",
+  "title": "Polychaetes as aquaculture feed: feeding experiments and nutritional value analysis of Eurythoe spp.",
+  "keywords": "aquaculture feed",
+  "authors": "Arne Valentin Heydtmann; Constanze von Waldthausen; Sabine Keuter; Andreas Kunzmann; Lara Stuthmann",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 37,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b",
+  "pdf_sha256": "0223e4c8558d15032368c81b75722380088acc84476ef1c72bab5ee2ffac6298",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "58c5fca7a5911ecd18675cfe7caae749b806fe4042af75241180a1c8fe206f0f"
+}

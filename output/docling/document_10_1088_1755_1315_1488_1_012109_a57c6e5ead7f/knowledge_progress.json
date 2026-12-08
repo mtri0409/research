@@ -1,0 +1,5201 @@
+{
+  "identity": {
+    "input": "f4ece2f1d5d0ff7e321a472336d66ad612be7ce9db15a4b5a770c332f8ce28c6",
+    "model": "qwen3:4b",
+    "model_digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "context": 4096,
+    "output": 1024,
+    "retry": 1,
+    "checkpoint_version": 10
+  },
+  "chunks": {
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0001": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is",
+          "statement": "To cite this article: Clarissa Nathania Hosein et al 2025 IOP Conf.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0001",
+              "text": "To cite this article: Clarissa Nathania Hosein et al 2025 IOP Conf. ",
+              "span": [
+                44,
+                112
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00001"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "Terasi as a Shrimp Paste in Southeast Asia"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0001",
+              "text": "Ser.: Earth Environ. ",
+              "span": [
+                112,
+                133
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00001"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "Terasi as a Shrimp Paste in Southeast Asia"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0001",
+              "text": "Sci. 1488 012109\n\n",
+              "span": [
+                133,
+                151
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00001"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "Terasi as a Shrimp Paste in Southeast Asia"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 417,
+        "output_tokens": 64,
+        "seconds": 5.281
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0002": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Effect of salt, sugar and water addition on consumer preferences of terasi",
+          "relation": "E002",
+          "statement": "Effect of salt, sugar and water addition on consumer preferences of terasi F C Wulandari, H N A Sari, N A Desrianty -",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0002",
+              "text": "Effect of salt, sugar and water addition on consumer preferences of terasi F C Wulandari, H N A Sari, N A Desrianty -\n\n",
+              "span": [
+                19,
+                138
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00003"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "You may also like"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "The effect of sucrose addition on the sensory quality of \"terasi\"",
+          "relation": "E006",
+          "statement": "The effect of sucrose addition on the sensory quality of \"terasi\" an Indonesian -",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0002",
+              "text": "The effect of sucrose addition on the sensory quality of \"terasi\" an Indonesian -\n\n",
+              "span": [
+                184,
+                267
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00005"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "You may also like"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Supplementation of Moringa oleifera leaves improves the safety and quality of fermented shrimp paste",
+          "relation": "E012",
+          "statement": "Supplementation of Moringa oleifera leaves improves the safety and quality of fermented shrimp paste -",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0002",
+              "text": "Supplementation of Moringa oleifera leaves improves the safety and quality of fermented shrimp paste -\n\n",
+              "span": [
+                382,
+                486
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00008"
+              ],
+              "pages": [
+                1
+              ],
+              "heading_path": [
+                "You may also like"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 512,
+        "output_tokens": 177,
+        "seconds": 9.562
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0003": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Food Technology Department, Faculty of Engineering, Bina Nusantara University, Jakarta, Indonesia 11480",
+          "relation": "is located at",
+          "statement": "Food Technology Department, Faculty of Engineering, Bina Nusantara University, Jakarta, Indonesia 11480",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0003",
+              "text": "Food Technology Department, Faculty of Engineering, Bina Nusantara University, Jakarta, Indonesia 11480",
+              "span": [
+                104,
+                207
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00010"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "Clarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 379,
+        "output_tokens": 74,
+        "seconds": 5.375
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0004": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "E002–E010: unknown evidence IDs E0010"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E009",
+          "E010"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 627,
+        "output_tokens": 86,
+        "seconds": 6.125
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is a fermented fishery product",
+          "statement": "Terasi is a fermented fishery product that is primarily used as a food flavor enhancer.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Terasi is a fermented fishery product that is primarily used as a food flavor enhancer. ",
+              "span": [
+                17,
+                105
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is primarily used as a food flavor enhancer",
+          "statement": "Terasi is a fermented fishery product that is primarily used as a food flavor enhancer.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Terasi is a fermented fishery product that is primarily used as a food flavor enhancer. ",
+              "span": [
+                17,
+                105
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has umami flavor",
+          "statement": "Terasi is widely known for its umami flavor and distinctive pungent aroma.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Terasi is widely known for its umami flavor and distinctive pungent aroma. ",
+              "span": [
+                256,
+                331
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has distinctive pungent aroma",
+          "statement": "Terasi is widely known for its umami flavor and distinctive pungent aroma.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Terasi is widely known for its umami flavor and distinctive pungent aroma. ",
+              "span": [
+                256,
+                331
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has glutamic acid content as the source of flavor",
+          "statement": "The flavor of terasi comes from its glutamic acid content, while the aroma comes from volatile fatty acid compounds [2].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "The flavor of terasi comes from its glutamic acid content, while the aroma comes from volatile fatty acid compounds [2].\n\n",
+              "span": [
+                331,
+                453
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has volatile fatty acid compounds as the source of aroma",
+          "statement": "The flavor of terasi comes from its glutamic acid content, while the aroma comes from volatile fatty acid compounds [2].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "The flavor of terasi comes from its glutamic acid content, while the aroma comes from volatile fatty acid compounds [2].\n\n",
+              "span": [
+                331,
+                453
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "was first created by Prince Walangsungsang Cakrabuana",
+          "statement": "Historically, terasi in Indonesia was first created by Prince Walangsungsang Cakrabuana, the founder of the Sultanate of Cirebon, as a tribute to the King of Galuh, who was the ruler of the Sunda Kingdom.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Historically, terasi in Indonesia was first created by Prince Walangsungsang Cakrabuana, the founder of the Sultanate of Cirebon, as a tribute to the King of Galuh, who was the ruler of the Sunda Kingdom. ",
+              "span": [
+                470,
+                675
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "was named \"terasih\" by the King of Galuh",
+          "statement": "The terasi was so favored by the King of Galuh that it was named \"terasih.\" The word \"terasih\" is a combination of the word \"asih\" with the prefix \"ter-.\" The word \"asih\" in Sundanese means \"favored,\" and \"ter-\" means \"most,\" so the combination of the two means \"most favored\" [2].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "The terasi was so favored by the King of Galuh that it was named \"terasih.\" The word \"terasih\" is a combination of the word \"asih\" with the prefix \"ter-.\" The word \"asih\" in Sundanese means \"favored,\" and \"ter-\" means \"most,\" so the combination of the two means \"most favored\" [2]. ",
+              "span": [
+                675,
+                957
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is a product that can be found in Southeast Asia, China and Korea",
+          "statement": "Similar product of Terasi also can be found in Southeast Asia, China and Korea.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Similar product of Terasi also can be found in Southeast Asia, China and Korea. ",
+              "span": [
+                957,
+                1037
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is known as Kapi in Thailand and Cambodia",
+          "statement": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].\n\n",
+              "span": [
+                1037,
+                1197
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is called Belacan in Malaysia and Brunei",
+          "statement": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].\n\n",
+              "span": [
+                1037,
+                1197
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is referred to as Bagoong Alamang in the Philippines",
+          "statement": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].\n\n",
+              "span": [
+                1037,
+                1197
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "plays a crucial role in numerous dishes across Southeast Asia",
+          "statement": "Shrimp paste plays a crucial role in numerous dishes across Southeast Asia, reflecting the",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Shrimp paste plays a crucial role in numerous dishes across Southeast Asia, reflecting the\n\n",
+              "span": [
+                1214,
+                1306
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00015"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is combined with sambal to create sambal terasi",
+          "statement": "In Indonesia, terasi is often combined with sambal to create sambal terasi, a condiment paired with rice, vegetables, or fruit salads.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In Indonesia, terasi is often combined with sambal to create sambal terasi, a condiment paired with rice, vegetables, or fruit salads. ",
+              "span": [
+                1364,
+                1499
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is used as a food additive in spinach soup and fried rice",
+          "statement": "Terasi is also used as a food additive in spinach soup and fried rice [2].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Terasi is also used as a food additive in spinach soup and fried rice [2]. ",
+              "span": [
+                1499,
+                1574
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is used in Malaysian cuisines to create sambal belacan, laksa, belacan fried rice, sambal tumis, and kangkung goreng belacan",
+          "statement": "In Malaysian cuisines, belacan is used to create sambal belacan, laksa, belacan fried rice, sambal tumis, and kangkung goreng belacan.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In Malaysian cuisines, belacan is used to create sambal belacan, laksa, belacan fried rice, sambal tumis, and kangkung goreng belacan. ",
+              "span": [
+                1574,
+                1709
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is used in Thai cuisine to make Nam-Prik Kapi",
+          "statement": "Meanwhile, in Thailand, Kapi is widely used in various condiments and to make a chili sauce called Nam-Prik Kapi.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "Meanwhile, in Thailand, Kapi is widely used in various condiments and to make a chili sauce called Nam-Prik Kapi. ",
+              "span": [
+                1709,
+                1823
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is a spice used in various traditional dishes in the Philippines",
+          "statement": "In the Philippines, bagoong alamang is a spice used in various traditional dishes [1].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "In the Philippines, bagoong alamang is a spice used in various traditional dishes [1]. ",
+              "span": [
+                1823,
+                1910
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is the focus of this article for comparison with other variants",
+          "statement": "The purpose of this article is to explore and analyze the position of terasi within Southeast Asian cuisine by comparing it with other variants such as belacan, bagong alamang, and kapi.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+              "text": "The purpose of this article is to explore and analyze the position of terasi within Southeast Asian cuisine by comparing it with other variants such as belacan, bagong alamang, and kapi.",
+              "span": [
+                1910,
+                2096
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+              ],
+              "pages": [
+                2
+              ],
+              "heading_path": [
+                "1. Introduction"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 989,
+        "output_tokens": 900,
+        "seconds": 48.516
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Shrimp paste",
+          "relation": "is a staple in Southeast Asian cuisine",
+          "statement": "Shrimp paste, a staple in Southeast Asian cuisine, has a long-standing tradition of production that has been perfected over centuries.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006",
+              "text": "Shrimp paste, a staple in Southeast Asian cuisine, has a long-standing tradition of production that has been perfected over centuries. ",
+              "span": [
+                49,
+                184
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2. Production of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Shrimp paste",
+          "relation": "has a long-standing tradition of production",
+          "statement": "Shrimp paste, a staple in Southeast Asian cuisine, has a long-standing tradition of production that has been perfected over centuries.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006",
+              "text": "Shrimp paste, a staple in Southeast Asian cuisine, has a long-standing tradition of production that has been perfected over centuries. ",
+              "span": [
+                49,
+                184
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2. Production of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Shrimp paste",
+          "relation": "has common foundational steps in production",
+          "statement": "While the methods vary slightly across different countries, they share common foundational steps, though the order may differ.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006",
+              "text": "While the methods vary slightly across different countries, they share common foundational steps, though the order may differ. ",
+              "span": [
+                184,
+                311
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2. Production of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Shrimp paste",
+          "relation": "variations in production techniques among Southeast Asian nations are illustrated in Figure 1",
+          "statement": "The variations in production techniques among Southeast Asian nations are illustrated in Figure 1.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006",
+              "text": "The variations in production techniques among Southeast Asian nations are illustrated in Figure 1.",
+              "span": [
+                311,
+                409
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2. Production of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 513,
+        "output_tokens": 201,
+        "seconds": 10.469
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0007": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "E002–E002: missing evidence from the primary extraction scope",
+        "E002–E002: missing evidence from the primary extraction scope",
+        "E002–E002: missing evidence from the primary extraction scope"
+      ],
+      "retry_scopes": [
+        [
+          "E002"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 513,
+        "output_tokens": 150,
+        "seconds": 8.468
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is",
+          "statement": "Terasi is an Indonesian shrimp paste that follows a detailed process.",
+          "bindings": [],
+          "conditions": [
+            "an Indonesian shrimp paste that follows a detailed process"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi is an Indonesian shrimp paste that follows a detailed process. ",
+              "span": [
+                12,
+                82
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "can be produced using",
+          "statement": "The production of terasi can be divided into two techniques: the dry technique and the semi-wet technique.",
+          "bindings": [],
+          "conditions": [
+            "two techniques: the dry technique and the semi-wet technique"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The production of terasi can be divided into two techniques: the dry technique and the semi-wet technique. ",
+              "span": [
+                82,
+                189
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (dry technique)",
+          "relation": "begins with",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [
+            "washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (dry technique)",
+          "relation": "followed by",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (dry technique)",
+          "relation": "then undergoes",
+          "statement": "Then second drying process at 70 °C for another six hours.",
+          "bindings": [],
+          "conditions": [
+            "second drying process at 70 °C for another six hours"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Then second drying process at 70 °C for another six hours. ",
+              "span": [
+                763,
+                822
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (dry technique)",
+          "relation": "subsequently",
+          "statement": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5].",
+          "bindings": [],
+          "conditions": [
+            "moulded into a specific shape and left to undergo fermentation for 30 to 90 days"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5]. ",
+              "span": [
+                822,
+                936
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (dry technique)",
+          "relation": "typically has",
+          "statement": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4]. ",
+              "span": [
+                606,
+                763
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (semi-wet technique)",
+          "relation": "begins with",
+          "statement": "In the semi-wet technique, the first step taken is washing then grinding of the freshly harvested acetes shrimp.",
+          "bindings": [],
+          "conditions": [
+            "washing then grinding of the freshly harvested acetes shrimp"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "In the semi-wet technique, the first step taken is washing then grinding of the freshly harvested acetes shrimp. ",
+              "span": [
+                1107,
+                1220
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (semi-wet technique)",
+          "relation": "followed by",
+          "statement": "Then it undergoes brining.",
+          "bindings": [],
+          "conditions": [
+            "brining"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Then it undergoes brining. ",
+              "span": [
+                1220,
+                1247
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (semi-wet technique)",
+          "relation": "then undergoes",
+          "statement": "The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments. ",
+              "span": [
+                1247,
+                1408
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (semi-wet technique)",
+          "relation": "followed by",
+          "statement": "The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments. ",
+              "span": [
+                1247,
+                1408
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi (semi-wet technique)",
+          "relation": "fermentation process uses",
+          "statement": "The fermentation process uses lactic acid bacteria (LAB), specifically Lactobacillus sp., along with Staphyloccocus sp. and Bacillus sp. [5-6].",
+          "bindings": [],
+          "conditions": [
+            "lactic acid bacteria (LAB), specifically Lactobacillus sp., along with Staphyloccocus sp. and Bacillus sp."
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The fermentation process uses lactic acid bacteria (LAB), specifically Lactobacillus sp., along with Staphyloccocus sp. and Bacillus sp. [5-6]. ",
+              "span": [
+                1408,
+                1552
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "is",
+          "statement": "Terasi is an Indonesian shrimp paste that follows a detailed process.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi is an Indonesian shrimp paste that follows a detailed process. ",
+              "span": [
+                12,
+                82
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has production techniques",
+          "statement": "The production of terasi can be divided into two techniques: the dry technique and the semi-wet technique.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The production of terasi can be divided into two techniques: the dry technique and the semi-wet technique. ",
+              "span": [
+                82,
+                189
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "uses dry technique",
+          "statement": "The subsequent steps outline the production process of terasi using the dry technique.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The subsequent steps outline the production process of terasi using the dry technique. ",
+              "span": [
+                189,
+                276
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique begins with washing shrimp",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves drying shrimp at 70°C for 1 day",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves grinding shrimp paste",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves brining shrimp paste",
+          "statement": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. ",
+              "span": [
+                276,
+                606
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves second drying at 70°C for 6 hours",
+          "statement": "Then second drying process at 70 °C for another six hours.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Then second drying process at 70 °C for another six hours. ",
+              "span": [
+                763,
+                822
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves moulding shrimp paste",
+          "statement": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5]. ",
+              "span": [
+                822,
+                936
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique involves fermentation for 30-90 days",
+          "statement": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5]. ",
+              "span": [
+                822,
+                936
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique has typical salt concentration 0%-30%",
+          "statement": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4]. ",
+              "span": [
+                606,
+                763
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique has common salt concentration 5%-20%",
+          "statement": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4]. ",
+              "span": [
+                606,
+                763
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "dry technique has good quality salt concentration 10%-15%",
+          "statement": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4]. ",
+              "span": [
+                606,
+                763
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019"
+              ],
+              "pages": [
+                3
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "process utilizes natural methods",
+          "statement": "process utilizes natural methods, relying on the microbial community present in the surrounding environment [1].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "process utilizes natural methods, relying on the microbial community present in the surrounding environment [1].\n\n",
+              "span": [
+                981,
+                1095
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00020"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "semi-wet technique",
+          "statement": "In the semi-wet technique, the first step taken is washing then grinding of the freshly harvested acetes shrimp.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "In the semi-wet technique, the first step taken is washing then grinding of the freshly harvested acetes shrimp. ",
+              "span": [
+                1107,
+                1220
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Then it undergoes brining. ",
+              "span": [
+                1220,
+                1247
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments. ",
+              "span": [
+                1247,
+                1408
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The fermentation process uses lactic acid bacteria (LAB), specifically Lactobacillus sp., along with Staphyloccocus sp. and Bacillus sp. [5-6]. ",
+              "span": [
+                1408,
+                1552
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Both techniques share common steps of washing, grinding, and adding starch and brown sugar, however the key differences lie in the drying and fermentation steps. ",
+              "span": [
+                1552,
+                1714
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "The dry technique incorporates an additional drying and moulding step before fermentation, whereas the semi-wet technique emphasizes pounding after drying and before fermentation. ",
+              "span": [
+                1714,
+                1894
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+              "text": "Moreover, the fermentation in the semi-wet process relies more on specific bacterial strains, while the dry technique relies on natural environmental microbial communities.",
+              "span": [
+                1894,
+                2066
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E009: Response reached the output token limit",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E011–E019: missing evidence from the primary extraction scope"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E009"
+        ],
+        [
+          "E011",
+          "E013",
+          "E014",
+          "E015",
+          "E016",
+          "E017",
+          "E018",
+          "E019"
+        ]
+      ],
+      "stats": {
+        "requests": 3,
+        "input_tokens": 2859,
+        "output_tokens": 2260,
+        "seconds": 123.672
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "acan madura",
+          "relation": "is produced through",
+          "statement": "Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten. ",
+              "span": [
+                73,
+                229
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acan mad",
+          "relation": "is produced through",
+          "statement": "Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten. ",
+              "span": [
+                73,
+                229
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acetes shrimp",
+          "relation": "undergo pre-treatment process",
+          "statement": "Initially, the acetes shrimp undergo a pre-treatment process, where they are drained for one hour in Kwanyar and Arosbaya.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Initially, the acetes shrimp undergo a pre-treatment process, where they are drained for one hour in Kwanyar and Arosbaya. ",
+              "span": [
+                229,
+                352
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acetes shrimp",
+          "relation": "are sun-dried",
+          "statement": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours. ",
+              "span": [
+                352,
+                478
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acetes shrimp",
+          "relation": "are sun-dried for",
+          "statement": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours. ",
+              "span": [
+                352,
+                478
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acan madura",
+          "relation": "is produced through",
+          "statement": "There is another Indonesian shrimp paste called acan madura.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "There is another Indonesian shrimp paste called acan madura. ",
+              "span": [
+                12,
+                73
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten. ",
+              "span": [
+                73,
+                229
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acan madura",
+          "relation": "undergoes pre-treatment process",
+          "statement": "Initially, the acetes shrimp undergo a pre-treatment process, where they are drained for one hour in Kwanyar and Arosbaya.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Initially, the acetes shrimp undergo a pre-treatment process, where they are drained for one hour in Kwanyar and Arosbaya. ",
+              "span": [
+                229,
+                352
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acan madura",
+          "relation": "is sun-dried",
+          "statement": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours. ",
+              "span": [
+                352,
+                478
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "acan madura",
+          "relation": "is processed immediately",
+          "statement": "The process then moves to Tamberru, where fresh shrimp are used and processed immediately.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The process then moves to Tamberru, where fresh shrimp are used and processed immediately. ",
+              "span": [
+                478,
+                569
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "pre-treatment process",
+          "relation": "reduce moisture content",
+          "statement": "The purpose of of the pre-treatment process is to reduce the moisture content as much as possible [7].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The purpose of of the pre-treatment process is to reduce the moisture content as much as possible [7].\n\n",
+              "span": [
+                569,
+                673
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "begin with grinding the shrimp",
+          "statement": "The main production steps begin with grinding the shrimp, followed by brining to enhance flavor and preservation.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The main production steps begin with grinding the shrimp, followed by brining to enhance flavor and preservation. ",
+              "span": [
+                685,
+                799
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "followed by brining to enhance flavor and preservation",
+          "statement": "The main production steps begin with grinding the shrimp, followed by brining to enhance flavor and preservation.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The main production steps begin with grinding the shrimp, followed by brining to enhance flavor and preservation. ",
+              "span": [
+                685,
+                799
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "followed by a second grinding",
+          "statement": "This is followed by a second grinding, and then the mixture is fermented overnight.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "This is followed by a second grinding, and then the mixture is fermented overnight. ",
+              "span": [
+                799,
+                883
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "then fermented overnight",
+          "statement": "This is followed by a second grinding, and then the mixture is fermented overnight.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "This is followed by a second grinding, and then the mixture is fermented overnight. ",
+              "span": [
+                799,
+                883
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "followed by a third grinding to achieve desired consistency",
+          "statement": "After fermentation, the paste undergoes a third grinding to achieve the desired consistency.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "After fermentation, the paste undergoes a third grinding to achieve the desired consistency. ",
+              "span": [
+                883,
+                976
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "then dried again",
+          "statement": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further. ",
+              "span": [
+                976,
+                1101
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "followed by a longer fermentation period of 2 to 7 days",
+          "statement": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further. ",
+              "span": [
+                976,
+                1101
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "allowing flavors to develop further",
+          "statement": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further. ",
+              "span": [
+                976,
+                1101
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "main production steps",
+          "relation": "finally lumped or moulded into shape, dried, and packaged",
+          "statement": "Finally, the shrimp paste is lumped or moulded into shape, dried, and packaged, resulting in a traditional product rich in flavor and cultural significance [7].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+              "text": "Finally, the shrimp paste is lumped or moulded into shape, dried, and packaged, resulting in a traditional product rich in flavor and cultural significance [7].",
+              "span": [
+                1101,
+                1261
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.1 Terasi"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope",
+        "E007–E013: missing evidence from the primary extraction scope"
+      ],
+      "retry_scopes": [
+        [
+          "E007",
+          "E009",
+          "E010",
+          "E011",
+          "E012",
+          "E013"
+        ]
+      ],
+      "stats": {
+        "requests": 3,
+        "input_tokens": 2193,
+        "output_tokens": 2044,
+        "seconds": 104.719
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Belacan",
+          "relation": "is",
+          "statement": "Belacan is a Malaysian shrimp paste dish that involves a traditional, artisanal production process.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "Belacan is a Malaysian shrimp paste dish that involves a traditional, artisanal production process. ",
+              "span": [
+                13,
+                113
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "The production of belacan follows specific steps to ensure quality and flavor consistency. ",
+              "span": [
+                113,
+                204
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Belac:an",
+          "relation": "involves",
+          "statement": "Belacan is a Malaysian shrimp paste dish that involves a traditional, artisanal production process.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "Belacan is a Malaysian shrimp paste dish that involves a traditional, artisanal production process. ",
+              "span": [
+                13,
+                113
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Belacan",
+          "relation": "follows",
+          "statement": "The production of belacan follows specific steps to ensure quality and flavor consistency.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "The production of belacan follows specific steps to ensure quality and flavor consistency. ",
+              "span": [
+                113,
+                204
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Acetes shrimp",
+          "relation": "are",
+          "statement": "First, the acetes shrimp are thoroughly washed and salted with 13%-17% salt concentration to preserve them [4].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "First, the acetes shrimp are thoroughly washed and salted with 13%-17% salt concentration to preserve them [4]. ",
+              "span": [
+                204,
+                316
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "shrimp",
+          "relation": "is dried",
+          "statement": "Once dried, the shrimps are grinded into a coarse paste.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "Once dried, the shrimps are grinded into a coarse paste. ",
+              "span": [
+                418,
+                475
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "shrimp paste",
+          "relation": "undergoes fermentation",
+          "statement": "Finally, the paste undergoes fermentation for around 7 days, which helps develop the distinct, rich flavor and aroma characteristic of belacan [8].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "Finally, the paste undergoes fermentation for around 7 days, which helps develop the distinct, rich flavor and aroma characteristic of belacan [8]. ",
+              "span": [
+                475,
+                623
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "fermentation process",
+          "relation": "is spontaneous",
+          "statement": "The fermentation process undergoes spontaneous fermentation without the introduction of any microbial culture.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "The fermentation process undergoes spontaneous fermentation without the introduction of any microbial culture. ",
+              "span": [
+                623,
+                734
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "lactic acid bacteria",
+          "relation": "are involved",
+          "statement": "The active bacteria involved are lactic acid bacteria (LAB), it includes Enterococcus faecium, Weissella confusa, and Lactobacillus fermentum [9].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+              "text": "The active bacteria involved are lactic acid bacteria (LAB), it includes Enterococcus faecium, Weissella confusa, and Lactobacillus fermentum [9].",
+              "span": [
+                734,
+                880
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.2 Belacan"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E005: unknown evidence IDs E:005"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E003",
+          "E004",
+          "E005"
+        ]
+      ],
+      "stats": {
+        "requests": 3,
+        "input_tokens": 1833,
+        "output_tokens": 1272,
+        "seconds": 65.687
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "Kapi",
+          "relation": "production",
+          "statement": "The production of Kapi in Thailand follows a traditional process.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "The production of Kapi in Thailand follows a traditional process. ",
+              "span": [
+                10,
+                76
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "The small shrimp are immediately mixed with 22.45-22.88% salt content [10], right after being harvested to preserve freshness. ",
+              "span": [
+                76,
+                203
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "After salting, the mixture is sun-dried to reduce moisture content. ",
+              "span": [
+                203,
+                271
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "Once dried, the shrimp are ground into a paste to ensure a uniform texture. ",
+              "span": [
+                271,
+                347
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "The paste is then left to ferment for one to two months, allowing the flavors to deepen and develop, resulting in the characteristic taste and aroma of kapi [11]. ",
+              "span": [
+                347,
+                510
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Kapi",
+          "relation": "salt_content",
+          "statement": "The small shrimp are immediately mixed with 22.45-22.88% salt content [10], right after being harvested to preserve freshness.",
+          "bindings": [],
+          "conditions": [
+            "22.45-22.88%"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "The small shrimp are immediately mixed with 22.45-22.88% salt content [10], right after being harvested to preserve freshness. ",
+              "span": [
+                76,
+                203
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Kapi",
+          "relation": "fermentation_time",
+          "statement": "The paste is then left to ferment for one to two months, allowing the flavors to deepen and develop, resulting in the characteristic taste and aroma of kapi [11].",
+          "bindings": [],
+          "conditions": [
+            "one to two months",
+            "one month"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "The paste is then left to ferment for one to two months, allowing the flavors to deepen and develop, resulting in the characteristic taste and aroma of kapi [11]. ",
+              "span": [
+                347,
+                510
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "After one month of fermentation, Lentibacillus sp. emerges at a level of 3.3%, eventually becoming the most abundant after two months of fermentation.",
+              "span": [
+                929,
+                1079
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Kapi",
+          "relation": "fermentation_microorganisms",
+          "statement": "Phewpan et al. [11] observed that Salimicrobium sp. and Salinicoccus sp.",
+          "bindings": [],
+          "conditions": [
+            "Salimicrobium sp. and Salinicoccus sp.",
+            "53.6% and 44.0%",
+            "Alkalibacterium, Macrococcus caseolyticus, Jeotgalicoccus psychophillus, and Staphylococcus sp.",
+            "M. caseolyticus and J. psychrophilus"
+          ],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "Phewpan et al. [11] observed that Salimicrobium sp. and Salinicoccus sp.\n\n",
+              "span": [
+                510,
+                584
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025"
+              ],
+              "pages": [
+                4
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "are dominant in the early stages of processing, with populations of 53.6% and 44.0%. ",
+              "span": [
+                594,
+                679
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "As fermentation progressed, species such as Alkalibacterium, Macrococcus caseolyticus, Jeotgalicoccus psychophillus, and Staphylococcus sp. became more prominent. ",
+              "span": [
+                679,
+                842
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "When the shrimp turned into paste, M. caseolyticus and J. psychrophilus were detected. ",
+              "span": [
+                842,
+                929
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+              "text": "After one month of fermentation, Lentibacillus sp. emerges at a level of 3.3%, eventually becoming the most abundant after two months of fermentation.",
+              "span": [
+                929,
+                1079
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.3 Kapi"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E012: invalid condition in E012: Lentibacillus sp. at 3.3%"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E009",
+          "E010",
+          "E011",
+          "E012"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 686,
+        "output_tokens": 513,
+        "seconds": 24.938
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0012": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "E002–E007: unknown evidence IDs E:005"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 551,
+        "output_tokens": 89,
+        "seconds": 6.219
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0013": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "shrimp paste production",
+          "relation": "varies in salt concentration",
+          "statement": "All types begin with washing and salting the shrimp, but they vary in salt concentrations: terasi ranges from 5% to 20%, belacan from 13% to 17%, kapi at about 22%, and bagoong alamang from 25% to 30% [4, 10].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0013",
+              "text": "All types begin with washing and salting the shrimp, but they vary in salt concentrations: terasi ranges from 5% to 20%, belacan from 13% to 17%, kapi at about 22%, and bagoong alamang from 25% to 30% [4, 10]. ",
+              "span": [
+                161,
+                371
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00028"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "2.5 Comparison"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 624,
+        "output_tokens": 147,
+        "seconds": 8.437
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "pH levels",
+          "relation": "lower",
+          "statement": "The physicochemical characteristics of terasi can be seen in Table 1. The pH levels of fermented seafood products can significantly influence their flavor, texture, and microbial stability.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014",
+              "text": "The physicochemical characteristics of terasi can be seen in Table 1. The pH levels of fermented seafood products can significantly influence their flavor, texture, and microbial stability. ",
+              "span": [
+                69,
+                259
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00029"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014",
+              "text": "For instance, Bagoong alamang, a fermented shrimp paste, exhibits a lower pH, indicating a more intense fermentation process. ",
+              "span": [
+                259,
+                385
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00029"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014",
+              "text": "This lower pH contributes to a stronger, more pungent flavor profile, which is characteristic of this product. ",
+              "span": [
+                385,
+                496
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00029"
+              ],
+              "pages": [
+                5
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E006: unknown evidence IDs E0:06"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 511,
+        "output_tokens": 112,
+        "seconds": 7.172
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0015": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "Table has ambiguous row or column labels"
+      ],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "water activity",
+          "relation": "is related to",
+          "statement": "0.73-0.80",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Ali and Kusnadi [21] reported that the water activity of Acan Madura from Indonesia were 0.73-0.80, while Romawati et al. [22] reported that the water activity of terasi were 0.74-0.78. Water activity of shrimp paste is related with its drying process and salt content. ",
+              "span": [
+                301,
+                571
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Kapi, a fermented shrimp paste from Thailand, exhibits a slightly lower water activity than Terasi, Belacan, and Bagoong alamang. ",
+              "span": [
+                571,
+                701
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, this higher water activity also contributes to the development of its distinct flavor and texture [4]. ",
+              "span": [
+                701,
+                813
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "water activity",
+          "relation": "is related to",
+          "statement": "0.74-0.78",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Ali and Kusnadi [21] reported that the water activity of Acan Madura from Indonesia were 0.73-0.80, while Romawati et al. [22] reported that the water activity of terasi were 0.74-0.78. Water activity of shrimp paste is related with its drying process and salt content. ",
+              "span": [
+                301,
+                571
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Kapi, a fermented shrimp paste from Thailand, exhibits a slightly lower water activity than Terasi, Belacan, and Bagoong alamang. ",
+              "span": [
+                571,
+                701
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, this higher water activity also contributes to the development of its distinct flavor and texture [4]. ",
+              "span": [
+                701,
+                813
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "water activity",
+          "relation": "is related to",
+          "statement": "Ali and Kusnadi [21] reported that the water activity of Acan Madura from Indonesia were 0.73-0.80, while Romawati et al. [22] reported that the water activity of terasi were 0.74-0.78. Water activity of shrimp paste is related with its drying process and salt content.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Ali and Kusnadi [21] reported that the water activity of Acan Madura from Indonesia were 0.73-0.80, while Romawati et al. [22] reported that the water activity of terasi were 0.74-0.78. Water activity of shrimp paste is related with its drying process and salt content. ",
+              "span": [
+                301,
+                571
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Kapi, a fermented shrimp paste from Thailand, exhibits a slightly lower water activity than Terasi, Belacan, and Bagoong alamang. ",
+              "span": [
+                571,
+                701
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, this higher water activity also contributes to the development of its distinct flavor and texture [4]. ",
+              "span": [
+                701,
+                813
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "pH",
+          "relation": "indicates",
+          "statement": "more acidic product",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation. ",
+              "span": [
+                813,
+                937
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "pH",
+          "relation": "affects",
+          "statement": "Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation. ",
+              "span": [
+                813,
+                937
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "color",
+          "relation": "is characterized by",
+          "statement": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*).",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*). ",
+              "span": [
+                1106,
+                1340
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste. ",
+              "span": [
+                1340,
+                1456
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes. ",
+              "span": [
+                1456,
+                1638
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "has higher lightness color profile",
+          "statement": "higher lightness color profile",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste. ",
+              "span": [
+                1340,
+                1456
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "color",
+          "relation": "is affected by",
+          "statement": "Maillard reaction and enzymatic processes during production",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes. ",
+              "span": [
+                1456,
+                1638
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "color",
+          "relation": "is affected by",
+          "statement": "carbonyl groups from aldehydes and ketones",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "redness",
+          "relation": "is contributed by",
+          "statement": "astaxanthin, a type of carotenoid",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The redness color found in shrimp paste is contributed by astaxanthin, a type of carotenoid, at some degree [18]. ",
+              "span": [
+                1909,
+                2023
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "redness",
+          "relation": "varies among shrimp pastes",
+          "statement": "wide range of a* value",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Comparison among different shrimp paste, it showed that all the shrimp paste has wide range of a* value. ",
+              "span": [
+                2023,
+                2128
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi and Bagoong alamang",
+          "relation": "use coloring agent",
+          "statement": "pinkish color",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, some products of terasi and bagoong alamang have been reported to use coloring agent to make the paste had pinkish color. ",
+              "span": [
+                2128,
+                2259
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "pH",
+          "relation": "is related to",
+          "statement": "Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation. ",
+              "span": [
+                813,
+                937
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "This acidity affects the flavor profile, as a lower pH typically results in a more intense flavor.\n\n",
+              "span": [
+                937,
+                1037
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_color_characteristics",
+          "statement": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*).",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*). ",
+              "span": [
+                1106,
+                1340
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste. ",
+              "span": [
+                1340,
+                1456
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes. ",
+              "span": [
+                1456,
+                1638
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The redness color found in shrimp paste is contributed by astaxanthin, a type of carotenoid, at some degree [18]. ",
+              "span": [
+                1909,
+                2023
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Comparison among different shrimp paste, it showed that all the shrimp paste has wide range of a* value. ",
+              "span": [
+                2023,
+                2128
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, some products of terasi and bagoong alamang have been reported to use coloring agent to make the paste had pinkish color. ",
+              "span": [
+                2128,
+                2259
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Therefore, it is hard to compare the redness among different shrimp paste as some product has artificial coloring agent.",
+              "span": [
+                2259,
+                2379
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_lightness",
+          "statement": "Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste. ",
+              "span": [
+                1340,
+                1456
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_redness",
+          "statement": "The redness color found in shrimp paste is contributed by astaxanthin, a type of carotenoid, at some degree [18].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The redness color found in shrimp paste is contributed by astaxanthin, a type of carotenoid, at some degree [18]. ",
+              "span": [
+                1909,
+                2023
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_yellowness",
+          "statement": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*).",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*). ",
+              "span": [
+                1106,
+                1340
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_coloration_reason",
+          "statement": "The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes. ",
+              "span": [
+                1456,
+                1638
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n",
+              "span": [
+                1638,
+                1840
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_coloration_agent",
+          "statement": "However, some products of terasi and bagoong alamang have been reported to use coloring agent to make the paste had pinkish color.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "However, some products of terasi and bagoong alamang have been reported to use coloring agent to make the paste had pinkish color. ",
+              "span": [
+                2128,
+                2259
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Therefore, it is hard to compare the redness among different shrimp paste as some product has artificial coloring agent.",
+              "span": [
+                2259,
+                2379
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has_coloration_variability",
+          "statement": "Comparison among different shrimp paste, it showed that all the shrimp paste has wide range of a* value.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Comparison among different shrimp paste, it showed that all the shrimp paste has wide range of a* value. ",
+              "span": [
+                2023,
+                2128
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+              "text": "Therefore, it is hard to compare the redness among different shrimp paste as some product has artificial coloring agent.",
+              "span": [
+                2259,
+                2379
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+              ],
+              "pages": [
+                6
+              ],
+              "heading_path": [
+                "3. Physicochemical characteristic of terasi and other shrimp pastes"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E009: Response reached the output token limit",
+        "E002–E009: claim excerpt does not match its primary evidence",
+        "E002–E009: claim excerpt does not match its primary evidence",
+        "E002–E009: claim excerpt does not match its primary evidence",
+        "E002–E009: claim excerpt does not match its primary evidence",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope",
+        "E002–E009: missing evidence from the primary extraction scope"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E009"
+        ]
+      ],
+      "stats": {
+        "requests": 3,
+        "input_tokens": 2968,
+        "output_tokens": 2796,
+        "seconds": 151.578
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "nutritional value of shrimp paste",
+          "relation": "varies",
+          "statement": "There are considerable differences in the nutritional value of various fermented shrimp paste products from Southeast Asia.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "There are considerable differences in the nutritional value of various fermented shrimp paste products from Southeast Asia. ",
+              "span": [
+                38,
+                162
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "These significant variations are highlighted in Table 2. Terasi consist of high protein and ash content. ",
+              "span": [
+                162,
+                267
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "high protein content",
+          "statement": "Among shimp paste in Southeast Asia, terasi from Indonesia demonstrates the highest protein content.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "Among shimp paste in Southeast Asia, terasi from Indonesia demonstrates the highest protein content. ",
+              "span": [
+                345,
+                446
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "high ash content",
+          "statement": "These significant variations are highlighted in Table 2. Terasi consist of high protein and ash content.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "These significant variations are highlighted in Table 2. Terasi consist of high protein and ash content. ",
+              "span": [
+                162,
+                267
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "high glutamic acid",
+          "statement": "Glutamic acid is an amino acid that is dominant in Terasi which contributes to umami taste in shrimp paste products.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "Glutamic acid is an amino acid that is dominant in Terasi which contributes to umami taste in shrimp paste products. ",
+              "span": [
+                538,
+                655
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "Terasi has highest glutamic acid compared to another shrimp paste in Southeast Asia [3].",
+              "span": [
+                655,
+                743
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "highest protein content among shrimp paste in Southeast Asia",
+          "statement": "Among shimp paste in Southeast Asia, terasi from Indonesia demonstrates the highest protein content.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "Among shimp paste in Southeast Asia, terasi from Indonesia demonstrates the highest protein content. ",
+              "span": [
+                345,
+                446
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "high ash content related to salt",
+          "statement": "The high ash content is related with salt used in the making of shrimp paste.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "The high ash content is related with salt used in the making of shrimp paste. ",
+              "span": [
+                267,
+                345
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "Terasi",
+          "relation": "higher protein content predicted from lower salt or ash content",
+          "statement": "This higher protein content can be predicted from lower salt or ash content in the product.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+              "text": "This higher protein content can be predicted from lower salt or ash content in the product. ",
+              "span": [
+                446,
+                538
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 530,
+        "output_tokens": 337,
+        "seconds": 16.187
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0018": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "Table has ambiguous row or column labels"
+      ],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "shrimp paste",
+          "relation": "varies significantly",
+          "statement": "The nutritional content of shrimp paste varies significantly depending on its origin due to differences in raw materials, processing methods, and microbial composition.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "The nutritional content of shrimp paste varies significantly depending on its origin due to differences in raw materials, processing methods, and microbial composition. ",
+              "span": [
+                119,
+                288
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "For instance, shrimp paste made from Litopenaeus vannamei heads has higher protein and amino acid levels compared to that produced from whole Acetes chinensis [27]. ",
+              "span": [
+                288,
+                453
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "Processing techniques such as fermentation duration, salting, and drying play a critical role in shaping the paste's nutritional profile, influencing factors like protein breakdown and amino acid release [4]. ",
+              "span": [
+                453,
+                662
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "Different regions in Southeast Asia employ distinct production methods, leading to variations in microbial compositions, with lactic acid bacteria commonly involved in the fermentation process. ",
+              "span": [
+                662,
+                856
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "These microbial differences, along with environmental and cultural factors, affect both the nutritional content and the volatile compound profile, contributing to the unique flavors of shrimp pastes. ",
+              "span": [
+                856,
+                1056
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "For example, salt content can impact the production of volatile compounds like 2-heptanone and phenylethanol, which are responsible for specific aromatic characteristics [12]. ",
+              "span": [
+                1056,
+                1232
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            },
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+              "text": "Collectively, variations in raw materials, microbial communities, and production processes account for the diverse nutritional, microbial, and sensory properties of shrimp pastes from different origins.",
+              "span": [
+                1232,
+                1434
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+              ],
+              "pages": [
+                7
+              ],
+              "heading_path": [
+                "4. Nutritional value of shrimp paste"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 643,
+        "output_tokens": 98,
+        "seconds": 6.593
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "histamine",
+          "relation": "is a biogenic amine",
+          "statement": "Histamine is a biogenic amine which is generally found in fish and fishery product such as terasi.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Histamine is a biogenic amine which is generally found in fish and fishery product such as terasi. ",
+              "span": [
+                38,
+                137
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine",
+          "relation": "results from decarboxylation of free histidine",
+          "statement": "Histamine is a compound resulting from the decarboxylation reaction of free histidine by the enzyme histidine decarboxylase derived from a group of histamine-producing bacteria such as Enterobacteriaceae [27].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Histamine is a compound resulting from the decarboxylation reaction of free histidine by the enzyme histidine decarboxylase derived from a group of histamine-producing bacteria such as Enterobacteriaceae [27]. ",
+              "span": [
+                137,
+                347
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine",
+          "relation": "is heat-stable",
+          "statement": "Histamine is heat-stable, therefore it may not be reduced by heating or processing such as canning and cooling.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Histamine is heat-stable, therefore it may not be reduced by heating or processing such as canning and cooling. ",
+              "span": [
+                347,
+                459
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine",
+          "relation": "consumption causes poisoning with symptoms",
+          "statement": "Consumption of food contaminated with histamine can cause poisoning with symptoms such as flushing, headache, abdominal cramps, diarrhea, nausea, and vomiting [28].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Consumption of food contaminated with histamine can cause poisoning with symptoms such as flushing, headache, abdominal cramps, diarrhea, nausea, and vomiting [28]. ",
+              "span": [
+                459,
+                624
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine in terasi",
+          "relation": "influenced by histidine content of raw materials and histamine-producing bacteria",
+          "statement": "The presence of histamine in terasi is influenced by the histidine content of the raw materials used and the type and number of histamine-producing bacteria [27].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "The presence of histamine in terasi is influenced by the histidine content of the raw materials used and the type and number of histamine-producing bacteria [27]. ",
+              "span": [
+                624,
+                787
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine in fresh fishery products",
+          "relation": "rarely found",
+          "statement": "Generally, histamine is rarely found in fresh fishery product, but histamine levels can increase over time due to incorrect handling and storage that lead to the decarboxylation process of histidine [28].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Generally, histamine is rarely found in fresh fishery product, but histamine levels can increase over time due to incorrect handling and storage that lead to the decarboxylation process of histidine [28].\n\n",
+              "span": [
+                787,
+                993
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine content in shrimp paste",
+          "relation": "shown in Table 3",
+          "statement": "Table 3 showed the histamine content of shrimp paste products.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Table 3 showed the histamine content of shrimp paste products. ",
+              "span": [
+                1031,
+                1094
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi",
+          "relation": "has higher histamine content",
+          "statement": "Terasi showed higher histamine content compared to other products.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Terasi showed higher histamine content compared to other products. ",
+              "span": [
+                1094,
+                1161
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "FDA standards",
+          "relation": "35 ppm histamine = adulterated",
+          "statement": "The U.S. Food and Drugs Administration (FDA) considers fish and fishery products with a histamine level of 35 ppm or more to be adulterated and those containing 200 ppm or more histamine to be injurious to human health [29].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "The U.S. Food and Drugs Administration (FDA) considers fish and fishery products with a histamine level of 35 ppm or more to be adulterated and those containing 200 ppm or more histamine to be injurious to human health [29]. ",
+              "span": [
+                1161,
+                1386
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "FDA standards",
+          "relation": "200 ppm histamine = injurious",
+          "statement": "The U.S. Food and Drugs Administration (FDA) considers fish and fishery products with a histamine level of 35 ppm or more to be adulterated and those containing 200 ppm or more histamine to be injurious to human health [29].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "The U.S. Food and Drugs Administration (FDA) considers fish and fishery products with a histamine level of 35 ppm or more to be adulterated and those containing 200 ppm or more histamine to be injurious to human health [29]. ",
+              "span": [
+                1161,
+                1386
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "some terasi",
+          "relation": "exceed histamine limits",
+          "statement": "From all the shrimp paste, some terasi exceed the limit.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "From all the shrimp paste, some terasi exceed the limit. ",
+              "span": [
+                1386,
+                1443
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine impact",
+          "relation": "related to amount consumed",
+          "statement": "However, the impact of the histamine in human body is related with the amount consumed.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "However, the impact of the histamine in human body is related with the amount consumed. ",
+              "span": [
+                1443,
+                1531
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "terasi consumption",
+          "relation": "low amount as seasonings",
+          "statement": "Terasi is usually consumed in a low amount as food seasonings; thus, its concentration in the final food products is suggested to be low [24].",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Terasi is usually consumed in a low amount as food seasonings; thus, its concentration in the final food products is suggested to be low [24]. ",
+              "span": [
+                1531,
+                1674
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "histamine sensitivity",
+          "relation": "varies among individuals",
+          "statement": "Precaution about histamin in terasi is still concerning as different people has different sensitivity to histamin.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+              "text": "Precaution about histamin in terasi is still concerning as different people has different sensitivity to histamin.",
+              "span": [
+                1674,
+                1788
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+              ],
+              "pages": [
+                8
+              ],
+              "heading_path": [
+                "5. Histamine content in shrimp paste"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 837,
+        "output_tokens": 705,
+        "seconds": 36.281
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0021": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "Table has ambiguous row or column labels"
+      ],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0022": {
+      "status": "failed",
+      "knowledge": [],
+      "errors": [
+        "E002–E012: unknown evidence IDs E0010"
+      ],
+      "retry_scopes": [
+        [
+          "E002",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E009",
+          "E010",
+          "E011",
+          "E012"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 738,
+        "output_tokens": 87,
+        "seconds": 6.344
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023": {
+      "status": "partial",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "C.H. Hosein",
+          "relation": "contributed the physicochemical subsection",
+          "statement": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023",
+              "text": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+              "span": [
+                19,
+                277
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044"
+              ],
+              "pages": [
+                9
+              ],
+              "heading_path": [
+                "Open contribution"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "L.A. Mariana",
+          "relation": "wrote the processing subsection",
+          "statement": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023",
+              "text": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+              "span": [
+                19,
+                277
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044"
+              ],
+              "pages": [
+                9
+              ],
+              "heading_path": [
+                "Open contribution"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "O.K. Morwarin",
+          "relation": "addressed the histamine subsection",
+          "statement": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023",
+              "text": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+              "span": [
+                19,
+                277
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044"
+              ],
+              "pages": [
+                9
+              ],
+              "heading_path": [
+                "Open contribution"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "assertion",
+          "subject": "D. Lo",
+          "relation": "reviewed and revised the manuscript",
+          "statement": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023",
+              "text": "C.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+              "span": [
+                19,
+                277
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044"
+              ],
+              "pages": [
+                9
+              ],
+              "heading_path": [
+                "Open contribution"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [
+        "E002–E002: unknown evidence IDs E0:002"
+      ],
+      "retry_scopes": [
+        [
+          "E002"
+        ]
+      ],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 380,
+        "output_tokens": 227,
+        "seconds": 11.359
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0024": {
+      "status": "ok",
+      "knowledge": [
+        {
+          "kind": "assertion",
+          "subject": "All data generated or supported for this study are fully included in this article.",
+          "relation": "is included",
+          "statement": "All data generated or supported for this study are fully included in this article.",
+          "bindings": [],
+          "conditions": [],
+          "statistics": [],
+          "evidence": [
+            {
+              "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0024",
+              "text": "All data generated or supported for this study are fully included in this article.",
+              "span": [
+                11,
+                93
+              ],
+              "structural_chunk_ids": [
+                "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00045"
+              ],
+              "pages": [
+                9
+              ],
+              "heading_path": [
+                "Open data"
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 1,
+        "input_tokens": 338,
+        "output_tokens": 62,
+        "seconds": 5.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0025": {
+      "status": "empty",
+      "knowledge": [],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0026": {
+      "status": "empty",
+      "knowledge": [],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0027": {
+      "status": "empty",
+      "knowledge": [],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    },
+    "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0028": {
+      "status": "empty",
+      "knowledge": [],
+      "errors": [],
+      "retry_scopes": [],
+      "stats": {
+        "requests": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "seconds": 0.0
+      }
+    }
+  }
+}

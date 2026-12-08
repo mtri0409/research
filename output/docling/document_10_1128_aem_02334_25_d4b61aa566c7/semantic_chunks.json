@@ -1,0 +1,2259 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1128_aem_02334_25_d4b61aa566c7",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "6eff7e1d34fb0085c4e57d75b54d2f54bf3255d5c964edc3fceaaf9ba91a7e10",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00001",
+          "start": 0,
+          "end": 35
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "| Bacteriophages | Full-Length Text",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 10,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00002",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00003",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00004"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00002",
+          "start": 0,
+          "end": 329
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00003",
+          "start": 0,
+          "end": 169
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00004",
+          "start": 0,
+          "end": 788
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00004",
+          "start": 788,
+          "end": 1255
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00004",
+          "start": 1255,
+          "end": 1660
+        }
+      ],
+      "section_path": [
+        "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii"
+      ],
+      "type": "text",
+      "text": "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nChen Li, 1 Jiayi Liu, 2 Xinran Long, 1 Linger Qian, 1 Jiajie Xie, 1 Chaoqun Luo, 1 Xiaorong Yang, 2 Yanming He, 1 Yushan Zhang, 1 Hui Cai, 1 Jiayi Wang, 1 Fan Yang, 2 Ming Jang, 1 Hongrong Liu, 2 Shengbiao Hu 1\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nAUTHOR AFFILIATIONS See affiliation list on p. 15.\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nABSTRACT Aeromonas veronii is a representative pathogen resulting in significant economic losses in aquaculture. As a potential antibacterial agent, bacteriophage has attracted wide attention. Herein, a virulent phage named Avs-1 that infects Aeromo­ nas veronii was isolated from sewage. Avs-1 demonstrated an optimal multiplicity of infection (MOI) of 0.1, with a 20-min latent period and a 130-min burst period. Cryo-elec­ tron microscopy structural analysis revealed that Avs-1 possesses an icosahedral capsid composed of 415 copies of the major capsid protein arranged in a T = 7 lattice, along with a long non-contractile tail typical of the Siphoviridae family. Phage resistance in strain AV0110 was linked to a frameshift mutation in the manB gene encoding phos­ phomannomutase (PMM). The genome of phage Avs-1 consists of 44,364 bp doublestranded circular DNA, in which the endolysin (Lys40) has a modular structure with a N-acetylmuramidase domain at N-terminus and a peptidoglycan (PG)-binding domain at C-terminus. Notably, endogenous expression of Lys40 could greatly inhibit the growth of E. coli but could not lyse them. Avs-1 exhibited significant antibacterial effect in vitro and increased tilapia survival rate by 50% when used in vivo. This study provides a theoretical basis for further research on the interaction between pathogens and phages, and the prevention and treatment of Aeromonas veronii and highlights the potential of Avs-1 as a targeted biocontrol agent against Aeromonas veronii infections in aquaculture.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 585,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00005",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00006",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00007",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00008",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00009",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00010"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00005",
+          "start": 0,
+          "end": 1123
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00006",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00007",
+          "start": 0,
+          "end": 620
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00008",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00009",
+          "start": 0,
+          "end": 225
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00010",
+          "start": 0,
+          "end": 163
+        }
+      ],
+      "section_path": [
+        "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii"
+      ],
+      "type": "text",
+      "text": "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nIMPORTANCE In this study, we present an eco-friendly approach to address a critical issue in aquaculture: Aeromonas veronii infections, which cause significant economic losses. We turned to nature's bacterial predators-bacteriophages and viruses that specifically infect and kill bacteria. From sewage samples, we isolated a novel phage named Avs-1, which effectively targets A. veronii. Genomic and structural analyses were conducted to elucidate its mechanisms. Notably, we also identified a key gene that enabled bacteria to resist phage adsorption, which provides critical insights for future phage applications. Most importantly, in our laboratory tests, the Avs-1 bacteriophage demonstrated potent antibacterial activity and increased the survival rate of tilapia infected with A. veronii by 50%. The potential of Avs-1 bacteriophage as a targeted, environmentally friendly \"biological pesticide\" for controlling infections in aquaculture offers a promising alternative to conventional antibiotics.\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nKEYWORDS Aeromonas veronii, bacteriophage, cryo-electron microscopy, phage resistance, endolysin\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nT he intensification of production has led to a deterioration of the aquaculture water environment, resulting in frequent occurrences of bacterial diseases (1, 2). Among these, Aeromonas is the most prevalent pathogen in freshwater culture, encompassing various species, such as Aeromonas hydrophila (A. hydrophila), Aeromonas veronii (A. veronii), and Aeromonas salmonicida (A. salmonicida) (3). A. veronii, a Gram-negative Editor Nicole R. Buan, University of NebraskaLincoln, Lincoln, Nebraska, USA\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nAddress correspondence to Shengbiao Hu, shengbiaohu@hunnu.edu.cn, or Hongrong Liu, hrliu@hunnu.edu.cn.\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nChen Li and Jiayi Liu contributed equally to this article. Author order was determined based on seniority.\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nThe authors declare no conflict of interest.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 595,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00011",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00012",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00013",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00011",
+          "start": 0,
+          "end": 144
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00012",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00013",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00014",
+          "start": 0,
+          "end": 267
+        }
+      ],
+      "section_path": [
+        "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii"
+      ],
+      "type": "text",
+      "text": "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nReceived 20 November 2025\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nAccepted 11 March 2026\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nPublished 13 May 2026\n\nIsolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen Aeromonas veronii\n\nCopyright © 2026 Li et al. This is an open-access article distributed under the terms of the Creative Commons Attribution 4.0 International license.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 171,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00015",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00015",
+          "start": 0,
+          "end": 890
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00016",
+          "start": 0,
+          "end": 737
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00016",
+          "start": 737,
+          "end": 1496
+        }
+      ],
+      "section_path": [
+        "Full-Length Text"
+      ],
+      "type": "text",
+      "text": "Full-Length Text\n\npathogen that co-infects humans, animals, and aquatic organisms, widely exists in natural environments, such as freshwater lakes and soil, leading to sepsis, ulcers, intestinal inflammation, and other diseases and causing serious economic losses to aquaculture industries around the world and posing a threat to public health security (4-7). Antibiotics are commonly used to control diseases caused by bacteria such as Aeromonas and are effective (8). However, the misuse of antibiotics contributes to the rise of multidrug-resistant bacteria, presenting a significant challenge in the prevention and treatment of pathogenic infections (9). Various studies have demonstrated that A. veronii exhibits resistance to multiple antibiotics (10, 11). Consequently, there is a pressing need to explore alternative therapies for combating diseases caused by A. veronii infections.\n\nFull-Length Text\n\nBacteriophages (or phages) are viruses that infect and multiply within living bacterial cells, utilizing the bacterial transcription and translation machinery to complete their replication cycle (12). They are commonly found in various environments such as soil, water, food, and the gastrointestinal tract (13). Due to their harmlessness to the host microbiota, host specificity, rapid reproduction, and cost-effectiveness, phages show great potential as an effective alternative for controlling bacterial diseases (14). Remarkably, several studies have demonstrated the potential of phage therapy to significantly reduce or even prevent mortality in fish infected with Aeromonas, high­ lighting its efficacy (15-17). Although extensive research on their applications has been carried out, research on the structure of bacteriophages remains limited. Cryoelectron microscopy (Cryo-EM) has played a significant role in resolving the structure of bacteriophages, providing high-resolution atomic-level structural information and revealing the assembly mechanism of bacteriophages, the infection process, and their interaction with the host (18-21). Similar to bacterial resistance to antibiotics, bacte­ rial resistance to phages is also occurring (22, 23). Bacteria continue to evolve in the arms race with phages, evading phage targets, such as ceasing expression of receptor genes due to mutations or expressing structurally defective proteins to escape phage adsorption (24).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 461,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00017",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00017",
+          "start": 0,
+          "end": 642
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00017",
+          "start": 642,
+          "end": 1134
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00018",
+          "start": 0,
+          "end": 882
+        }
+      ],
+      "section_path": [
+        "Full-Length Text"
+      ],
+      "type": "text",
+      "text": "Full-Length Text\n\nTypically, double-stranded DNA phages employ a two-component lysis system consisting of holin and endolysin (25). In this system, holin perforates the bacterial inner membrane, allowing endolysin to translocate into the periplasmic space, where endolysin subsequently degrades the host bacterial cell wall (26). Holins are a class of membrane proteins characterized by small molecular weights and the presence of at least one predicted transmembrane domain (TMD), which determines the phage infection cycle (27). Endolysin, also referred to as lyase, is a peptidoglycan hydrolase encoded by double-stranded DNA phages (28). Its primary function is to degrade the peptidoglycan layer of the bacterial cell wall, facilitating the release of viral particles (29). The structure of endolysin depends on the host of the phage (30). Typically, the structure of endolysins from phages that infect Gram-positive bacteria is modular, consisting of enzymatically active domains (EADs) and cell wall-binding domains (CBDs) (31). In contrast, in phages that infect Gram-negative bacteria, endolysins consist only of an EAD (32).\n\nFull-Length Text\n\nIn this study, we isolated a virulent phage (designated as Avs-1) from sewage using A. veronii AV1212 as the host and an Avs-1-resistant strain, A. veronii AV0110. The frameshift mutation in the manB gene, encoding phosphomannomutase (PMM) in AV0110, was identified by analyzing the genome sequence of two strains of AV1212 and AV0110 and was shown to be the cause of AV0110's resistance to Avs-1. We analyzed the optimal multiplicity of infection (MOI), growth characteristics, and Cryo-EM structure of Avs-1. A potential endolysin (designated Lys40) was identified in the Avs-1 genome, which can significantly inhibit the growth of Escherichia coli (E. coli) but cannot lyse it. This study provides comprehensive structural and genetic insights into phage Avs-1, laying a foundation for its future application in controlling A. veronii infections in aquaculture.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 494,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00019",
+          "start": 0,
+          "end": 600
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00019",
+          "start": 600,
+          "end": 1255
+        }
+      ],
+      "section_path": [
+        "Isolation and characterization analysis of Avs-1"
+      ],
+      "type": "text",
+      "text": "Isolation and characterization analysis of Avs-1\n\nBacteriophage Avs-1 was isolated from sewage using A. veronii AV1212, preserved in our laboratory, as the indicator bacterium, and formed clear phage plaques on the A. veronii AV1212 lawn after purifications (Fig. 1A). Transmission electron microscopy (TEM) revealed that Avs-1 has an icosahedral head and a long non-contractile tail (Fig. 1B). Based on these morphological characteristics and according to the latest International Committee on Taxonomy of Viruses (ICTV) classification (33), phage Avs-1 was classified into the Siphoviridae family. Avs-1 could only infect host bacterium A. veronii AV1212 and not other tested Aeromonas species and related genera (Table 1), which reduces damage to other probiotics and increases its potential as a biological agent. The phage titer reached the highest as 1.31 × 10 10 PFU/mL when the MOI was 0.1, and the optimal MOI of bacteriophage Avs-1 was 0. 1 (Fig. 1C). At this MOI, we analyzed the one-step growth curve of phage Avs-1 to determine its growth characteristics. The results showed that the latent period of Avs-1 was 20 min, followed by a burst period of 160 min, reaching a burst size of approximately 87 plaque-forming units (PFU)/cell (Fig. 1D).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 334,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "table_refs": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00020",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00020",
+          "start": 0,
+          "end": 578
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00020",
+          "start": 578,
+          "end": 1215
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00021",
+          "start": 0,
+          "end": 747
+        }
+      ],
+      "section_path": [
+        "Overall structure of Avs-1 phage"
+      ],
+      "type": "text",
+      "text": "Overall structure of Avs-1 phage\n\nThe mature Avs-1 phage, which was used for the data collection of cryo-EM, was isolated and purified from sewage after amplification in A. veronii AV1212 (Fig. 2A). A total of 44,943 mature particles were extracted from 3,068 micrographs. Using cryoSPARC software (34), we reconstructed the head structure of Avs-1 at a resolution of 2.98 Å by imposing icosahedral symmetry (Fig. 2B and C). After 2D classification to select particles containing the head and the connector, we resolved the connector-tail complex at 3.1 Å resolution (Fig. 2D). Subsequently, we focused on the regions of the tail tube, tail tip, and tail spike and resolved their high-resolution structures to 3.26 Å, 3.62 Å, and 3.58 Å, respectively (Fig. 2E). The high-resolution maps allowed us to build the atomic models for the major capsid protein (MCP) gp8, portal protein gp6, adaptor protein gp11, stopper protein gp12, terminal protein gp14, tail tube protein (TTP) gp15, distal tail protein (DTP) gp20, hub protein gp23, insertion protein gp21, spike protein gp43, and the C-terminus of tape measure protein (TMP) gp19. However, the N-terminus of TMP could not be resolved, likely due to its flexibility.\n\nOverall structure of Avs-1 phage\n\nThe Avs-1 head, with a diameter of 670 Å, is composed of 415 copies of MCP gp8, each of which adopts a canonical HK97-like fold (35). All the 415 MCP monomers are organized into capsomers, including 11 pentons and 60 hexons, which are ultimately assembled into an icosahedral shell with a triangulation (T) number of 7. The connec­ tor, which occupies a unique fivefold vertex of the head, serves as a channel for DNA package and delivery (Fig. S1A). Structurally, the connector is constituted by a dodecameric portal protein gp6, a dodecameric adaptor protein gp11, and a hexameric stopper protein gp12 (Fig. S1). These proteins display structural conservation to those of siphophages lambda, T5, and T1 (36-38).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 524,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00022",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00022",
+          "start": 0,
+          "end": 734
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00023",
+          "start": 0,
+          "end": 483
+        }
+      ],
+      "section_path": [
+        "Overall structure of Avs-1 phage"
+      ],
+      "type": "text",
+      "text": "Overall structure of Avs-1 phage\n\nThe Avs-1 tail tube is constituted of a hexameric tail terminator protein, gp14, and 26 stacked hexamer rings of TTP gp15 (Fig. 1B; Fig. S1C). The tail terminator gp14 terminates the growth of the tail tube and is connected to the hexameric stopper, exhibiting topological identity to that observed in siphophages lambda and T5 (36, 37). All TTP rings form a right-handed helix with an axial rise of approximately 38.5 Å and a twist of approximately 14.8° (Fig. 2A), forming a super-flexible structure that facilitates efficient screening of host receptors for siphophages. The channel within the tail tube is occupied by trimeric TMP gp19, and the distal tail is connected to the tail tip (Fig. 2C).\n\nOverall structure of Avs-1 phage\n\nThe Avs-1 tail tip, located at the distal end of the tail, is essential for host recognition, cell adsorption, and DNA ejection (39). The tip contains four proteins: the hexameric DTP gp20, the threefold hub protein gp23, the threefold insertion protein gp21, and the trimeric spike protein gp43 (Fig. S1). The DTP ring gp20 exhibits a TTP-like fold analogous to that of TTP gp26 in Avs-1, with the side connected to three trimeric spikes (Fig. S1).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 325,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00024",
+          "start": 0,
+          "end": 505
+        }
+      ],
+      "section_path": [
+        "Overall structure of Avs-1 phage"
+      ],
+      "type": "caption",
+      "text": "Overall structure of Avs-1 phage\n\nFIG 1 Isolation and morphology of Avs-1. (A) Plaques formed on A. veronii AV1212 agar plate. (B) Transmission electron micrographs reveal the morphology of phages. Scale bar = 50 nm. (C) Determination of optimal multiplicity of infection (MOI) of phage of Avs-1. (D) One-step growth curve determination of Avs-1. The dates were expressed as mean values ±SD and were analyzed using two-way ANOVA. * indicates P < 0.05; ** indicates P < 0.01; and **** indicates P < 0.0001.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 149,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0011"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00025",
+          "start": 0,
+          "end": 179
+        }
+      ],
+      "section_path": [
+        "Overall structure of Avs-1 phage"
+      ],
+      "type": "text",
+      "text": "Overall structure of Avs-1 phage\n\nThe hub gp23 is coupled with the insertion protein gp21, forming an inverted cone-like structure that seals the distal end of the tail (Fig. S1).",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 44,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0010"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00026",
+          "start": 0,
+          "end": 694
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00026",
+          "start": 694,
+          "end": 1461
+        }
+      ],
+      "section_path": [
+        "Genome analysis of Avs-1"
+      ],
+      "type": "text",
+      "text": "Genome analysis of Avs-1\n\nThe whole genome of phage Avs-1 consisted of a circular double-stranded DNA, with a full length of 44,364 bp and a GC content of 48.17% (Fig. 3A). The genome encodes 60 putative ORFs, of which 26 proteins have assigned functions, and can be catego­ rized into four functional modules: structure/assembly module, replication module, lysis module, and transcriptional regulation module. The structure/assembly module contains the small and large terminase subunit, portal protein, prohead protease, major capsid, neck protein, and tail proteins (Fig. 3A), which is consistent with the results of the overall structural analysis of the bacteriophage (Fig. 2D through F). Genes in the replication module include DNA polymerase and primase, endonuclease, and exodeox­ yribonuclease (Fig. 3A). In the lysis module, gp40 encodes a lysozyme designated as Lys40. However, no holin protein was predicted in the genome annotation results, likely due to its small molecular weight and variable structure, which may prevent existing annotation software from correctly identifying it (40). The transcriptional regulation module encodes two annotated transcription regulatory proteins (Fig. 3A). Phage Avs-1 does not encode any lysogenic phage-related proteins (Fig. 3A), such as transposases or integrase, suggesting that it is a strictly lytic phage (41). In addition to its crucial role in a +, plaques were observed; -, plaques were not observed.",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "token_count": 352,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00027",
+          "start": 0,
+          "end": 937
+        }
+      ],
+      "section_path": [
+        "Genome analysis of Avs-1"
+      ],
+      "type": "table",
+      "text": "Genome analysis of Avs-1\n\nTABLE 1 Detection of host range of phage Avs-1\n\n| Bacterial strain            | Spot of Avs-1 a   | Strain resource   |\n|-----------------------------|-------------------|-------------------|\n| Aeromonas veronii AV1212    | +                 | Lab collections   |\n| Aeromonas allosaccharophila | -                 | Lab collections   |\n| Aeromonas salmonicida       | -                 | Lab collections   |\n| Aeromonas jandaei           | -                 | Lab collections   |\n| Aeromonas hydrophila        | -                 | Lab collections   |\n| Aeromonas sobria            | -                 | Lab collections   |\n| Edwardsiella tarda          | -                 | Lab collections   |\n| Citrobacter freundii        | -                 | Lab collections   |\n| Plesiomonas shigelloides    | -                 | Lab collections   |\n| Escherichia coli BL21(DE3)  | -                 | Lab collections   |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 223,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0007",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0012",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0014",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0028"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00028",
+          "start": 0,
+          "end": 625
+        }
+      ],
+      "section_path": [
+        "Genome analysis of Avs-1"
+      ],
+      "type": "text",
+      "text": "Genome analysis of Avs-1\n\nphage DNA packaging, the terminase large subunit was also one of the most conserved phage genes which was often used to describe the evolutionary relationship between phages (42). Phylogenetic analysis based on the large subunit of terminase revealed that Avs-1 shares the closest genetic relationship with Aeromonas phage vB_AveS_KLEA5 (Fig. 3B), exhibiting 88.25% sequence similarity. Interestingly, whole-genome sequence alignment via BLAST showed these two phages also share the highest homology, with a sequence similarity of only 62.66%, indicating that Avs-1 is a novel species of phage (43).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 150,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00029",
+          "start": 0,
+          "end": 1033
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00029",
+          "start": 1033,
+          "end": 1331
+        }
+      ],
+      "section_path": [
+        "Mutation of the manB gene causes resistance to Avs-1"
+      ],
+      "type": "text",
+      "text": "Mutation of the manB gene causes resistance to Avs-1\n\nDuring an experiment, the co-culture solution of phage and bacteria exhibited turbidity once again following clarification. Subsequently, the 16S ribosomal RNA (16S rRNA) gene sequence was determined for the purified colony, revealing its identification as a strain of A. veronii (designated AV0110). Notably, AV0110 demonstrated insensitivity to phage Avs-1 based on double-layer plate testing. Genome sequence analysis of AV1212 and AV0110, as well as the secondary sequencing verification of the mutation region, revealed mutations in two genes in the genome AV0110, namely, (i) a synonymous mutation in the HscA gene (position 1873064 to 1874911 in AV1212 genome) encoding the Fe-S protein assembly chaperone (Fig. S2) and (ii) a frameshift mutation in the gene manB (position 3202231 to 3203649 in AV1212 genome) encoding phosphomannomu­ tase (PMM) (Fig. 4A), which causes premature termination of translation and leaves the protein lacking the C-terminal domain (Fig. 4B). The product of the manB gene, PMM, has been reported to be involved in the synthesis of O-antigen in lipopolysaccharide (LPS) (44), which was a common phage adsorption receptor (45, 46). Therefore, the mutation of gene manB may be responsible for the resistance of A. veronii AV0110 to phage Avs-1.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 342,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00030",
+          "start": 0,
+          "end": 533
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00030",
+          "start": 533,
+          "end": 1090
+        }
+      ],
+      "section_path": [
+        "Mutation of the manB gene causes resistance to Avs-1"
+      ],
+      "type": "text",
+      "text": "Mutation of the manB gene causes resistance to Avs-1\n\nTo verify whether the manB mutation in AV0110 conferred phage resistance, we constructed a manB deletion mutant of AV1212 (AV1212-△manB) and cloned the manB gene and its native promoter into vector pBBR1 for complementation in AV1212-△manB (AV1212-△manB::manB) and expression in AV0110 (AV0110-manB). Plaque assay results suggested that the deletion of manB resulted in phage resistance of AV1212, and the complementation of the manB restored the sensitivity to phage (Fig. 4C). Furthermore, AV0110 restored sensitivity to Avs-1 after expressing the manB gene. (Fig. 4C). To identify the specific stage of the phage life cycle at which resistance occurs, we performed an adsorption assay. The results revealed that, compared to the WT strain, AV1212-△manB completely prevented phage adsorption (Fig. 4D), with an adsorption rate close to zero (Fig. 4E). These results revealed that phage resistance in AV0110 was caused by a frameshift mutation in the manB, which led to changes in phage receptor structure, preventing phage adsorption.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 282,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00031",
+          "start": 0,
+          "end": 596
+        }
+      ],
+      "section_path": [
+        "Mutation of the manB gene causes resistance to Avs-1"
+      ],
+      "type": "caption",
+      "text": "Mutation of the manB gene causes resistance to Avs-1\n\nFIG 2 Overall structure of siphophage Avs-1. (A) Zoomed-in view of a particle image of Avs-1. (B, C) Side (B) and cut-open (C) views of the asymmetric structure of Avs-1. (D, E) Side view of the density maps of the connector (portal gp6, adaptor gp11, stopper gp12) and the tail tube (tail terminator gp14, and tail tube gp15). (E) Side view of the density maps of the tail tip (distal tail gp20, insert gp21, hub gp23, and spike gp43). (F) Scheme of Avs-1 genome segment encoding structural genes. The color code is applied to panels B to E.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 174,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00032",
+          "start": 0,
+          "end": 730
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00032",
+          "start": 730,
+          "end": 1295
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00032",
+          "start": 1295,
+          "end": 2371
+        }
+      ],
+      "section_path": [
+        "Antibacterial activity of phage Avs-1 in vivo and in vitro"
+      ],
+      "type": "text",
+      "text": "Antibacterial activity of phage Avs-1 in vivo and in vitro\n\nTo evaluate the application value of Avs-1 for prevention and control of bacterial diseases, we firstly assessed its in vitro antibacterial activity. The results showed that the growth of A. veronii AV1212 was continuously inhibited within 7.5 h after the addition of phage Avs-1 (Fig. 5A). Subsequently, to further investigate the effectiveness of Avs-1 as an antibacterial agent within the field of aquaculture, we studied its protective effect on tilapia infected with A. veronii AV1212. Our findings revealed that tilapia maintained a 100% survival rate in the control group, which had been injected with either phos­ phate buffer solution (PBS) or Avs-1 (Fig. 5B). However, tilapia treated with A. veronii AV1212 alone began to die from the next day, accompanied by abdominal swelling and bleeding, which led to the final survival rate of only 20%. In contrast, when the tilapia were injected with both A. veronii AV1212 and the phage Avs-1, the bleeding symptoms were significantly relieved, and the survival of tilapia remained stable on the fourth day. Ultimately, a commendable 70% of the tilapia survived, which was 40% higher than the survival rate of the group that had only been injected with A. veronii AV1212 (Fig. 5B). Histopathological examination results revealed that intestinal, splenic, and hepatic tissues exhibited no pathological symptoms following injection of PBS or Avs-1, with intact structures and tightly arranged cells (Fig. 5C). In contrast, significant lesions were observed in all tissues following injection of AV1212 alone: gut villi and mucosa underwent sloughing; hepatocytes showed extensive necrosis and disorganized arrangement, accompanied by eosinophilia and inflammatory cell infiltration; and the spleen displayed disrupted tissue architecture and cellular vacuoliza­ tion (Fig. 5C). Following treatment with Avs-1, all pathological changes were significantly alleviated, and the overall tissue architecture was largely restored to normal-although partial sloughing of the intestinal mucosa persisted (Fig. 5C). Notably, splenocytes and hepatocytes maintained intact structures (Fig. 5C). These results demonstrate that Avs-1 is a safe agent for controlling bacterial diseases, as it can effectively mitigate the pathological damage induced by A. veronii in tilapia.",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 532,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00033",
+          "start": 0,
+          "end": 649
+        }
+      ],
+      "section_path": [
+        "Antibacterial activity of phage Avs-1 in vivo and in vitro"
+      ],
+      "type": "caption",
+      "text": "Antibacterial activity of phage Avs-1 in vivo and in vitro\n\nFIG 3 Genome analysis of the phage Avs-1. (A) Graphical representation of the phage ASG01. Circles show (from the outside to the inside) (1) the coding seqs counter-clockwise; (2) the coding seqs clockwise; (3) G + C% content; and (4) GC skew. Values greater than zero are in green, while those lower than zero are in purple; (5) physical map scaled in kb. The red font and purple font in the outermost ring represent the encoded cleavage and structural proteins, respectively. (B) Neighbor-joining phylogenetic tree based on the terminase large subunit amino acid sequence of phage Avs-1.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 169,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00034",
+          "start": 0,
+          "end": 710
+        }
+      ],
+      "section_path": [
+        "Antibacterial activity of phage Avs-1 in vivo and in vitro"
+      ],
+      "type": "caption",
+      "text": "Antibacterial activity of phage Avs-1 in vivo and in vitro\n\nFIG 4 Identification and functional verification of the mutant gene manB in AV0110. (A) Comparison of the sequence of manB gene in AV1212 and AV0110 genome. (B) Comparison of the tertiary structure of ManB protein in AV1212 and AV0110. The red arrow in the lower left corner shows that ManB protein in AV0110 lacks the C-terminal domain due to premature termination of translation caused by mutation. (C) Plaque assay verified the sensitivity of bacteria to phage Avs-1. Analysis of plaque (D) and adsorption rate (E) of Avs-1 on the adsorption capacity of AV1212 and AV1212-△manB. The data were analyzed using two-way ANOVA. *** indicates P < 0.001.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 185,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00035",
+          "start": 0,
+          "end": 571
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00035",
+          "start": 571,
+          "end": 998
+        }
+      ],
+      "section_path": [
+        "Lytic activity preliminary analysis of Lys40 in E. coli"
+      ],
+      "type": "text",
+      "text": "Lytic activity preliminary analysis of Lys40 in E. coli\n\nWithin the genome of Avs-1, the gene gp40 was predicted to encode a lysozyme (Lys40). Lys40, consisting of 173 amino acids, contains an N-acetylmuramidase domain (5-97 aa) at N-terminus, which hydrolyzes the glycan bond in peptidoglycan of bacterial cell walls, and a peptidoglycan (PG)-binding domain (100-163 aa) at the C-terminus for binding to bacterial receptors (Fig. 6A). To assess the lytic activity against E. coli, the gene lys40 was cloned into pET28a and heterologously expressed in E. coli BL21(DE3). After induction by IPTG, Lys40 could significantly inhibit the growth of E. coli but could not lyse it (Fig. 6B). Moreover, IPTG had a slight inhibitory effect on E. coli cells (Fig. 6B). Signal P5.0 and TMHMM analyses indicated that Lys40 does not contain signal peptides (Fig. 6C) nor transmembrane domains (Fig. 6D), suggesting that Lys40 may cross the bacterial inner membrane into the periplasmic space via other proteins.",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 282,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0022"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00036",
+          "start": 0,
+          "end": 723
+        }
+      ],
+      "section_path": [
+        "Lytic activity preliminary analysis of Lys40 in E. coli"
+      ],
+      "type": "caption",
+      "text": "Lytic activity preliminary analysis of Lys40 in E. coli\n\nFIG 5 In vitro antimicrobial activity of bacteriophage Avs-1 and its protective effect on tilapia infected with A. veronii. (A) In vitro antimicrobial curve of bacteriophage Avs-1. Growth was monitored by measuring OD600; standard deviation to the mean is shown for each timepoint. (B) The influence of phage on the survival rate of tilapia infected with A. veronii. (C) Histological findings of the gut, liver, and spleen of tilapia. The experiment consists of four groups in total, with 10 fish per treatment group, and each treatment group has three replicates. Survival curves were analyzed using the log-rank test, * indicates P < 0.05; *** indicates P < 0.001.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 179,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00037",
+          "start": 0,
+          "end": 564
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00037",
+          "start": 564,
+          "end": 1210
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nIn recent years, a rapid development of aquaculture has made farmed fish one of the most significant affordable sources of protein foods worldwide (47). A. veronii, a significant fish pathogen, has caused serious losses in aquaculture. Bacteriophages and phage-derived antibacterial proteins have been recognized as promising alternatives to antibiotics for the application of infections caused by multidrug-resistant bacteria such as A. veronii (48-50). In this study, a novel lytic phage Avs-1 was isolated and showed potent virulence in A. veronii. Avs-1, which contains an icosahedral head and a long non-contractile tail, is a typical phage of the Siphoviridae family. Its short incubation period and long lysis period are conducive to the rapid prevention and control of A. veronii. The study of the Avs-1 genome and structure provides novel insights into its infection mechanism and opens new avenues for the biological control of bacterial diseases. At present, there are relatively few reports on A. veronii phage compared with other Aeromonas spp. The isolation of the novel A. veronii phage Avs-1 is of great significance for future phage therapy of A. veronii infections in aquaculture.",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 279,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00038",
+          "start": 0,
+          "end": 375
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFIG 6 Bioinformatic and lytic activity analysis of Lys40. (A) Lys40 protein domain prediction. (B) Effect of Lys40 expression on the growth of E. coli. Growth was monitored by measuring OD600 every 30 min for 4 h; standard deviation to the mean is shown for each time point. (C) Signal peptide prediction of Lys40. (D) Transmembrane structure prediction of Lys40.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 99,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0023",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0025"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00039",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00039",
+          "start": 0,
+          "end": 599
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00039",
+          "start": 599,
+          "end": 1607
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00040",
+          "start": 0,
+          "end": 777
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nThe differential gene manB was identified by genomic analysis of wild-type (WT) A. veronii AV1212 and phage resistance mutant A. veronii AV0110, and we proved that the manB mutation confers phage resistance by preventing phage adsorption. ManB is a phosphomannomutase (PMM) that has been shown to be vital for the synthesis of the common phage receptor O-antigen (51). Mutations in genes encoding phage receptors or enzymes related to receptor synthesis, leading to the inability of phages to adsorb, are the most common bacterial resistance strategy during phage-host interaction (52). However, such mutations in bacteria reduce their viability, such as reduced virulence or loss of antibiotic resistance. For example, Acinetobacter baumannii acquired phage resistance through capsular deletion caused by mutations in genes encoding glycosyl­ transferase 29 and glucose-6-phosphate isomerase, but at the same time, it restores the resistance to β-lactam antibiotic (53). Phage modification, on the other hand, might be a promising way to suppress phage resistance. Phage tail fibers (54), usually acting as receptor-binding proteins (RBPs) that bind to bacterial receptors, could be modified by mutagenesis or gene editing to suppress bacterial resistance to phage infection or to expand host range (55, 56). Furthermore, the high-resolution structural characterization of Avs-1, particularly of its tail spike protein, provides an atomic-level blueprint for understanding host recognition-a valuable asset for future receptor-binding protein (RBP) modification to counter bacterial resistance.\n\nDISCUSSION\n\nWe demonstrated that the potent, sustained bactericidal activity of Avs-1 against AV1212 in vitro, which achieved complete eradication within 7.5 h, translates into a significant protective effect in vivo (70%). Although the observed protection is not absolute, it demonstrates that Avs-1 can serve as a promising antimicrobial agent. These findings provide a cornerstone for future development, and optimizing administration regimens, such as dosage and timing, will be necessary to fully realize its clinical potential. Meanwhile, leveraging the genome and structural characteristics of Avs-1, genetic engineering modifications are performed to either infect drug-resistant strains or enhance bactericidal effects, thereby improving therapeutic efficacy (57, 58).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 488,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00041",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00041",
+          "start": 0,
+          "end": 705
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00042",
+          "start": 0,
+          "end": 535
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nIn this study, the expression of lys40 alone could not lyse E. coli intracellularly, suggesting that bacteriophage Avs-1 genome should contain holin-like genes which were not predicted. In addition, the modular structure of Lys40 is conducive to the development of various chimeric endolysins. For example, fusing with a short peptide with membrane-penetrating capabilities in the N-terminal of endolysin enables it to penetrate the outer membrane of Gram-negative bacteria, which usually prevents the penetration and degradation of endolysin (59). Moreover, the cell wall-binding domain (CBD) from endolysin fused with fluorescent protein has the ability of rapid detection of pathogens (60).\n\nDISCUSSION\n\nIn summary, this study provides a comprehensive investigation of the Siphoviri­ dae phage Avs-1, unveiling its genomic characteristics, unique Cryo-EM structure, the manB-mediated host resistance mechanism, and potential as an antibacterial agent. These findings not only deepen our understanding of phage-host interactions but also demonstrate that Avs-1 is a promising biocontrol agent to mitigate bacterial diseases caused by A. veronii in aquaculture, providing direction and tools for further therapeutic applications.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 261,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00043",
+          "start": 0,
+          "end": 504
+        }
+      ],
+      "section_path": [
+        "Bacterial strains, plasmids, and culture conditions"
+      ],
+      "type": "text",
+      "text": "Bacterial strains, plasmids, and culture conditions\n\nE. coli DH5α, DH5α-λpir, BL21(DE3), and WM3064 were used for cloning, expression, and as the donor strains in conjugative transfer experiments. Plasmid pET28a and pBBR1 were used for recombinant endolysin expression and gene manB, respectively, and, pRE112 suicide vector was used to construct the gene knockout vector. Bacteria and phages were cultured in Luria-Bertani (LB) broth at 37°C with shaking, except for A. veronii AV1212 and AV0110 (30°C).",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 141,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00044",
+          "start": 0,
+          "end": 1123
+        }
+      ],
+      "section_path": [
+        "Phage isolation and purification"
+      ],
+      "type": "text",
+      "text": "Phage isolation and purification\n\nPhage isolation was performed as previously described with some modifications (61). Briefly, sewage samples collected from a small creek at the foot of Yuelu Mountain in Changsha City, Hunan Province, were centrifuged at 4,000 rpm for 15 min, and the supernatant was filtered through a 0.22 μm filter. The filtrate was spotted onto the lawn of AV1212 bacteria. The above steps were repeated until phage plaques appeared. The double-layer agar plate method was used for the purification of phage (62). Briefly, plaques were picked and co-cultured with the host bacteria for 12 h at 30°C, then the cleared bacteria-phage co-culture was centrifuged at 9,000 revolutions per minute (rpm) for 15 min at 4°C. The supernatant is filtered through a 0.22 μm filter to remove bacteria. The top agar layer (0.7% agar) containing the filtrate mixed with host culture was poured onto the bottom agar (1.8% agar). Repeat the phage purification step until single-plaque morphology was observed. The host range was tested with the same method. Information regarding the tested strains is shown in Table 1.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 267,
+      "related_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "table_refs": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0013"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00045",
+          "start": 0,
+          "end": 785
+        }
+      ],
+      "section_path": [
+        "Determination of the multiplicity of infection (MOI)"
+      ],
+      "type": "text",
+      "text": "Determination of the multiplicity of infection (MOI)\n\nThe multiplicity of infection refers to the initial ratio of bacteriophages to host bacteria in an infection system. The multiplicity of infection was determined according to the method described by previously with some modifications (63). For each tested multiplic­ ity of infection, equal volumes (1 mL each) of phage suspension and host bacterial culture were combined and then brought to a final volume of 100 mL with LB broth. After 4 h of incubation at 30°C, the mixture was centrifuged at 9,000 rpm and filtered through a 0.22 μm filter. The phage titer was determined by double-layer agar plate method, and the infection complex with the highest titer was selected as the best. All experiments were performed in triplicate.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 170,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00046",
+          "start": 0,
+          "end": 643
+        }
+      ],
+      "section_path": [
+        "One-step growth curve"
+      ],
+      "type": "text",
+      "text": "One-step growth curve\n\nOne-step growth curve assays were performed as described previously (64). Briefly, fresh A. veronii AV1212 culture (1.5 × 10 8 CFU/mL) was mixed with phage at the MOI of 0.1 and allowed to adsorb for 15 min at 30°C. Then, the culture was centrifuged at 9,500 rpm for 10 min to remove unadsorbed phages, resuspended in 100 mL LB, and the dilution was incubated at 30°C. Samples were taken every 20 min and plated using the double-layer agar plate method to determine phage titer. The burst size was calculated as the ratio of the plateau phage titer to the initial bacterial count. Each assay was performed in triplicate.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 171,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00047",
+          "start": 0,
+          "end": 487
+        }
+      ],
+      "section_path": [
+        "Transmission electron microscopy"
+      ],
+      "type": "text",
+      "text": "Transmission electron microscopy\n\nThe morphology of the phage was observed by transmission electron microscopy, as previously described with slight modifications (65). A purified phage suspension (~10¹⁰ PFU/mL) was loaded onto a carbon-coated copper grid, followed by negative staining with 2% phosphotungstic acid (Shhushi, Shanghai, China). The stained specimens were observed under a transmission electron microscope (Hitachi HT7700, Tokyo, Japan) at an acceleration voltage of 80 kV.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 104,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00048",
+          "start": 0,
+          "end": 798
+        }
+      ],
+      "section_path": [
+        "Cryo-EM sample preparation and data collection"
+      ],
+      "type": "text",
+      "text": "Cryo-EM sample preparation and data collection\n\nThe sample preparation process is as described previously, with only minor modifications (36). A 3.5 µL aliquot of the purified phage Avs-1 was applied to graphene oxide (GO) grids. The grids were blotted using a Thermo Fisher Vitrobot under conditions of 100% humidity and 8°C for 3.5 s, then were plunge-frozen in liquid ethane and subsequently stored in liquid nitrogen. Data were acquired on a Thermo Scientific Krios G3i transmis­ sion electron microscope equipped with a Gatan K3 direct electron detector. A total of 3,068 micrographs were collected at a magnification of 40,000×, which corresponds to a calibrated pixel size of 1.248 Å. Each movie stack was fractionated into 32 frames with a total electron exposure of approximately 32 e-/Å².",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 192,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00049",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00050",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00051",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00049",
+          "start": 0,
+          "end": 831
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00050",
+          "start": 0,
+          "end": 577
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00051",
+          "start": 0,
+          "end": 544
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00052",
+          "start": 0,
+          "end": 188
+        }
+      ],
+      "section_path": [
+        "Image processing and 3D reconstruction"
+      ],
+      "type": "text",
+      "text": "Image processing and 3D reconstruction\n\nAll image processing and 3D reconstruction were performed using cryoSPARC (66). The workflow commenced with contrast transfer function (CTF) correction applied to 3,068 motion-corrected micrographs. From 2,363 micrographs, Avs-1 head particles were initially picked using the \"Blob Picker.\" Following 2D classification to select particles, these were used as templates for automated capsid particle picking with the \"Template Picker.\" Subsequent 2D classification yielded 43,948 homogeneous particles (box size: 800 × 800 pixels). These particles underwent \"Ab-Initio Reconstruction\" with imposed icosahedral (I) symmetry, and the resulting initial model was refined through \"Homoge­ neous Refinement\" with I symmetry, yielding a final 2.98 Å resolution cryo-EM map of the DNA-filled capsid.\n\nImage processing and 3D reconstruction\n\nFor the neck and tail tube structures, particles underwent symmetry expansion, volume alignment to a vertex, and duplicate removal. After particle extraction, 3D classification selected 35,569 particles containing the portal vertex. Subsequent \"Homogeneous Refinement\" under C6 symmetry produced the neck structure at a resolution of 3.35 Å. Subsequently, the map center was shifted to the tail tube region, and after another particle extraction, an initial model was refined under C3 symmetry, resulting in a 3.26 Å tail tube structure.\n\nImage processing and 3D reconstruction\n\nFor the tip complex, template-based particle picking and 2D classification yielded 22,840 particles. An initial model was generated by \"Ab-Initio Reconstruction\" and iteratively refined using homogeneous, local, and local CTF refinement, achieving a 3.62 Å tip structure. These particles then underwent C6 symmetry expansion and center shifting to a spike protein. After duplicate removal and particle extraction, 3D classification identified two classes. Following alignment with the \"Align 3D\" tool and\n\nImage processing and 3D reconstruction\n\n\"Reconstruction\" on C1, \"Local Refinement\" produced maps of the spike-DTP interface at 3.76 Å and the spike oscillation region at 3.58 Å resolution.",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "token_count": 465,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00053",
+          "start": 0,
+          "end": 591
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00053",
+          "start": 591,
+          "end": 1081
+        }
+      ],
+      "section_path": [
+        "Phage DNA extraction, sequencing, and bioinformatic analysis"
+      ],
+      "type": "text",
+      "text": "Phage DNA extraction, sequencing, and bioinformatic analysis\n\nPhage DNA was extracted using the phage DNA isolation kit (Abigen, Beijing, China), and genomes were sequenced by GENEWIZ (GENEWIZ, Suzhou, China). The whole genomes were sequenced with the Illumina (San Diego, CA, USA) HiScanSQ and assembled using SOAPdenovo v2.01 (67). The tool ORF (open reading frame) Finder (https:// www.ncbi.nlm.nih.gov/orffinder/) was used to predict open reading frames (ORFs), and a Uniprot (https://www.uniprot.org/blast) analysis was performed to assign functional annotations to the predicted ORFs. The Proksee was used to create genome maps (68). The amino acid sequence of the Avs-1 large terminase subunit was analyzed using the BLAST tool (https://blast.ncbi.nlm.nih.gov/Blast.cgi). The 12 sequences exhibiting the highest homology were selected, and a phylogenetic tree of the phage large terminase subunit was constructed using MEGA11 software (69). Similarly, the BLAST tool was also used to analyze the sequence homology between the complete genome of phage Avs-1 and other phages.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 264,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00054",
+          "start": 0,
+          "end": 613
+        }
+      ],
+      "section_path": [
+        "Isolation and identification of phage Avs-1-resistant bacteria AV0110"
+      ],
+      "type": "text",
+      "text": "Isolation and identification of phage Avs-1-resistant bacteria AV0110\n\nSingle colonies were picked and cultured in LB broth. Using these bacteria as indi­ cator strains, the double-layer plate method was used to detect whether they were resistant to phage Avs-1. The picked Avs-1-resistant bacteria were identified via colony polymerase chain reaction (PCR) and 16S ribosomal RNA gene fragment sequencing at Sangon (Sangon Biotech, Shanghai, China). The phage-resistant bacteria identified as A. veronii were continuously subcultured, and their phage resistance was detected by the double-layer plate agar method.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 135,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00055",
+          "start": 0,
+          "end": 965
+        }
+      ],
+      "section_path": [
+        "A. veronii AV1212 and AV0110 genomes sequencing and bioinformatic analysis"
+      ],
+      "type": "text",
+      "text": "A. veronii AV1212 and AV0110 genomes sequencing and bioinformatic analysis\n\nA. veronii AV1212 and AV0110 genomic DNA were prepared using the Bacterial Genomic DNA Extraction Kit (Sangon Biotech, Shanghai, China). The whole genomes of A. veronii AV1212 and AV0110 were sequenced and assembled using Oxford Nanopore GridION. The whole genomes of the AV1212 and AV0110 were compared and analyzed based on reads and single nucleotide polymorphism (SNP) to analyze the mutation types of the mutated genes by Nextomics Biosciences Co., Ltd. (Nextomics Biosciences, Wuhan, China). CRISPR-Cas structures were predicted using MinCED (https://github.com/ ctSkennerton/minced), and the PHAST web server (https://phastest.ca/) was used to predict prophage sequences. Protein 3D structure model prediction was generated using SWISS-MODEL (https://swissmodel.expasy.org/), and pairwise structure alignment was used to align protein 3D structures (https://www.rcsb.org/alignment).",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 240,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00056",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00057"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00056",
+          "start": 0,
+          "end": 493
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00056",
+          "start": 493,
+          "end": 930
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00057",
+          "start": 0,
+          "end": 561
+        }
+      ],
+      "section_path": [
+        "Construction of engineered strains"
+      ],
+      "type": "text",
+      "text": "Construction of engineered strains\n\nA. veronii AV1212 gene manB deletion mutant was constructed by allelic exchange using the suicide vector pRE112. Briefly, the upstream (primers: upF and upR) and downstream (primers: dnF and dnR) homologous arm fragments of gene manB and Cm resistance gene (primers: cmF and cmR) were amplified, and the pRE112 vector was digested with the restriction enzymes Kpn I (New England Biolabs, Ipswich, MA, USA) and Sac I (New England Biolabs, Ipswich, MA, USA). These four fragments were ligated using Vazyme One-Step Cloning Kit (Vazyme, Nanjing, China) and then transformed into DH5α-λpir to construct the knockout vector pRE112-△manB. This vector was first introduced into E. coli WM3064 and then conjugated into A. veronii AV1212. Positive deletion mutants were selected on LB agar plates containing chloramphenicol (30 µg/mL) and 10% (wt/vol) sucrose and confirmed using PCR and DNA sequencing.\n\nConstruction of engineered strains\n\nFor complementation and expression, the manB gene and its native promoter region (primers: manBF and manBR) were amplified and cloned into the plasmid pBBR1-MCS2 via Xho I (New England Biolabs, Ipswich, MA, USA) and Hind III (New England Biolabs, Ipswich, MA, USA) to construct vector pBBR1-MCS2-manB. Similarly, the vector was introduced into E. coli WM3064 and then conjugated into deletion mutant strain A. veronii AV1212-△manB and the phage-resistant strain AV0110 for gene complementa­ tion and expression, respectively.",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 392,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00058"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00058",
+          "start": 0,
+          "end": 412
+        }
+      ],
+      "section_path": [
+        "Construction of engineered strains"
+      ],
+      "type": "text",
+      "text": "Construction of engineered strains\n\nPutative endolysin gene in phage Lys40 was cloned into the vector pET28a via Hind III (New England Biolabs, Ipswich, MA, USA) and EcoR I (New England Biolabs, Ipswich, MA, USA) and introduced into E. coli BL21, which allowed the expression of lys40 to be induced under the control of the lac promoter using IPTG as the inducer. The primer sequences used are shown in Table S1.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 105,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00059"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00059",
+          "start": 0,
+          "end": 604
+        }
+      ],
+      "section_path": [
+        "Sensitivity analysis of strains to phage"
+      ],
+      "type": "text",
+      "text": "Sensitivity analysis of strains to phage\n\nThe plaque assay was used to detect the phage sensitivity. The five tested A. veronii strains (AV1212, AV1212-△manB, AV1212-△manB::manB, AV0110, and AV0110-manB) were cultured overnight at 37°C and 250 rpm. To perform plaque assays, 1 mL overnight cultures were decanted onto an LB agar plate and left to dry for 15 min under microbio­ logical flame. The phage suspensions were 10-fold serially diluted with PBS, and 3 μL of each dilution was used to spot on the bacterial lawn to evaluate sensitivity of strains to phage. Each assay was performed in triplicate.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 161,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00060"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00060",
+          "start": 0,
+          "end": 1016
+        }
+      ],
+      "section_path": [
+        "Bacteriophage adsorption assay"
+      ],
+      "type": "text",
+      "text": "Bacteriophage adsorption assay\n\nThe bacteriophage adsorption assay was performed as previously described with some modifications (70). Briefly, bacterial cultures (AV1212 and △manB) grown overnight were resuspended with fresh LB broth and adjusted to OD600 = 0.6. Then, Avs-1 was added to the bacterial suspension at an MOI of 0.1, and the mixture was incubated at 30°C for 20 min to ensure sufficient adsorption. The mixture was centrifuged at 12,000 rpm for 10 min, and the supernatant was immediately filtered through a 0.22 μm pore diameter membrane filter to remove residual lysates. Five microliters of the 10-fold serially diluted supernatant were spotted onto an AV1212 bacterial lawn, and the phage titer was calculated. The Avs-1 filtrate without bacterial culture was used as the control group. The percentage of adsorption was calculated as [(control group plaques - the plaques after adsorption) / control group plaques] × 100%. The final adsorption rate was obtained from three independent experiments.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 241,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00061"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00061",
+          "start": 0,
+          "end": 516
+        }
+      ],
+      "section_path": [
+        "Determination of the in vitro antibacterial effect of phage Avs-1"
+      ],
+      "type": "text",
+      "text": "Determination of the in vitro antibacterial effect of phage Avs-1\n\nFresh A. veronii AV1212 culture (4 × 10 9 CFU/mL) was added into 100 mL of LB medium in a 1% ratio. After 2 h of cultivation (OD600≈0.5), 1 mL of the phage filtrate (1 × 10 8 PFU/mL) was added, and the mixture was incubated at 30°C with constant shaking at 180 rpm. The OD600 of the culture medium was determined at different times. The bacterial culture without added bacteriophage served as a control group. Each assay was performed in triplicate.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 145,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00062",
+          "start": 0,
+          "end": 698
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00062",
+          "start": 698,
+          "end": 1289
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00062",
+          "start": 1289,
+          "end": 1663
+        }
+      ],
+      "section_path": [
+        "Protective effect of phage Avs-1 on the tilapia infected with A. veronii"
+      ],
+      "type": "text",
+      "text": "Protective effect of phage Avs-1 on the tilapia infected with A. veronii\n\nHealthy tilapia were obtained from a commercial fish farm (Guangxi, China). A total of 120 healthy, uniformly sized tilapia weighing approximately 20 g were randomly assigned to four groups, each with three replicates. In all experimental groups, the test preparations were administered via intraperitoneal injection at a uniform dosage of 100 μL (5 μL/g). The concentration of AV1212 was approximately 1 × 10 9 CFU/mL, and the phage preparation concentration was 1.5 × 10 8 PFU/mL. The PBS control group received only PBS injection to avoid interference from accidental tilapia mortality caused by experimental procedures. The phage control group received only phage injection to verify the safety of the phage preparation. In the pathogen AV1212 challenge control group, bacteria were injected first, followed by PBS injection after 3 h to ensure consistency in experimental procedures. Finally, in the phage treatment group, bacteria were injected first to simulate natural infection, followed by phage injection after 3 h. The therapeutic effect of Avs-1 was analyzed through the survival rate and histopathological damage of tilapia. Statistical significance was assessed using the log-rank (Mantel-Cox) test. Three days after the initial injection, one tilapia was randomly dissected from each group to harvest kidney, liver, and intestinal tissue samples. The collected tissues were fixed in 4% paraformaldehyde and submitted to Wuhan Sevier Biotechnology Co., Ltd. for histopathological examination, including tissue embedding, sectioning, and hematoxylin and eosin (H&E) staining.",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "token_count": 360,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00063"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00063",
+          "start": 0,
+          "end": 351
+        }
+      ],
+      "section_path": [
+        "Bioinformatics analysis of endolysin Lys40"
+      ],
+      "type": "text",
+      "text": "Bioinformatics analysis of endolysin Lys40\n\nThe domain structure of Lys40 was annotated using the Interpro (https://www.ebi.ac.uk/ interpro/). TMHMM 2.0 (http://www.cbs.dtu.dk/services/TMHMM/) was used to predict the transmembrane protein structure domain. Signal P5.0 (http://www.cbs.dtu.dk/ services/SignalP/) was used to analyze its signal peptide.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 99,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00064"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00064",
+          "start": 0,
+          "end": 545
+        }
+      ],
+      "section_path": [
+        "Activity assays of Lys40 in E. coli"
+      ],
+      "type": "text",
+      "text": "Activity assays of Lys40 in E. coli\n\nA 200 μL E. coli BL21 (pET28a-lys40) overnight cultures was added to 20 mL LB broth and cultured 2 h at 37°C and 250 rpm and then induced with isopropyl β-D-1-thiogalactopyr­ anoside (IPTG; Coolaber, Beijing, China) at a concentration of 0.5 mM at 37°C for 4 h. The BL21 (pET28a-lys40) strain without IPTG and the BL21 (pET28a) strain with IPTG alone were used as two control groups. The optical density at 600 nm (OD600) of the culture was detected every 30 min, and the experiment was repeated three times.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 172,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00065"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00065",
+          "start": 0,
+          "end": 361
+        }
+      ],
+      "section_path": [
+        "Statistical analysis"
+      ],
+      "type": "text",
+      "text": "Statistical analysis\n\nStatistical analysis was performed using GraphPad Prism v8.0.2 (GraphPad Software, USA). Data were evaluated using two-way ANOVA or the log-rank test for survival curves, unless otherwise indicated. ns (no significance) indicates P > 0.05; * indicates P < 0.05; ** indicates P < 0.01; *** indicates P < 0.001; and **** indicates P <0.0001.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 99,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00066",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00067"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00066",
+          "start": 0,
+          "end": 538
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00067",
+          "start": 0,
+          "end": 390
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00067",
+          "start": 390,
+          "end": 885
+        }
+      ],
+      "section_path": [
+        "ACKNOWLEDGMENTS"
+      ],
+      "type": "text",
+      "text": "ACKNOWLEDGMENTS\n\nThis work was supported by funding from the National Key Research and Develop­ ment Program of China under contract no. 2023YFD2400503 and 2023YFD2400504, the National Natural Science Foundation of China (12034006, 32430020), the Major Fundamental Research Program of Hunan Province, China (2025ZYJ004), and the postgraduate Scientific Research Innovation Project of Hunan Province (QL20230118). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript.\n\nACKNOWLEDGMENTS\n\nConceptualization: Chen Li, Jiayi Liu, Hongrong Liu, Shengbiao Hu. Data curation: Chen Li, Ming Jang, Fan Yang. Formal analysis: Chen Li, Jiayi Liu, Xiaorong Yang. Funding acquisition: Hongrong Liu, Shengbiao Hu. Investigation: Chen Li, Jiayi Liu, Xiaorong Yang, Xinran Long, Linger Qian. Methodology: Chen Li, Jiayi Liu, Xinran Long, Linger Qian, Jiajie Xie, Chaoqun Luo. Project administration: Chen Li, Jiayi Liu, Hongrong Liu, Shengbiao Hu. Resources: Ming Jang, Hongrong Liu, Shengbiao Hu. Software: Chen Li, Jiajie Xie, Chaoqun Luo, Yanming He. Supervision: Chen Li, Jiayi Liu, Hongrong Liu. Validation: Chen Li, Jiayi Liu, Yushan Zhang, Hui Cai. Visualization: Chen Li, Jiayi Liu, Jiayi Wang, Fan Yang. Writing-original draft: Chen Li, Jiayi Liu, Xinran Long. Writing-review and editing: Chen Li, Jiayi Liu, Xinran Long, Linger Qian, Hongrong Liu, Shengbiao Hu.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 408,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00068",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00069"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00068",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00069",
+          "start": 0,
+          "end": 285
+        }
+      ],
+      "section_path": [
+        "AUTHOR AFFILIATIONS"
+      ],
+      "type": "text",
+      "text": "AUTHOR AFFILIATIONS\n\n1 Hunan Provincial Key Laboratory of Microbial Molecular Biology, College of Life Science, Hunan Normal University, Changsha, China\n\nAUTHOR AFFILIATIONS\n\n2 Institute of Interdisciplinary Studies, Key Laboratory for Matter Microstructure and Function of Hunan Province, Key Laboratory of Low-dimensional Quantum Structures and Quantum Control, School of Physics and Electronics, Hunan Normal University, Changsha, China",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 85,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00070"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00070",
+          "start": 0,
+          "end": 159
+        }
+      ],
+      "section_path": [
+        "AUTHOR ORCIDs"
+      ],
+      "type": "text",
+      "text": "AUTHOR ORCIDs\n\nChen Li http://orcid.org/0009-0001-4889-1880 Hongrong Liu http://orcid.org/0000-0001-6247-5464 Shengbiao Hu http://orcid.org/0000-0001-9236-6496",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 68,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00071"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00071",
+          "start": 0,
+          "end": 859
+        }
+      ],
+      "section_path": [
+        "AUTHOR CONTRIBUTIONS"
+      ],
+      "type": "text",
+      "text": "AUTHOR CONTRIBUTIONS\n\nChen Li, Conceptualization, Data curation, Formal analysis, Investigation, Methodol­ ogy, Project administration, Software, Supervision, Validation, Visualization | Jiayi Liu, Conceptualization, Formal analysis, Investigation, Methodology, Project administration, Supervision, Validation, Visualization | Xinran Long, Investigation, Methodology | Linger Qian, Investigation, Methodology | Jiajie Xie, Methodology, Software | Chaoqun Luo, Methodology, Software | Xiaorong Yang, Formal analysis, Investigation | Yanming He, Software | Yushan Zhang, Validation | Hui Cai, Validation | Jiayi Wang, Visualization | Fan Yang, Data curation, Visualization | Ming Jang, Data curation, Resources | Hongrong Liu, Conceptualization, Project administration, Resources, Supervision | Shengbiao Hu, Conceptualization, Project administration, Resources",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 194,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00072"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00072",
+          "start": 0,
+          "end": 716
+        }
+      ],
+      "section_path": [
+        "DATA AVAILABILITY"
+      ],
+      "type": "text",
+      "text": "DATA AVAILABILITY\n\nThe complete genome sequences of AV1212 and AV0110 have been submitted to GenBank under accession numbers CP196963 and CP196964. The complete genome sequence of phage Avs-1 has been uploaded to GenBank under accession number PX024133. The complete genomes of AV1212, AV0110, and Avs-1 raw sequence reads have been submitted to the Sequence Read Archive (SRA) under accession numbers SRR37013324 (AV1212), SRR37011204 (AV0110), and SRR37018936 (Avs-1). Cryo-EM maps have been deposited at the Electron Microscopy Data Bank under accessions EMD-67163, EMD-67164, EMD-67165, EMD-67166, EMD-67167, and EMD-67168. The source data for this paper are available on Figshare (10.6084/m9.figshare.30662273).",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 205,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00073"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00073",
+          "start": 0,
+          "end": 214
+        }
+      ],
+      "section_path": [
+        "ETHICS APPROVAL"
+      ],
+      "type": "text",
+      "text": "ETHICS APPROVAL\n\nThe animal study was approved by Hunan Normal University Biomedical Research Ethics Committee (2024084). The study was conducted in accordance with local legislation and institutional requirements.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 38,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00074"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00074",
+          "start": 0,
+          "end": 61
+        }
+      ],
+      "section_path": [
+        "ADDITIONAL FILES"
+      ],
+      "type": "text",
+      "text": "ADDITIONAL FILES\n\nThe following material is available online.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 12,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00075"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00075",
+          "start": 0,
+          "end": 96
+        }
+      ],
+      "section_path": [
+        "Supplemental Material"
+      ],
+      "type": "text",
+      "text": "Supplemental Material\n\nSupplemental material (AEM02334-25-s0001.docx). Fig. S1 and S2; Table S1.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 34,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0054",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00076",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00077",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00078",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00079",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00080",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00081",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00082"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00076",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00077",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00078",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00079",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00080",
+          "start": 0,
+          "end": 86
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00081",
+          "start": 0,
+          "end": 295
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00082",
+          "start": 0,
+          "end": 288
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nSong XH, Zhao J, Bo YX, Liu ZJ, Wu K, Gong CL. 2014. Aeromonas hydrophila induces intestinal inflammation in grass carp (Ctenopharyng­ odon idella): an experimental model. Aquaculture 434:171-178. https://d oi.org/10.1016/j.aquaculture.2014.08.015\n\nREFERENCES\n\nNaylor RL, Hardy RW, Buschmann AH, Bush SR, Cao L, Klinger DH, Little DC, Lubchenco J, Shumway SE, Troell M. 2021. A 20-year retrospective review of global aquaculture. Nature 591:551-563. https://doi.org/10.10 38/s41586-021-03308-6\n\nREFERENCES\n\nDeng Y, Wu Y, Jiang L, Tan A, Zhang R, Luo L. 2016. Multi-drug resistance mediated by class 1 integrons in Aeromonas isolated from farmed freshwater animals. Front Microbiol 7:935. https://doi.org/10.3389/fmicb. 2016.00935\n\nREFERENCES\n\nDas R, Sarma K, Hazarika G, Choudhury H, Sarma D. 2023. Identification and characterisation of emerging fish pathogens Aeromonas veronii and Aeromonas hydrophila isolated from naturally infected Channa punctata.\n\nREFERENCES\n\nAntonie Van Leeuwenhoek 117:4. https://doi.org/10.1007/s10482-023-0 1896-z\n\nREFERENCES\n\nChuang H-C, Ho Y-H, Lay C-J, Wang L-S, Tsai Y-S, Tsai C-C. 2011. Different clinical characteristics among Aeromonas hydrophila, Aeromonas veronii biovar sobria and Aeromonas caviae monomicrobial bacteremia. J Korean Med Sci 26:1415-1420. https://doi.org/10.3346/jkms.2011.26.11. 1415\n\nREFERENCES\n\nSmyrli M, Prapas A, Rigos G, Kokkari C, Pavlidis M, Katharios P. 2017. Aeromonas veronii infection associated with high morbidity and mortality in farmed European seabass Dicentrarchus labrax in the Aegean Sea, Greece. Fish Pathol 52:68-81. https://doi.org/10.3147/jsfp.5 2.68",
+      "page_numbers": [
+        16,
+        17
+      ],
+      "token_count": 547,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0055",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00083",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00084",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00085",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00086",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00087",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00088",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00089"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00083",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00084",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00085",
+          "start": 0,
+          "end": 155
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00086",
+          "start": 0,
+          "end": 384
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00087",
+          "start": 0,
+          "end": 210
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00088",
+          "start": 0,
+          "end": 167
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00089",
+          "start": 0,
+          "end": 245
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nCantillo Villa Y, Triga A, Katharios P. 2023. Polyinfection in fish aeromo­ niasis: a study of co-isolated Aeromonas species in Aeromonas veronii outbreaks. Pathogens 12:1337. https://doi.org/10.3390/pathogens12111 337\n\nREFERENCES\n\nPei J, Sun C, Liu B, Zhou Q, Zheng X, Liu B, Zhao C, Sun C. 2023. Study of antibacterial properties of cinnamaldehyde against Aeromonas hydrophila. Aquac Res 2023:1-11. https://doi.org/10.1155/2023/1191123\n\nREFERENCES\n\nJain S, Rai S. 2014. Unusual Gram-negative infections: an emerging threat. Int J Infect Dis 21:336. https://doi.org/10.1016/j.ijid.2014.03.1114\n\nREFERENCES\n\nAlgammal AM, Ibrahim RA, Alfifi KJ, Ghabban H, Alghamdi S, Kabrah A, Khafagy AR, Abou-Elela GM, Abu-Elala NM, Donadu MG, El-Tarabili RM. 2022. A first report of molecular typing, virulence traits, and phenotypic and genotypic resistance patterns of newly emerging XDR and MDR Aeromonas veronii in Mugil seheli. Pathogens 11:1262. https://doi.org/10. 3390/pathogens11111262\n\nREFERENCES\n\nXu YX, Zhang HP, Xu GY, Muhamamda I, Dong WL, Wang YM. 2021. Virulence and drug resistance of Aeromonas veronii isolated from shellfish. Thai J Vet Med 51:21-27. https://doi.org/10.14456/tjvm.2021.4\n\nREFERENCES\n\nGiri N. 2021. Bacteriophage structure, classification, assembly and phage therapy. Biosci, Biotech Res Asia 18:239-250. https://doi.org/10.13005/b bra/2911\n\nREFERENCES\n\nSrinivasiah S, Bhavsar J, Thapar K, Liles M, Schoenfeld T, Wommack KE. 2008. Phages across the biosphere: contrasts of viruses in soil and aquatic environments. Res Microbiol 159:349-357. https://doi.org/10.10 16/j.resmic.2008.04.010",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 548,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0056",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00090",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00091",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00092",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00093",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00094",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00095",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00096"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00090",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00091",
+          "start": 0,
+          "end": 257
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00092",
+          "start": 0,
+          "end": 231
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00093",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00094",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00095",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00096",
+          "start": 0,
+          "end": 222
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nHatfull GF, Dedrick RM, Schooley RT. 2022. Phage therapy for antibioticresistant bacterial infections. Annu Rev Med 73:197-211. https://doi.org/ 10.1146/annurev-med-080219-122208\n\nREFERENCES\n\nAkmal M, Rahimi-Midani A, Hafeez-Ur-Rehman M, Hussain A, Choi T-J. 2020. Isolation, characterization, and application of a bacteriophage infecting the fish pathogen Aeromonas hydrophila. Pathogens 9:215. htt ps://doi.org/10.3390/pathogens9030215\n\nREFERENCES\n\nPhumkhacho P, Rattanacha P. 2020. Use of bacteriophage to control experimental Aeromonas hydrophila infection in tilapia (Oreochromis niloticus). Pak J Biol Sci 23:1659-1665. https://doi.org/10.3923/pjbs.2020. 1659.1665\n\nREFERENCES\n\nElwafai N, El -Zamik F, Mahgoub S, Atia A. 2020. Isolation of Aeromonas bacteriophage Avf07 from fish and its application for biological control of multidrug resistant local Aeromonas veronii AFs2. Zagazig J Agric Res 47:179-197. https://doi.org/10.21608/zjar.2020.70242\n\nREFERENCES\n\nJia Q, Xiang Y. 2023. Cryo-EM structure of a bacteriophage M13 mini variant. Nat Commun 14:5421. https://doi.org/10.1038/s41467-023-4115 1-7\n\nREFERENCES\n\nKejzar N, Laanto E, Rissanen I, Abrishami V, Selvaraj M, Moineau S, Ravantti J, Sundberg L-R, Huiskonen JT. 2022. Cryo-EM structure of ssDNA bacteriophage ΦCjT23 provides insight into early virus evolution. Nat Commun 13:7478. https://doi.org/10.1038/s41467-022-35123-6\n\nREFERENCES\n\nLi F, Hou C-FD, Lokareddy RK, Yang R, Forti F, Briani F, Cingolani G. 2023. High-resolution cryo-EM structure of the Pseudomonas bacteriophage E217. Nat Commun 14:4052. https://doi.org/10.1038/s41467-023-39756z",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 563,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0057",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00097",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00098",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00099",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00100",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00101",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00102",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00103",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00104"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00097",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00098",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00099",
+          "start": 0,
+          "end": 173
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00100",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00101",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00102",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00103",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00104",
+          "start": 0,
+          "end": 233
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nSonani RR, Esteves NC, Scharf BE, Egelman EH. 2024. Cryo-EM structure of flagellotropic bacteriophage Chi. Structure 32:856-865. https://doi.or g/10.1016/j.str.2024.03.011\n\nREFERENCES\n\nGendre J, Ansaldi M, Olivenza DR, Denis Y, Casadesús J, Ginet N. 2022. Genetic mining of newly isolated salmophages for phage therapy. Int J Mol Sci 23:8917. https://doi.org/10.3390/ijms23168917\n\nREFERENCES\n\nRostøl JT, Marraffini L. 2019. (Ph)ighting phages: how bacteria resist their parasites. Cell Host Microbe 25:184-194. https://doi.org/10.1016/j.chom. 2019.01.009\n\nREFERENCES\n\nShen M, Zhang H, Shen W, Zou Z, Lu S, Li G, He X, Agnello M, Shi W, Hu F, Le S. 2018. Pseudomonas aeruginosa MutL promotes large chromosomal\n\nREFERENCES\n\ndeletions through non-homologous end joining to prevent bacterio­ phage predation. Nucleic Acids Res 46:4505-4514. https://doi.org/10.10 93/nar/gky160\n\nREFERENCES\n\nCatalão MJ, Gil F, Moniz-Pereira J, São-José C, Pimentel M. 2013. Diversity in bacterial lysis systems: bacteriophages show the way. FEMS Microbiol Rev 37:554-571. https://doi.org/10.1111/1574-6976.12006\n\nREFERENCES\n\nYoung R. 2014. Phage lysis: three steps, three choices, one outcome. J Microbiol 52:243-258. https://doi.org/10.1007/s12275-014-4087-z\n\nREFERENCES\n\nMehner-Breitfeld D, Schwarzkopf JMF, Young R, Kondabagil K, Brüser T. 2021. The phage T4 antiholin RI has a cleavable signal peptide, not a SAR domain. Front Microbiol 12:712460. https://doi.org/10.3389/fmicb.2021. 712460",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 532,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0058",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00105",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00106",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00107",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00108",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00109",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00110",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00111"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00105",
+          "start": 0,
+          "end": 260
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00106",
+          "start": 0,
+          "end": 278
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00107",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00108",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00109",
+          "start": 0,
+          "end": 307
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00110",
+          "start": 0,
+          "end": 237
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00111",
+          "start": 0,
+          "end": 196
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nNelson D, Loomis L, Fischetti VA. 2001. Prevention and elimination of upper respiratory colonization of mice by group A streptococci by using a bacteriophage lytic enzyme. Proc Natl Acad Sci USA 98:4107-4112. htt ps://doi.org/10.1073/pnas.061038398\n\nREFERENCES\n\nAttai H, Rimbey J, Smith GP, Brown PJB, Pettinari MJ. 2017. Expression of a peptidoglycan hydrolase from lytic bacteriophages Atu_ph02 and Atu_ph03 triggers lysis of Agrobacterium tumefaciens. Appl Environ Microbiol 83:e01498-17. https://doi.org/10.1128/AEM.01498-17\n\nREFERENCES\n\nOliveira H, Melo LDR, Santos SB, Nóbrega FL, Ferreira EC, Cerca N, Azeredo J, Kluskens LD. 2013. Molecular aspects and comparative genomics of bacteriophage endolysins. J Virol 87:4558-4570. https://doi. org/10.1128/JVI.03277-12\n\nREFERENCES\n\nSon B, Kong M, Cha Y, Bai J, Ryu S. 2020. Simultaneous control of Staphylococcus aureus and Bacillus cereus using a hybrid endolysin LysB4EAD-LysSA11. Antibiotics (Basel) 9:906. https://doi.org/10.3390/ant ibiotics9120906\n\nREFERENCES\n\nOliveira H, Vilas Boas D, Mesnage S, Kluskens LD, Lavigne R, Sillankorva S, Secundo F, Azeredo J. 2016. Structural and enzymatic characterization of ABgp46, a novel phage endolysin with broad anti-Gram-negative bacterial activity. Front Microbiol 7:208. https://doi.org/10.3389/fmicb.20 16.00208\n\nREFERENCES\n\nWaller AS, Yamada T, Kristensen DM, Kultima JR, Sunagawa S, Koonin EV, Bork P. 2014. Classification and quantification of bacteriophage taxa in human gut metagenomes. ISME J 8:1391-1402. https://doi.org/10.1038/i smej.2014.30\n\nREFERENCES\n\nWilkinson ME, Kumar A, Casañal A. 2019. Methods for merging data sets in electron cryo-microscopy. Acta Crystallogr D Struct Biol 75:782-791. h ttps://doi.org/10.1107/S2059798319010519",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 599,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0059",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00112",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00113",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00114",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00115",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00116",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00117",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00118"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00112",
+          "start": 0,
+          "end": 251
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00113",
+          "start": 0,
+          "end": 289
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00114",
+          "start": 0,
+          "end": 261
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00115",
+          "start": 0,
+          "end": 210
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00116",
+          "start": 0,
+          "end": 243
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00117",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00118",
+          "start": 0,
+          "end": 189
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nHelgstrand C, Wikoff WR, Duda RL, Hendrix RW, Johnson JE, Liljas L. 2003. The refined structure of a protein catenane: the HK97 bacterio­ phage capsid at 3.44 A resolution. J Mol Biol 334:885-899. https://doi.or g/10.1016/j.jmb.2003.09.035\n\nREFERENCES\n\nXiao H, Tan L, Tan Z, Zhang Y, Chen W, Li X, Song J, Cheng L, Liu H. 2023. Structure of the siphophage neck-Tail complex suggests that conserved tail tip proteins facilitate receptor binding and tail assembly. PLoS Biol 21:e3002441. https://doi.org/10.1371/journal.pbio.3002441\n\nREFERENCES\n\nLinares R, Arnaud C-A, Effantin G, Darnault C, Epalle NH, Boeri Erba E, Schoehn G, Breyton C. 2023. Structural basis of bacteriophage T5 infection trigger and E. coli cell wall perforation. Sci Adv 9:eade9674. htt ps://doi.org/10.1126/sciadv.ade9674\n\nREFERENCES\n\nChen Y, Xiao H, Zhou J, Peng Z, Peng Y, Song J, Zheng J, Liu H. 2025. The in situ structure of T-series T1 reveals a conserved lambda-like tail tip. Viruses 17:351. https://doi.org/10.3390/v17030351\n\nREFERENCES\n\nKizziah JL, Manning KA, Dearborn AD, Dokland T. 2020. Structure of the host cell recognition and penetration machinery of a Staphylococcus aureus bacteriophage. PLoS Pathog 16:e1008314. https://doi.org/10.137 1/journal.ppat.1008314\n\nREFERENCES\n\nZhou WL, Feng Y, Zong ZY. 2018. Two new lytic bacteriophages of the family against carbapenem-resistant Acinetobacter baumannii. Front Microbiol 9:850. https://doi.org/10.3389/fmicb.2018.00850\n\nREFERENCES\n\nSmith MCM, Rice P, Craig N. 2015. Phage-encoded serine integrases and other large serine recombinases. Microbiol Spectr 3. https://doi.org/10.1 128/microbiolspec.MDNA3-0059-2014",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 549,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0060",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00119",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00120",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00121",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00122",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00123",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00124",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00125"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00119",
+          "start": 0,
+          "end": 147
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00120",
+          "start": 0,
+          "end": 219
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00121",
+          "start": 0,
+          "end": 153
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00122",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00123",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00124",
+          "start": 0,
+          "end": 273
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00125",
+          "start": 0,
+          "end": 406
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nMichael F, Venigalla BR. 2011. The bacteriophage DNA packaging machine. Adv Exp Med Biol. https://doi.org/10.1007/978-1-4614-0980-9_ 22\n\nREFERENCES\n\nTurner D, Adriaenssens EM, Tolstoy I, Kropinski AM. 2021. Phage annotation guide: guidelines for assembly and high-quality annotation. Phage (New Rochelle) 2:170-182. https://doi.org/10.1089/phage.2021.0 013\n\nREFERENCES\n\nSeed KD, Faruque SM, Mekalanos JJ, Calderwood SB, Qadri F, Camilli A. 2012. Phase variable O Antigen biosynthetic genes control expression of\n\nREFERENCES\n\nthe major protective antigen and bacteriophage receptor in Vibrio cholerae O1. PLoS Pathog 8:e1002917. https://doi.org/10.1371/journal.p pat.1002917\n\nREFERENCES\n\nGambino M, Nørgaard Sørensen A, Ahern S, Smyrlis G, Gencay YE, Hendrix H, Neve H, Noben J-P, Lavigne R, Brøndsted L. 2020. Phage S144, a new polyvalent phage infecting Salmonella spp. and Cronobacter sakazakii. Int J Mol Sci 21:5196. https://doi.org/10.3390/ijms21155196\n\nREFERENCES\n\nYang Y, Shen W, Zhong Q, Chen Q, He X, Baker JL, Xiong K, Jin X, Wang J, Hu F, Le S. 2020. Development of a bacteriophage cocktail to constrain the emergence of phage-resistant Pseudomonas aeruginosa. Front Microbiol 11. https://doi.org/10.3389/fmicb.2020.00327\n\nREFERENCES\n\nJanelidze N, Jaiani E, Didebulidze E, Kusradze I, Kotorashvili A, Chalidze K, Porchkhidze K, Khukhunashvili T, Tsertsvadze G, Jgenti D, Bajashvili T, Tediashvili M. 2022. Phenotypic and genetic characterization of Aeromonas hydrophila phage AhMtk13a and evaluation of its therapeu­ tic potential on simulated Aeromonas infection in Danio rerio. Viruses 14:412. https://doi.org/10.3390/v14020412",
+      "page_numbers": [
+        17,
+        18
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0061",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00126",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00127",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00128",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00129",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00130",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00131"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00126",
+          "start": 0,
+          "end": 354
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00127",
+          "start": 0,
+          "end": 264
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00128",
+          "start": 0,
+          "end": 305
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00129",
+          "start": 0,
+          "end": 242
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00130",
+          "start": 0,
+          "end": 153
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00131",
+          "start": 0,
+          "end": 345
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nSkwor T, Stringer S, Haggerty J, Johnson J, Duhr S, Johnson M, Seckinger M, Stemme M. 2020. Prevalence of potentially pathogenic antibioticresistant Aeromonas spp. in treated urban wastewater effluents versus recipient riverine populations: a 3-year comparative study. Appl Environ Microbiol 86:e02053-19. https://doi.org/10.1128/AEM.02053-19\n\nREFERENCES\n\nPan L, Li D, Lin W, Liu W, Qu C, Qian M, Cai R, Zhou Q, Wang F, Tong Y. 2022. Novel Aeromonas phage Ahy-Yong1 and its protective effects against Aeromonas hydrophila in brocade carp (Cyprinus aka Koi). Viruses 14:2498. https://doi.org/10.3390/v14112498\n\nREFERENCES\n\nLe TS, Nguyen TH, Vo HP, Doan VC, Nguyen HL, Tran MT, Tran TT, Southgate PC, Kurtböke Dİ. 2018. Protective effects of bacteriophages against Aeromonas hydrophila causing motile Aeromonas septicemia (MAS) in striped catfish. Antibiotics (Basel) 7:16. https://doi.org/10.3390/ antibiotics7010016\n\nREFERENCES\n\nShen X, Zhang J, Xu J, Du P, Pang B, Li J, Kan B. 2016. The resistance of Vibrio cholerae O1 El Tor strains to the typing phage 919TP, a member of K139 phage family. Front Microbiol 7:726. https://doi.org/10.3389/fmicb. 2016.00726\n\nREFERENCES\n\nLabrie SJ, Samson JE, Moineau S. 2010. Bacteriophage resistance mechanisms. Nat Rev Microbiol 8:317-327. https://doi.org/10.1038/nrmi cro2315\n\nREFERENCES\n\nGordillo Altamirano F, Forsyth JH, Patwa R, Kostoulias X, Trim M, Subedi D, Archer SK, Morris FC, Oliveira C, Kielty L, Korneev D, O'Bryan MK, Lithgow TJ, Peleg AY, Barr JJ. 2021. Bacteriophage-resistant Acineto­ bacter baumannii are resensitized to antimicrobials. Nat Microbiol 6:157-161. https://doi.org/10.1038/s41564-020-00830-7",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 562,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0062",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00132",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00133",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00134",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00135",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00136",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00137",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00138"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00132",
+          "start": 0,
+          "end": 286
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00133",
+          "start": 0,
+          "end": 266
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00134",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00135",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00136",
+          "start": 0,
+          "end": 166
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00137",
+          "start": 0,
+          "end": 238
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00138",
+          "start": 0,
+          "end": 324
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nSumrall ET, Röhrig C, Hupfeld M, Selvakumar L, Du J, Dunne M, Schmelcher M, Shen Y, Loessner MJ. 2020. Glycotyping and specific separation of Listeria monocytogenes with a novel bacteriophage protein tool kit. Appl Environ Microbiol 86. https://doi.org/10.1128/AEM.00612-2 0\n\nREFERENCES\n\nYehl K, Lemire S, Yang AC, Ando H, Mimee M, Torres MDT, de la FuenteNunez C, Lu TK. 2019. Engineering phage host-range and suppressing bacterial resistance through phage tail fiber mutagenesis. Cell 179:459-469. https://doi.org/10.1016/j.cell.2019.09.015\n\nREFERENCES\n\nDams D, Brøndsted L, Drulis-Kawa Z, Briers Y. 2019. Engineering of receptor-binding proteins in bacteriophages and phage tail-like bacteriocins. Biochem Soc Trans 47:449-460. https://doi.org/10.1042/BS T20180172\n\nREFERENCES\n\nBleriot I, Pacios O, Blasco L, Fernández-García L, López M, OrtizCartagena C, Barrio-Pujante A, García-Contreras R, Pirnay J-P, Wood TK,\n\nREFERENCES\n\nTomás M. 2024. Improving phage therapy by evasion of phage resistance mechanisms. JAC Antimicrob Resist 6:dlae017. https://doi.org/ 10.1093/jacamr/dlae017\n\nREFERENCES\n\nXing J, Zhang H, Zheng L, Zhao J, Zhang Y, Xu Z, Zhai Y, Hu G, Li J, Wu H. 2025. Phage therapy against Klebsiella pneumoniae: an evolving perspective. Biotechnol Adv 84:108689. https://doi.org/10.1016/j.biotec hadv.2025.108689\n\nREFERENCES\n\nBriers Y, Walmagh M, Van Puyenbroeck V, Cornelissen A, Cenens W, Aertsen A, Oliveira H, Azeredo J, Verween G, Pirnay J-P, Miller S, Volckaert G, Lavigne R. 2014. Engineered endolysin-based \"Artilysins\" to combat multidrug-resistant Gram-negative pathogens. mBio 5:e01379-14. https://doi.org/10.1128/mBio.01379-14",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 566,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0063",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00139",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00140",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00141",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00142",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00143",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00144"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00139",
+          "start": 0,
+          "end": 307
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00140",
+          "start": 0,
+          "end": 247
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00141",
+          "start": 0,
+          "end": 297
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00142",
+          "start": 0,
+          "end": 284
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00143",
+          "start": 0,
+          "end": 307
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00144",
+          "start": 0,
+          "end": 230
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nCho J-H, Kwon J-G, O'Sullivan DJ, Ryu S, Lee J-H. 2021. Development of an endolysin enzyme and its cell wall-binding domain protein and their applications for biocontrol and rapid detection of Clostridium perfringens in food. Food Chem 345:128562. https://doi.org/10.1016/j.foodchem.202 0.128562\n\nREFERENCES\n\nLee D, Im J, Na H, Ryu S, Yun C-H, Han SH. 2019. The novel Enterococcus phage vB_EfaS_HEf13 has broad lytic activity against clinical lsolates of Enterococcus faecalis. Front Microbiol 10:2877. https://doi.org/10.3389/f micb.2019.02877\n\nREFERENCES\n\nDong Y, Zheng K, Zou X, Liang Y, Liu Y, Li X, Shao H, Sung YY, Mok WJ, Wong LL, McMinn A, Wang M. 2022. Characterization and genomic analysis of the first podophage infecting Shewanella, representing a novel viral cluster. Front Microbiol 13. https://doi.org/10.3389/fmicb.202 2.853973\n\nREFERENCES\n\nTan CW, Rukayadi Y, Hasan H, Abdul-Mutalib N-A, Jambari NN, Hara H, Thung TY, Lee E, Radu S. 2021. Isolation and characterization of six Vibrio parahaemolyticus lytic bacteriophages from seafood samples. Front Microbiol 12:616548. https://doi.org/10.3389/fmicb.2021.616548\n\nREFERENCES\n\nWang Y, Li X, Dance DAB, Xia H, Chen C, Luo N, Li A, Li Y, Zhu Q, Sun Q, Wu X, Zeng Y, Chen L, Tian S, Xia Q. 2022. A novel lytic phage potentially effective for phage therapy against Burkholderia pseudomallei in the tropics. Infect Dis Poverty 11:87. https://doi.org/10.1186/s40249-022-010 12-9\n\nREFERENCES\n\nLiu Y, Liu M, Hu R, Bai J, He X, Jin Y. 2021. Isolation of the novel phage PHB09 and its potential use against the plant pathogen Pseudomonas syringae pv. actinidiae. Viruses 13:2275. https://doi.org/10.3390/v131122 75",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 563,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:SEM_0064",
+      "source_chunk_ids": [
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00145",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00146",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00147",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00148",
+        "document_10_1128_aem_02334_25_d4b61aa566c7:00149"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00145",
+          "start": 0,
+          "end": 203
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00146",
+          "start": 0,
+          "end": 249
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00147",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00148",
+          "start": 0,
+          "end": 192
+        },
+        {
+          "source_chunk_id": "document_10_1128_aem_02334_25_d4b61aa566c7:00149",
+          "start": 0,
+          "end": 258
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nPunjani A, Rubinstein JL, Fleet DJ, Brubaker MA. 2017. cryoSPARC: algorithms for rapid unsupervised cryo-EM structure determination. Nat Methods 14:290-296. https://doi.org/10.1038/nmeth.4169\n\nREFERENCES\n\nLuo R, Liu B, Xie Y, Li Z, Huang W, Yuan J, He G, Chen Y, Pan Q, Liu Y, et al. 2015. Erratum: SOAPdenovo2: an empirically improved memoryefficient short-read de novo assembler. Gigascience 4:30. https://doi.org/ 10.1186/s13742-015-0069-2\n\nREFERENCES\n\nGrant JR, Enns E, Marinier E, Mandal A, Herman EK, Chen C-Y, Graham M, Van Domselaar G, Stothard P. 2023. Proksee: in-depth characterization and visualization of bacterial genomes. Nucleic Acids Res 51:W484W492. https://doi.org/10.1093/nar/gkad326\n\nREFERENCES\n\nTamura K, Stecher G, Kumar S, Battistuzzi FU. 2021. MEGA11: molecular evolutionary genetics analysis version 11. Mol Biol Evol 38:3022-3027. ht tps://doi.org/10.1093/molbev/msab120\n\nREFERENCES\n\nTang Y, Li J, Wang Y, Song Z, Ying H, Kong L, Jiao X, Huang J. 2022. Campylobacter jejuni developed the resistance to bacteriophage CP39 by phase variable expression of 06875 encoding the CGPTase. Viruses 14:485. https://doi.org/10.3390/v14030485",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 386,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

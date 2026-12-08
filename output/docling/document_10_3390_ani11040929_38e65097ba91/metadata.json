@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_ani11040929.pdf",
+  "journal": "Animals",
+  "doi": "10.3390/ani11040929",
+  "title": "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations",
+  "keywords": "antimicrobial",
+  "authors": "Modestas Ružauskas; Julija Armalytė; Eglė Lastauskienė; Rita Šiugždinienė; Irena Klimienė; Raimundas Mockeliūnas; Elena Bartkienė",
+  "year": 2021,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 17,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_ani11040929_38e65097ba91",
+  "pdf_sha256": "08cc1e12fed7c4e270e65a024502ad30985356cbe2ecf69e7c121cccf2d7ab50",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "cf4661f4ceadbab7d135a95dafb9928e92c56995cf8e83a6fb4fa4816204efd7"
+}

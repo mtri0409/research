@@ -1,0 +1,1802 @@
+[
+  {
+    "name": "Received: 13 May 2025 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "date_received",
+    "key_string": "date_received of Received: 13 May 2025 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Received: 13 May 2025"
+  },
+  {
+    "name": "Revised: 23 June 2026 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "date_revised",
+    "key_string": "date_revised of Revised: 23 June 2026 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Revised: 23 June 2026"
+  },
+  {
+    "name": "DOI: https://doi.org/10.36481/jaiit.v21ino2.9xvb2375 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "doi",
+    "key_string": "doi of DOI: https://doi.org/10.36481/jaiit.v21ino2.9xvb2375 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DOI: https://doi.org/10.36481/jaiit.v21ino2.9xvb2375"
+  },
+  {
+    "name": "Daffodil International University in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "publisher",
+    "key_string": "publisher of Daffodil International University in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Publisher: Daffodil International University"
+  },
+  {
+    "name": "https://journals.diu.edu.bd/index.php/jaiit in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "journal_url",
+    "key_string": "journal_url of https://journals.diu.edu.bd/index.php/jaiit in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "https://journals.diu.edu.bd/index.php/jaiit"
+  },
+  {
+    "name": "fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "3,000 fish images"
+  },
+  {
+    "name": "fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses",
+    "key_string": "uses of fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "VGG16, VGG19, InceptionV3, DenseNet, MobileNet and ViT"
+  },
+  {
+    "name": "fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieves",
+    "key_string": "achieves of fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Experimental findings show that DenseNet and MobileNet were the most precise, with the greatest classification accuracy of 90% and the highest recall as well as F1-score."
+  },
+  {
+    "name": "fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is suitable for",
+    "key_string": "is suitable for of fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "real-world image conditions, including noise and quality variations in photographs captured directly from aquaculture environments"
+  },
+  {
+    "name": "aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aquaculture is a process of raising aquatic creatures under regulated circumstances, including fish, crustaceans, mollusks, and aquatic plants as shown in figure 1. It entails the breeding, growing, and harvesting of these creatures in freshwater, brackish water, and saltwater habitats [1]."
+  },
+  {
+    "name": "Aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is classified into",
+    "key_string": "is classified into of Aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aquaculture may be classified into three broad categories."
+  },
+  {
+    "name": "aquatic products in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has economic and social effect",
+    "key_string": "has economic and social effect of aquatic products in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The importance of aquatic products in the world food supply chain has been growing and has had a tremendous economic and social effect, especially in the developing nations [8]."
+  },
+  {
+    "name": "fish consumption in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is on the increase",
+    "key_string": "is on the increase of fish consumption in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consumption of fish is on the increase since fish is one of the main sources of high-quality protein as well as a rich source of the balanced combination of the necessary nutrients needed by the human body [9]."
+  },
+  {
+    "name": "aquaculture systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "have raised serious questions about fish health",
+    "key_string": "have raised serious questions about fish health of aquaculture systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Nevertheless, the high stocking density and intensification of aquaculture systems have raised serious questions about fish health."
+  },
+  {
+    "name": "overall production losses in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are caused by fish diseases",
+    "key_string": "are caused by fish diseases of overall production losses in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Research has shown that about 50 percent of the overall production losses are caused by fish diseases."
+  },
+  {
+    "name": "disease outbreaks in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may cause high mortality and water pollution",
+    "key_string": "may cause high mortality and water pollution of disease outbreaks in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Repeat disease outbreaks and fast spreading may cause huge numbers of people to be infected in a short duration, causing high mortality and water pollution [10]."
+  },
+  {
+    "name": "fish contaminated with pathogenic microorganisms in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may be hazardous to human health",
+    "key_string": "may be hazardous to human health of fish contaminated with pathogenic microorganisms in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In addition, fish that are contaminated with pathogenic microorganisms may also be hazardous to human health, including the infection of Salmonella [11]."
+  },
+  {
+    "name": "late detection of disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may cause total extinction of farmed fish",
+    "key_string": "may cause total extinction of farmed fish of late detection of disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Late detection of the disease might cause the total extinction of farmed fish."
+  },
+  {
+    "name": "non-destructive, real-time, rapid, and automated disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is necessary",
+    "key_string": "is necessary of non-destructive, real-time, rapid, and automated disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Consequently, to ensure fish welfare, as well as sustainable aquaculture practices, the creation of non-destructive, real-time, rapid, and automated disease detection and prediction systems is necessary [8]."
+  },
+  {
+    "name": "image processing techniques in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "have been extensively used to cut manual labor and processing time; without deteriorating accuracy of classification",
+    "key_string": "have been extensively used to cut manual labor and processing time; without deteriorating accuracy of classification of image processing techniques in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The image processing techniques have been extensively used to cut manual labor and processing time without deteriorating the accuracy of classification."
+  },
+  {
+    "name": "fish species identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is essential to track ecological behavior and estimate fish stock levels and consumption patterns",
+    "key_string": "is essential to track ecological behavior and estimate fish stock levels and consumption patterns of fish species identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The methods can be widely used in the field of fish species identification, which is essential to track the ecological behavior and estimate fish stock levels and consumption patterns [12]."
+  },
+  {
+    "name": "machine learning and deep learning algorithms in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "have shown great promise of accurate fish using image information; greatly decrease necessity of human intervention",
+    "key_string": "have shown great promise of accurate fish using image information; greatly decrease necessity of human intervention of machine learning and deep learning algorithms in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In the recent past, machine learning and deep learning algorithms have shown great promise of accurate fish using image information, which greatly decreases the necessity of human intervention [13, 14]."
+  },
+  {
+    "name": "this paper in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "targets classification of freshwater fish diseases using images",
+    "key_string": "targets classification of freshwater fish diseases using images of this paper in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Inspired by such developments, this paper targets the classification of freshwater fish diseases using images."
+  },
+  {
+    "name": "freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are grouped into 7 categories",
+    "key_string": "are grouped into 7 categories of freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The suggested framework groups fish images into 7 categories, namely: Bacterial Red Disease, Aeromoniasis, Bacterial Gill Disease, Parasitic Diseases, Viral Diseases, and Healthy Fish."
+  },
+  {
+    "name": "freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are classified using 5 major deep learning models",
+    "key_string": "are classified using 5 major deep learning models of freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "It uses five major deep learning models, including VGG16, VGG19, InceptionV3, DenseNet, MobileNet and ViT to extract discriminative features and accurately classify infectious fish diseases."
+  },
+  {
+    "name": "fish classification and disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has been investigated",
+    "key_string": "has been investigated of fish classification and disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Therefore, there are many studies that have investigated fish classification and disease detection based on data mining, machine learning, and deep learning methods."
+  },
+  {
+    "name": "deep convolutional neural network (CNN)-based fish species recognition model in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "enhanced classification accuracy by",
+    "key_string": "enhanced classification accuracy by of deep convolutional neural network (CNN)-based fish species recognition model in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Muhammad et al. developed a deep convolutional neural network (CNN)-based fish species recognition model with a dropout layer, as the selection of a dropout layer enhanced the classification accuracy of the model by 86.65 percent to 90.48 percent [15]."
+  },
+  {
+    "name": "deep learning architecture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "examines large amount of image data without filtering",
+    "key_string": "examines large amount of image data without filtering of deep learning architecture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Likewise, Kristian et al. proposed a deep learning architecture that effectively examines a large amount of image data without any filtering."
+  },
+  {
+    "name": "ImageNet pretrained model in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "attained pre-training accuracy of; attained post-training accuracy of",
+    "key_string": "attained pre-training accuracy of; attained post-training accuracy of of ImageNet pretrained model in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The ImageNet pretrained model attained 99.27% and 87.74% pre-training and post-training accuracy, respectively."
+  },
+  {
+    "name": "salmon fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "compared performance with and without image augmentation",
+    "key_string": "compared performance with and without image augmentation of salmon fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Their experiment compared the performance of classification with and without image augmentation."
+  },
+  {
+    "name": "SVM classifier in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "hit accuracy rate of",
+    "key_string": "hit accuracy rate of of SVM classifier in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The model also hit accuracy rates of 91.42 and 94.12 with and without data augmentation after using a Support Vector Machine (SVM) classifier, respectively [1]."
+  },
+  {
+    "name": "YOLO-based fish detection and population density estimation system in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "presented accuracies of; presented accuracy of",
+    "key_string": "presented accuracies of; presented accuracy of of YOLO-based fish detection and population density estimation system in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Their approach presented accuracies of 91.64 and 79.8 percent on two different datasets, which showed that it was strong when used in different environmental conditions [16]."
+  },
+  {
+    "name": "Epizootic Ulcerative Syndrome (EUS)-infected fish dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performed experiments in MATLAB environment",
+    "key_string": "performed experiments in MATLAB environment of Epizootic Ulcerative Syndrome (EUS)-infected fish dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "However, in contrast to deep learning approaches, Malik et al. performed experiments in a MATLAB environment on actual images of an Epizootic Ulcerative Syndrome (EUS)-infected fish dataset."
+  },
+  {
+    "name": "Aphanomyces invadans in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "causes EUS",
+    "key_string": "causes EUS of Aphanomyces invadans in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aphanomyces invadans is a fungal pathogen that causes EUS."
+  },
+  {
+    "name": "HOG and FAST features in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "yielded better classification accuracy with PCA",
+    "key_string": "yielded better classification accuracy with PCA of HOG and FAST features in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The authors used the Histogram of Oriented Gradients (HOG) and Features from Accelerated Segment Test (FAST) to extract features and proved that the feature dimensionality in the case of Principal Component Analysis (PCA) yielded much better classification accuracy [17]."
+  },
+  {
+    "name": "freshwater fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "introduced automated system using K-means and C-means fuzzy clustering",
+    "key_string": "introduced automated system using K-means and C-means fuzzy clustering of freshwater fish disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In the same line of activity, Sikder et al. introduced an automated system of freshwater fish disease detection by using K-means and C-means fuzzy and clustering systems to image segmentation, in which fish samples were taken in the Rangamati Kaptai Lake and Sunamganj Hoar areas of Bangladesh."
+  },
+  {
+    "name": "Gabor filters and GLCM methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used for feature extraction",
+    "key_string": "used for feature extraction of Gabor filters and GLCM methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The feature extraction was done by the use of Gabor filters and Gray Level Co-occurrence Matrix (GLCM) methods, and classification was done with the Multi-Support Vector Machines (M-SVM) [18]."
+  },
+  {
+    "name": "Multi-Support Vector Machines (M-SVM) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used for classification",
+    "key_string": "used for classification of Multi-Support Vector Machines (M-SVM) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The feature extraction was done by the use of Gabor filters and Gray Level Co-occurrence Matrix (GLCM) methods, and classification was done with the Multi-Support Vector Machines (M-SVM) [18]."
+  },
+  {
+    "name": "Bacterial and viral pathogens in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "cause; substantially change",
+    "key_string": "cause; substantially change of Bacterial and viral pathogens in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Bacterial and viral pathogens are commonly known to cause fish infections and they can substantially change the most important water quality parameters, pH, dissolved oxygen (DO), biochemical oxygen demand (BOD), chemical oxygen demand (COD), total suspended solids (TSS), total dissolved solids (TDS), electrical conductivity (EC), phosphate (PO 4 -), nitrate (NO 3 -N Based on this association, Nayan et al. concentrated on the early warning and forecasting of water quality loss using machine learning to avert the outbreak of diseases in aquaculture systems [19]."
+  },
+  {
+    "name": "Nayan et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "concentrated on",
+    "key_string": "concentrated on of Nayan et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Bacterial and viral pathogens are commonly known to cause fish infections and they can substantially change the most important water quality parameters, pH, dissolved oxygen (DO), biochemical oxygen demand (BOD), chemical oxygen demand (COD), total suspended solids (TSS), total dissolved solids (TDS), electrical conductivity (EC), phosphate (PO 4 -), nitrate (NO 3 -N Based on this association, Nayan et al. concentrated on the early warning and forecasting of water quality loss using machine learning to avert the outbreak of diseases in aquaculture systems [19]."
+  },
+  {
+    "name": "Desai et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performed a comparative analysis of the feature extraction ability; performed; with; state-of-the-art deep learning networks",
+    "key_string": "performed a comparative analysis of the feature extraction ability; performed; with; state-of-the-art deep learning networks of Desai et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In addition, Desai et al. performed a comparative analysis of the feature extraction ability with state-of-the-art deep learning networks, such as CNN, VGG19, Inception, Xception, ResNet, and EfficientNet."
+  },
+  {
+    "name": "models of image processing using deep learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "gave better performance",
+    "key_string": "gave better performance of models of image processing using deep learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Their experimental findings showed that models of image processing using deep learning gave better performance with the highest classification accuracy of 100%."
+  },
+  {
+    "name": "CNN-based fish identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of CNN-based fish identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Besides this, Sebastian and co-authors made a comparison between CNN-based fish identification and human identification and revealed that the accuracy of CNN models was 94.9 percent, which is significantly higher than the accuracy of human identification, which is 84.9 percent [20]."
+  },
+  {
+    "name": "human identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of human identification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Besides this, Sebastian and co-authors made a comparison between CNN-based fish identification and human identification and revealed that the accuracy of CNN models was 94.9 percent, which is significantly higher than the accuracy of human identification, which is 84.9 percent [20]."
+  },
+  {
+    "name": "Sebastian and co-authors in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "made a comparison",
+    "key_string": "made a comparison of Sebastian and co-authors in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Besides this, Sebastian and co-authors made a comparison between CNN-based fish identification and human identification and revealed that the accuracy of CNN models was 94.9 percent, which is significantly higher than the accuracy of human identification, which is 84.9 percent [20]."
+  },
+  {
+    "name": "Alaa et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "suggested an identity framework of fish; success rate; used classification with AdaBoost",
+    "key_string": "suggested an identity framework of fish; success rate; used classification with AdaBoost of Alaa et al. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Lastly, Alaa et al. suggested an identity framework of fish based on biometrics with a success rate of 96.4%."
+  },
+  {
+    "name": "The past ten years in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "have gone by",
+    "key_string": "have gone by of The past ten years in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The past ten years have gone by with the fast pace of using deep learning methods to monitor the health of aquaculture."
+  },
+  {
+    "name": "Recent systematic reviews in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "point out",
+    "key_string": "point out of Recent systematic reviews in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Recent systematic reviews point out that image analysis with a convolutional neural network (CNN) can yield strong feature extraction and precise classification ability of a diverse array of fish diseases, which is significantly better than conventional handcrafted feature-based methods [22]."
+  },
+  {
+    "name": "image analysis with CNN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "yield strong feature extraction; precise classification ability; significantly better than; yield strong feature extraction and precise classification ability",
+    "key_string": "yield strong feature extraction; precise classification ability; significantly better than; yield strong feature extraction and precise classification ability of image analysis with CNN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Recent systematic reviews point out that image analysis with a convolutional neural network (CNN) can yield strong feature extraction and precise classification ability of a diverse array of fish diseases, which is significantly better than conventional handcrafted feature-based methods [22]."
+  },
+  {
+    "name": "image analysis with CNN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "better than",
+    "key_string": "better than of image analysis with CNN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "usefulness",
+    "key_string": "usefulness of transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "lightweight models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "usefulness",
+    "key_string": "usefulness of lightweight models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "highly diagnostic",
+    "key_string": "highly diagnostic of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "highly diagnostic; resource-efficient",
+    "key_string": "highly diagnostic; resource-efficient of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "water quality parameters in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "include",
+    "key_string": "include of water quality parameters in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Bacterial and viral pathogens are commonly known to cause fish infections and they can substantially change the most important water quality parameters, pH, dissolved oxygen (DO), biochemical oxygen demand (BOD), chemical oxygen demand (COD), total suspended solids (TSS), total dissolved solids (TDS), electrical conductivity (EC), phosphate (PO 4 -), nitrate (NO 3 -N Based on this association, Nayan et al. concentrated on the early warning and forecasting of water quality loss using machine learning to avert the outbreak of diseases in aquaculture systems [19]."
+  },
+  {
+    "name": "deep learning methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "monitor health of aquaculture",
+    "key_string": "monitor health of aquaculture of deep learning methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The past ten years have gone by with the fast pace of using deep learning methods to monitor the health of aquaculture."
+  },
+  {
+    "name": "transfer learning and lightweight models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "highly diagnostic and resource-efficient",
+    "key_string": "highly diagnostic and resource-efficient of transfer learning and lightweight models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such works also highlight the usefulness of transfer learning and lightweight models, as well as MobileNet, and densely connected networks, including DenseNet, that are both highly diagnostic and resource-efficient to apply to aquaculture farms with resource constraints in real-time and edge devices [22, 23]."
+  },
+  {
+    "name": "hybrid detection systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "highly effective in unconstrained underwater settings",
+    "key_string": "highly effective in unconstrained underwater settings of hybrid detection systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Simultaneously, hybrid detection systems, combining temporal or motion data with deep learning systems, have been shown to be highly effective in unconstrained underwater settings, especially in adverse lighting and turbidity situations, suggesting they should be considered in disease surveillance in video streams [24]."
+  },
+  {
+    "name": "YOLO-based object-detection pipelines in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "identify diseased areas on fish bodies in near real time",
+    "key_string": "identify diseased areas on fish bodies in near real time of YOLO-based object-detection pipelines in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Recent applied studies also state that object-detection pipelines that utilize versions of YOLO with or without attention mechanisms can identify diseased areas on fish bodies in near real time, enabling automated lesion tracking and early warning systems in intensive aquaculture [25]."
+  },
+  {
+    "name": "automated, vision-based disease detection systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "minimize reliance on expert supervision",
+    "key_string": "minimize reliance on expert supervision of automated, vision-based disease detection systems in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "All in all, the mentioned advances highlight the increased role of automated, vision-based disease detection systems to minimize the reliance on expert supervision, promptly intervene, and reduce economic losses caused by diseases in the aquaculture sector."
+  },
+  {
+    "name": "fish classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_performance_than",
+    "key_string": "has_higher_performance_than of fish classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Previous studies showed good performance in fish classification and disease detection using different machine learning and deep learning methods."
+  },
+  {
+    "name": "disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_performance_than",
+    "key_string": "has_higher_performance_than of disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Previous studies showed good performance in fish classification and disease detection using different machine learning and deep learning methods."
+  },
+  {
+    "name": "limited disease categories in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is_focused_on",
+    "key_string": "is_focused_on of limited disease categories in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "However, many of those studies focused on limited disease categories or specific models."
+  },
+  {
+    "name": "specific models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is_focused_on",
+    "key_string": "is_focused_on of specific models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "However, many of those studies focused on limited disease categories or specific models."
+  },
+  {
+    "name": "freshwater fish disease dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "was_used",
+    "key_string": "was_used of freshwater fish disease dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this study, five pretrained CNN models were compared using a multiclass freshwater fish disease dataset."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieved_classification_accuracy",
+    "key_string": "achieved_classification_accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among them, DenseNet and MobileNet achieved the highest classification accuracy of 90%, which indicates that the proposed framework is effective and reliable for freshwater fish disease detection in aquaculture systems."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieved_classification_accuracy",
+    "key_string": "achieved_classification_accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among them, DenseNet and MobileNet achieved the highest classification accuracy of 90%, which indicates that the proposed framework is effective and reliable for freshwater fish disease detection in aquaculture systems."
+  },
+  {
+    "name": "90% in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is_classification_accuracy",
+    "key_string": "is_classification_accuracy of 90% in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among them, DenseNet and MobileNet achieved the highest classification accuracy of 90%, which indicates that the proposed framework is effective and reliable for freshwater fish disease detection in aquaculture systems."
+  },
+  {
+    "name": "dataset construction in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "followed by",
+    "key_string": "followed by of dataset construction in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The proposed workflow covers the entire process, beginning with dataset construction and proceeding through data preprocessing, model implementation, and final disease classification."
+  },
+  {
+    "name": "data preprocessing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "followed by",
+    "key_string": "followed by of data preprocessing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The proposed workflow covers the entire process, beginning with dataset construction and proceeding through data preprocessing, model implementation, and final disease classification."
+  },
+  {
+    "name": "model implementation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "followed by",
+    "key_string": "followed by of model implementation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The proposed workflow covers the entire process, beginning with dataset construction and proceeding through data preprocessing, model implementation, and final disease classification."
+  },
+  {
+    "name": "final disease classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "followed by",
+    "key_string": "followed by of final disease classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The proposed workflow covers the entire process, beginning with dataset construction and proceeding through data preprocessing, model implementation, and final disease classification."
+  },
+  {
+    "name": "This study utilizes image data collected from publicly available open-source repositories. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses",
+    "key_string": "uses of This study utilizes image data collected from publicly available open-source repositories. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "This study utilizes image data collected from publicly available open-source repositories."
+  },
+  {
+    "name": "Specifically, the dataset was compiled from open-access online sources, including Kaggle and other publicly shared academic image repositories that provide fish disease-related images for research purposes. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "compiled_from",
+    "key_string": "compiled_from of Specifically, the dataset was compiled from open-access online sources, including Kaggle and other publicly shared academic image repositories that provide fish disease-related images for research purposes. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Specifically, the dataset was compiled from open-access online sources, including Kaggle and other publicly shared academic image repositories that provide fish disease-related images for research purposes."
+  },
+  {
+    "name": "All images used in this study are freely accessible, do not contain any personal or sensitive information, and are ethically suitable for academic research. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "ethically_suitable",
+    "key_string": "ethically_suitable of All images used in this study are freely accessible, do not contain any personal or sensitive information, and are ethically suitable for academic research. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "All images used in this study are freely accessible, do not contain any personal or sensitive information, and are ethically suitable for academic research."
+  },
+  {
+    "name": "Prior to model training, the collected images were manually reviewed to ensure correct labeling, sufficient visual quality, and relevance to freshwater aquaculture disease classification. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "preprocessed_for",
+    "key_string": "preprocessed_for of Prior to model training, the collected images were manually reviewed to ensure correct labeling, sufficient visual quality, and relevance to freshwater aquaculture disease classification. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Prior to model training, the collected images were manually reviewed to ensure correct labeling, sufficient visual quality, and relevance to freshwater aquaculture disease classification."
+  },
+  {
+    "name": "The last dataset is made up of pictures of seven different classes, with six classes of diseased fish and one class of healthy fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "class_count",
+    "key_string": "class_count of The last dataset is made up of pictures of seven different classes, with six classes of diseased fish and one class of healthy fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The last dataset is made up of pictures of seven different classes, with six classes of diseased fish and one class of healthy fish."
+  },
+  {
+    "name": "Aquaculture diseases in fish may seriously influence growth, survival, and general productivity, and are usually due to bacteria, viruses, parasites, fungi, and environmental agents. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "causes",
+    "key_string": "causes of Aquaculture diseases in fish may seriously influence growth, survival, and general productivity, and are usually due to bacteria, viruses, parasites, fungi, and environmental agents. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aquaculture diseases in fish may seriously influence growth, survival, and general productivity, and are usually due to bacteria, viruses, parasites, fungi, and environmental agents."
+  },
+  {
+    "name": "Bacterial Red Disease (BRD) is caused by Pseudomonas fluorescens. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of Bacterial Red Disease (BRD) is caused by Pseudomonas fluorescens. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The bacteria Pseudomonas fluorescens are the primary cause of the bacterial Red Disease (BRD)."
+  },
+  {
+    "name": "Bacterial Red Disease (BRD) is marked by bleeding and skin, fin, and gill ulcers in the affected fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "symptoms",
+    "key_string": "symptoms of Bacterial Red Disease (BRD) is marked by bleeding and skin, fin, and gill ulcers in the affected fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The disease is marked by bleeding and skin, fin, and gill ulcers in the affected fish."
+  },
+  {
+    "name": "The typical clinical symptoms of Bacterial Red Disease (BRD) are skin redness, ulceration, anorexia, and lethargy. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "symptoms",
+    "key_string": "symptoms of The typical clinical symptoms of Bacterial Red Disease (BRD) are skin redness, ulceration, anorexia, and lethargy. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "Aeromoniasis or Motile Aeromonas Septicemia (MAS) is an infectious disease caused by bacteria belonging to the genus Aeromonas (and in particular Aeromonas hydrophila). in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of Aeromoniasis or Motile Aeromonas Septicemia (MAS) is an infectious disease caused by bacteria belonging to the genus Aeromonas (and in particular Aeromonas hydrophila). in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aeromoniasis or Motile Aeromonas Septicemia (MAS) is an infectious disease caused by bacteria belonging to the genus Aeromonas (and in particular Aeromonas hydrophila)."
+  },
+  {
+    "name": "Aeromoniasis impacts extensive groups of freshwater and marine fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "affects",
+    "key_string": "affects of Aeromoniasis impacts extensive groups of freshwater and marine fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "It impacts extensive groups of freshwater and marine fish."
+  },
+  {
+    "name": "The most common symptoms of Aeromoniasis are hemorrhagic septicemia, skin ulcers, exophthalmia (protruding eyes), and ascites (the presence of fluid in the abdominal cavity). in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "symptoms",
+    "key_string": "symptoms of The most common symptoms of Aeromoniasis are hemorrhagic septicemia, skin ulcers, exophthalmia (protruding eyes), and ascites (the presence of fluid in the abdominal cavity). in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The most common ones are hemorrhagic septicemia, skin ulcers, exophthalmia (protruding eyes), and ascites, which are the presence of fluid in the abdominal cavity [27]."
+  },
+  {
+    "name": "Bacterial Gill Disease is caused by Flavobacterium branchiophilum. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of Bacterial Gill Disease is caused by Flavobacterium branchiophilum. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Flavobacterium branchiophilum is the main causative agent of Bacterial Gill Disease and attacks the gill tissues mainly."
+  },
+  {
+    "name": "The symptoms of Bacterial Gill Disease include swollen and discolored gills, excessive secretion of mucus, breathing difficulty (gasp at the surface of the water), and lethargy. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "symptoms",
+    "key_string": "symptoms of The symptoms of Bacterial Gill Disease include swollen and discolored gills, excessive secretion of mucus, breathing difficulty (gasp at the surface of the water), and lethargy. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The symptoms of infected fish are swollen and discolored gills, excessive secretion of mucus, breathing difficulty (gasp at the surface of the water), and lethargy [28]."
+  },
+  {
+    "name": "Saprolegniasis is a fungal infection through organisms of the genus Saprolegnia. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of Saprolegniasis is a fungal infection through organisms of the genus Saprolegnia. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Saprolegniasis is a fungal infection through organisms of the genus Saprolegnia."
+  },
+  {
+    "name": "image data in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is collected from",
+    "key_string": "is collected from of image data in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "This study utilizes image data collected from publicly available open-source repositories."
+  },
+  {
+    "name": "dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is compiled from",
+    "key_string": "is compiled from of dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Specifically, the dataset was compiled from open-access online sources, including Kaggle and other publicly shared academic image repositories that provide fish disease-related images for research purposes."
+  },
+  {
+    "name": "images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are freely accessible",
+    "key_string": "are freely accessible of images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "All images used in this study are freely accessible, do not contain any personal or sensitive information, and are ethically suitable for academic research."
+  },
+  {
+    "name": "images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are manually reviewed",
+    "key_string": "are manually reviewed of images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Prior to model training, the collected images were manually reviewed to ensure correct labeling, sufficient visual quality, and relevance to freshwater aquaculture disease classification."
+  },
+  {
+    "name": "dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "consists of",
+    "key_string": "consists of of dataset in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The last dataset is made up of pictures of seven different classes, with six classes of diseased fish and one class of healthy fish."
+  },
+  {
+    "name": "aquaculture diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may seriously influence",
+    "key_string": "may seriously influence of aquaculture diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aquaculture diseases in fish may seriously influence growth, survival, and general productivity, and are usually due to bacteria, viruses, parasites, fungi, and environmental agents."
+  },
+  {
+    "name": "bacterial Red Disease (BRD) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is caused by",
+    "key_string": "is caused by of bacterial Red Disease (BRD) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The bacteria Pseudomonas fluorescens are the primary cause of the bacterial Red Disease (BRD)."
+  },
+  {
+    "name": "bacterial Red Disease (BRD) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is marked by",
+    "key_string": "is marked by of bacterial Red Disease (BRD) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The disease is marked by bleeding and skin, fin, and gill ulcers in the affected fish."
+  },
+  {
+    "name": "skin redness in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of skin redness in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "ulceration in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of ulceration in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "anorexia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of anorexia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "lethargy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of lethargy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "hemorrhagic septicemia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of hemorrhagic septicemia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "skin ulcers in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of skin ulcers in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "exophthalmia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of exophthalmia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "ascites in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of ascites in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "swollen and discolored gills in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of swollen and discolored gills in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "excessive secretion of mucus in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused_by",
+    "key_string": "caused_by of excessive secretion of mucus in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The typical clinical symptoms are skin redness, ulceration, anorexia, and lethargy [26]."
+  },
+  {
+    "name": "Parasitic diseases in fish in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "caused by",
+    "key_string": "caused by of Parasitic diseases in fish in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Parasitic diseases in fish are caused by various organisms, including protozoans, helminths, and crustaceans."
+  },
+  {
+    "name": "Ichthyophthirius multifiliis in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Ichthyophthirius multifiliis in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among the most prevalent parasitic infections are Ichthyophthirius multifiliis (commonly known as white spot disease) and Gyrodactylus species (skin flukes)."
+  },
+  {
+    "name": "Gyrodactylus species in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Gyrodactylus species in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among the most prevalent parasitic infections are Ichthyophthirius multifiliis (commonly known as white spot disease) and Gyrodactylus species (skin flukes)."
+  },
+  {
+    "name": "Infected fish in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may display",
+    "key_string": "may display of Infected fish in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Infected fish may display white spots on the skin and gills, excessive mucus production, flashing behavior (rubbing against surfaces), emaciation, and lethargy [30]."
+  },
+  {
+    "name": "Viral diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are among the most severe infections",
+    "key_string": "are among the most severe infections of Viral diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Viral diseases are among the most severe infections affecting fish and often result in high mortality rates."
+  },
+  {
+    "name": "Infectious Hematopoietic Necrosis Virus (IHNV) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Infectious Hematopoietic Necrosis Virus (IHNV) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Notable examples include Infectious Hematopoietic Necrosis Virus (IHNV) and Viral Hemorrhagic Septicemia Virus (VHSV)."
+  },
+  {
+    "name": "Viral Hemorrhagic Septicemia Virus (VHSV) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Viral Hemorrhagic Septicemia Virus (VHSV) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Notable examples include Infectious Hematopoietic Necrosis Virus (IHNV) and Viral Hemorrhagic Septicemia Virus (VHSV)."
+  },
+  {
+    "name": "Clinical symptoms of viral infections in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "include",
+    "key_string": "include of Clinical symptoms of viral infections in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Clinical symptoms of viral infections include hemorrhages in the skin and internal organs, skin darkening, exophthalmia, and abdominal distention [31]."
+  },
+  {
+    "name": "hemorrhages in the skin and internal organs in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of hemorrhages in the skin and internal organs in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Clinical symptoms of viral infections include hemorrhages in the skin and internal organs, skin darkening, exophthalmia, and abdominal distention [31]."
+  },
+  {
+    "name": "skin darkening in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of skin darkening in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Clinical symptoms of viral infections include hemorrhages in the skin and internal organs, skin darkening, exophthalmia, and abdominal distention [31]."
+  },
+  {
+    "name": "exophthalmia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of exophthalmia in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Clinical symptoms of viral infections include hemorrhages in the skin and internal organs, skin darkening, exophthalmia, and abdominal distention [31]."
+  },
+  {
+    "name": "abdominal distention in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of abdominal distention in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Clinical symptoms of viral infections include hemorrhages in the skin and internal organs, skin darkening, exophthalmia, and abdominal distention [31]."
+  },
+  {
+    "name": "Bacterial Red disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a",
+    "key_string": "is a of Bacterial Red disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(a) Bacterial Red disease"
+  },
+  {
+    "name": "Bacterial gill disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Bacterial gill disease in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(c) Bacterial gill disease"
+  },
+  {
+    "name": "Parasitic diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "e",
+    "key_string": "e of Parasitic diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(e) Parasitic diseases Conditions: (e) Parasitic diseases."
+  },
+  {
+    "name": "Acterial diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a category of",
+    "key_string": "is a category of of Acterial diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "b) Acterial diseases - Aeromoniasis"
+  },
+  {
+    "name": "Fungal diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Fungal diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(d) Fungal diseases Saprolegniasis"
+  },
+  {
+    "name": "Viral diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Viral diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(f) Viral diseases White tail"
+  },
+  {
+    "name": "Aquaculture systems require the production of high productivity and long-term sustainability of healthy fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "require",
+    "key_string": "require of Aquaculture systems require the production of high productivity and long-term sustainability of healthy fish. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Aquaculture systems require the production of high productivity and long-term sustainability of healthy fish."
+  },
+  {
+    "name": "Healthy fish have normal behavior, healthy growth rates, and no signs of disease or physiological stress. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "have",
+    "key_string": "have of Healthy fish have normal behavior, healthy growth rates, and no signs of disease or physiological stress. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Healthy fish have normal behavior, healthy growth rates, and no signs of disease or physiological stress."
+  },
+  {
+    "name": "The main aspects of fish health, such as balanced nutrition and proper management of water quality, optimum stocking ratios, as well as disease prevention and control, are the main aspects of fish health in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are",
+    "key_string": "are of The main aspects of fish health, such as balanced nutrition and proper management of water quality, optimum stocking ratios, as well as disease prevention and control, are the main aspects of fish health in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The main aspects of fish health, such as balanced nutrition and proper management of water quality, optimum stocking ratios, as well as disease prevention and control, are the main aspects of fish health [32]."
+  },
+  {
+    "name": "The sample data of healthy fish are presented in fig.4. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "are presented",
+    "key_string": "are presented of The sample data of healthy fish are presented in fig.4. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The sample data of healthy fish are presented in fig.4."
+  },
+  {
+    "name": "image augmentation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used to deal with class imbalance",
+    "key_string": "used to deal with class imbalance of image augmentation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The image augmentation was used to deal with the issue of class imbalance and improve the generalization ability of the proposed models."
+  },
+  {
+    "name": "image preprocessing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used to enhance data quality and facilitate compatibility with deep learning architectures",
+    "key_string": "used to enhance data quality and facilitate compatibility with deep learning architectures of image preprocessing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In order to enhance the quality of data and to facilitate its compatibility with deep learning architectures, a number of image preprocessing methods were used, as follows."
+  },
+  {
+    "name": "image resizing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "downsampled to 224 x 224 pixels",
+    "key_string": "downsampled to 224 x 224 pixels of image resizing in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Image Resizing: The raw images in the dataset were different in terms of resolution and dimensions."
+  },
+  {
+    "name": "noise reduction in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "Gaussian filtering method used to minimize noise without destroying critical visual information",
+    "key_string": "Gaussian filtering method used to minimize noise without destroying critical visual information of noise reduction in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Noise Reduction: To minimize noise in images, a Gaussian filtering method was used, but the filter did not destroy critical visual information that is associated with fish diseases."
+  },
+  {
+    "name": "augmentation and normalization in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "implemented to enhance model robustness and avoid overfitting",
+    "key_string": "implemented to enhance model robustness and avoid overfitting of augmentation and normalization in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Augmentation and Normalization: To enhance the robustness of the model and avoid its overfitting, the data augmentation methods were implemented."
+  },
+  {
+    "name": "normalization in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "scaled to 0-1 range by dividing by 255",
+    "key_string": "scaled to 0-1 range by dividing by 255 of normalization in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Each picture was scaled to the range 0-1 by dividing by the maximum possible pixel value of 255 to ensure the numbers are stable in training."
+  },
+  {
+    "name": "augmentation operations in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "horizontal flipping, width/height shifting (0.2), shearing (0.2), zooming (0.2)",
+    "key_string": "horizontal flipping, width/height shifting (0.2), shearing (0.2), zooming (0.2) of augmentation operations in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Horizontal flipping, width and height shifting (0.2), shearing (0.2), and zooming (0.2) were used as augmentation operations."
+  },
+  {
+    "name": "dataset splitting in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "divided into 3,000 images: 2,398 training, 300 validation, 299 testing",
+    "key_string": "divided into 3,000 images: 2,398 training, 300 validation, 299 testing of dataset splitting in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Dataset Splitting: The whole dataset is divided into 3,000 images."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a deep learning architecture",
+    "key_string": "is a deep learning architecture of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this study, multiple deep learning architectures were implemented and evaluated to identify the most effective model for freshwater fish disease classification."
+  },
+  {
+    "name": "Xl in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is defined as",
+    "key_string": "is defined as of Xl in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "3.3. Model Discussion\n\nXl = Hl (Xl – 1) + Xl – 1               (1) Conditions: Hl (Xl – 1) + Xl – 1."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_architecture",
+    "key_string": "has_architecture of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Where Hl represents a composite function consisting of convolutional, normalization, and activation operations."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_architecture",
+    "key_string": "has_architecture of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig. 5. A CNN model- DenseNet Architecture"
+  },
+  {
+    "name": "MobileNet V2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of MobileNet V2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "MobileNet V2: MobileNetV2 presents a new,"
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Inception V3: Inception-V3 is a deep convolutional neural network architecture belonging to the Inception family, designed to achieve high classification accuracy with improved computational efficiency."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "produces",
+    "key_string": "produces of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Given an input image of size 299 × 299 × 3, Inception-V3 produces a final feature map of size 8 × 8 × 2048. This feature representation is flattened and passed through a fully connected layer with softmax activation for final classification into 1001 categories."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The model consists of 16 trainable layers, including 13 convolutional layers and 3 fully connected layers."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses",
+    "key_string": "uses of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "factorized convolutions (such as decomposed 7×7 convolutions), and auxiliary classifiers."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "To effectively capture multi-scale spatial features, the Inception-V3 architecture is organized into three main stages: (1) five Inception-A modules, (2) four Inception-B modules, and (3) two Inception-C modules."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "By leveraging factorized convolutions, label smoothing, and batch normalization, Inception-V3 achieves greater computational efficiency and improved performance compared to earlier Inception architectures."
+  },
+  {
+    "name": "Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Inception-V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The overall structure of the Inception-V3 model is illustrated in fig. 7."
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig. 7. An architecture of a CNN model Inception V3"
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a deep convolutional neural network architecture",
+    "key_string": "is a deep convolutional neural network architecture of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "VGG16: VGG16 is a deep convolutional neural network architecture widely used for image"
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a deep convolutional neural network architecture",
+    "key_string": "is a deep convolutional neural network architecture of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "VGG19: The Visual Geometry Group (VGG) at the University of Oxford introduced the"
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "comprises 19 trainable layers; includes 16 convolutional layers; includes 3 fully connected layers; includes a final softmax output layer for classification; relies exclusively on 3 × 3 convolutional filters; uses ReLU activation functions; uses max-pooling layers for spatial down-sampling; comprises",
+    "key_string": "comprises 19 trainable layers; includes 16 convolutional layers; includes 3 fully connected layers; includes a final softmax output layer for classification; relies exclusively on 3 × 3 convolutional filters; uses ReLU activation functions; uses max-pooling layers for spatial down-sampling; comprises of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The model comprises a total of 19 trainable layers, including 16 convolutional layers, 3 fully connected layers, and a final softmax output layer for classification. VGG19 follows a simple yet effective architectural design that relies exclusively on 3 × 3 convolutional filters, stacked with increasing depth, combined with ReLU activation functions and max-pooling layers for spatial down-sampling."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "demonstrates strong performance in large-scale image classification tasks; has demonstrated strong performance",
+    "key_string": "demonstrates strong performance in large-scale image classification tasks; has demonstrated strong performance of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "VGG19 has demonstrated strong performance in large-scale image classification tasks, such as ImageNet, due to its ability to learn highly discriminative feature representations."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has approximately 143 million parameters; has a major limitation",
+    "key_string": "has approximately 143 million parameters; has a major limitation of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "However, a major limitation of VGG-19 is, large number of parameters (approximately 143 million)."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "remains widely used for feature extraction; remains widely used for transfer learning; remains widely used for style transfer; remains widely used",
+    "key_string": "remains widely used for feature extraction; remains widely used for transfer learning; remains widely used for style transfer; remains widely used of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Despite this drawback, VGG19 remains widely used for feature extraction, transfer learning, and style transfer applications, owing to its robust and hierarchical feature learning capability, as shown in the fig. 9."
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a transformer learning based deep learning model",
+    "key_string": "is a transformer learning based deep learning model of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Vision Transformer (ViT): Vision Transformer (ViT) model is transformer learning based deep learning model."
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses attention mechanism to capture similarities between inputs; processes entire sequential work at once",
+    "key_string": "uses attention mechanism to capture similarities between inputs; processes entire sequential work at once of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "This transformer-based model uses attention mechanism to capture the similarities between inputs and process the entire sequential work at once."
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "does not depend on convolution operation",
+    "key_string": "does not depend on convolution operation of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "That's why it doesn't depend on convolution operation like others CNN model."
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses self-attention mechanism to capture global similarities of input images",
+    "key_string": "uses self-attention mechanism to capture global similarities of input images of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "ViT uses global similarities of input images by using self-attention mechanism instead of capturing local features like others convolutional network."
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "reduces biasness",
+    "key_string": "reduces biasness of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "ViT reduces biasness but it needs large amounts of images for better performance."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "VGG19 deep convolutional neural network architecture."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig.9. An Architecture of A CNN model: VGG-19"
+  },
+  {
+    "name": "TP, TN, FP, FN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "represent",
+    "key_string": "represent of TP, TN, FP, FN in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this case, TP, TN, FP, and FN represent True Positive, True Negative, False Positive, and False Negative, respectively [32]."
+  },
+  {
+    "name": "Area under the Curve (AUC) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "was calculated",
+    "key_string": "was calculated of Area under the Curve (AUC) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Besides that, the Area under the Curve (AUC) metric was also calculated to give a more detailed assessment of model performance."
+  },
+  {
+    "name": "The next section in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of The next section in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The next section is the analysis and discussion of the experimental results based on the implementation of the proposed models and the evaluation of their performance according to all the evaluation metrics."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has higher accuracy",
+    "key_string": "has higher accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The findings show that DenseNet and MobileNet had the best accuracy at 90%, which meant that they had a high ability to learn discriminative features and accurately detect diseases of freshwater fish using medical image data."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has higher accuracy",
+    "key_string": "has higher accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The findings show that DenseNet and MobileNet had the best accuracy at 90%, which meant that they had a high ability to learn discriminative features and accurately detect diseases of freshwater fish using medical image data."
+  },
+  {
+    "name": "InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has lower accuracy",
+    "key_string": "has lower accuracy of InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Conversely, InceptionV3, VGG16, and VGG19 have accuracies of 89, 87, and 85 respectively and are slightly poorer than models that performed best."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has lower accuracy",
+    "key_string": "has lower accuracy of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Conversely, InceptionV3, VGG16, and VGG19 have accuracies of 89, 87, and 85 respectively and are slightly poorer than models that performed best."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has lower accuracy",
+    "key_string": "has lower accuracy of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Conversely, InceptionV3, VGG16, and VGG19 have accuracies of 89, 87, and 85 respectively and are slightly poorer than models that performed best."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has higher recall; has higher F1-score; has higher support",
+    "key_string": "has higher recall; has higher F1-score; has higher support of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The additional investigation of the accuracy, recall, F1-score, and support of DenseNet and MobileNet proves the consistency and validity of their predictions, where such values remain stable and high in all classes."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has higher recall; has higher F1-score; has higher support",
+    "key_string": "has higher recall; has higher F1-score; has higher support of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The additional investigation of the accuracy, recall, F1-score, and support of DenseNet and MobileNet proves the consistency and validity of their predictions, where such values remain stable and high in all classes."
+  },
+  {
+    "name": "This work achieved satisfactory classification accuracy using the raw freshwater real world fish image dataset. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "classification_accuracy",
+    "key_string": "classification_accuracy of This work achieved satisfactory classification accuracy using the raw freshwater real world fish image dataset. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "This work achieved satisfactory classification accuracy using the raw freshwater real world fish image dataset."
+  },
+  {
+    "name": "The performance metrics and analytical outcomes below support the validity of the obtained results, and each of them focuses on a particular aspect of the experimental analysis. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performance_metrics",
+    "key_string": "performance_metrics of The performance metrics and analytical outcomes below support the validity of the obtained results, and each of them focuses on a particular aspect of the experimental analysis. in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The performance metrics and analytical outcomes below support the validity of the obtained results, and each of them focuses on a particular aspect of the experimental analysis."
+  },
+  {
+    "name": "individual convolutional neural network (CNN) models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "measured using",
+    "key_string": "measured using of individual convolutional neural network (CNN) models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "key performance metrics in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "include",
+    "key_string": "include of key performance metrics in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a key performance metric",
+    "key_string": "is a key performance metric of accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "recall in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a key performance metric",
+    "key_string": "is a key performance metric of recall in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "F1-score in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is a key performance metric",
+    "key_string": "is a key performance metric of F1-score in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "quantitative evaluation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is carried out using",
+    "key_string": "is carried out using of quantitative evaluation in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "capacity to correctly detect and categorize freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is the focus of",
+    "key_string": "is the focus of of capacity to correctly detect and categorize freshwater fish diseases in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "effectiveness and reliability of the offered approach in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is indicated by",
+    "key_string": "is indicated by of effectiveness and reliability of the offered approach in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "fisheries science and health management of aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "may be used in",
+    "key_string": "may be used in of fisheries science and health management of aquaculture in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The predictive performance of the individual convolutional neural network (CNN) models was measured using key performance metrics such as accuracy, precision, recall, and F1-score."
+  },
+  {
+    "name": "Accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is defined as",
+    "key_string": "is defined as of Accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "4.1. Performance Measurement Metrics:\n\n$$\nA c c u r a c y = ( T N + T P ) \\, / \\, ( T N + T P + F N + F P ) \\quad ( 2 )\n$$"
+  },
+  {
+    "name": "Precision in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is defined as",
+    "key_string": "is defined as of Precision in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "4.1. Performance Measurement Metrics:\n\nPrecision = TP / (TP+FP)                                     (3) Conditions: TP / (TP+FP)."
+  },
+  {
+    "name": "Recall in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "formula",
+    "key_string": "formula of Recall in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "4.1. Performance Measurement Metrics:\n\n$$\nR e c a l l = T P \\, / \\, ( T P + F N )\n$$"
+  },
+  {
+    "name": "F 1 Score in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is defined as",
+    "key_string": "is defined as of F 1 Score in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "4.1. Performance Measurement Metrics:\n\n$$\nF 1 \\, S c o r e = ( 2 ( \\text {Precision} ^ { * } \\text {Recall}) ) / ( \\text {Precision} \\\\ + \\text {Recall} ) \\quad ( 5 ) \\quad \\text {and}\n$$"
+  },
+  {
+    "name": "curves depict consistent and strong convergence behavior during the training process in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "convergence",
+    "key_string": "convergence of curves depict consistent and strong convergence behavior during the training process in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "curves depict consistent and strong convergence behavior during the training process."
+  },
+  {
+    "name": "Table : shows a summary of the overall performance of the five implemented CNN models, reports weighted average evaluation metrics to enable overall comparison in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performance_metrics",
+    "key_string": "performance_metrics of Table : shows a summary of the overall performance of the five implemented CNN models, reports weighted average evaluation metrics to enable overall comparison in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Table 1 shows a summary of the overall performance of the five implemented CNN models, reports weighted average evaluation metrics to enable overall comparison."
+  },
+  {
+    "name": "VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.87. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of VGG 16 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.87. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.90. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of VGG 19 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.86. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.90. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.90. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.90. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.90. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.88. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.89. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Precision",
+    "key_string": "Precision of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Precision of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.78. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Recall",
+    "key_string": "Recall of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Recall of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.79. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "F1- Score",
+    "key_string": "F1- Score of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "F1- Score of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.78. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description_type": "Accuracy",
+    "key_string": "Accuracy of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10",
+    "description": "Accuracy of Vision Transformer (ViT) in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 10: 0.79. Source table: Table 1: CNN and ViT model Performance Matrix"
+  },
+  {
+    "name": "accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "higher than",
+    "key_string": "higher than of accuracy in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The critical comparation of the accuracy of classification, as highlight in the table 1, is that the accuracy of the proposed models is up to 90%."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has advantage",
+    "key_string": "has advantage of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet has the advantage of dense connectivity, and later layers reuse features of all previous layers."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "minimizes redundancy; avoids overfitting",
+    "key_string": "minimizes redundancy; avoids overfitting of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In addition, DenseNet minimizes the redundancy of parameters, which is useful in avoiding overfitting in the case of moderately sized datasets."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "uses depth-wise separable convolutions; uses inverted residual blocks; achieves competitive accuracy",
+    "key_string": "uses depth-wise separable convolutions; uses inverted residual blocks; achieves competitive accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "MobileNet uses depth-wise separable convolutions and inverted residual blocks with linear bottlenecks to enable the achievement of competitive accuracy."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "enhances propagation of features; enhances gradient flow; learns minor disease-related visual details",
+    "key_string": "enhances propagation of features; enhances gradient flow; learns minor disease-related visual details of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Such a design enhances the propagation of features, gradient flow and allows the model to learn more about minor disease-related visual details including lesions, discolouration and surface anomalies."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has more parameters; more susceptible to overfitting",
+    "key_string": "has more parameters; more susceptible to overfitting of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "By contrast, VGG16 and VGG19 have much more parameters and do not have more sophisticated features reuse mechanisms, and thus, they are more susceptible to overfitting."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has more parameters; more susceptible to overfitting",
+    "key_string": "has more parameters; more susceptible to overfitting of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "By contrast, VGG16 and VGG19 have much more parameters and do not have more sophisticated features reuse mechanisms, and thus, they are more susceptible to overfitting."
+  },
+  {
+    "name": "InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "multi-scale feature capture; complexity hinders performance gains",
+    "key_string": "multi-scale feature capture; complexity hinders performance gains of InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "InceptionV3 is a multi-scale feature capture model, but its complexity can hinder performance gains with limited training data."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_classification_performance_than",
+    "key_string": "has_higher_classification_performance_than of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Interestingly, the highest classification performance is achieved in Figures 5(d) and 5(e), which represent the DenseNet and MobileNet models."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_classification_performance_than",
+    "key_string": "has_higher_classification_performance_than of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Interestingly, the highest classification performance is achieved in Figures 5(d) and 5(e), which represent the DenseNet and MobileNet models."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_true_positive_rate_than",
+    "key_string": "has_higher_true_positive_rate_than of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The real positive rates are high in such instances, and the false positive, and false negatives are relatively low; therefore, more accurate and confident predictions."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_true_positive_rate_than",
+    "key_string": "has_higher_true_positive_rate_than of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The real positive rates are high in such instances, and the false positive, and false negatives are relatively low; therefore, more accurate and confident predictions."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_accuracy_than",
+    "key_string": "has_higher_accuracy_than of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Altogether, the confusion matrix analysis enables concluding that the models of DenseNet and MobileNet are more effective when compared to the rest of the evaluated ones regarding freshwater fish disease classification."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_accuracy_than",
+    "key_string": "has_higher_accuracy_than of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Altogether, the confusion matrix analysis enables concluding that the models of DenseNet and MobileNet are more effective when compared to the rest of the evaluated ones regarding freshwater fish disease classification."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_confusion_matrix",
+    "key_string": "has_confusion_matrix of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(a) Confusion Matrix of VGG16"
+  },
+  {
+    "name": "Confusion Matrix in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is",
+    "key_string": "is of Confusion Matrix in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "(c) Confusion Matrix of MobileNet"
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_false_positives",
+    "key_string": "has_higher_false_positives of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The analysis of the confusion matrices shows that both VGG16 and VGG19 models are characterized by rather high misclassification rates in terms of higher values of false positives (FP) and false negatives (FN). Conditions: higher values of false positives (FP) and false negatives (FN)."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_false_positives",
+    "key_string": "has_higher_false_positives of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The analysis of the confusion matrices shows that both VGG16 and VGG19 models are characterized by rather high misclassification rates in terms of higher values of false positives (FP) and false negatives (FN). Conditions: higher values of false positives (FP) and false negatives (FN)."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_true_positives",
+    "key_string": "has_higher_true_positives of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNet, conversely, have higher true positive rates and are able to minimize misclassification among disease categories. Conditions: higher true positive rates."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_true_positives",
+    "key_string": "has_higher_true_positives of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNet, conversely, have higher true positive rates and are able to minimize misclassification among disease categories. Conditions: higher true positive rates."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "minimizes_misclassification",
+    "key_string": "minimizes_misclassification of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNet, conversely, have higher true positive rates and are able to minimize misclassification among disease categories. Conditions: minimize misclassification among disease categories."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "minimizes_misclassification",
+    "key_string": "minimizes_misclassification of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNet, conversely, have higher true positive rates and are able to minimize misclassification among disease categories. Conditions: minimize misclassification among disease categories."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_misclassification_rates",
+    "key_string": "has_higher_misclassification_rates of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On balance, the obtained results of the confusion matrix indicate that the chosen models can be used to classify freshwater fish disease with a high degree of reliability and satisfaction. Conditions: high degree of reliability and satisfaction."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_misclassification_rates",
+    "key_string": "has_higher_misclassification_rates of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On balance, the obtained results of the confusion matrix indicate that the chosen models can be used to classify freshwater fish disease with a high degree of reliability and satisfaction. Conditions: high degree of reliability and satisfaction."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_misclassification_rates",
+    "key_string": "has_higher_misclassification_rates of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On balance, the obtained results of the confusion matrix indicate that the chosen models can be used to classify freshwater fish disease with a high degree of reliability and satisfaction. Conditions: high degree of reliability and satisfaction."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has_higher_misclassification_rates",
+    "key_string": "has_higher_misclassification_rates of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On balance, the obtained results of the confusion matrix indicate that the chosen models can be used to classify freshwater fish disease with a high degree of reliability and satisfaction. Conditions: high degree of reliability and satisfaction."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy; loss",
+    "key_string": "accuracy; loss of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The accuracy and loss curves of VGG16 and VGG19 are presented in Figures 12(a) and 12(b), respectively, and yield a final accuracy of 0.85 and 0.87, respectively."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy; loss",
+    "key_string": "accuracy; loss of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The accuracy and loss curves of VGG16 and VGG19 are presented in Figures 12(a) and 12(b), respectively, and yield a final accuracy of 0.85 and 0.87, respectively."
+  },
+  {
+    "name": "InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig.12(c), fig.12(d), and fig.12(e) show how Inception V3, DenseNet, and MobileNet train their behavior, with their accuracy growing steadily without any apparent sign of overfitting."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig.12(c), fig.12(d), and fig.12(e) show how Inception V3, DenseNet, and MobileNet train their behavior, with their accuracy growing steadily without any apparent sign of overfitting."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig.12(c), fig.12(d), and fig.12(e) show how Inception V3, DenseNet, and MobileNet train their behavior, with their accuracy growing steadily without any apparent sign of overfitting."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "stability",
+    "key_string": "stability of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On the whole, the graphical analysis proves that InceptionV3, DenseNet, and MobileNet can work successfully with the raw dataset, and DenseNet and MobileNet demonstrate the best and the most stable learning behavior."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "stability",
+    "key_string": "stability of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On the whole, the graphical analysis proves that InceptionV3, DenseNet, and MobileNet can work successfully with the raw dataset, and DenseNet and MobileNet demonstrate the best and the most stable learning behavior."
+  },
+  {
+    "name": "InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "stability",
+    "key_string": "stability of InceptionV3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "On the whole, the graphical analysis proves that InceptionV3, DenseNet, and MobileNet can work successfully with the raw dataset, and DenseNet and MobileNet demonstrate the best and the most stable learning behavior."
+  },
+  {
+    "name": "VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performance",
+    "key_string": "performance of VGG16 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Even though these models show a stable convergence, their level of performance is relatively lower than the performance of the other architectures."
+  },
+  {
+    "name": "VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "performance",
+    "key_string": "performance of VGG19 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Even though these models show a stable convergence, their level of performance is relatively lower than the performance of the other architectures."
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "II."
+  },
+  {
+    "name": "MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of MobileNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "II."
+  },
+  {
+    "name": "Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of Inception V3 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "II."
+  },
+  {
+    "name": "ViT in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "accuracy",
+    "key_string": "accuracy of ViT in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "II."
+  },
+  {
+    "name": "Accuracy and Loss Graph in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Accuracy and Loss Graph in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Fig. 11. Accuracy and Loss Graph of our analyzed models."
+  },
+  {
+    "name": "comparative study between our model and other existing models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is shown in",
+    "key_string": "is shown in of comparative study between our model and other existing models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The comparative study between our model and other existing model is shown in table 2. The proposed work highlights on real environmental dataset rather than processed dataset which has been used in previous research."
+  },
+  {
+    "name": "Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description_type": "Method",
+    "key_string": "Method of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description": "Method of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13: SVM. Source table: Table 2: Comparative Evaluation of Fish Disease Detection Models Reported in the Literature"
+  },
+  {
+    "name": "Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description_type": "Dataset",
+    "key_string": "Dataset of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description": "Dataset of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13: Salmon fish disease dataset. Source table: Table 2: Comparative Evaluation of Fish Disease Detection Models Reported in the Literature"
+  },
+  {
+    "name": "Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description_type": "Real Environment al image",
+    "key_string": "Real Environment al image of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description": "Real Environment al image of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13: No. Source table: Table 2: Comparative Evaluation of Fish Disease Detection Models Reported in the Literature"
+  },
+  {
+    "name": "Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description_type": "Accura cy",
+    "key_string": "Accura cy of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13",
+    "description": "Accura cy of Ahmed et al. [1] in study 10.36481/jaiit.v21ino2.9xvb2375, PDF page 13: 94.12 %. Source table: Table 2: Comparative Evaluation of Fish Disease Detection Models Reported in the Literature"
+  },
+  {
+    "name": "DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieved",
+    "key_string": "achieved of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNetV2 achieved 90% classification accuracy while maintaining strong precision, recall, and F1-score values. Conditions: 90%."
+  },
+  {
+    "name": "MobileNetV2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieved",
+    "key_string": "achieved of MobileNetV2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "DenseNet and MobileNetV2 achieved 90% classification accuracy while maintaining strong precision, recall, and F1-score values. Conditions: 90%."
+  },
+  {
+    "name": "the proposed framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "provides",
+    "key_string": "provides of the proposed framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "These results demonstrate that the proposed framework provides competitive performance and is suitable for practical aquaculture disease monitoring applications. Conditions: competitive performance."
+  },
+  {
+    "name": "the proposed framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "is suitable for",
+    "key_string": "is suitable for of the proposed framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "These results demonstrate that the proposed framework provides competitive performance and is suitable for practical aquaculture disease monitoring applications. Conditions: practical aquaculture disease monitoring applications."
+  },
+  {
+    "name": "research practices in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "observed",
+    "key_string": "observed of research practices in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this research, the research practices were observed, such as the thorough literature review and the systematic data collection, to compare the CNN and ViT models for disease classification."
+  },
+  {
+    "name": "disease classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "compared",
+    "key_string": "compared of disease classification in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this research, the research practices were observed, such as the thorough literature review and the systematic data collection, to compare the CNN and ViT models for disease classification."
+  },
+  {
+    "name": "freshwater fish disease categories in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "limited to",
+    "key_string": "limited to of freshwater fish disease categories in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The present paper is limited to six typical freshwater fish disease categories; it might be considered that, in the future, more disease classes with more sample diversity are to be included in the data set."
+  },
+  {
+    "name": "disease classes in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be included",
+    "key_string": "to be included of disease classes in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The present paper is limited to six typical freshwater fish disease categories; it might be considered that, in the future, more disease classes with more sample diversity are to be included in the data set."
+  },
+  {
+    "name": "sample diversity in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be increased",
+    "key_string": "to be increased of sample diversity in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The present paper is limited to six typical freshwater fish disease categories; it might be considered that, in the future, more disease classes with more sample diversity are to be included in the data set."
+  },
+  {
+    "name": "country-specific disease distribution in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be considered",
+    "key_string": "to be considered of country-specific disease distribution in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consideration of country-specific disease distribution and environmental variables, including climate and weather changes, can also be included to increase the range of applicability of the system and make more informed decisions related to aquaculture management."
+  },
+  {
+    "name": "environmental variables in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be included",
+    "key_string": "to be included of environmental variables in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consideration of country-specific disease distribution and environmental variables, including climate and weather changes, can also be included to increase the range of applicability of the system and make more informed decisions related to aquaculture management."
+  },
+  {
+    "name": "climate and weather changes in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be included",
+    "key_string": "to be included of climate and weather changes in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consideration of country-specific disease distribution and environmental variables, including climate and weather changes, can also be included to increase the range of applicability of the system and make more informed decisions related to aquaculture management."
+  },
+  {
+    "name": "range of applicability in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be increased",
+    "key_string": "to be increased of range of applicability in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consideration of country-specific disease distribution and environmental variables, including climate and weather changes, can also be included to increase the range of applicability of the system and make more informed decisions related to aquaculture management."
+  },
+  {
+    "name": "informed decisions in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be made",
+    "key_string": "to be made of informed decisions in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The consideration of country-specific disease distribution and environmental variables, including climate and weather changes, can also be included to increase the range of applicability of the system and make more informed decisions related to aquaculture management."
+  },
+  {
+    "name": "deep learning models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used",
+    "key_string": "used of deep learning models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "pretraining in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "applied",
+    "key_string": "applied of pretraining in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "preprocessing methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "applied",
+    "key_string": "applied of preprocessing methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "architecture of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "used",
+    "key_string": "used of architecture of DenseNet in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "high-quality performance in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "demonstrated",
+    "key_string": "demonstrated of high-quality performance in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "reliable performance in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "demonstrated",
+    "key_string": "demonstrated of reliable performance in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In this work, deep learning models were used with pretraining and modified by using preprocessing methods and the architecture of DenseNet as image classifiers, which demonstrated high-quality and reliable performance."
+  },
+  {
+    "name": "future work in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "needed",
+    "key_string": "needed of future work in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "However, more studies are needed to enhance the functionality and readability of models."
+  },
+  {
+    "name": "disease localization methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be included",
+    "key_string": "to be included of disease localization methods in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "As an illustration, the inclusion of disease localization methods to detect the diseased areas of fish images would offer more practical information."
+  },
+  {
+    "name": "diseased areas of fish images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be detected",
+    "key_string": "to be detected of diseased areas of fish images in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "As an illustration, the inclusion of disease localization methods to detect the diseased areas of fish images would offer more practical information."
+  },
+  {
+    "name": "attention-based transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "viable",
+    "key_string": "viable of attention-based transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Attention-based and vision-based transfer learning are viable strategies towards the realization of this goal."
+  },
+  {
+    "name": "vision-based transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "viable",
+    "key_string": "viable of vision-based transfer learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Attention-based and vision-based transfer learning are viable strategies towards the realization of this goal."
+  },
+  {
+    "name": "usability and functionality in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be improved",
+    "key_string": "to be improved of usability and functionality in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Further on, the future work can be done on the usability and functionality of the developed web application to facilitate the wider adoption of the application by farmers, researchers, and aquaculture practitioners."
+  },
+  {
+    "name": "web application in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "to be facilitated",
+    "key_string": "to be facilitated of web application in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Further on, the future work can be done on the usability and functionality of the developed web application to facilitate the wider adoption of the application by farmers, researchers, and aquaculture practitioners."
+  },
+  {
+    "name": "wider adoption in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "by farmers, researchers, and aquaculture practitioners",
+    "key_string": "by farmers, researchers, and aquaculture practitioners of wider adoption in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Further on, the future work can be done on the usability and functionality of the developed web application to facilitate the wider adoption of the application by farmers, researchers, and aquaculture practitioners."
+  },
+  {
+    "name": "deep learning-based framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "detects and classifies freshwater fish diseases",
+    "key_string": "detects and classifies freshwater fish diseases of deep learning-based framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "This study proposed a deep learning-based framework for detecting and classifying freshwater fish diseases from images."
+  },
+  {
+    "name": "Six pre-trained CNN models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "evaluated using a dataset containing six freshwater fish diseases and healthy fish images",
+    "key_string": "evaluated using a dataset containing six freshwater fish diseases and healthy fish images of Six pre-trained CNN models in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Six pre-trained CNN models: VGG16, VGG19, InceptionV3, DenseNet, and MobileNetV2 and ViT were evaluated using a dataset containing six freshwater fish diseases and healthy fish images."
+  },
+  {
+    "name": "DenseNet and MobileNetV2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "achieved the best performance; reaching 90% classification accuracy; high recall and F1-score values",
+    "key_string": "achieved the best performance; reaching 90% classification accuracy; high recall and F1-score values of DenseNet and MobileNetV2 in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among the tested models, DenseNet and MobileNetV2 achieved the best performance, reaching 90% classification accuracy along with high recall and F1-score values. A key contribution of this work is its focus on real-world image conditions."
+  },
+  {
+    "name": "real-world image conditions in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "considered in this framework",
+    "key_string": "considered in this framework of real-world image conditions in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Among the tested models, DenseNet and MobileNetV2 achieved the best performance, reaching 90% classification accuracy along with high recall and F1-score values. A key contribution of this work is its focus on real-world image conditions."
+  },
+  {
+    "name": "practical aquaculture environments in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "fish images captured using mobile phones or cameras under varying lighting conditions; may contain noise or background interference",
+    "key_string": "fish images captured using mobile phones or cameras under varying lighting conditions; may contain noise or background interference of practical aquaculture environments in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "In practical aquaculture environments, fish images are often captured using mobile phones or cameras under varying lighting conditions and may contain noise or background interference."
+  },
+  {
+    "name": "this framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "applies appropriate preprocessing techniques to improve model robustness",
+    "key_string": "applies appropriate preprocessing techniques to improve model robustness of this framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Unlike studies that rely on carefully selected images, this framework considers these challenges and applies appropriate preprocessing techniques to improve model robustness."
+  },
+  {
+    "name": "this framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "more suitable for real-world deployment and field-level disease monitoring",
+    "key_string": "more suitable for real-world deployment and field-level disease monitoring of this framework in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "As a result, the proposed approach is more suitable for real-world deployment and field-level disease monitoring."
+  },
+  {
+    "name": "deep learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "can serve as an effective tool for automated fish disease diagnosis",
+    "key_string": "can serve as an effective tool for automated fish disease diagnosis of deep learning in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The findings demonstrate that deep learning can serve as an effective tool for automated fish disease diagnosis."
+  },
+  {
+    "name": "early disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "help reduce economic losses; improve fish health management; support sustainable aquaculture practices",
+    "key_string": "help reduce economic losses; improve fish health management; support sustainable aquaculture practices of early disease detection in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Early disease detection can help reduce economic losses, improve fish health management, and support sustainable aquaculture practices."
+  },
+  {
+    "name": "future research in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "incorporate environmental factors, water quality parameters, and temporal data",
+    "key_string": "incorporate environmental factors, water quality parameters, and temporal data of future research in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Future research may incorporate environmental factors, water quality parameters, and temporal data to develop a more comprehensive disease prediction system."
+  },
+  {
+    "name": "computer vision and deep learning technologies in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "provide practical and scalable solutions for freshwater fish health monitoring",
+    "key_string": "provide practical and scalable solutions for freshwater fish health monitoring of computer vision and deep learning technologies in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "Overall, this study highlights the potential of computer vision and deep learning technologies to provide practical and scalable solutions for freshwater fish health monitoring."
+  },
+  {
+    "name": "Daffodil International University - Department of CSE (Computer Science and Engineering) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Daffodil International University - Department of CSE (Computer Science and Engineering) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "We are sincerely grateful to Daffodil International University - Department of CSE (Computer Science and Engineering), and Department of CIS (Computing and Information System) for all the assistance and advice they have provided in this project work."
+  },
+  {
+    "name": "Daffodil International University - Department of CIS (Computing and Information System) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "has",
+    "key_string": "has of Daffodil International University - Department of CIS (Computing and Information System) in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "We are sincerely grateful to Daffodil International University - Department of CSE (Computer Science and Engineering), and Department of CIS (Computing and Information System) for all the assistance and advice they have provided in this project work."
+  },
+  {
+    "name": "Research Center of DIU in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description_type": "approves",
+    "key_string": "approves of Research Center of DIU in study 10.36481/jaiit.v21ino2.9xvb2375",
+    "description": "The Research Center of DIU approves the ethical nature of this research work."
+  }
+]

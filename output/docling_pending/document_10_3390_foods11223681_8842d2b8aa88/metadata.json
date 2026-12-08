@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_foods11223681.pdf",
+  "journal": "Foods (Basel, Switzerland)",
+  "doi": "10.3390/foods11223681",
+  "title": "Development of Flavor and Taste Components of Sous-Vide-Cooked Nile Tilapia (Oreochromis niloticus) Fillet as Affected by Various Conditions.",
+  "keywords": "\"Salmo salar\" AND (aquaculture OR \"fish welfare\" OR \"water quality\")",
+  "authors": "Pongsetkul J; Yongsawatdigul J; Boonanuntanasarn S; Benjakul S",
+  "year": 2022,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 28,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_foods11223681_8842d2b8aa88",
+  "pdf_sha256": "0491673ed20ae78fcba7b14d19c389d33c6255a179c105d3c0e62486df4bbe36",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "c07bdfe682e22aa06c937ec90d3ce7c7a35b41d481fd9c8f83d70a353566e1c1"
+}

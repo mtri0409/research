@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_microorganisms14040925.pdf",
+  "journal": "Microorganisms",
+  "doi": "10.3390/microorganisms14040925",
+  "title": "Environmental Regulation of Gut Microbial Networks Links to Growth Variation in <i>Schizopygopsis younghusbandi</i> Across Contrasting Aquaculture Systems.",
+  "keywords": "aquaculture",
+  "authors": "Wang W; Wang Z; Zhang P; Zhang J",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 34,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_microorganisms14040925_e287d647c1a6",
+  "pdf_sha256": "046b77856d70095ff2697b6b37af355b63e56c31441435917fcd12c636b38470",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "fb3be5a86709f68dd7c04f1940352c8eb45aff68cfacd2a6cc9f8260f1e93af8"
+}

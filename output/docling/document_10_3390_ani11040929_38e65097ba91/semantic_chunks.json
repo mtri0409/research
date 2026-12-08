@@ -1,0 +1,1755 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_3390_ani11040929_38e65097ba91",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "cf4661f4ceadbab7d135a95dafb9928e92c56995cf8e83a6fb4fa4816204efd7",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00001",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "Article",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 1,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00002",
+        "document_10_3390_ani11040929_38e65097ba91:00003",
+        "document_10_3390_ani11040929_38e65097ba91:00004",
+        "document_10_3390_ani11040929_38e65097ba91:00005",
+        "document_10_3390_ani11040929_38e65097ba91:00006",
+        "document_10_3390_ani11040929_38e65097ba91:00007"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00002",
+          "start": 0,
+          "end": 468
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00003",
+          "start": 0,
+          "end": 180
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00004",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00005",
+          "start": 0,
+          "end": 264
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00006",
+          "start": 0,
+          "end": 393
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00007",
+          "start": 0,
+          "end": 303
+        }
+      ],
+      "section_path": [
+        "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations"
+      ],
+      "type": "text",
+      "text": "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nCitation: Ruzauskas, M.; Armalyt˙e, J.; Lastauskien˙e, E.; Šiugždinien˙e, R.; Klimien˙e, I.; Mockeli ¯unas, R.; Bartkien˙e, E. Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations. Animals 2021, 11, 929. https://doi.org/ 10.3390/ani11040929\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nAcademic Editor: Jorge Barros-Velázquez\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nReceived: 4 December 2020 Accepted: 22 March 2021 Published: 25 March 2021\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nPublisher's Note: MDPI stays neutral with regard to jurisdictional claims in published maps and institutional affiliations.\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nCopyright: © 2021 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https:// creativecommons.org/licenses/by/ 4.0/).\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nModestas Ruzauskas 1, * , Julija Armalyt˙e 2 , Egl˙e Lastauskien˙e 3 , Rita Šiugždinien˙e 1 , Irena Klimien˙e 1 , Raimundas Mockeli ¯unas 1 and Elena Bartkien˙e 4",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 533,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00008",
+        "document_10_3390_ani11040929_38e65097ba91:00009",
+        "document_10_3390_ani11040929_38e65097ba91:00010",
+        "document_10_3390_ani11040929_38e65097ba91:00011",
+        "document_10_3390_ani11040929_38e65097ba91:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00008",
+          "start": 0,
+          "end": 409
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00009",
+          "start": 0,
+          "end": 328
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00010",
+          "start": 0,
+          "end": 326
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00011",
+          "start": 0,
+          "end": 326
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00012",
+          "start": 0,
+          "end": 207
+        }
+      ],
+      "section_path": [
+        "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations"
+      ],
+      "type": "text",
+      "text": "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\n1 Institute of Microbiology and Virology, Faculty of Veterinary Medicine, Lithuanian University of Health Sciences, Mickeviˇciaus 9, LT-44307 Kaunas, Lithuania; rita.siugzdiniene@lsmuni.lt (R.Š.); irena.klimiene@lsmuni.lt (I.K.); raimundas.mockeliunas@lsmuni.lt (R.M.)\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\n2 Department of Biochemistry and Molecular Biology, Institute of Biosciences, Life Sciences Center, Vilnius University, Sauletekio 7, LT-10257 Vilnius, Lithuania; julija.armalyte@gf.vu.lt\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\n3 Department of Microbiology and Biotechnology, Institute of Biosciences, Life Sciences Center, Vilnius University, Sauletekio 7, LT-10257 Vilnius, Lithuania; egle.lastauskiene@gf.vu.lt\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\n4 Institute of Animal Rearing Technologies, Faculty of Animals Sciences, Lithuanian University of Health Sciences, Mickeviˇciaus 9, LT-44307 Kaunas, Lithuania; elena.bartkiene@lsmuni.lt\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nCorrespondence: modestas.ruzauskas@lsmuni.lt; Tel.: +370-615-15240",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 444,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00013",
+        "document_10_3390_ani11040929_38e65097ba91:00014",
+        "document_10_3390_ani11040929_38e65097ba91:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00013",
+          "start": 0,
+          "end": 970
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00014",
+          "start": 0,
+          "end": 1223
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00015",
+          "start": 0,
+          "end": 229
+        }
+      ],
+      "section_path": [
+        "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations"
+      ],
+      "type": "text",
+      "text": "Microbial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nSimple Summary: This study was focused on differences in microbial varieties in common carp living in two different environments: open fish ponds and in nature. The results demonstrated that wild fish carry more than 2.5 times the bacterial species in their gut compared with aquacultured fish. More than 400 species of bacteria were identified, the majority of which are considered beneficial microbiota. Besides bacterial variety, it was determined that aquacultured fish harbored more bacteria that are treated as pathogens in animals and humans. The frequency of antimicrobial resistance in bacterial indicators was more common in aquacultured fish compared with bacteria from a wild population, therefore fish farming can be treated as a potential source of environmental contamination with antimicrobial resistant bacteria.\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nAbstract: In this study we analyzed differences in microbial composition and antimicrobial resistance profiles in common carp living in two different environments: fish ponds, where carp have been kept under the same growing conditions over the last 50 years, and from the wild. The results demonstrated that wild fish carry a great variety of bacterial species (448 species with a prevalence of at least 0.01% from the total number of reads). Aquacultured individuals harbored 2.56 times fewer species in their gut. Significant microbial differences were observed in all taxonomic ranks, including bacterial classes and phyla. Besides bacterial variety, it was determined that aquacultured fish harbored more bacteria that are considered pathogens or opportunistic pathogens, such as Moraxellaceae, Flavobacteriaceae, and Staphylococcaceae. The frequency of antimicrobial resistance in bacterial indicators was more common in aquacultured fish than in wild fish, therefore fish farming may be a potential source of environmental contamination with antimicrobial resistant bacteria.\n\nMicrobial and Antimicrobial Resistance Profiles of Microbiota in Common Carps (Cyprinus carpio) from Aquacultured and Wild Fish Populations\n\nKeywords: aeromonas; antibiotics; bacteria; bacterial communities; fish microbiome lakes",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 478,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00016",
+        "document_10_3390_ani11040929_38e65097ba91:00017",
+        "document_10_3390_ani11040929_38e65097ba91:00018",
+        "document_10_3390_ani11040929_38e65097ba91:00019",
+        "document_10_3390_ani11040929_38e65097ba91:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00016",
+          "start": 0,
+          "end": 443
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00017",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00018",
+          "start": 0,
+          "end": 553
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00019",
+          "start": 0,
+          "end": 822
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00020",
+          "start": 0,
+          "end": 843
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nAquaculture is the farming of fish and other aquatic organisms for food and other purposes. The rapid development of the aquaculture industry in recent years and the increase in the intensity of production has raised questions regarding potential environmental impacts [1]. Aquaculture systems mirror agriculture, in that some aquaculture operations convert land into ponds to grow aquatic organisms, just as land is converted\n\n1. Introduction\n\nto grow row crops in agriculture [2]. Fish farm effluent not only affects the area immediately surrounding the farm, but can also alter different ecosystems [3]. Effects include the reduction of biomass, density, and diversity of benthos, plankton, and nekton [3].\n\n1. Introduction\n\nAquaculture systems are classified according their location (water-based systems, land-based systems, and integrated farming systems), methods of confinement (closed systems with or without connection to the environment, open ponds), and feed/fertilizer input. Although during recent years aquaculture knowledge has advanced in areas such as water quality, disease control, and generated stock improvements by selective breeding, hybridization, and molecular genetic technologies [4], some technologies have not changed much in decades.\n\n1. Introduction\n\nBacteria are one of the most important components of ecosystems in nature, including inside animals, humans, and plants. They are crucially important for macroorganisms, particularly their digestive systems, as they participate in the digestive process and help to absorb food. Microorganisms within the intestinal tract have been shown to interact with the gut-brain axis, a bidirectional communication system between the gut and the brain, mediated by hormonal, immune, and neural signals. Through these interactions, the microbiota might affect behaviors, including feeding behavior, digestive/absorptive processes (e.g., by modulating intestinal motility and the intestinal barrier), metabolism, as well as the immune response, with repercussions for energy homeostasis and the health of the host [5].\n\n1. Introduction\n\nIn Lithuania pond-based methods used for growing common carp are similar to those of 40-50 years ago; the same ponds used in the 1960s are still being used now. We suggest that such permanent processes have not only influenced the composition and variety of microbiota in aquacultured fish, but also had negative impact on the surrounding environment. It is known that different diseases, including parasitic, bacterial, viral, and fungal diseases, are often prevalent in aquacultured fish. Globally, more than 13 bacterial genera have been reported to cause bacterial diseases in the aquaculture industry [6]. These pathogens also can be transferred to free-living populations of fish. It is unclear, however, which microbiota can be treated as probiotic in fish and whether they can protect wild fish from pathogenic agents.",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 569,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00021",
+        "document_10_3390_ani11040929_38e65097ba91:00022",
+        "document_10_3390_ani11040929_38e65097ba91:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00021",
+          "start": 0,
+          "end": 787
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00022",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00023",
+          "start": 0,
+          "end": 402
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nNew technologies such as next generation sequencing allow microbial diversity to be explored efficiently, comparing microbial populations among different hosts and bodies of water [7]. The other reason to investigate the composition of microbiota, particularly those prevalent in farming systems, is the common usage of antimicrobials for farmed animal treatment, including fish. Although current legislation requires the monitoring of the use of antimicrobials in humans and animals, there is still no information regarding the amount of antimicrobial usage in fish farms in many countries. Two classes of antimicrobials, tetracyclines and amphenicols, are authorized for fish treatment in Lithuania, although there are no data regarding their usage at a country level.\n\n1. Introduction\n\nMoreover, in some pond systems, farm-animal manure can be used to promote eutrophication, and this may contain antimicrobial resistant microorganisms and their genes.\n\n1. Introduction\n\nOur previous investigations demonstrated that farm animals carry microorganisms resistant to different classes of antibiotics. The aim of this study was to compare bacterial composition and variety in aquacultured and wild common carp (Cyprinus carpio), as well as to evaluate differences in antimicrobial resistance patterns of the selected indicator bacteria between the populations.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 254,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00024",
+          "start": 0,
+          "end": 391
+        }
+      ],
+      "section_path": [
+        "2.1. Place and Samples"
+      ],
+      "type": "text",
+      "text": "2.1. Place and Samples\n\nCommon carp (Cyprinus carpio) were caught using fishing rods from aquacultured fish ponds (54◦ 22′ 9.82′′ , 23◦ 39′ 1.74′′ ) (WGS) and from a population of wild carp in a lake in Alytus county, Lithuania (54◦ 25′ 35.96′′ , 23◦ 54′ 51.16′′ ) (WGS) during the summer of 2020. The complexes of ponds varied between 0.4 to 40 ha and stocked multiple age classes of carp. ",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 141,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00024",
+        "document_10_3390_ani11040929_38e65097ba91:00025",
+        "document_10_3390_ani11040929_38e65097ba91:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00024",
+          "start": 391,
+          "end": 881
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00025",
+          "start": 0,
+          "end": 556
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00026",
+          "start": 0,
+          "end": 796
+        }
+      ],
+      "section_path": [
+        "2.1. Place and Samples"
+      ],
+      "type": "text",
+      "text": "The ponds had been established and used for about 50 years. Although the pond from which the carp were obtained was used for monoculture (C. carpio), some other fish bred there naturally. Those species included Prussian carp (Carassius gibelio), tench (Tinca tinca), and roach (Rutilus rutilus). Each autumn antibiotics (oxytetracycline) were given to the fish, together with feed for the treatment or metahylaxis of bacterial diseases, according to the dosage provided by the manufacturer.\n\n2.1. Place and Samples\n\nThe lake selected for obtaining the wild carp was shallow, (overage depth was 2.5 m) with shallow shores, typical of many lakes of glacial origin located in Lithuania. The predominant fish species within the lake included roach (Rutilus rutilus), European perch (Perca fluviatilis), common rudd (Scardinius erythrophthalmus), and some other fresh water species, mostly from the Cyprinidae family. Although the carp breed naturally, there were records about additional carp stocking of the lake during the last two years (2019-2020).\n\n2.1. Place and Samples\n\nTwo groups of fish, each of 10 carp of similar age (3 years old) and weight (1.5 ± 0.25 kg) were formed, without sex determination, and represented aquacultured (C. carpio from fish ponds) and wild fish (C. carpio from a lake) populations. The captured fish were brought to the laboratory in plastic bags within 2 h and kept alive in fiberglass tanks. Total length and weight were measured for each fish, whereas the age was determined by a professional ichthyologist. After opening abdominal cavity the intestines were removed. Intestinal content from the distal part of the intestines (0-20 cm from anus) was taken for further molecular and bacteriological testing. Skin samples were taken using sterile cotton swabs from the head area and from the scales of the flanks.",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 425,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00027",
+          "start": 0,
+          "end": 618
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00027",
+          "start": 618,
+          "end": 1229
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00027",
+          "start": 1229,
+          "end": 1871
+        }
+      ],
+      "section_path": [
+        "2.2. Metagenomic Analysis of Fish Microbiomes"
+      ],
+      "type": "text",
+      "text": "2.2. Metagenomic Analysis of Fish Microbiomes\n\nLaboratory testing was performed at the Microbiology and Virology Institute, Lithuanian University of Health Sciences. Cloacal and intestinal contents were collected using 2.0 mL DNAase-free Eppendorf tubes. DNA was extracted using a Quick-DNA Fecal/Soil Microbe Kit (Zymo Research, Irvine, CA, USA) and thereafter concentrated using a Clean and Concentrator-25 Kit (Zymo Research, Irvine, CA, USA), according to manufacturer instructions. Initial quantity and quality of the DNA was controlled using a Nano Drop 2000 (Thermo Fisher, Waltham, MA, USA) spectrophotometer. The samples then were pooled into two separate samples representing the total DNA from the aquacultured and wild carp. Next, 16S metagenomic libraries were prepared, sequenced, quality controlled, and assembled in an independent service laboratory (Baseclear, Leiden, The Netherlands). Short paired sequence reads were generated using an Illumina MiSeq system (Illumina, San Diego, CA, USA) and converted into FASTQ files using the BCL2FASTQ pipeline software, version 1.8.3 (Illumina, San Diego, CA, USA). Subsequently, reads containing a PhiX control signal were removed using an in-house filtering protocol. In addition, reads containing (partial) adapters were clipped up to a minimum read length of 50 bp. The second quality assessment was based on the remaining reads using the FASTQC quality control tool, version 0.11.5. Subsequently, the Illumina paired reads were merged into single reads (so-called \"pseudoreads\") through sequence overlap. Chimeric pseudoreads were removed, and the remaining reads were aligned to a combination of the GreenGenes and RDP 16S gene databases. Based on the alignment scores of the pseudoreads, taxonomic classes were assigned by associating each pseudoread to the best matching operational taxonomic unit (OTU).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 430,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00028",
+          "start": 0,
+          "end": 668
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00028",
+          "start": 668,
+          "end": 1318
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00028",
+          "start": 1318,
+          "end": 1937
+        }
+      ],
+      "section_path": [
+        "2.3. Bacteriological Testing and Detection of Antimicrobial Resistance"
+      ],
+      "type": "text",
+      "text": "2.3. Bacteriological Testing and Detection of Antimicrobial Resistance\n\nIntestinal and skin sampling from each fish was performed using cotton swabs (Transwab gel Amies gel medium, MWE, Wales, UK) for the isolation of Enterobacteriaceae, Aeromonas and Acinetobacter, as bacterial indicators for the testing of antimicrobial susceptibility. For isolation of Enterobacteriaceae, MacConkey Agar (Liofilchem, Roseto degli Abruzzi, Italy) was used. Colorex Acinetobacter chromogenic medium (PP3032, EO Labs, Scotland, UK) was used for isolation of Acinetobacter spp. For the isolation of Aeromonas spp., chromogenic Aeromonas Agar (PP2151, EO Labs, Scotland, UK) was used. The media were incubated at 24 ◦C for 48 h. One colony of presumptive genus was taken from each sample and from each media. If different colonies were found to be growing, then more than one colony was taken, with the ultimate aim of obtaining more isolates on the target. In order to confirm family and genera, cytochrome oxidase production, as well as other classical biochemical tests were performed, including production of catalase, decomposition of carbohydrates, OF tests, and motility test. The isolates of Enterobacteriaceae were further identified using a Microbact 24E (Thermo Scientific, Loughborough, UK) biochemical identification kit. Antimicrobial susceptibility testing was carried out by the disk diffusion method, according to the EUCAST guidelines and breakpoints. The antimicrobials for testing were selected according to their importance for human and animal medicine with the aim of assessing the potential risk of possible resistance transfer from fish microbiota to the environment. Discs with concentrations recommended by the EUCAST representing different antimicrobial classes, including extended spectrum penicillins, cephalosporins, carbapenems, aminoglycosides, tetracyclines, fluoroquinolones, sulphonamides, and trimethoprim, were used.",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 443,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00029",
+          "start": 0,
+          "end": 684
+        }
+      ],
+      "section_path": [
+        "2.4. Statistical Analysis"
+      ],
+      "type": "text",
+      "text": "2.4. Statistical Analysis\n\nDifferences between the most prevalent bacteria of separate taxons among two groups of carp from two different environments were assessed using the Z-Test Calculator for two population proportions [8]. The total number of bacterial reads, i.e., the amount of bacteria in a fish gut as discrete variables were compared between the groups as well. All bacterial phyla and classes were compared according to the number within the groups, whereas in lower taxonomic ranks comparison of the most prevalent bacteria (in case of the prevalence being ≥1% of the total amount of bacteria) was performed. Results were considered statistically significant at p ≤ 0.05.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 132,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00030",
+        "document_10_3390_ani11040929_38e65097ba91:00031",
+        "document_10_3390_ani11040929_38e65097ba91:00032",
+        "document_10_3390_ani11040929_38e65097ba91:00033",
+        "document_10_3390_ani11040929_38e65097ba91:00034",
+        "document_10_3390_ani11040929_38e65097ba91:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00030",
+          "start": 0,
+          "end": 421
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00031",
+          "start": 0,
+          "end": 131
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00032",
+          "start": 0,
+          "end": 692
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00033",
+          "start": 0,
+          "end": 712
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00034",
+          "start": 0,
+          "end": 52
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00035",
+          "start": 0,
+          "end": 40
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "3.1. Microbial Profiles in Fish\n\nTwo groups, each of 10 carp, represented the aquacultured and wild fish populations. Microbial profiles between the groups, based on 16S rRNA sequencing were compared. Although a good quality of DNA was obtained from both samples the number of reads differed significantly: 33,782 and 67,093 reads were obtained from C. carpio from fish ponds and from C. carpio from a lake, respectively.\n\n3.1. Microbial Profiles in Fish\n\nA comparison of the microbiota among different taxons in the carp gut is presented in Figures 1-5.\n\n3.1. Microbial Profiles in Fish\n\nAs can be seen from Figure 1, obvious differences in the composition of microbiota in both carp groups were observed, even at a phylum level. The differences of bacterial amount in all phyla, except for Actinobacteria, were statistically significant. The main differences were observed among Tenericutes and Bacteroidetes, which were more prevalent in carp from fish ponds, as well as among Firmicutes which were more obvious in fish living in the lake. Some other phyla such as Saccharibacteria, Plamctomycetes, and Chloroflexi were detected only in the gut of the wild carp. The amount of Cyanobacteria and Verrucomicrobia was higher in carps from the lake.\n\n3.1. Microbial Profiles in Fish\n\nStatistically significant differences were detected among the number of bacteria in all bacterial classes in carp from different environments (Figure 2). The most obvious differences were detected for Mollicutes and Clostridia, which were the most prevalent in fish from ponds and the lake, respectively. The class diversity was higher in the gut of lake carp, as there were none, or only a low number, of the bacteria classes Alphaproteobacteria, Cyanobacteria, Saccharibacteria, Plantomycetia, and Deltaproteobacteria detected in pond fish gut. No Flavobacteria were detected in lake carp, whereas the amount of this class in pond fish was 7% of the total amount of microbiota.\n\n3.1. Microbial Profiles in Fish\n\nAnimals 2021, 11, x\n\n3.1. Microbial Profiles in Fish\n\n5 of 15",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "token_count": 486,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0013",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0013",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0015"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00036",
+          "start": 0,
+          "end": 384
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "caption",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 1. Bacterial phyla prevalence (%) in Cyprinus carpio gut. * statistically significant results (p ≤ 0.05) between the number of bacteria of separate phyla. Figure 1. Bacterial phyla prevalence (%) in Cyprinus carpio gut. * statistically significant results (p ≤ 0.05) between the number of bacteria of separate phyla. Animals 2021, 11, x 6 of 15",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 104,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0012",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0014"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00037",
+          "start": 0,
+          "end": 115
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "3.1. Microbial Profiles in Fish\n\nAs can be seen from Figure 1, obvious differences in the composition of microbiota",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 27,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0013",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0013"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00038",
+          "start": 0,
+          "end": 344
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "caption",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 2. Bacterial class prevalence (%) in C. carpio gut. * statistically significant results (p ≤ 0.05) between the number of bacteria of separate phyla. Figure 2. Bacterial class prevalence (%) in C. carpio gut. * statistically significant results (p ≤ 0.05) between the number of bacteria of separate phyla.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 86,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0012",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0014",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0016"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00039",
+        "document_10_3390_ani11040929_38e65097ba91:00040",
+        "document_10_3390_ani11040929_38e65097ba91:00041",
+        "document_10_3390_ani11040929_38e65097ba91:00042",
+        "document_10_3390_ani11040929_38e65097ba91:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00039",
+          "start": 0,
+          "end": 120
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00040",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00041",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00042",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00043",
+          "start": 0,
+          "end": 625
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "3.1. Microbial Profiles in Fish\n\nStatistically significant differences were detected among the number of bacteria in all\n\n3.1. Microbial Profiles in Fish\n\nbacterial classes in carp from different environments (Figure 2). The most obvious differ-\n\n3.1. Microbial Profiles in Fish\n\nences were detected for Mollicutes and Clostridia, which were the most prevalent in fish\n\n3.1. Microbial Profiles in Fish\n\nfrom ponds and the lake, respectively. The class diversity was higher in the gut of lake\n\n3.1. Microbial Profiles in Fish\n\ncarp, as there were none, or only a low number, of the bacteria classes Alphaproteobacte- Figure 3 represents microbial profiles from carp gut on a family level. Although the amount of different families with a prevalence above 1% from the total count of bacteria in both groups was similar and contained 14 different families, their taxonomical composition was different. The most prevalent bacterial families in carp from fish ponds were Pseudomonodaceae, Spiroplasmataceae, and Cryomorphaceae, while in the lake carp Clostridiaceae, Aeromonadaceae, and Peptostreptococcaceae predominated. ",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 264,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0015",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0015",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0018"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00043",
+          "start": 625,
+          "end": 1403
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00043",
+          "start": 1403,
+          "end": 1773
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "The overall bacterial variety was much higher in lake carp (including those with a prevalence less than 1%) if all the bacterial families detected were counted (Tables S1 and S2). Families which are treated as pathogens or opportunistic pathogens, such as Moraxellaceae, FlavoFigure 3 represents microbial profiles from carp gut on a family level. Although the amount of different families with a prevalence above 1% from the total count of bacteria in both groups was similar and contained 14 different families, their taxonomical composition was different. The most prevalent bacterial families in carp from fish ponds were Pseudomonodaceae, Spiroplasmataceae, and Cryomorphaceae, while in the lake carp Clostridiaceae, Aeromonadaceae, and Peptostreptococcaceae predominated. The overall bacterial variety was much higher in lake carp (including those with a prevalence less than 1%) if all the bacterial families detected were counted (Tables S1 and S2). Families which are treated as pathogens or opportunistic pathogens, such as Moraxellaceae, Flavobacteriaceae, and Staphylococcaceae, were detected only in the gut of carp from the fish pond.",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 260,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00044",
+          "start": 0,
+          "end": 210
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "caption",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 3. Bacterial family prevalence (%) in C. carpio gut (prevalence of at least ≥1%). Figure 3. Bacterial family prevalence (%) in C. carpio gut (prevalence of at least ≥1%).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 60,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0016",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0017",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00045",
+        "document_10_3390_ani11040929_38e65097ba91:00046",
+        "document_10_3390_ani11040929_38e65097ba91:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00045",
+          "start": 0,
+          "end": 630
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00046",
+          "start": 0,
+          "end": 52
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00047",
+          "start": 0,
+          "end": 40
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "3.1. Microbial Profiles in Fish\n\nbacteriaceae, and Staphylococcaceae, were detected only in the gut of carp from the fish pond. Figure 4 represents the bacterial variety in the gut of carp from fish ponds and the lake. The most prevalent genera in carp from fish ponds were Pseudomonas, Spiroplasma, Owenweeksia, and Paludibacter, while in the lake carp the predominant genera were Clostridium, Aeromonas, Romboutsia, and Cetobacterium. The variety of genera was significantly higher in the gut of lake carp, where 310 genera were identified with a prevalence of ≥0.01%, compared to 118 genera in the pond fish (Tables S3 and S4).\n\n3.1. Microbial Profiles in Fish\n\nAnimals 2021, 11, x\n\n3.1. Microbial Profiles in Fish\n\n8 of 15",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 198,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0018",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0020"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00048",
+          "start": 0,
+          "end": 210
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "caption",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 4. Bacterial genera prevalence (%) in C. carpio gut (prevalence of at least ≥1%). Figure 4. Bacterial genera prevalence (%) in C. carpio gut (prevalence of at least ≥1%).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 60,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0019",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00049",
+          "start": 0,
+          "end": 536
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00049",
+          "start": 536,
+          "end": 1030
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00049",
+          "start": 1030,
+          "end": 1442
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "text",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 4 represents the bacterial variety in the gut of carp from fish ponds and the lake. The most prevalent genera in carp from fish ponds were Pseudomonas, Spiroplasma, Owenweeksia, and Paludibacter, while in the lake carp the predominant genera were Clostridium, Aeromonas, Romboutsia, and Cetobacterium. The variety of genera was significantly higher in the gut of lake carp, where 310 genera were identified with a prevalence of ≥0.01%, compared to 118 genera in the pond fish (Tables S3 and S4). Bacterial variety at a species level is presented in Figure 5. The most prevalent species in the gut of carp from fish ponds were unclassified Spiroplasma, Pseudomonas marginalis, Owenweeksia hongkongensis, and Paludibacter propionicigenes; the prevalence of those species was more than 50% of all of the bacterial populations. In the lake carp, the most prevalent species included Aeromonas hydrophila, Clostridium gasigenes, and two Romboutsia species: R. lituseburensis and R. sedimentorum. In C. carpio from the lake all bacteria species with a prevalence of ≥1% had an overall prevalence of <60%, meaning that a high variety of species was present within this group. The total number of species in lake carp was 448, with a prevalence of at least 0.01%, whereas in the pond fish, the number of bacterial species with the same level of prevalence was only 175, i.e., 2.56 times less (Tables S5 and S6).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 361,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0020",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0022"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0020",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0022"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00050",
+          "start": 0,
+          "end": 212
+        }
+      ],
+      "section_path": [
+        "3.1. Microbial Profiles in Fish"
+      ],
+      "type": "caption",
+      "text": "3.1. Microbial Profiles in Fish\n\nFigure 5. Bacterial species prevalence (%) in C. carpio gut (prevalence of at least ≥1%). Figure 5. Bacterial species prevalence (%) in C. carpio gut (prevalence of at least ≥1%).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 60,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00051",
+        "document_10_3390_ani11040929_38e65097ba91:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00051",
+          "start": 0,
+          "end": 427
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00052",
+          "start": 0,
+          "end": 221
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nin the gut of carp from fish ponds were unclassified Spiroplasma, Pseudomonas marginalis, Owenweeksia hongkongensis, and Paludibacter propionicigenes; the prevalence of those speIn total, 68 isolates were obtained from the tested fish (Table 1). Species Enterobacteriaceae are presented in Table 2.\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\ncies was more than 50% of all of the bacterial populations. In the lake carp, the most prev-",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 160,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0028",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0024"
+      ],
+      "table_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0028"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00053",
+          "start": 0,
+          "end": 298
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "caption",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nalent species included Aeromonas hydrophila, Clostridium gasigenes, and two Romboutsia speTable 1. The number of bacterial isolates for antimicrobial resistance testing.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 70,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0023",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0025"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00054",
+          "start": 0,
+          "end": 221
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\ncies: R. lituseburensis and R. sedimentorum. In C. carpio from the lake all bacteria species",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 56,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0024",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0026"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00055",
+          "start": 0,
+          "end": 993
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "table",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\n| with a prevalence of ≥1% had Bacterial Family/Genus   | an overall prevalence of <60%, C. carpio from a Lake   | meaning that a high variety C. carpio from Fish Ponds   |\n|-------------------------------------------------------|--------------------------------------------------------|---------------------------------------------------------|\n| of species was present within Enterobacteriaceae      | this group. The total number of 12                     | species in lake carp was 448, 12                        |\n| with a prevalence of at least Aeromonas               | 0.01%, whereas in the pond fish, 12                    | the number of bacterial spe- 12                         |\n| cies with the same level of Acinetobacter             | prevalence was only 175, i.e., 2.56 10                 | times less (Tables S5 and S6). 10                       |",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 206,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0025",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0027"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00056",
+        "document_10_3390_ani11040929_38e65097ba91:00057",
+        "document_10_3390_ani11040929_38e65097ba91:00058",
+        "document_10_3390_ani11040929_38e65097ba91:00059",
+        "document_10_3390_ani11040929_38e65097ba91:00060",
+        "document_10_3390_ani11040929_38e65097ba91:00061",
+        "document_10_3390_ani11040929_38e65097ba91:00062",
+        "document_10_3390_ani11040929_38e65097ba91:00063",
+        "document_10_3390_ani11040929_38e65097ba91:00064"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00056",
+          "start": 0,
+          "end": 513
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00057",
+          "start": 0,
+          "end": 258
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00058",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00059",
+          "start": 0,
+          "end": 131
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00060",
+          "start": 0,
+          "end": 131
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00061",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00062",
+          "start": 0,
+          "end": 163
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00063",
+          "start": 0,
+          "end": 176
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00064",
+          "start": 0,
+          "end": 174
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\n3.2. Antimicrobial Resistance Profile In total, 68 isolates were obtained from the tested fish (Table 1). Species Enterobacteriaceae are presented in Table 2. The main genera of the family Enterobacteriaceae included Klebsiella, Citrobacter, and Enterobacter. Zoonotic species were also present, and included Salmonella enterica, Shigella sonnei, and some other opportunistic species.\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nThe antimicrobial resistance of the isolates of Enterobacteriaceae, Acinetobacter and Aeromonas, is presented in Figures 6 and 7.\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nAcinetobacter\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\n10\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\n10\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nTable 2. Species of Enterobacteriaceae identified from the wild and agricultural carp.\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nSpecies and Number of the Isolates\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nC. carpio from a Lake C. carpio from Fish Ponds\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nCitrobacter freundii Citrobacter freundii (2)",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 460,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0026",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0028"
+      ],
+      "table_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0028"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00065"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00065",
+          "start": 0,
+          "end": 2922
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "table",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nTable 2. Species of Enterobacteriaceae identified from the wild and agricultural carp. Salmonella enterica Citrobacter galenii (2)\n\n| Species and Number of the Isolates coli Citrobacter braakii - C. carpio from a Lake Escherichia Klebsiella pneumoniae (2)   | Species and Number of the Isolates coli Citrobacter braakii - C. carpio from Fish Ponds Enterobacter asburiae   |\n|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|\n| Citrobacter freundii Klebsiella oxytoca (3)                                                                                 | Citrobacter freundii (2) Rahnella aquatilis                                                                     |\n| Salmonella enterica Cronobacter sakazakii                                                                                   | Citrobacter galenii (2) Escherichia coli                                                                        |\n| Escherichia coli Enterobacter cloaceae                                                                                      | Citrobacter braakii Klebsiella oxytoca (2)                                                                      |\n| Klebsiella pneumoniae (2) Rahnella aquatilis                                                                                | Enterobacter asburiae Hafnia alvei                                                                              |\n| Klebsiella oxytoca (3) Kluyvera cruocrescens                                                                                | Rahnella aquatilis Shigella sonnei                                                                              |\n| Cronobacter sakazakii The main genera of the family                                                                         | Escherichia coli Enterobacteriaceae included Klebsiella, Citrobacter,                                           |\n| Enterobacter cloaceae Zoonotic species were also                                                                            | Klebsiella oxytoca (2) present, and included Salmonella enterica,                                               |\n| Rahnella aquatilis and some other opportunistic species.                                                                    | Hafnia alvei                                                                                                    |\n| Kluyvera cruocrescens The antimicrobial resistance of the                                                                   | Shigella sonnei isolates of Enterobacteriaceae, Acinetobacter                                                   |",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 452,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0023",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0027",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00066"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00066",
+          "start": 0,
+          "end": 172
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nAeromonas, is presented in Figures 6 and 7.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 44,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0028",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00067"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00067",
+          "start": 0,
+          "end": 300
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "caption",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nFigure 6. The number of resistant isolates of Enterobacteriaceae isolated from carps. Figure 6. The number of resistant isolates of Enterobacteriaceae isolated from carps.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 73,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0029",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00068",
+        "document_10_3390_ani11040929_38e65097ba91:00069",
+        "document_10_3390_ani11040929_38e65097ba91:00070",
+        "document_10_3390_ani11040929_38e65097ba91:00071",
+        "document_10_3390_ani11040929_38e65097ba91:00072",
+        "document_10_3390_ani11040929_38e65097ba91:00073"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00068",
+          "start": 0,
+          "end": 766
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00068",
+          "start": 766,
+          "end": 1453
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00069",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00070",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00071",
+          "start": 0,
+          "end": 228
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00072",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00073",
+          "start": 0,
+          "end": 195
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nBacteria of the family Enterobacteriaceae showed a wide spectrum of resistance to different antimicrobials, including critically important antimicrobials for humans and animals (Figure 6). One isolate resistant to all antimicrobials tested was identified in a wild fish. It was identified as Klebsiella pneumoniae. The rest of the isolates demonstrated resistance only to single antibiotics: one isolate was resistant to cephalexin and ampicillin, Bacteria of the family Enterobacteriaceae showed a wide spectrum of resistance to different antimicrobials, including critically important antimicrobials for humans and animals (Figure 6). One isolate resistant to all antimicrobials tested was identified in a wild fish. It was identified as Klebsiella pneumoniae. The rest of the isolates demonstrated resistance only to single antibiotics: one isolate was resistant to cephalexin and ampicillin, while three isolates were resistant to tetracycline (25.0%). Isolates obtained from the fish ponds were much more frequently resistant to all classes of antibiotics, except for ciprofloxacin, where only a single isolate was resistant. The most frequent resistances were detected towards tetracycline (83.3%), ampicillin, and cephalexin (41.7%), whereas three isolates were resistant to meropenem and three to gentamicin (25.0%).\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nwhile three isolates were resistant to tetracycline (25.0%). Isolates obtained from the fish\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nponds were much more frequently resistant to all classes of antibiotics, except for ciprof-\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\n10 of 14 loxacin, where only a single isolate was resistant. The most frequent resistances were de-\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\ntected towards tetracycline (83.3%), ampicillin, and cephalexin (41.7%), whereas three iso-\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nlates were resistant to meropenem and three to gentamicin (25.0%).",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 582,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0030",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0030"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00074"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00074",
+          "start": 0,
+          "end": 348
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "caption",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nFigure 7. The number of resistant isolates of bacteria genera Aeromonas and Acinetobacter isolated from carp. Figure 7. The number of resistant isolates of bacteria genera Aeromonas and Acinetobacter isolated from carp.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 79,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0031",
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0033"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00075",
+        "document_10_3390_ani11040929_38e65097ba91:00076"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00075",
+          "start": 0,
+          "end": 635
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00075",
+          "start": 635,
+          "end": 1394
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00076",
+          "start": 0,
+          "end": 184
+        }
+      ],
+      "section_path": [
+        "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile"
+      ],
+      "type": "text",
+      "text": "Bacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nIsolates of Aeromonas genus from wild carp were susceptible to all antimicrobials tested (Figure 7). The isolates of pond fish in most cases were susceptible, except for two isolates, of which one was resistant to ceftazidime and aztreonam, while the other one, to aztreonam, ciprofloxacin, and sulphamethoxazole/trimethoprim. Antimicrobial resistance profiles of Acinetobacter spp. demonstrated more frequent resistance towards meropenem in bacteria isolated from C. carpio from fish ponds (40% vs. 20%). Single isolates were resistant to sulphamethoxazole/trimethoprim and ciprofloxacin in both groups. Isolates of Aeromonas genus from wild carp were susceptible to all antimicrobials tested (Figure 7). The isolates of pond fish in most cases were susceptible, except for two isolates, of which one was resistant to ceftazidime and aztreonam, while the other one, to aztreonam, ciprofloxacin, and sulphamethoxazole/trimethoprim. Antimicrobial resistance profiles of Acinetobacter spp. demonstrated more frequent resistance towards meropenem in bacteria isolated from C. carpio from fish ponds (40% vs. 20%). Single isolates were resistant to sulphamethoxazole/trimethoprim and ciprofloxacin in both groups. One isolate from pond carp was resistant to gentamicin.\n\nBacterial variety at a species level is presented in Figure 5. The most prevalent species 3.2. Antimicrobial Resistance Profile\n\nOne isolate from pond carp was resistant to gentamicin.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 390,
+      "related_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_ani11040929_38e65097ba91:SEM_0032"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00077"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00077",
+          "start": 0,
+          "end": 616
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00077",
+          "start": 616,
+          "end": 1219
+        }
+      ],
+      "section_path": [
+        "4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion\n\n4. Discussion The investigations showed large differences in the composition, and in particular in the variety, of microbiota in the gut of fish from different environments. Different phyla predominated in carp from fish ponds and wild carp. In carp from fish ponds, a high number of Tenericutes and Bacteroidetes were present, whereas in the gut of wild fish Firmicutes were one of the most abundant phyla. The Firmicutes are composed of more than 200 different genera, including Lactobacillus, Bacillus, Clostridium, Enterococcus, and Ruminococcus; most of which are treated as beneficial bacteria. It is known that Clostridium represent 95% of the Firmicute phyla in vertebrates [9] and can be considered part of the normal microbiota in animals. In this case, in lake carps the most prevalent class among Firmicutes was Clostridia. There is a lack of information about the exact role of clostridia in the fish gut, but it is known that bacteria of this class participate as crucial factors in modulating physiologic, metabolic, and immune processes in vertebrates by interacting with the other microbial populations, and also by providing specific and essential functions during digestion processes. ",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 264,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00077"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00077",
+          "start": 1219,
+          "end": 1952
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00077",
+          "start": 1952,
+          "end": 2555
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00077",
+          "start": 2555,
+          "end": 3032
+        }
+      ],
+      "section_path": [
+        "4. Discussion"
+      ],
+      "type": "text",
+      "text": "They also help prevent dysbiosis [10]. In herbivorous fish, Clostridium species have been associated with potentially beneficial roles in vitamin The investigations showed large differences in the composition, and in particular in the variety, of microbiota in the gut of fish from different environments. Different phyla predominated in carp from fish ponds and wild carp. In carp from fish ponds, a high number of Tenericutes and Bacteroidetes were present, whereas in the gut of wild fish Firmicutes were one of the most abundant phyla. The Firmicutes are composed of more than 200 different genera, including Lactobacillus, Bacillus, Clostridium, Enterococcus, and Ruminococcus; most of which are treated as beneficial bacteria. It is known that Clostridium represent 95% of the Firmicute phyla in vertebrates [9] and can be considered part of the normal microbiota in animals. In this case, in lake carps the most prevalent class among Firmicutes was Clostridia. There is a lack of information about the exact role of clostridia in the fish gut, but it is known that bacteria of this class participate as crucial factors in modulating physiologic, metabolic, and immune processes in vertebrates by interacting with the other microbial populations, and also by providing specific and essential functions during digestion processes. They also help prevent dysbiosis [10]. In herbivorous fish, Clostridium species have been associated with potentially beneficial roles in vitamin and fatty acid synthesis [11] and the production of metabolic enzymes for catabolism [12]. We detected different species of Clostridium in the lake carp, with C. gasigenes, C. hveragerdense, C. paraputrificum, and C. quinii among the most prevalent. There is still a lack of information regarding the role of these species in fish.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 399,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00078",
+        "document_10_3390_ani11040929_38e65097ba91:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00078",
+          "start": 0,
+          "end": 560
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00078",
+          "start": 560,
+          "end": 1226
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00079",
+          "start": 0,
+          "end": 431
+        }
+      ],
+      "section_path": [
+        "4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion\n\nand fatty acid synthesis [11] and the production of metabolic enzymes for catabolism [12]. The phylum Tenericutes in aquacultured fish was associated with high number of bacteria genus Spiroplasma from the class Mollicutes. Although the importance of Spiroplasma spp. for pond fish remains unclear, it is known that Spiroplasma shares a simple metabolism, parasitic lifestyle, fried-egg colony morphology, and small genome, but has a distinctive helical morphology, unlike Mycoplasma. It has a spiral shape and moves in a corkscrew motion [13]. Many Spiroplasma are found either in the gut or haemolymph of insects, where they can act to manipulate host reproduction, or defend the host as endosymbionts [14]. Spiroplasma are also disease-causing agents in the phloem of plants [15], insects [16], and rarely in man [17,18]. It is unclear if bacteria of this genus should be treated as a natural inhabitant of the fish gut or as an incidental finding more associated with the animal's plant and insect-based diet. Aquacultured fish were fed grain and less frequently with commercial pelleted feed, therefore a high amount (24.1% of a total gut microbiota) of Spiroplasma could be associated with fish as a host.\n\n4. Discussion\n\nSome studies investigated the possible role of Spiroplasma in the pathogenesis of vertebrate-associated neurodegenerative diseases, although no clear evidence that this bacterium is involved in this process has been shown [19]. No data regarding Spiroplasma pathogenicity in fish exist; however, recently one species of Spiroplasma, S. eriocheiris, was identified as a pathogenic species in freshwater crayfish [20].",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "token_count": 381,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00080",
+        "document_10_3390_ani11040929_38e65097ba91:00081",
+        "document_10_3390_ani11040929_38e65097ba91:00082"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00080",
+          "start": 0,
+          "end": 933
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00081",
+          "start": 0,
+          "end": 925
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00082",
+          "start": 0,
+          "end": 565
+        }
+      ],
+      "section_path": [
+        "4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion\n\nThe prevalence of the bacterial phylum Bacteroidetes was high in aquacultured fish but not in wild fish gut. The main genera from this phylum include Owenweeksia from the order Flavobacteriales, in addition to Paludibacter and Bacteroides from the order Bacteroidales. Both Paludibacter and Bacteroides are anaerobic bacteria with a fermentative metabolism and have been associated with possibly degrading oligofructose [21]. Some species of Flavobacteriales are potential pathogens and increase the chance of infection in aquaculture animals [22], although currently no information regarding the role of Owenweeksia in fish has been reported. The sole species, O. hongkongensis, within this genus is known as an \"orange-pigmented sea bacterium\", which was first described by Lau et al. in 2005 in marine water [23]. This study shows that O. hongkongensis was also presents in the gut of fresh water aquacultured fish.\n\n4. Discussion\n\nThe variety of bacteria on a genus and species level in aquacultured and wild carp differs significantly. More than 300 different genera were found resident in the gastrointestinal tract in wild carp, whereas in aquacultured fish, only 118 genera were detected, in which the prevalence was at least 0.01% out of the total number of bacteria (which can be treated as autochthonous microbiota of fish). A similar situation was observed for species variety, in which 448 and 175 species were identified in wild and aquacultured carp, respectively. The high diversity of microbial species in fish living in the wild when compared with pond fish can be explained by the larger biological variety in natural water bodies. The levels of flora, insect species, and other invertebrates are much lower in fish ponds, which serve specifically for intensive fish production, continuously within the same place for decades.\n\n4. Discussion\n\nThe most prevalent bacterial species in wild carp was Aeromonas hydrophila. Although this species was previously mentioned as a potential fish pathogen causing erythrodermatitis in carp [24], another species, A. salmonicida, is now recognized as an obligatory fish pathogen [25]. We did not detect any signs of diseases by either external examination or during the necropsy of wild carp during this study, or in our previous studies, performed in Lithuania. This finding proves that A. hydrophila is a part of the normal skin microbiota of C. carpio.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 530,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00083",
+        "document_10_3390_ani11040929_38e65097ba91:00084"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00083",
+          "start": 0,
+          "end": 732
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00083",
+          "start": 732,
+          "end": 1538
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00083",
+          "start": 1538,
+          "end": 2484
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00084",
+          "start": 0,
+          "end": 277
+        }
+      ],
+      "section_path": [
+        "4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion\n\nAlthough the number of isolates tested for antimicrobial susceptibility in this study was quite low, differences between the bacteria in wild and aquacultured fish were detected with respect to antimicrobial resistance. The most frequent resistance was found among the bacterial family, Enterobacteriaceae, and to a lesser extent among the other genera tested. We detected only a single multi-resistant isolate of Enterobacteriaceae isolated from wild carp. The antimicrobial resistance profile included resistance to all classes of tested antimicrobials. We presumed that this isolate was allochthonous, indicating its origin was probably associated with contaminated water from sewage or other waste-water sources. It is known that so called super-bugs, such as the carbapenem- and extended spectrum betalactamase-resistant Klebsella pneumoniae, as isolated in this case, are widespread throughout health care facilities and are bacteria causing hospital infections [26]. Such multi-resistant bacteria, particularly carbapenemase-producing Enterobacteriaceae, are well-known as widespread nosocomial infectious agents in Lithuania [27]. Frequent resistance to carbapenems was also detected in other bacterial isolates from fish in this study. Therefore, it is important to conduct further investigations about the possibility of the spread of carbapenem-resistant bacteria from healthcare facilities to the general surroundings, and vice-versa, when trying to compare isolates prevalent in fish and nosocomial pathogens. Except for a single isolate from wild fish, it was a clear that bacteria isolated from aquacultured fish were more frequently resistant to all antimicrobials. Antimicrobial resistance of fish microbiota was shown to be more frequent with respect to natural or semi-synthetic antibiotics rather than to synthetic ones. For instance, resistance to fluoroquinolones was detected only in a single isolate, while resistance to cephalexin, ampicillin, and tetracycline was much more frequent. Since fish-associated bacteria are naturally widespread in the aquatic environment, they can be naturally resistant to different antibiotics produced by fungi and bacteria that share the same environment, whereas fluoroquinolones are antimicrobials that are not naturally present in their environment. Our data are in agreement with data obtained by other authors who have detected frequent antimicrobial resistance in bacteria from aquacultured carp [28,29].\n\n4. Discussion\n\nThe prevalence of antimicrobial resistant bacteria could be an indicator of the antimicrobial treatment of fish. This study proves such a statement, as we detected the most resistance to tetracyclines after oxytetracycline was used for the treatment of the fish.",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "token_count": 539,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00085",
+        "document_10_3390_ani11040929_38e65097ba91:00086",
+        "document_10_3390_ani11040929_38e65097ba91:00087",
+        "document_10_3390_ani11040929_38e65097ba91:00088",
+        "document_10_3390_ani11040929_38e65097ba91:00089"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00085",
+          "start": 0,
+          "end": 528
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00085",
+          "start": 528,
+          "end": 1617
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00086",
+          "start": 0,
+          "end": 357
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00087",
+          "start": 0,
+          "end": 310
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00088",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00089",
+          "start": 0,
+          "end": 207
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nMicrobiota in aquacultured and wild carp differ in composition and variety, in addition to the frequency of antimicrobial resistance. The main bacterial species prevalent in C. carpio gut were A. hydrophila (9.7%), Clostridium gasigenes (8.4%), and Romboutsia lituseburensis (6.4%). The most prevalent species in aquacultured carp were unclassified Spiroplasma (24.1%) and Pseudomonas marginalis (21%). The number of bacterial species in pond carp was only 39% when compared with carp living in wild conditions. One of the reasons for reduced bacterial variety in aquacultured fish is the prevalence of antimicrobial resistant bacteria, which can better survive under antimicrobial pressure, whereas susceptible bacteria are not capable of doing so. The bacterial family, Enterobacteriaceae, demonstrated the most frequently occurring resistance when compared with the other genera. The most frequent bacterial resistance from this family isolated from pond fish were towards tetracyclines and beta-lactams (83.3% and 41.7%, respectively). A relationship between fish treatment with tetracyclines and frequency of resistance to this antibiotic was observed. This finding may have a negative influence on the environment, including the connecting bodies of water. Reduced bacterial variety among aquacultured fish could also be associated with overall reduced biological variety in fish ponds compared with natural water bodies. Further research is needed to investigate the significance of natural microbiota on fish health and the influence of reduced bacterial variety on the welfare of farmed fish.\n\n5. Conclusions\n\nSupplementary Materials: The following are available online at https://www.mdpi.com/2076-2 615/11/4/929/s1, Table S1: Families from lake carps; Table S2: Families from aquacultured carps; Table S3: Genera from lake carps; Table S4: Genera from aquacultured carps; Table S5: Species from lake carps; Table S6: Species from aquacultured carps.\n\n5. Conclusions\n\nAuthor Contributions: Conceptualization, M.R., E.L. and J.A.; methodology, J.A. and E.L.; investigations, R.Š., R.M. and I.K.; writing-original draft preparation and revision of the manuscript, M.R.; supervision, E.B. All authors have read and agreed to the published version of the manuscript.\n\n5. Conclusions\n\nFunding: This research has received funding from the Research Council of Lithuania (LMTLT), agreement No SIT-20-6.\n\n5. Conclusions\n\nInstitutional Review Board Statement: Ethical review and approval were waived for this study, due to the fact that the fish used in this study were catched according to the \"Rules for Amateur",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 597,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00090",
+        "document_10_3390_ani11040929_38e65097ba91:00091",
+        "document_10_3390_ani11040929_38e65097ba91:00092",
+        "document_10_3390_ani11040929_38e65097ba91:00093",
+        "document_10_3390_ani11040929_38e65097ba91:00094",
+        "document_10_3390_ani11040929_38e65097ba91:00095",
+        "document_10_3390_ani11040929_38e65097ba91:00096",
+        "document_10_3390_ani11040929_38e65097ba91:00097",
+        "document_10_3390_ani11040929_38e65097ba91:00098",
+        "document_10_3390_ani11040929_38e65097ba91:00099"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00090",
+          "start": 0,
+          "end": 200
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00091",
+          "start": 0,
+          "end": 116
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00092",
+          "start": 0,
+          "end": 216
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00093",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00094",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00095",
+          "start": 0,
+          "end": 213
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00096",
+          "start": 0,
+          "end": 256
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00097",
+          "start": 0,
+          "end": 145
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00098",
+          "start": 0,
+          "end": 274
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00099",
+          "start": 0,
+          "end": 187
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nGürkan, S.E.; Özdilek, S.Y. The effects of aquaculture activities on species composition and diversity of native freshwater fish populations. Aquat. Living Resour. 2018, 31, 17. [CrossRef]\n\nReferences\n\nDiana, J.S. Aquaculture production and biodiversity conservation. BioScience 2009, 59, 27-38. [CrossRef]\n\nReferences\n\nGowen, R.J. Aquaculture and the environment. In Aquaculture and the Environment; DePauw, N., Joyce, J., Eds.; European Aquaculture Society Special Publications: Ghent, Belgium, 1991; Volume 16, pp. 30-38.\n\nReferences\n\nStickney, R.R. Water sources and systems. In Principles of Aquaculture; Wiley: Hoboken, NJ, USA, 1994; pp. 25-26.\n\nReferences\n\nButt, R.L.; Volkoff, H. Gut microbiota and energy homeostasis in fish. Front. Endocrinol. 2019, 10, 9. [CrossRef]\n\nReferences\n\nPridgeon, J.W.; Klesius, P.H. Major bacterial diseases in aquaculture and their vaccine development. In Animal Science Review; Hemming, D., Bodinham, M., Eds.; CABI: Boston, MA, USA, 2012; pp. 141-156.\n\nReferences\n\nMalla, M.A.; Dubey, A.; Kumar, A.; Yadav, S.; Hashem, A.; Allah, E.F. Exploring the human microbiome: The potential future role of next-generation sequencing in disease diagnosis and treatment. Front. Immunol. 2019, 9, 2868. [CrossRef] [PubMed]\n\nReferences\n\nSocial Science Statistics. Available online: https://www.socscistatistics.com/tests/ztest/default.aspx (accessed on 2 November 2020).\n\nReferences\n\nRinninella, E.; Raoul, P.; Cintoni, M.; Franceschi, F.; Miggiano, G.A.D.; Gasbarrini, A.; Mele, M.C. What is the healthy gut microbiota composition? A changing ecosystem across age, environment, diet, and diseases. Microorganisms 2019, 7, 14. [CrossRef] [PubMed]\n\nReferences\n\nLopetuso, L.R.; Scaldaferri, F.; Petito, V.; Gasbarrini, A. Commensal Clostridia: Leading players in the maintenance of gut homeostasis. Gut Pathogens. 2013, 5, 23. [CrossRef]",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00100",
+        "document_10_3390_ani11040929_38e65097ba91:00101",
+        "document_10_3390_ani11040929_38e65097ba91:00102",
+        "document_10_3390_ani11040929_38e65097ba91:00103",
+        "document_10_3390_ani11040929_38e65097ba91:00104",
+        "document_10_3390_ani11040929_38e65097ba91:00105",
+        "document_10_3390_ani11040929_38e65097ba91:00106",
+        "document_10_3390_ani11040929_38e65097ba91:00107"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00100",
+          "start": 0,
+          "end": 198
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00101",
+          "start": 0,
+          "end": 273
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00102",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00103",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00104",
+          "start": 0,
+          "end": 156
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00105",
+          "start": 0,
+          "end": 141
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00106",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00107",
+          "start": 0,
+          "end": 203
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nBalcázar, J.L.; De Blas, I.; Ruiz-Zarzuela, I.; Cunningham, D.; Vendrell, D.; Muzquiz, J.L. The role of probiotics in aquaculture. Vet. Microbiol. 2006, 114, 173-186. [CrossRef] [PubMed]\n\nReferences\n\nRamirez, R.F.; Dixon, B.A. Enzyme production by obligate intestinal 705 anaerobic bacteria isolated from oscars (Astronotus ocellatus), angelfish (Pterophyllum scalare) and southern flounder (Paralichthys lethostigma). Aquaculture 2003, 227, 417-426. [CrossRef]\n\nReferences\n\nFletcher, J.; Melcher, U.; Wayadande, A. The phytopathogenic spiroplasmas. In The Prokaryotes; Dworkin, M., Falkow, S., Rosenberg, E., Schleifer, K.H., Stackebrandt, E., Eds.; Springer: New York, NY, USA, 2006. [CrossRef]\n\nReferences\n\nClark, T.B. Spiroplasma sp., a new pathogen in honey bees. J. Invertebr. Pathol. 1977, 29, 112-113. [CrossRef]\n\nReferences\n\nDavis, R.E. Spiroplasma associated with flowers of the tulip tree (Liriodendron tulipifera L.). Can. J. Microbiol. 1978, 24, 954-959. [CrossRef]\n\nReferences\n\nClark, T.B. Spiroplasmas: Diversity of arthropod reservoirs and host-parasite relationships. Science 1982, 212, 57-59. [CrossRef]\n\nReferences\n\nLorenz, B.; Schroeder, J.; Reischl, U. First evidence of an endogenous Spiroplasma sp. infection in humans manifesting as unilateral cataract associated with anterior uveitis in premature baby. Graefes Arch. Clin. Exp. Ophthalmol. 2002, 240, 348-353. [CrossRef] [PubMed]\n\nReferences\n\nAquilino, A.; Masia, M.; Lopez, P.; Galiana, A.J.; Tovar, J.; Andres, M.; Gutierrez, F. First human systemic infection caused by Spiroplasma. J. Clin. Microbiol. 2014, 53, 719-721. [CrossRef]",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 548,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00108",
+        "document_10_3390_ani11040929_38e65097ba91:00109",
+        "document_10_3390_ani11040929_38e65097ba91:00110",
+        "document_10_3390_ani11040929_38e65097ba91:00111",
+        "document_10_3390_ani11040929_38e65097ba91:00112",
+        "document_10_3390_ani11040929_38e65097ba91:00113"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00108",
+          "start": 0,
+          "end": 199
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00109",
+          "start": 0,
+          "end": 312
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00110",
+          "start": 0,
+          "end": 291
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00111",
+          "start": 0,
+          "end": 152
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00112",
+          "start": 0,
+          "end": 254
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00113",
+          "start": 0,
+          "end": 196
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nBastian, F.O. The case for involvement of spiroplasma in the pathogenesis of transmissible spongiform encephalopathies. J. Neuropathol. Exp. Neurol. 2014, 73, 104-114. [CrossRef] [PubMed]\n\nReferences\n\nDing, Z.F.; Xia, S.Y.; Xue, H.; Tang, J.Q.; Ren, Q.; Gu, W.; Meng, Q.G.; Wang, W. Direct visualization of the novel pathogen, Spiroplasma eriocheiris, in the freshwater crayfish Procambarus clarkii (Girard) using fluorescence in situ hybridization. J. Fish Dis. 2015, 38, 787-794. [CrossRef] [PubMed]\n\nReferences\n\nvan der Meulen, R.; Makras, L.; Verbrugghe, K.; Adriany, T.; De Vuyst, L. In vitro kinetic analysis of oligofructose consumption by Bacteroides and Bifidobacterium spp. indicates different degradation mechanisms. Appl. Environ. Microbiol. 2006, 72, 1006-1012. [CrossRef] [PubMed]\n\nReferences\n\nLin, A.; Shen, S.; Wang, J.; Yan, B. Reproduction diversity of Enteromorpha prolifera. J. Integr. Plant. Biol. 2008, 50, 622-629. [CrossRef]\n\nReferences\n\nLau, K.W.; Ng, C.Y.; Ren, J.; Lau, S.C.; Qian, P.Y.; Wong, P.K.; Lau, T.C.; Wu, M. Owenweeksia hongkongensis gen. nov., sp. nov., a novel marine bacterium of the phylum \"Bacteroidetes\". Int. J. Syst. Bacteriol. 2005, 55, 1051-1057. [CrossRef]\n\nReferences\n\nSioutas, S.; Hoffmann, R.W.; Pfeil, P.C.; Fischer, S.T. Carp erythrodermatitis (CE) due to an Aeromonas hydrophila infection. J. Vet. Med. Ser. B 1991, 38, 186-194. [CrossRef] [PubMed]",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 491,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_ani11040929_38e65097ba91:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_3390_ani11040929_38e65097ba91:00114",
+        "document_10_3390_ani11040929_38e65097ba91:00115",
+        "document_10_3390_ani11040929_38e65097ba91:00116",
+        "document_10_3390_ani11040929_38e65097ba91:00117",
+        "document_10_3390_ani11040929_38e65097ba91:00118",
+        "document_10_3390_ani11040929_38e65097ba91:00119",
+        "document_10_3390_ani11040929_38e65097ba91:00120",
+        "document_10_3390_ani11040929_38e65097ba91:00121",
+        "document_10_3390_ani11040929_38e65097ba91:00122"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00114",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00115",
+          "start": 0,
+          "end": 55
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00116",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00117",
+          "start": 0,
+          "end": 79
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00118",
+          "start": 0,
+          "end": 329
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00119",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00120",
+          "start": 0,
+          "end": 225
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00121",
+          "start": 0,
+          "end": 308
+        },
+        {
+          "source_chunk_id": "document_10_3390_ani11040929_38e65097ba91:00122",
+          "start": 0,
+          "end": 255
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nFishing in Inland Waters\", approved by the Ministry of Environment D1-435, 23 July 2019, Republic of Lithuania.\n\nReferences\n\nInformed Consent Statement: Not applicable.\n\nReferences\n\nData Availability Statement: The data presented in this study are available on request from the corresponding author.\n\nReferences\n\nConflicts of Interest: The authors declare no conflict of interest.\n\nReferences\n\nLong, M.; Nielsen, T.K.; Leisner, J.J.; Hansen, L.H.; Shen, Z.X.; Zhang, Q.Q.; Li, A. Aeromonas salmonicida subsp. Salmonicida strains isolated from Chinese freshwater fish contain a novel genomic island and possible regional-specific mobile genetic elements profiles. FEMS Microbiol. Lett. 2016, 363, 190. [CrossRef]\n\nReferences\n\nStarzyk-Łuszcz, K.; Zielonka, T.M.; Jakubik, J.; ˙Zyci´nska, K. Mortality due to nosocomial infection with Klebsiella pneumonia ESBL+. Adv. Exp. Med. Biol. 2017, 1022, 19-26. [CrossRef] [PubMed]\n\nReferences\n\nEuropean Centre for Disease Prevention and Control. Combined Clonal and Plasmid-Mediated Outbreak of Carbapenemase-Producing Enterobacterales in Lithuania, 2019-2020-3 February 2020; ECDC: Stockholm, Sweden, 2020.\n\nReferences\n\nCızek, A.; Dolejska, M.; Sochorova, R.; Strachotova, K.; Piackova, V.; Vesely, T. Antimicrobial resistance and its genetic determinants in aeromonads isolated in ornamental (koi) carp (Cyprinus carpio koi) and common carp (Cyprinus carpio). Vet. Microbiol. 2010, 142, 435-439. [CrossRef] [PubMed]\n\nReferences\n\nAmarante, J.F.; Kolling, L.; Ferronato, A.I.; Vargas, A.C.; Costa, M.M.; Amarante, T.A.B. Antimicrobial drugs resistance of bacteria from carp (Cyprinus carpio) raised in a semi- intensive system. Ciênc. Anim. Bras. 2018, 19, 34647. [CrossRef]",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 507,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

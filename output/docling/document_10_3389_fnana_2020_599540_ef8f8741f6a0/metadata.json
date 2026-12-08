@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3389_fnana.2020.599540.pdf",
+  "journal": "Frontiers in neuroanatomy",
+  "doi": "10.3389/fnana.2020.599540",
+  "title": "Expression of Repressor Element 1 Silencing Transcription Factor (REST) in Serotonin Neurons in the Adult Male Nile Tilapia (Oreochromis niloticus).",
+  "keywords": "Nile tilapia",
+  "authors": "Soga T; Nakajima S; Parhar IS",
+  "year": 2020,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 29,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3389_fnana_2020_599540_ef8f8741f6a0",
+  "pdf_sha256": "ba23094bf55ed6c0cc6c7b2a4bbbe20a4bfa546f79fb8634da39bd63b65b3164",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "745b5f2994fdb93eba6d79a64deb2e5d18da8b553a76fa41ae7e05463040c085"
+}

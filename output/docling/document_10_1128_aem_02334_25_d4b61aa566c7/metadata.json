@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1128_aem.02334-25.pdf",
+  "journal": "Applied and environmental microbiology",
+  "doi": "10.1128/aem.02334-25",
+  "title": "Isolation and characterization of Avs-1, a bacteriophage effective against the aquaculture pathogen <i>Aeromonas veronii</i>.",
+  "keywords": "aquaculture",
+  "authors": "Li C; Liu J; Long X; Qian L; Xie J; Luo C; Yang X; He Y; Zhang Y; Cai H; Wang J; Yang F; Jang M; Liu H; Hu S",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 23,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1128_aem_02334_25_d4b61aa566c7",
+  "pdf_sha256": "9b74c1e80d95473697035c22050dd951affbfc279d53ce48f2481d578a8fdf7e",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "6eff7e1d34fb0085c4e57d75b54d2f54bf3255d5c964edc3fceaaf9ba91a7e10"
+}

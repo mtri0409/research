@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1088_1755-1315_1488_1_012109.pdf",
+  "journal": "IOP Conference Series Earth and Environmental Science",
+  "doi": "10.1088/1755-1315/1488/1/012109",
+  "title": "Terasi as a Shrimp Paste in Southeast Asia",
+  "keywords": "shrimp by-products",
+  "authors": "Clarissa Nathania Hosein; Justine Agasha Prayoga; Laura Arista Mariana; Oui Kurnia Morwarin; Diana Lo",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 13,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f",
+  "pdf_sha256": "766b738b527b1aa402f59ece3252372eb124cee70c8a81be1106aea522bd85cd",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "f1a64c2fb2769a768de8399c8c275482ecfae83425174f1fced89a9ddb6ab155"
+}

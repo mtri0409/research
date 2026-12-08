@@ -1,0 +1,663 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "a47a9fbebab1f7a4c06e4db0007e64f505b9b178b204efce520f1ea89efce621",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00001",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00002"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00001",
+          "start": 0,
+          "end": 205
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00002",
+          "start": 0,
+          "end": 165
+        }
+      ],
+      "section_path": [
+        "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay"
+      ],
+      "type": "text",
+      "text": "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay\n\nTo cite this article: N B Maulydia et al 2025 IOP Conf. Ser.: Earth Environ. Sci. 1476 012018\n\nCytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay\n\nView the article online for updates and enhancements.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 87,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00003",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00004",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00005",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00006",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00007"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00003",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00004",
+          "start": 0,
+          "end": 62
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00005",
+          "start": 0,
+          "end": 182
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00006",
+          "start": 0,
+          "end": 61
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00007",
+          "start": 0,
+          "end": 151
+        }
+      ],
+      "section_path": [
+        "You may also like"
+      ],
+      "type": "text",
+      "text": "You may also like\n\nVegetation and carbon storage in mature natural forest stand areas (case study at one of the industrial forest plantation companies in Bener Meriah District, Aceh Province) -\n\nYou may also like\n\nA M Muslih, Darmansyah, I A Manurung et al.\n\nYou may also like\n\nFree radical scavenging and antimicrobial activities of lactic acid bacteria isolated from Indonesian traditional fermented soy food against food-borne pathogens -\n\nYou may also like\n\nN Fitrianto, H Nufus, A Frediansyah et al.\n\nYou may also like\n\nComparison of sweet-taste amino acids between two different type muscles of aceh cattle H Sofyan, T Z Helmi, A S Pinayungan et al. -",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 157,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00008",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00009",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00010",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00011",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00008",
+          "start": 0,
+          "end": 176
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00009",
+          "start": 0,
+          "end": 191
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00010",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00011",
+          "start": 0,
+          "end": 187
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00012",
+          "start": 0,
+          "end": 100
+        }
+      ],
+      "section_path": [
+        "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4"
+      ],
+      "type": "text",
+      "text": "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\n1 Graduate School of Mathematics and Applied Sciences, Universitas Syiah Kuala, Banda Aceh 23111, Indonesia,\n\nN B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\n2 Department of Pharmacy, Faculty of Mathematics and Natural Sciences, Universitas Syiah Kuala Banda Aceh 23111, Indonesia,\n\nN B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\n3 Department of Chemistry, Faculty of Mathematics and Natural Sciences, Universitas Syiah Kuala, Banda Aceh 23111, Indonesia,\n\nN B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\n4 Department of Biology, Faculty of Mathematics and Natural Sciences, Sam Ratulangi University, Manado 95115, Indonesia\n\nN B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\n*Email: rinaldi.idroes@usk.ac.id",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 299,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00013"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00013",
+          "start": 0,
+          "end": 1130
+        }
+      ],
+      "section_path": [
+        "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4"
+      ],
+      "type": "text",
+      "text": "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4\n\nAbstract. The exploration of natural products for therapeutic applications is a critical area of research, particularly in regions with unique environmental conditions, such as geothermal areas. The cytotoxicity profile of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, was assessed using the brine shrimp lethality assay (BSLA). The results of this study revealed a broad spectrum of toxicity among the plants tested, with classifications ranging from highly toxic (0%), moderately toxic (26.67%), mildly toxic (6.67%), and essentially non-toxic (66.67%). The variations in toxicity for the same species namely Chromolaena odorata suggest that local environmental conditions, such as soil type and ecosystem interactions, play a key role in determining the toxicity levels of plants. Additional research, including extensive phytochemical analyses and in vivo toxicity assessments, is needed to fully understand the safety and efficacy of these plants for therapeutic use.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 250,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014",
+          "start": 0,
+          "end": 839
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014",
+          "start": 839,
+          "end": 1948
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015",
+          "start": 0,
+          "end": 592
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00016",
+          "start": 0,
+          "end": 624
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nThe increasing awareness of the enormous potential of bioactive substances originating from plants has led to a major increase in interest in the investigation of natural products for medicinal applications [1,2]. Medicinal plants have been a cornerstone in traditional medicine for centuries, contributing to the discovery of many modern pharmaceutical applications such as anti-hypercholesterolemia [3], dentistry [4,5] and many more [6]. Particularly in regions with unique environmental conditions, such as geothermal areas, plants are exposed to extreme temperatures, high mineral content, and variable pH levels [7,8]. Stressors have the ability to stimulate the synthesis of secondary metabolites, such as terpenoids, flavonoids, and alkaloids, which are recognized for their potential therapeutic benefits [9,10]. Geothermal areas, characterized by hot springs and volcanic soils, represent one such environment where plant species may develop specialized adaptations [11,12]. Geothermal stands as a key sustainable resource in the global shift toward renewable energy. As the world confronts growing energy demands and the urgent need to cut carbon emissions, the development of geothermal resources has gained momentum due to their reliability and low environmental impact [13,14]. The adaptations in geothermal regions often involve the presence of unique compounds as defence mechanisms against harsh conditions, potentially resulting in potent bioactivities [15]. Research has indicated that plants from such extreme environments could be a rich source of novel pharmacologically active compounds [16]. Consequently, plants from these environments may harbour novel bioactive compounds with unique therapeutic potential. However, alongside their potential benefits, these bioactive compounds may also present toxicity risks, highlighting the need for comprehensive toxicological assessments before therapeutic use [9].\n\n1. Introduction\n\nAn essential first step in determining the safety and possible effectiveness of plant extracts is cytotoxicity screening. The brine shrimp lethality assay (BSLA) is a popular and economical technique for determining how poisonous plant extracts are generally [17]. The assay involves exposing brine shrimp larvae (Artemia salina Linn) to plant extracts and measuring mortality rates, which provide an initial indication of the extract's toxicity [18]. This makes the BSLA a valuable preliminary tool for screening natural products for both therapeutic potential and toxicity.\n\n1. Introduction\n\nIn this study, we aimed to assess the cytotoxicity profiles of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, using the BSLA. The study's focus on geothermal plants is driven by the hypothesis that the unique environmental conditions in these areas may lead to the development of bioactive compounds with both medicinal and toxic properties. Understanding the cytotoxicity of these plants is essential for determining their safety and therapeutic viability, especially for traditional medicine practices in the region.",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 588,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00017",
+          "start": 0,
+          "end": 275
+        }
+      ],
+      "section_path": [
+        "2.1. Sampling points"
+      ],
+      "type": "text",
+      "text": "2.1. Sampling points\n\nSampling was conducted at three geothermal manifestation areas, namely Ie-Seu'um (5º32'50''N - 95º32'45''E), Ie-Brouk (5º31'48''N - 95º37'17''E), and Ie-Jue (5º32'23''N - 95º37'45''E) in Seulawah Agam, Aceh Besar District, Aceh Province, Indonesia [15].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 109,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00018",
+          "start": 0,
+          "end": 272
+        }
+      ],
+      "section_path": [
+        "2.2. Plants preparations"
+      ],
+      "type": "text",
+      "text": "2.2. Plants preparations\n\nThe study entailed collecting plant materials such as branches, leaves, and flowers, which were completely washed, air-dried, powdered into ground dry samples, mixed with ethanol, and left to soak for three days to produce an ethanol extract [9].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 57,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019",
+          "start": 0,
+          "end": 838
+        }
+      ],
+      "section_path": [
+        "2.3. Brine shrimp lethality assays"
+      ],
+      "type": "text",
+      "text": "2.3. Brine shrimp lethality assays\n\nArtemia salina brine shrimp nauplii were used to test the cytotoxic action of plant ethanolic extracts and determine the lethal concentration (LC50) at which half of the organisms are predicted to die [19]. Three various concentrations of extracts were made: 10, 100, and 1000 mg/mL. Two milliliters of each extract were placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide. Brine shrimp eggs were hatched in saline solution within a partitioned, aerated container. After 48 hours, mature nauplii moved to the smaller, lit section. Ten nauplii were added to each vial, and saline solution was used to adjust the volume to 2 mL. The vials were kept at 25°C for 24 hours, and nauplii survival rates were recorded [17,20]. The mortality rates were adjusted using Abbott's formula:",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 210,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00020",
+          "start": 0,
+          "end": 189
+        }
+      ],
+      "section_path": [
+        "2.3. Brine shrimp lethality assays"
+      ],
+      "type": "formula",
+      "text": "2.3. Brine shrimp lethality assays\n\n$$\nP e r c e n t a g e \\ o f \\ d e a t h = \\, \\frac { t e s t \\ g r o u p - c o n t r o l \\ g r o u p } { \\ c o n t r o l \\ g r o u p } \\ x \\ 1 0 0 \\%\n$$",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 91,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021",
+          "start": 0,
+          "end": 797
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021",
+          "start": 797,
+          "end": 1381
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021",
+          "start": 1381,
+          "end": 1861
+        }
+      ],
+      "section_path": [
+        "3. Results and discussion"
+      ],
+      "type": "text",
+      "text": "3. Results and discussion\n\nFor a preliminary evaluation of the toxicity and possible bioactivity of plant extracts, cytotoxicity utilizing brine shrimp assays is a popular technique. A combination of bioactive plant components is typically responsible for a desired biological response, rather than a single component. For this reason, biological activity in crude extracts needs to be evaluated [21]. Plant extract toxicity is classified using the lethal concentration 50% (LC50) values in the Brine Shrimp Lethality Assay (BSLA) [17,18]. The different categories and their corresponding LC50 range values in toxicity can be categorized as highly toxic (LC50 ≤ 12 ppm), moderately toxic (12 < LC50 ≤ 100 ppm), mildly toxic (100 < LC50 ≤ 500 ppm), and essentially non-toxic (LC50 > 500 ppm) [19]. In this study, we evaluated the cytotoxic potential of fifteen medicinal herbs based on our previous study [15] (Figure 1). Fifteen medicinal plants from three geothermal areas are highly toxic (0%), moderately toxic (26.67%), midly toxic (6.67%), and essentially non-toxic (66.67%) (Figure 2). It was found that the lethality level was directly correlated with the extract concentration. The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern. These plants could be targets for further study regarding their potential for humans. Although the toxicity level of moderately active extracts might vary greatly depending on the plant organ or tissue, harvest time, collecting location, and extraction solvent [22]. Moderately toxic suggests that these plants have the potential to exhibit significant cytotoxic or insecticidal properties within this range, which is reason they are frequently explored further in drug discovery.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 406,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0011",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0011",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0013"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00022",
+          "start": 0,
+          "end": 156
+        }
+      ],
+      "section_path": [
+        "Ie-Brouk Area"
+      ],
+      "type": "caption",
+      "text": "Ie-Brouk Area\n\nFigure 1. Lethal concentration 50% of fifteen plants from three geothermal areas, (a) Ie-Jue area, (b) Ie-Brouk area, and (c) Ie-Seu'um area.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 58,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023",
+          "start": 0,
+          "end": 896
+        }
+      ],
+      "section_path": [
+        "Ie-Brouk Area"
+      ],
+      "type": "text",
+      "text": "Ie-Brouk Area\n\nThe same plant species, such as Chromolaena odorata (local name: seurapoh) [23], shows varying toxicity levels across different areas, indicating that local environmental factors, like soil composition and ecological conditions, strongly influence plant toxicity. The results showed that C. odorata in IeBrouk: 44 ppm (moderately toxic), Ie-Jue: 723 ppm and Ie-Seu'um: 1000 ppm (essentially non-toxic). The toxicity of C. odorata extracts has been studied in various contexts, yielding mixed results depending on the solvent used and the organisms tested. Another study conducted that the LC50 values using brine shrimp were 324 ppm for the aqueous extract and 392 ppm for the ethanolic extract, indicating relatively low cytotoxicity [24]. Based on this, the results suggest that local environmental factors (such as soil, climate, or regions) might influence the toxicity levels.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 204,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0011"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00024",
+          "start": 0,
+          "end": 99
+        }
+      ],
+      "section_path": [
+        "Ie-Brouk Area"
+      ],
+      "type": "caption",
+      "text": "Ie-Brouk Area\n\nFigure 2. Pie Diagram of toxicity levels in fiteen plants in three geothermal areas.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 27,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00025",
+          "start": 0,
+          "end": 714
+        }
+      ],
+      "section_path": [
+        "4. Conclusions"
+      ],
+      "type": "text",
+      "text": "4. Conclusions\n\nThe analysis of plant toxicity across the three geothermal areas-Ie-Jue, Ie-Brouk, and Ie-Seu'umreveals significant differences in toxicity levels among plant species. The toxicity (measured in ppm, with lower values indicating higher toxicity) of the same plant species can vary substantially between regions. For example, Chromolaena odorata shows different toxicity levels in Ie-Jue (723 ppm), IeBrouk (44 ppm), and Ie-Seu'um (1000 ppm), indicating that environmental factors influence plant toxicity. The differences in toxicity within the same species point to the importance of local environmental factors, including ecosystem interactions and soil type, in influencing plant toxicity levels.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 151,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00026",
+          "start": 0,
+          "end": 245
+        }
+      ],
+      "section_path": [
+        "Acknowledgments"
+      ],
+      "type": "text",
+      "text": "Acknowledgments\n\nThis study received financial support from Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi Nasional through \"Program Magister menuju Doktor untuk Sarjana Unggul\", under grant number: [518/UN.2.1/PG.01.03/SPK/DRTPM/2024].",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 77,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00027",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00028",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00029",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00030",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00031",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00032",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00033",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00034",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00035",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00036",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00037",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00027",
+          "start": 0,
+          "end": 104
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00028",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00029",
+          "start": 0,
+          "end": 94
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00030",
+          "start": 0,
+          "end": 139
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00031",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00032",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00033",
+          "start": 0,
+          "end": 158
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00034",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00035",
+          "start": 0,
+          "end": 144
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00036",
+          "start": 0,
+          "end": 127
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00037",
+          "start": 0,
+          "end": 67
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00038",
+          "start": 0,
+          "end": 127
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nKhairan K, Maulydia N B, Faddillah V, Tallei T E, Fauzi F M and Idroes R 2024 Narra J 4 1-16\n\nReferences\n\nMaulydia N B, Tallei T E, Ginting B, Idroes R, Illian D N and Faradilla M 2022 IOP Conference Series: Earth and Environmental Science vol 951 p 012078\n\nReferences\n\nRachmawati R, Idroes R, Suhartono E, Maulydia N B and Darusman D 2022 Molecules 27\n\nReferences\n\nNingsih D S, Idroes R, Bachtiar B M, Khairan K, Tallei T E, Kemala P, Maulydia N B, Idroes G M and Helwani Z 2023 Narra J 3 1-8\n\nReferences\n\nNingsih D S, Celik I, Abas A H, Bachtiar B M, Kemala P, Idroes G M and Maulydia N B 2023 Malacca Pharmaceutics 1 8-15\n\nReferences\n\nPendong C H A, Suoth E J, Fatimawali F and Tallei T E 2024 Malacca Pharmaceutics 2 24-32\n\nReferences\n\nIdroes R, Yusuf M, Saiful S, Alatas M, Subhan S, Lala A, Muslem M, Suhendra R, Idroes G M, Marwan M and Mahlia T M I 2019 Energies (Basel) 12 4442\n\nReferences\n\nAzhar F, Misbullah A, Lala A, Idroes G M, Kusumo F, Noviandy T R, Irvanizam I and Idroes R 2024 Heca Journal of Applied Sciences 2 19-26\n\nReferences\n\nMaulydia N B, Idroes R, Khairan K, Tallei T E and Mohd Fauzi F 2024 Global Journal of Environmental Science and Management 10 369-84\n\nReferences\n\nMaulydia N B, Khairan K, Tallei T E and Estevam E C 2023 Grimsa Journal of Science Engineering and Technology 1 0-7\n\nReferences\n\nHochstein M P and Sudarman S 2008 Geothermics 37 220-66\n\nReferences\n\nIdroes G M, Hardi I, Hilal I S, Utami R T, Noviandy T R and Idroes R 2024 Innovation and Green Development 3 100144",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 582,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00039",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00040",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00041",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00042",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00043",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00044",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00045",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00046",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00047",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00048",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00049",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00039",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00040",
+          "start": 0,
+          "end": 96
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00041",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00042",
+          "start": 0,
+          "end": 87
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00043",
+          "start": 0,
+          "end": 117
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00044",
+          "start": 0,
+          "end": 92
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00045",
+          "start": 0,
+          "end": 86
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00046",
+          "start": 0,
+          "end": 103
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00047",
+          "start": 0,
+          "end": 107
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00048",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00049",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00050",
+          "start": 0,
+          "end": 117
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nIdroes G M, Hardi I, Rahman M H, Afjal M, Noviandy T R and Idroes R 2024 Carbon Research 3\n\nReferences\n\nVan Ledden A, Can M and Brusselaers J 2024 Ekonomikalia Journal of Economics 2 15-28\n\nReferences\n\nMaulydia N B, Khairan K, Tallei T E, Mohd Fauzi F and Idroes R 2025 Global Journal of Environmental Science and Management 10 1-16\n\nReferences\n\nMaulydia N B, Khairan K and Noviandy T R 2023 Malacca Pharmaceutics 1 16-21\n\nReferences\n\nMeyer B N, Ferrigni N R, Putnam J E, Jacobsen L B, Nichols D E and McLaughlin J L 1982 Planta Med 45 31-4\n\nReferences\n\nKarchesy Y M, Kelsey R G, Constantine G and Karchesy J J 2016 Springerplus 5 1-9\n\nReferences\n\nClemen-Pascual L M, Macahig R A S and Rojas N R L 2022 Toxicol Rep 9 22-35\n\nReferences\n\nMclaughlin J L, Rogers L L, On ], Anderson E, Lauder E and York N 1998 Drug Inf J 32 513-24\n\nReferences\n\nBaravalia Y, Vaghasiya Y and Chanda S 2012 Iranian Journal of Pharmaceutical Research 11 851-61\n\nReferences\n\nNguta J M, Mbaria J M, Gakuya D W, Gathumbi P K, Kabasa J D and Kiama S G 2012 Drugs and Therapy Studies 2 12\n\nReferences\n\nAbubakar A, Yusuf H, Syukri M, Nasution R, Yusuf M and Idroes R 2023 Global Journal of Environmental Science and Management 9 995-1004\n\nReferences\n\nAsomugha R N, Ezejiofor A N, Okafor P N and Ijeh I I 2015 Pakistan Journal of Biological Sciences 18 46-9",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 468,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

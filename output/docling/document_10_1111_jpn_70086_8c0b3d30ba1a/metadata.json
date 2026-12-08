@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1111_jpn.70086.pdf",
+  "journal": "Journal of animal physiology and animal nutrition",
+  "doi": "10.1111/jpn.70086",
+  "title": "L-Glutamine Plus L-Glutamic Acid Enhances Antioxidant Status and Ammonia Toxicity Resilience, Upregulates Interleukin IL-10 Gene, and Improves Gut Microbiota and Survival in Juvenile Nile Tilapia.",
+  "keywords": "probiotic",
+  "authors": "Carneiro CLDS; Cruz TPD; Monteiro LCP; Glugoski L; Feldhaus MV; Lipinski LC; Vicari MR; Nogaroto V; Barriviera VR; Furuya WM",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 4,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1111_jpn_70086_8c0b3d30ba1a",
+  "pdf_sha256": "ac81f498bbe82b91c76059f3a365d741431f7881360b0e164166fc47a2250faa",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "0e1dbdcee61380f8874890473bbc13b99cf8d3e5f2322e13629c1e59b3153f50"
+}

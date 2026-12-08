@@ -1,0 +1,952 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "c7f0b9703d160a6bc950ad2eaf20c037a673df33bbfa8e95218bd4cc4aa964c4",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00001",
+          "start": 0,
+          "end": 41
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "Contents lists available at ScienceDirect",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 6,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00002"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00002",
+          "start": 0,
+          "end": 60
+        }
+      ],
+      "section_path": [
+        "Data in Brief"
+      ],
+      "type": "text",
+      "text": "Data in Brief\n\njournal homepage: www.elsevier.com/locate/dib",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 16,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00003",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00004"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00003",
+          "start": 0,
+          "end": 301
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00004",
+          "start": 0,
+          "end": 197
+        }
+      ],
+      "section_path": [
+        "ShrimpDiseaseBD: An image dataset for detecting shrimp diseases in the aquaculture sector of Bangladesh"
+      ],
+      "type": "text",
+      "text": "ShrimpDiseaseBD: An image dataset for detecting shrimp diseases in the aquaculture sector of Bangladesh\n\nMohammad Manzurul Islam, Anabil Sarker, Ashiquzzaman Choudhury, Noortaz Ahmed, Ahmed Abdal Shafi ∗ , Nishat Tasnim Niloy, Md Shorif Hossain, Md Sawkat Ali, Abdullahi Chowdhury, Md. Hasanul Ferdaus\n\nShrimpDiseaseBD: An image dataset for detecting shrimp diseases in the aquaculture sector of Bangladesh\n\nDepartment of Computer Science and Engineering, East West University, Dhaka 1212, Bangladesh",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 133,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00005",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00006",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00007",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00008",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00005",
+          "start": 0,
+          "end": 111
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00006",
+          "start": 0,
+          "end": 53
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00007",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00008",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00009",
+          "start": 0,
+          "end": 143
+        }
+      ],
+      "section_path": [
+        "a r t i c l e i n f o"
+      ],
+      "type": "text",
+      "text": "a r t i c l e i n f o\n\nArticle history: Received 23 November 2024 Revised 24 January 2025 Accepted 7 April 2025\n\na r t i c l e i n f o\n\nAvailable online 11 April 2025\n\na r t i c l e i n f o\n\nDataset link: ShrimpDiseaseImageBD: An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh (Original data)\n\na r t i c l e i n f o\n\nKeywords: Shrimp disease detection Computer vision Automated detection Aquaculture Shrimp health monitoring\n\na r t i c l e i n f o\n\n∗ Corresponding author. E-mail address: ahmed.shafi@ewubd.edu (A .A . Shafi). Social media: @ahmedshafiii (A .A . Shafi)",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 184,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00010",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00010",
+          "start": 0,
+          "end": 977
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00011",
+          "start": 0,
+          "end": 174
+        }
+      ],
+      "section_path": [
+        "a b s t r a c t"
+      ],
+      "type": "text",
+      "text": "a b s t r a c t\n\nShrimp farming is a significant contributor to Bangladesh's economy, providing livelihoods for millions of people in coastal areas. However, the shrimp industry faces challenges from prevalent shrimp diseases, which can disrupt the economy and harm the environment. Detecting these diseases early and effectively is crucial. To address this concern, a dataset has been developed containing images of healthy and diseased shrimp of different types. The images were collected from local shrimp farms under expert supervision using high-quality smartphone cameras. The dataset includes 1149 original images, with diseased shrimp images annotated to improve detection capabilities. This dataset is expected to be valuable for detecting shrimp diseases with precision and timing and is likely to encourage research and practical applications in automated shrimp health monitoring. It will also be a valuable resource for computer vision and aquaculture researchers.\n\na b s t r a c t\n\n© 2025 The Author(s). Published by Elsevier Inc. This is an open access article under the CC BY-NC license ( http://creativecommons.org/licenses/by-nc/4.0/ )",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 220,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00012",
+          "start": 0,
+          "end": 5852
+        }
+      ],
+      "section_path": [
+        "Specifications Table"
+      ],
+      "type": "table",
+      "text": "Specifications Table\n\n| Subject                      | Aquaculture                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |\n|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Specific subject area        | Automated Aquaculture Health Monitoring using Computer Vision and, Machine Learning.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |\n| Type of data Data collection | RGB Images having 2048 ×2048 pixel dimension in JPG format. This research focuses on the two most common shrimp diseases in Bangladesh: Black Gill (BG) and White Spot Syndrome Virus (WSSV). Some shrimp showed symptoms of both WSSV and BG (BG_WSSV) and were categorized separately. Healthy shrimp images with no disease symptoms were also collected. The images were taken using mobile phone cameras under controlled conditions to ensure quality and consistency. They were reviewed by aquaculture experts to ensure accurate categorization, and any images with quality issues were removed. Diseased shrimp images are annotated to further enhance the precision of automated disease detection models. The images are organized into the following categories and subcategories: · Raw Images · Healthy · BG |\n| Data source location         | · WSSV · BG_WSSV · Annotated Diseased Shrimp Images · BG · WSSV · BG_WSSV The images in the dataset were sourced from the following regions in Bangladesh: · Bagerhat (22.6552 ° N, 89.7780 ° E) · Satkhira (22.7217 ° N, 89.0682 ° E) · Kawran Bazar, Dhaka (23.7518 ° N, 90.3940 ° E) · Banasree, Dhaka (23.7619 ° N, 90.4331 ° E) Bagerhat and Satkhira are known for their significant shrimp farming activities, providing a diverse set of shrimp specimens for the dataset. Guidance of aquaculture experts and farmers during data collection ensured the quality and reliability of the                                                                                                                                                                                                                              |\n| Data accessibility           | dataset. Repository name: Mendeley Data [ 1 ] Data identification number: 10.17632/jhrtdj9txm.3 Direct URL to data: https://data.mendeley.com/datasets/jhrtdj9txm/3                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |\n| Related research article     | None                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 488,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00013",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00014",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00015",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00013",
+          "start": 0,
+          "end": 395
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00014",
+          "start": 0,
+          "end": 446
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00015",
+          "start": 0,
+          "end": 315
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00016",
+          "start": 0,
+          "end": 347
+        }
+      ],
+      "section_path": [
+        "1. Value of the Data"
+      ],
+      "type": "text",
+      "text": "1. Value of the Data\n\nFills a Gap in Aquaculture Datasets: Despite the increasing availability of datasets for plant and animal disease detection, those focused explicitly on shrimp diseases remain scarce, especially in the context of Bangladesh. ShrimpDiseaseBD [ 1 ] fills this gap by providing publicly available image dataset designed explicitly for detecting shrimp diseases in this region.\n\n1. Value of the Data\n\nSupports Aquaculture Industry: The fish farmers of Bangladesh currently check diseased shrimps manually. Failure to detect diseased shrimps and, treating or removing them at the proper time can lead to disease outbreaks. This causes economic losses [ 2 ] for the farmers. Developing an AI-based detection system and automating the process will enable the farmers to monitor shrimp health effectively and reduce manual labor.\n\n1. Value of the Data\n\nPromotes Sustainable Aquaculture : Farmers often use broad-spectrum antibiotic treatments that have negative environmental impacts [ 3 , 4 ]. If early disease detection can be made possible, farmers can be more precise in their intervention. This will help develop eco-friendly shrimp farming.\n\n1. Value of the Data\n\nApplications in Future Research: Beyond its immediate research applications, this dataset is a valuable resource for future studies in computer vision, machine learning, and aquaculture. It can also be used to create educational tools and help improve strategies for disease management in the context of shrimp farming [ 5 ].",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 290,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00017",
+          "start": 0,
+          "end": 687
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00017",
+          "start": 687,
+          "end": 1430
+        }
+      ],
+      "section_path": [
+        "2. Background"
+      ],
+      "type": "text",
+      "text": "2. Background\n\nThe shrimp farming industry in Bangladesh faces significant challenges due to diseases like bacterial gill disease (BG) and white spot syndrome virus (WSSV), which can cause high mortality rates if not detected early [ 6 ]. Traditionally, farmers manually inspect themselves for diseases, which can be error prone. Technology-based, reliable solutions could solve this problem and provide them with early and accurate diagnoses. Developing machine learning models to detect diseases from aquaculture is a promising field of research with the prospect of social and economic development [ 7 , 8 ]. There is a big demand from researchers for quality datasets in this field. However, datasets are not readily available in most cases. From this survey of existing literature, it was evident to this research team that no standard publicly available dataset exists that deals with shrimp diseases, particularly BG and WSSV. The shrimp farming sector in Bangladesh is mostly run by farmers, and disease outbreaks can cause severe consequences. To support these effort s, this dat aset has been developed to provide a comprehensive collection of high-quality images of healthy and diseased shrimps. This dataset is designed to support research toward the betterment of disease management practices in shrimp farming, which should eventually lead to the foundation of more sustainable and profitable aquaculture operations.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 260,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00018",
+          "start": 0,
+          "end": 272
+        }
+      ],
+      "section_path": [
+        "3. Data Description"
+      ],
+      "type": "text",
+      "text": "3. Data Description\n\nThis dataset is a comprehensive dataset of images of shrimp, categorized into the following four classes: Healthy, BG, WSSV, and BG_WSSV. Table 1 provides sample images for each class visually representing the distinguishing features of each category.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 55,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0010"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00019",
+          "start": 0,
+          "end": 60
+        }
+      ],
+      "section_path": [
+        "3. Data Description"
+      ],
+      "type": "caption",
+      "text": "3. Data Description\n\nTable 1 Sample images of each category.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 14,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0009"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00020",
+          "start": 0,
+          "end": 954
+        }
+      ],
+      "section_path": [
+        "3. Data Description"
+      ],
+      "type": "table",
+      "text": "3. Data Description\n\nTable 2 Dataset Information Summary.\n\n| Contains              | Images of healthy shrimps and shrimps with different diseases having 2048 ×2048 resolution each.    |\n|-----------------------|-----------------------------------------------------------------------------------------------------|\n| Format of Files       | JPG                                                                                                 |\n| Number of Class       | 4                                                                                                   |\n| Original Image        | 1149 (BG: 198, WSSV: 328, BG_WSSV: 220, Healthy: 403)                                               |\n| How data are acquired | Images were captured from local shrimp farms under expert supervision                               |\n| Where applicable      | To support the development of automated shrimp disease detection and aquaculture health monitoring. |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 145,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00021",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00022",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00023",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00024",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00025",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00026",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00027",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00021",
+          "start": 0,
+          "end": 105
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00022",
+          "start": 0,
+          "end": 341
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00023",
+          "start": 0,
+          "end": 277
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00024",
+          "start": 0,
+          "end": 346
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00025",
+          "start": 0,
+          "end": 266
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00026",
+          "start": 0,
+          "end": 655
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00027",
+          "start": 0,
+          "end": 464
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00028",
+          "start": 0,
+          "end": 480
+        }
+      ],
+      "section_path": [
+        "3. Data Description"
+      ],
+      "type": "text",
+      "text": "3. Data Description\n\nHere is an overview of the key symptoms associated with each shrimp health category:\n\n3. Data Description\n\nHealthy: This class includes images of shrimp in their normal, healthy state, with no signs of disease. These images show shrimp with normal color, and well-formed bodies. These shrimps are free from spots, discoloration, or other visible signs of illness. They serve as the baseline for identifying diseased conditions.\n\n3. Data Description\n\nBG: This class contains images of shrimp with Black Gill disease, where the gills darken due to fungi, bacteria, or environmental factors. This disease weakens the shrimp, making it harder for them to fight off other infections and may affect their growth.\n\n3. Data Description\n\nWSSV: This class features shrimp infected with White Spot Syndrome Virus, characterized by white spots, and sometimes a reddish tint [ 9 ]. It's not limited to Bangladesh only and affects shrimps around the whole world. Early detection of WSSV would help farmers to isolate and regulate water flows to control disease spread.\n\n3. Data Description\n\nBG_WSSV: This class consists of shrimp showing symptoms of both White Spot Syndrome Virus and Black Gill disease simultaneously, with white spots and darkened gills. Recognizing these co-infections is important for addressing more complex cases.\n\n3. Data Description\n\nTo improve the utility of the dataset in machine learning applications, the images of diseased shrimp have been annotated. This enhancement allows the models to better recognize specific disease patterns. The annotated dataset contains a comprehensive selection of shrimp health categories. A summary of the dataset is shown in Table 2 , depicting detailed information about the number of images per class. The subfolders under \"Annotated Diseased Shrimp Images'' include \"BG'', \"WSSV'', and \"BG_WSSV''. Each of these folders contains two subfolders named \"images\" and \"labels\" which hold annotation data for the corresponding images.\n\n3. Data Description\n\nThe dataset is structured to support effective training of classification and detection networks. Each class is systematically organized into subfolders, providing a clear and intuitive layout for machine learning practitioners. This organization facilitates seamless integration with popular machine learning frameworks. Figure 1 shows the detailed folder structure, with the organized layout highlighted, leading to access and use with ease.\n\n3. Data Description\n\nThe images are presented in JPG format, which is compatible with most machine learning frameworks. This detailed, user-friendly dataset would be a valued resource for researchers and practitioners in the fields of computer vision and aquaculture. The diseased shrimp images were annotated to highlight specific regions exhibiting disease symptoms, aimed at improving automated shrimp disease detection and supporting better shrimp health management practices.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 549,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0011",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0014"
+      ],
+      "table_refs": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0011"
+      ],
+      "figure_refs": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0014"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00029",
+          "start": 0,
+          "end": 512
+        }
+      ],
+      "section_path": [
+        "4. Experimental Design, Materials and Methods"
+      ],
+      "type": "text",
+      "text": "4. Experimental Design, Materials and Methods\n\nThis section elaborates in detail the methodology used to collect, curate, and organize the dataset of shrimp images for both healthy specimens and those affected by different diseases. In general, the process, schematically shown in Figure 2 , consists of several main stages, from data collection up to data organization and publishing. The experimental design together with the materials and applied methods is described more in detail in the following sections.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 92,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0015"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00030",
+          "start": 0,
+          "end": 89
+        }
+      ],
+      "section_path": [
+        "4. Experimental Design, Materials and Methods"
+      ],
+      "type": "caption",
+      "text": "4. Experimental Design, Materials and Methods\n\nFig 1. Structure of the Dataset Directory.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 19,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00031",
+          "start": 0,
+          "end": 85
+        }
+      ],
+      "section_path": [
+        "4. Experimental Design, Materials and Methods"
+      ],
+      "type": "caption",
+      "text": "4. Experimental Design, Materials and Methods\n\nFig 2. Experimental Design and Method.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 18,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00032",
+          "start": 0,
+          "end": 786
+        }
+      ],
+      "section_path": [
+        "4.1. Data Collection"
+      ],
+      "type": "text",
+      "text": "4.1. Data Collection\n\nA diverse range of shrimp images from multiple locations across the country were collected to develop the dataset. Initially, images of shrimp that showed clear symptoms of the diseases such as WSSV and BG were collected from local shrimp farms in Bagerhat with the help of farmers and experts under the direct supervision of the Bangladesh Fisheries Research Institute (BAFRI). Additional images were taken from the Kawran Bazar fish market and Banasree of Dhaka. In this way, around 1200 images, including both healthy and diseased shrimp, for training machine learning and deep learning models have been collected. All the images were captured using a 48 MP (f/1.8, 23mm (wide), 1/1.43\", 1.12μm, multi-directional PDAF) camera of a smartphone, model One Plus 9.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 182,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00033",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00034",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00035",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00036",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00037",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00033",
+          "start": 0,
+          "end": 427
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00034",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00035",
+          "start": 0,
+          "end": 125
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00036",
+          "start": 0,
+          "end": 128
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00037",
+          "start": 0,
+          "end": 147
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00038",
+          "start": 0,
+          "end": 222
+        }
+      ],
+      "section_path": [
+        "4.2. Data Exploration and Cleaning"
+      ],
+      "type": "text",
+      "text": "4.2. Data Exploration and Cleaning\n\nImages identified as quality issues, such as blurry, partially shown shrimp body, poor lighting, etc., were removed in the phase of data exploration and data cleaning to ensure only good quality images made it to the final list. In total, 1149 high-quality images were selected after a stringent cleaning process, representing 416 individual shrimp. These shrimps were classified as follows:\n\n4.2. Data Exploration and Cleaning\n\nHealthy Shrimp: 403 images from 142 shrimp with no visible symptoms of disease.\n\n4.2. Data Exploration and Cleaning\n\nShrimp with Black Gill (BG): 198 images from 75 shrimp diagnosed with Black Gill disease.\n\n4.2. Data Exploration and Cleaning\n\nShrimp with White Spot Syndrome Virus (WSSV): 328 images from 118 shrimp infected with WSSV.\n\n4.2. Data Exploration and Cleaning\n\nShrimp with Both Black Gill and WSSV (BG_WSSV): 220 images from 81 shrimp co-infected with Black Gill and WSSV.\n\n4.2. Data Exploration and Cleaning\n\nThis rigorous process ensured that only clear, high-quality images were included in the final dataset that accurately represented the health conditions or disease symptoms of the shrimp.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 258,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00039",
+          "start": 0,
+          "end": 1308
+        }
+      ],
+      "section_path": [
+        "4.3. Annotation"
+      ],
+      "type": "text",
+      "text": "4.3. Annotation\n\nThe annotations for diseased shrimp images were created using the Roboflow tool. The labels are stored in text files corresponding to each image, following the YOLO format. Each line in the annotation file contains the class ID and normalized values for the bounding box (center x, center y, width, height). This format ensures compatibility with widely used object detection frameworks. This stage was essential in preparing the dataset for disease identification through machine learning. Annotation rules were defined under the guidance of experts to ensure uniformity and precision. Specific criteria were set for each disease type, outlining the characteristics to mark. The polygon and segmentation functions in Roboflow enabled detailed outlines around diseased areas. Each marked region was then saved in a format suitable for machine learning applications. After completing the annotations, a review was conducted to confirm that the labeled regions accurately depicted disease symptoms. This method resulted in a collection of labeled images, with diseased areas clearly outlined, enhancing the dataset's value for developing models that detect shrimp diseases. Table 3 presents sample shrimp images annotated with bounding boxes, indicating the presence of corresponding diseases.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 227,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00040",
+          "start": 0,
+          "end": 208
+        }
+      ],
+      "section_path": [
+        "4.3. Data Organization"
+      ],
+      "type": "text",
+      "text": "4.3. Data Organization\n\nThe dataset is systematically organized into two main directories within the \"Root'' folder: \"Raw Images'' and \"Annotated Diseased Shrimp Images.'' The \"Raw Images'' directory contains",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 44,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00041",
+          "start": 0,
+          "end": 68
+        }
+      ],
+      "section_path": [
+        "4.3. Data Organization"
+      ],
+      "type": "caption",
+      "text": "4.3. Data Organization\n\nTable 3 Annotated Images of Diseased Shrimp.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 19,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00042",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00042",
+          "start": 0,
+          "end": 850
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00043",
+          "start": 0,
+          "end": 525
+        }
+      ],
+      "section_path": [
+        "4.3. Data Organization"
+      ],
+      "type": "text",
+      "text": "4.3. Data Organization\n\n1149 images, divided into four subfolders: \"Healthy'' (403 images), \"BG'' (198 images), \"WSSV'' (328 images), and \"BG_WSSV'' (220 images).. Each folder categorizes the images according to the health status or disease type, providing a structured arrangement for easy access. In the \"Annotated Diseased Shrimp Images'' directory, the images are organized into three subfolders named \"BG,'' \"WSSV,'' and \"BG_WSSV'', each containing two additional subfolders named \"Images'' and \"Labels.'' The \"Images'' subfolder includes the actual shrimp images, while the \"Labels'' subfolder holds annotation data for the corresponding images. This structured organization facilitates efficient navigation and supports effective use in machine learning model training by providing both raw and annotated data in a clear and accessible format.\n\n4.3. Data Organization\n\nIn summary, this dataset is a well-organized resource, allowing the development of automated shrimp disease detection systems. Meticulous data collection, rigorous cleaning, and careful annotation have been facilitated to assist much-required research in the monitoring of aquaculture health through computer vision. It paves a very good foundation for the development of models that can accurately detect and classify diseases in shrimps for proper management practices within the aquaculture sector.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 276,
+      "related_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00044",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00045",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00044",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00045",
+          "start": 0,
+          "end": 321
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00046",
+          "start": 0,
+          "end": 254
+        }
+      ],
+      "section_path": [
+        "Limitations"
+      ],
+      "type": "text",
+      "text": "Limitations\n\nAlthough the dataset has been developed carefully to support developing ML-based automated systems for disease detection, it has a few limitations:\n\nLimitations\n\nGeographic Diversity: The dataset primarily comprises images from different regions of the same country (Bangladesh), which may not hold diversity in comparison to other countries in terms of shrimp diseases. This may affect the model's performance across different regions when evaluated using this dataset.\n\nLimitations\n\nAbsence of Temporal Data: Although the dataset is suitable for shrimp disease detection overall, the dataset does not contain temporal data and hence is not ideal for use in studies where time frames for disease progression must be followed.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 129,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00047",
+          "start": 0,
+          "end": 332
+        }
+      ],
+      "section_path": [
+        "Ethics Statement"
+      ],
+      "type": "text",
+      "text": "Ethics Statement\n\nThe research was conducted in strict accordance with ethical principles, demonstrating a commitment to the highest standards. No invasive procedures were used on the shrimps during data collection. They were handled with care under supervision of trained professionals. The work did not involve any human subject .",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 57,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00048",
+          "start": 0,
+          "end": 159
+        }
+      ],
+      "section_path": [
+        "Data Availability"
+      ],
+      "type": "text",
+      "text": "Data Availability\n\nShrimpDiseaseImageBD: An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh (Original data) (Mendeley Data).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 34,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00049",
+          "start": 0,
+          "end": 568
+        }
+      ],
+      "section_path": [
+        "CRediT Author Statement"
+      ],
+      "type": "text",
+      "text": "CRediT Author Statement\n\nMohammad Manzurul Islam: Conceptualization, Methodology, Investigation, Supervision; Anabil Sarker: Writing - original draft, review & editing, Data curation; Ashiquzzaman Choudhury: Writing - review & editing, Annotation; Noortaz Ahmed: Data curation, Annotation; Ahmed Abdal Shafi Rasel: Writing - original draft, Data curation, Investigation; Nishat Tasnim Niloy: Writing - review & editing; Md Shorif Hossain: Investigation; Md Sawkat Ali: Conceptualization, Supervision; Abdullahi Chowdhury: Methodology; Md. Hasanul Ferdaus: Supervision.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 148,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00050",
+          "start": 0,
+          "end": 536
+        }
+      ],
+      "section_path": [
+        "Acknowledgements"
+      ],
+      "type": "text",
+      "text": "Acknowledgements\n\nThe authors would like to thank the Next Generation Artificial Intelligence Research Lab (NGAIR Lab) for their supervision and resources. This research acknowledges Bangladesh Fisheries Research Institute (BAFRI) and the local farmers in Bagerhat for their support in data collection and appreciates the cooperation of fish market vendors in Kawran Bazar and Banasree, Dhaka, Bangladesh. This research did not receive any grant for research purposes from funding agencies in the public, private, or non-profit sectors.",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 101,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00051"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00051",
+          "start": 0,
+          "end": 205
+        }
+      ],
+      "section_path": [
+        "Declaration of Competing Interest"
+      ],
+      "type": "text",
+      "text": "Declaration of Competing Interest\n\nThe authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 33,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00052",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00053",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00054",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00055",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00056",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00057",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00058",
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00059"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00052",
+          "start": 0,
+          "end": 238
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00053",
+          "start": 0,
+          "end": 300
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00054",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00055",
+          "start": 0,
+          "end": 320
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00056",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00057",
+          "start": 0,
+          "end": 216
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00058",
+          "start": 0,
+          "end": 185
+        },
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00059",
+          "start": 0,
+          "end": 189
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nM.M. Islam, A. Sarker, A. Choudhury, N. Ahmed, A .A .S.R. Rasel, ShrimpDiseaseImageBD: An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh, Mendeley Data 2 (2024), doi: 10.17632/jhrtdj9txm.3 .\n\nReferences\n\nP.K. Patil , R. Geetha , T. Ravisankar , S. Avunje , H.G. Solanki , T.J. Abraham , . . . K.K. Vijayan , Economic loss due to diseases in Indian shrimp farming with special reference to Enterocytozoon hepatopenaei (EHP) and white spot syndrome virus (WSSV), Aquaculture 533 (2021) 736231 .\n\nReferences\n\nR.D. Heal , N.A. Hasan , M.M. Haque , Increasing disease burden and use of drugs and chemicals in Bangladesh shrimp aquaculture: a potential menace to human health, Mar. Pollut. Bull. 172 (2021) 112796 .\n\nReferences\n\nM.A. Kawsar , M.T. Alam , D. Pandit , M.M. Rahman , M. Mia , A . Talukdar , T.A . Sumon , Status of disease prevalence, drugs and antibiotics usage in pond-based aquaculture at Narsingdi district, Bangladesh: a major public health concern and strategic appraisal for mitigation, Heliyon 8 (3) (2022) e09060 .\n\nReferences\n\nJ. Kabir , R. Cramb , M. Alauddin , D.S. Gaydon , C.H. Roth , Farmers' perceptions and management of risk in rice/shrimp farming systems in South-West Coastal Bangladesh, Land Use Policy 95 (2020) 104577 .\n\nReferences\n\nM.S. Islam , H. Jahan , A .K.M.A . Al-Amin , Fisheries and aquaculture sectors in Bangladesh: an overview of the present status, challenges and future potential, J. Fish. Aquacult. Res. 1 (1) (2016) 2-9 .\n\nReferences\n\nS. Zhao , S. Zhang , J. Liu , H. Wang , J. Zhu , D. Li , R. Zhao , Application of machine learning in intelligent fish aquaculture: a review, Aquaculture 540 (2021) 736724 .\n\nReferences\n\nX. Yang , S. Zhang , J. Liu , Q. Gao , S. Dong , C. Zhou , Deep learning for smart fish farming: applications, opportunities and challenges, Rev. Aquacult. 13 (1) (2021) 66-90 .",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 574,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00060"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d:00060",
+          "start": 0,
+          "end": 189
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nB.K. Dey , G.H. Dugassa , S.M. Hinzano , P. Bossier , Causative agent, diagnosis and management of white spot disease in shrimp: a review, Rev. Aquacult. 12 (2) (2020) 822-865 .",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 65,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

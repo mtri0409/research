@@ -1,0 +1,1381 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_12911_22998993_157648_8e7de2f61848",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "10af72e950365b1f670f2c8f319df43a66ce851ae1449663e6aec065d60b8212",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00001",
+        "document_10_12911_22998993_157648_8e7de2f61848:00002",
+        "document_10_12911_22998993_157648_8e7de2f61848:00003",
+        "document_10_12911_22998993_157648_8e7de2f61848:00004",
+        "document_10_12911_22998993_157648_8e7de2f61848:00005"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00001",
+          "start": 0,
+          "end": 95
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00002",
+          "start": 0,
+          "end": 33
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00003",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00004",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00005",
+          "start": 0,
+          "end": 21
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "Journal of Ecological Engineering 2023, 24(3), 143-152 https://doi.org/10.12911/22998993/157648\n\nISSN 2299-8993, License CC-BY 4.0\n\nReceived: 2022.11.21\n\nAccepted: 2023.01.05\n\nPublished: 2023.01.15",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 82,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00006",
+        "document_10_12911_22998993_157648_8e7de2f61848:00007",
+        "document_10_12911_22998993_157648_8e7de2f61848:00008",
+        "document_10_12911_22998993_157648_8e7de2f61848:00009",
+        "document_10_12911_22998993_157648_8e7de2f61848:00010"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00006",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00007",
+          "start": 0,
+          "end": 236
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00008",
+          "start": 0,
+          "end": 181
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00009",
+          "start": 0,
+          "end": 243
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00010",
+          "start": 0,
+          "end": 158
+        }
+      ],
+      "section_path": [
+        "Organic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)"
+      ],
+      "type": "text",
+      "text": "Organic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)\n\nMonika Moeder 1* , Otoniel Carranza-Diaz 2 , Gabriela López-Angulo 3 , Yesmi Patricia Ahumada-Santos 3 , Steffi Schrader 1 , Thorsten Reemtsma 1 , Francisco Delgado-Vargas 3\n\nOrganic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)\n\n1 UFZ-Helmholtz Center for Environmental Research, Department of Analytical Chemistry, Permoserstrasse 15, 04318 Leipzig, Germany\n\nOrganic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)\n\n2 LAR Process Analysers AG, Neukoellnische Alle 134, 12057 Berlin, Germany\n\nOrganic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)\n\n3 Facultad de Ciencias Químico Biológicas, Universidad Autónoma de Sinaloa, Ciudad Universitaria s/n, CP 80010 Culiacán, Sinaloa, México\n\nOrganic Micropollutants from an Agricultural Drainage Ditch Contaminate a Shrimp Farm in Sinaloa (Mexico)\n\nCorresponding author's e-mail: monika.moeder@ufz.de",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 323,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00011",
+        "document_10_12911_22998993_157648_8e7de2f61848:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00011",
+          "start": 0,
+          "end": 734
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00011",
+          "start": 734,
+          "end": 1323
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00011",
+          "start": 1323,
+          "end": 1762
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00012",
+          "start": 0,
+          "end": 122
+        }
+      ],
+      "section_path": [
+        "ABSTRACT"
+      ],
+      "type": "text",
+      "text": "ABSTRACT\n\nAmong nutrients and pesticides, agricultural draining ditches also transport pollutants discharged with untreated wastewater from the municipalities adjoining the ditch. When the ditch water is used for irrigation and aquaculture, risks for the environment and food production are suggested. For the conducted field study, a shrimp farm in Sinaloa (Mexico) was used to trace organic pollutants (pesticides and pharmaceutical residues) on their way from an agricultural draining ditch to a shrimp farm fed partially by the drain water. The concentrations of pollutants in the drain water ranged from 10 ng L -1 to 453 ng L -1 . The pond water of the shrimp farm contained concentrations between <10 ng L -1 and 177 ng L -1 . The shrimps were contaminated by pollutants at concentrations between 40 µg kg -1 d.w. (dry weight) to 3.3 mg kg -1 d.w. (fungicide Metalaxyl). Health risks for the cultivated shrimps cannot be excluded because some pesticides are known for their toxic effects to crustaceans. The concentrations of selected antibiotics in the shrimps were low and comparable with those found in the shrimps declared as seawater shrimps from a German supermarket. The incorporation of the antibiotics was probably caused by contact to the wastewater in the shrimp ponds and/or by contaminated shrimp feed. Additionally to the anthropogenic chemicals, coliforms were determined in the water (total coliforms: 30-50 CFU 100 mL -1 ; fecal coliforms: 0-20 CFU 100 mL -1 ). These values agree with the Mexican Norm NOM-242-SSA1-2009 representing a microbiological quality of water adequate for aquaculture. The number of coliforms measured in shrimp was higher than in pond water, suggesting bioaccumulation and a potential health risk for consumers.\n\nABSTRACT\n\nKeywords: pesticides, pharmaceutical residues, antibiotics, coliforms, aquaculture, agricultural draining ditch.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 405,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00013"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00013",
+          "start": 0,
+          "end": 563
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "INTRODUCTION\n\nMost of the shrimp farms in Mexico are located along the Pacific coast in Sonora, Sinaloa, and Nayarit States. This industry is growing rapidly since the 1980s, with some setbacks caused by disease outbreaks linked with high shrimp mortality (FAO, 2020). Shrimp farming in Sinaloa has been raised to about 70% of the total Mexican production of shrimps (DeWalt et al., 2012). Therefore, the semi-intensive shrimp production is an important economic factor in this region whereat Pacific white shrimps Litopenaeus vannamei are cultivated preferably. ",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 131,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00013",
+        "document_10_12911_22998993_157648_8e7de2f61848:00014",
+        "document_10_12911_22998993_157648_8e7de2f61848:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00013",
+          "start": 563,
+          "end": 1641
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00013",
+          "start": 1641,
+          "end": 2533
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00014",
+          "start": 0,
+          "end": 626
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00015",
+          "start": 0,
+          "end": 303
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "Shrimp farming has been documented to affect the coastal environment, for instance, by transferring coastal wetlands into flooded areas for aquaculture (Cortés et al., 2021) or by reducing mangrove zones that influences natural water flows and quality. Wildlife suffers from unsustainable farm practices causing eutrophication, silting, and algal blooms, because shrimp farms often discharge effluents highly loaded with nutrients and sludge (Hernández-Cornejo, 2000; Hansen, 2021). Furthermore, the fast-growing rural communities and the intensive agriculture in this region release a variety of bioactive chemicals, including pesticides, pharmaceutical residues, and diverse industrial chemicals that might interfere with marine environment. A view on the grade of chemical pollution in the Gulf of California considered the contamination of different environmental compartments and biota with focus on heavy metals and persistent organic pollutants (Páez-Osuna et al., 2017) but the data on the presence of human and veterinary drugs in the coastal area of Sinaloa are rare. In this region, a vast system of drain channels traverses the landscape to remove excess water from the fields and provide water for irrigation in dry seasons. These ditches also receive substantial amounts of untreated wastewater from adjoining municipalities (Moeder et al. 2017) and convey the water to coastal lagoons hosting aquaculture farms. Thus, diverse pollution sources may threaten the coastal ecosystems and may affect the cultivated animals (DeWalt et al., 2012). The presence of organic, wastewaterderived pollutants have been reported mainly for fish and related products, but the increasing importance of crustaceans for a healthy diet requires a more detailed consideration of the risks related to these production lines (NOAA, 2018). Some previous studies have investigated the occurrence of pesticides, metals, metalloids and antibiotics in shrimp tissue (He et al. 2012).\n\nINTRODUCTION\n\nThe issue of this study was to trace the way of organic pollutants from a draining ditch into the ponds of a selected shrimp farm and into the shrimps cultivated. The organic target pollutants selected for this study represent typical markers for the input of domestic wastewater and field runoff into the water of a selected draining ditch. For the field study in the northwest of Mexico, the shrimp farm called \"Bataoto\" was studied, which received water from the \"Bataoto\" drain crossing a region with intensive agriculture and many little municipalities discharging their untreated wastewater into the ditch.\n\nINTRODUCTION\n\nAmong the uptake of anthropogenic chemicals, shrimps and consumers can suffer from pathogens entering the foodweb. Hence, the determination of coliforms in water and shrimps was performed to characterize the sanitation status of the pond water and to identify possible risks for consumers.",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 562,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00016",
+          "start": 0,
+          "end": 893
+        }
+      ],
+      "section_path": [
+        "Sampling sites"
+      ],
+      "type": "text",
+      "text": "Sampling sites\n\nThe coastal region of Sinaloa in AltataEnsenada del Pabellón (Mexico) is used intensively for agri- and aquaculture. The objective of the conducted investigation was a semi-intensively operating shrimp farm called \"Bataoto\" that received water from a draining ditch that crossed an agricultural area with small municipalities and manufacturing companies. The farm ponds were fed additionally by coastal intertidal water coming from the Altata Ensenda del Pabellón area. Thus, the water in the aquaculture hatcheries was composed of brackish water delivered from the \"Bataoto\" drain and from the coastal lagoon. The ponds monitored were about 45 cm deep with a culture density of about 4 shrimps per square meter. The cultivation period ranged between 120 and 150 days. The shrimps bought from a German supermarket were declared as wild sea shrimp of Southeast Asia provenience.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 194,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00017",
+          "start": 0,
+          "end": 577
+        }
+      ],
+      "section_path": [
+        "Target substances"
+      ],
+      "type": "text",
+      "text": "Target substances\n\nThe target pollutants were partially related from a previous study that monitored the pollution in a comparable agricultural ditch in Sinaloa (Mexico) during 2013 (Moeder et al., 2017). The pesticides, food additives, pharmaceutical residues including some antibiotics were selected to characterize the input of field runoff as well as that of untreated municipal wastewater. All target substances were available as reference compounds at 98-99% purity delivered by SigmaAldrich, Merck (both Darmstadt, Germany) and HPC Standards GmbH (Cunnersdorf, Germany).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 117,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00018",
+        "document_10_12911_22998993_157648_8e7de2f61848:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00018",
+          "start": 0,
+          "end": 608
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00019",
+          "start": 0,
+          "end": 952
+        }
+      ],
+      "section_path": [
+        "Sampling, sample preparation and analysis"
+      ],
+      "type": "text",
+      "text": "Sampling, sample preparation and analysis\n\nAll samples were taken on May 5 th in 2013. Seven grab samples were taken from the ditch water where it entered the shrimp farm and from water of 3 ponds. These composite samples were analyzed for organic pollutants and coliforms. At the sampling time, the water has not been refreshed by sea water. For sample preparation, 250 mL of water samples were extracted after filtration. The subsequent solid-phase extraction used an \"Oasis HLB\" sorbent (200 mg , 5 mL cartridge, Waters Corp., Eschborn, Germany). About 500 g of shrimps were collected from each pond (≅ 50\n\nSampling, sample preparation and analysis\n\nindividual shrimps). Shrimp muscle was frozen for transport, later lyophilized, and milled. Then, 50 pooled shrimps were prepared for analysis. The target analytes in the shrimp extracts were quantified by standard addition procedure. The analysis of the target pollutants was carried out by High Pressure Liquid Chromatography (HPLC) coupled to tandem mass spectrometry (MS-MS) in positive and negative electrospray ionization mode and multiple reaction monitoring (MRM) for mass analysis. Stock solutions of the reference substances were prepared in acetonitrile (at 100 µg mL -1 ) and diluted with the initial eluent mixture used for HPLC. Calibration curves used for quantification were based on 7 concentration points measured in duplicates. The full method protocol has been described previously by Moeder et al. (2017). Counting of coliforms was carried out as reported by Ahumada-Santos et al. (2014).",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 350,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00020",
+        "document_10_12911_22998993_157648_8e7de2f61848:00021",
+        "document_10_12911_22998993_157648_8e7de2f61848:00022",
+        "document_10_12911_22998993_157648_8e7de2f61848:00023",
+        "document_10_12911_22998993_157648_8e7de2f61848:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00020",
+          "start": 0,
+          "end": 621
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00021",
+          "start": 0,
+          "end": 782
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00022",
+          "start": 0,
+          "end": 229
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00023",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00024",
+          "start": 0,
+          "end": 244
+        }
+      ],
+      "section_path": [
+        "Occurrence of organic pollution in an agricultural ditch"
+      ],
+      "type": "text",
+      "text": "Occurrence of organic pollution in an agricultural ditch\n\nParticularly in the studied region of Sinaloa, shrimp farms receive drain water from intensive agriculture and untreated wastewater discharged permanently from adjoining municipalities and industries situated alongside the draining ditches. In a previous study, the input and transport of pollutants, such as pesticides, pharmaceutical residues and coliforms in a vegetated agricultural ditch in Sinaloa was evaluated (Moeder et al., 2017). For studying the shrimp farm, a similar set of pollutants was chosen that allowed a comparison to previous investigations.\n\nOccurrence of organic pollution in an agricultural ditch\n\nThe analysis of the water of the \"Bataoto\"- drain that feed the shrimp farm indicated comparable concentrations of pollutants as found in the drain \"Michoacana\" (median values of a one-year monitoring). As shown by Moeder et al. (2017), the concentrations of pollutants can vary strongly due to season-dependent pesticide input at multiple crop rotations per year. Thus, short pulses of rather high concentrations reach the draining ditch and even acute exposure of organisms increases the probability for bioaccumulation and respective toxic effects. Particularly, persistent and polar pollutants (-1.33 < logP < 4.7) can be transported over a long distance, for instance the metalaxyl fungicide or the bentazone herbicide.\n\nOccurrence of organic pollution in an agricultural ditch\n\nThese pesticides are very stable in water/sediment systems with dissipation half times (DT 50 ) of 80-716 days (PPDB, 2018) and may reach aquafarms fed by the ditch water.\n\nOccurrence of organic pollution in an agricultural ditch\n\nSemipolar compounds like chlorpyrifos (water solubility of 1.5 mg L -1 ) are transported mainly via particles which precipitate and can become available for benthonic aquatic organisms, such as shrimp.\n\nOccurrence of organic pollution in an agricultural ditch\n\nConsidering the acute toxicity of some pesticides to crustaceans, adverse effects to shrimps cannot be ruled out as, for instance, for chlorpyrifos or thiacloprid (Sucahyo et al., 2008).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 443,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00025",
+          "start": 0,
+          "end": 845
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00025",
+          "start": 845,
+          "end": 1592
+        }
+      ],
+      "section_path": [
+        "Occurrence of organic pollution in an agricultural ditch"
+      ],
+      "type": "text",
+      "text": "Occurrence of organic pollution in an agricultural ditch\n\nWhile pesticides cause an often timely limited threat, many wastewater derived substances like pharmaceutical residues and food related compounds enter the ditch water continuously in changing amounts due to consumers´ behavior. In the \"Bataoto\" drain, the concentrations of pharmaceutical residues and food ingredients ranged from <LOQ to 0.453 µg L -1 (acesulfame) with elevated concentrations in the hot season due to water evaporation and variation in consumption (Moeder et al., 2017). In comparison, surface water in Brazil contained about 0.25-7.3 µg L -1 acesulfame and 20-90 µg L -1 in influents of wastewater treatment plants whereat the number of contributing inhabitants was much higher than in the municipalities along the draining ditch in Sinaloa (da Costa et al., 2021). While some studies suggest biological effects of pharmaceutical residues particularly for drug combinations (Wojcieszyńska et al., 2020, Mathias et al., 2018), little is known about their actions to shrimp (Garcia et al., 2020) and other aquatic organisms. When the contaminated water is used to feed a shrimp farm, the animals will be exposed to a mixture of pollutants of varying concentrations. Health risks for the cultivated shrimps and for wild marine organism cannot be excluded when the draining ditches ends up in the sea. While the analyzed pollutants represent only a small cut of the cocktail of chemicals in the water, their mixture toxicity is hardly to predict due to the very complex and mostly unknown interactions (Fritts, 2016).",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 339,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00026",
+          "start": 0,
+          "end": 748
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00026",
+          "start": 748,
+          "end": 1205
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00026",
+          "start": 1205,
+          "end": 1566
+        }
+      ],
+      "section_path": [
+        "Organic pollutants in the pond water of the shrimp farm"
+      ],
+      "type": "text",
+      "text": "Organic pollutants in the pond water of the shrimp farm\n\nThe ponds with shrimp cultivation received water from the \"Bataoto\"- drain and at tidal rhythm sea water (about 10% of the pond water is exchanges). Table 1 shows the concentrations detected in the drain water and in water of the pond 1-3. The \"Bataoto\"- drain water contained comparable pollutants as e.g. diclofenac in the range between 0.1-2 µg L -1 as in effluents and surface water reported from France and Germany (Ferrari et al., 2004). Carbamazepine was higher concentrated in the European water samples (1-6 µg L -1 ) whereat the number of population equivalents contributing to the wastewater is clearly higher in both European countries than in the little communities in Sinaloa. The homogeneity of the water conditions in the ponds was measured by standard water parameters. The pH of the pond water ranged from 8.7 to 8.9 (± 0.04%, n = 16). The redox potentials varied slightly within the ponds but were negative in all cases as in the feeding \"Bataoto\"-drain, too. This corresponded with low content of dissolved oxygen (0.2 mg L -1 < DO < 1.39 mg L -1 , ± 0.12%, n = 16) and in sum, with less optimum conditions for shrimps` health. Furthermore, these anoxic conditions cause inefficient biodegradation of many pollutants, thus a longer exposure of the shrimps' results, and spreading of the pollutants into environment is possible. The antibiotic chloramphenicol is an exception, because it is preferably degraded under anaerobic conditions (half-life of 0.4 days, Gräslund & Bengtsson, 2001).",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 386,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "table_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00027",
+          "start": 0,
+          "end": 8286
+        }
+      ],
+      "section_path": [
+        "Organic pollutants in the pond water of the shrimp farm"
+      ],
+      "type": "table",
+      "text": "Organic pollutants in the pond water of the shrimp farm\n\nTable 1. Concentrations of the pollutants in the \"Bataoto\" drain and in ponds 1-3 with shrimp cultivation. Standard deviation was related from the analytical method\n\n| Specification   | Concentration in water - inlet from \"Bataoto\"-drain - µg L -1   |   Concentration in water - inlet from \"Bataoto\"-drain - ± SD µg L -1 | Concentration in water - pond 1 - µg L -1   |   Concentration in water - pond 1 - ± SD µg L -1 | Concentration in water - pond 2 - µg L -1   |   Concentration in water - pond 2 - ± SD µg L -1 | Concentration in water - pond 3 - µg L -1   |   Concentration in water - pond 3 - ± SD µg L -1 |\n|-----------------|-----------------------------------------------------------------|----------------------------------------------------------------------|---------------------------------------------|--------------------------------------------------|---------------------------------------------|--------------------------------------------------|---------------------------------------------|--------------------------------------------------|\n| Ketoprofen      | <LOQ                                                            |                                                                      | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Naproxen        | 0.040                                                           |                                                                0.003 | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Propranolol     | <LOQ                                                            |                                                                      | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Caffeine        | 0.029                                                           |                                                               0.0002 | 0.034                                       |                                            0.001 | 0.024                                       |                                            0.001 | 0.018                                       |                                           0.0005 |\n| Thiacloprid     | <LOQ                                                            |                                                                      | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Carbamazepine   | 0.016                                                           |                                                                0.002 | 0.006                                       |                                            0.001 | 0.005                                       |                                            0.001 | 0.006                                       |                                            0.001 |\n| Atrazine        | 0.019                                                           |                                                               0.0001 | 0.01                                        |                                           0.0001 | 0.025                                       |                                           0.0001 | 0.036                                       |                                           0.0002 |\n| Metolachlor     | <LOQ                                                            |                                                                      | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Chlorpyrifos    | 0.007                                                           |                                                                0.001 | 0.002                                       |                                           0.0001 | 0.004                                       |                                           0.0003 | 0.003                                       |                                           0.0002 |\n| Carbofuran      | 0.001                                                           |                                                               0.0001 | <LOQ                                        |                                                  | <LOQ                                        |                                                  | <LOQ                                        |                                                  |\n| Metalaxyl       | 0.038                                                           |                                                                0.002 | 0.064                                       |                                            0.004 | 0.090                                       |                                            0.006 | 0.087                                       |                                            0.006 |\n| Dimethoate      | 0.034                                                           |                                                                0.001 | 0.004                                       |                                           0.0001 | 0.003                                       |                                           0.0001 | 0.003                                       |                                           0.0001 |\n| Acesulfame      | 0.453                                                           |                                                                0.048 | 0.172                                       |                                            0.016 | 0.176                                       |                                            0.019 | 0.177                                       |                                            0.018 |\n| Ibuprofen       | 0.081                                                           |                                                                0.004 | 0.005                                       |                                           0.0002 | <LOQ                                        |                                                  | 0.004                                       |                                           0.0002 |\n| Diclofenac      | 0.012                                                           |                                                                0.001 | <LOQ                                        |                                                  | 0.004                                       |                                           0.0002 | <LOQ                                        |                                                  |\n| Bentazone       | 0.036                                                           |                                                                0.009 | 0.030                                       |                                            0.001 | 0,024                                       |                                            0.001 | 0.026                                       |                                            0.001 |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 996,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0011",
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0013",
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00028",
+        "document_10_12911_22998993_157648_8e7de2f61848:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00028",
+          "start": 0,
+          "end": 749
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00029",
+          "start": 0,
+          "end": 386
+        }
+      ],
+      "section_path": [
+        "Organic pollutants in the pond water of the shrimp farm"
+      ],
+      "type": "text",
+      "text": "Organic pollutants in the pond water of the shrimp farm\n\nApart from ketoprofen, propranolol and thiacloprid, all selected substances were detected in the water of the \"Bataoto\"-drain above their LOQ (limit of quantification, Moeder et al. 2017. Most of the concentrations did not exceed 0.1 µg L -1 except for the artificial sweetener acesulfame (0.453 µg L -1 ) but it is low compared to concentration between 10 µg L -1 and 100 µg L -1 detected in wastewater influents and river water (Castronovo, 2017; Kahl, 2018). Its long lasting presence in aqueous environment is caused by an inefficient biodegradation that needs special degrader and conditions (Kahl et al., 2018; Belton et al., 2019), but toxicological effects are unknown for crustacean.\n\nOrganic pollutants in the pond water of the shrimp farm\n\nAs shown in Table 1, the concentrations of most target pollutants decreased slightly from inlet to the ponds 1-3, whereat dilution by sea water and degradation seem to be the main reasons. Comparable concentrations of acesulfame and bentazone in all three ponds suggested their persistence under the prevailing anoxic conditions.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 281,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "table_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00030",
+          "start": 0,
+          "end": 252
+        }
+      ],
+      "section_path": [
+        "Selected substances in shrimps"
+      ],
+      "type": "text",
+      "text": "Selected substances in shrimps\n\nWhile the shrimps in pond 1 contained the highest concentrations of all the target substances, those of ponds 2 and 3 showed smaller concentrations, and not all of the selected compounds were detected above LOD (Fig. 1).",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 55,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0015"
+      ]
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00031",
+          "start": 0,
+          "end": 150
+        }
+      ],
+      "section_path": [
+        "Selected substances in shrimps"
+      ],
+      "type": "caption",
+      "text": "Selected substances in shrimps\n\nFigure 1. Logarithm of the concentration of the selected substances in shrimps of the different ponds in µg kg -1 d.w.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 38,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0014",
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0016"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00032",
+          "start": 0,
+          "end": 779
+        }
+      ],
+      "section_path": [
+        "Selected substances in shrimps"
+      ],
+      "type": "text",
+      "text": "Selected substances in shrimps\n\nThus, the primary source of the pollutants seems to be the inlet of the \"Bataoto\"- drain. Ketoprofen, propranolol, and thiacloprid were detected neither in the ditch influent nor in the pond´s water, but they were found in the shrimps. The analgesic ketoprofen can be bioaccumulated by shrimp but may disappear rapidly in pond water due to its low persistence (98% disappearance within 5 days in river water, Camacho-Muñoz et al., 2019). A long exposure towards low concentrated persistent compounds such as the anti-inflammatory drug naproxen, the insecticide thiacloprid, and the herbicide metolachlor with dissipation half times of 99 d, 1000 d, and 90 d can result in noticeable uptake by shrimp (PPBD; Näslund et al., 2017; Xie et al., 2015).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 204,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00033",
+          "start": 0,
+          "end": 705
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00033",
+          "start": 705,
+          "end": 1451
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00033",
+          "start": 1451,
+          "end": 2076
+        }
+      ],
+      "section_path": [
+        "Selected substances in shrimps"
+      ],
+      "type": "text",
+      "text": "Selected substances in shrimps\n\nFor pond 1 with the highest concentration of pollutants, a direct relation between water concentration and concentration in the shrimps became obvious (Table 1). It is known that pollutants with neutral properties are more efficiently absorbed by organisms than ionic compounds like diclofenac, naproxen and ibuprofen. Thus, the environmental conditions such as pH predestine the uptake behavior of ionic pollutants as in the case of acesulfame. At pH 8.9 in the pond water, acesulfame exists in about 39% as anion and 61% as neutral molecule (estimated by ACD \"Perseptive\" program) and was taken up by the shrimp despite its highly polar and anionic nature (Trapp, 2004). The shrimps in ponds 2 and 3 contained only 6 of the 16 target pollutants although some of them were detected in the pond water at low concentrations. Thus, the uptake of the different pollutants by shrimps depends on the pollutant concentration in water, and the physico and microbial degradation conditions in water. The physico-chemical properties of the pollutants influence their bioavailability; and the health and developmental status of the shrimps influence their uptake efficiency. The shrimp bought from the supermarket contained some target pollutants, such as carbofuran (111.27 ng kg -1 d.w.), ketoprofen (198.62 ng kg -1 d.w.), and caffeine (1390.75 ng kg -1 d.w.) at higher concentrations than those of the \"Bataoto\" shrimp farm. Therefore, it was assumed that the shrimps of the supermarket declared as seawater shrimp had contact with domestic wastewater and agricultural runoff. Particularly complex mixtures of organic pollutants incorporated in aquatic animals can cause developmental and health problems (Stancova et al., 2014; Yokota et al., 2018), and secondary infections due to an impaired immune system (Näslund et al., 2017). At least, the acute toxic properties of selected substances e.g. chlorpyrifos and thiacloprid can trigger health risks for the cultivars and the natural ecosystems in the adjacent coastal areas (Sucahyo et al., 2008).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 469,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "table_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0012"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00034",
+          "start": 0,
+          "end": 744
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00034",
+          "start": 744,
+          "end": 1086
+        }
+      ],
+      "section_path": [
+        "Coliforms in the ditch, pond water, and shrimp samples"
+      ],
+      "type": "text",
+      "text": "Coliforms in the ditch, pond water, and shrimp samples\n\nAmong the seasonality of the occurrence of coliforms in the ditch water depending on temperature and dissolved oxygen, bacteria and viruses continuously enter the ditch via untreated domestic wastewater. Thus, they serve as marker for the input of untreated wastewater. As reported by Ahumada-Santos et al. (2014), vegetated drainage ditches are able to mitigate pathogens to a certain extend. As mean of a one-year observation over a distance of 3.6 km total (TC), fecal coliforms (FC) were reduced by 86% but coliform bacteria were still present in the ditch water at TCs 770 - 9.4×10 4 CFU (colony forming units) 100 mL -1 and FC at 100 to 2.7×10 4 CFU 100 mL -1 and moved downstream. Thus, the load of coliforms and pathogens may affect the health of cultivars in aquafarms receiving this ditch water. The number of coliforms in the \"Bataoto\"-drain, which fed the shrimps ponds of the studied farm, was TC at 1.7×10 3 CFU 100 mL -1 and FC at 600 CFU 100 mL -1 , proving that this ditch received untreated wastewater (Table 2).",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 286,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0019"
+      ],
+      "table_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0019"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00035",
+          "start": 0,
+          "end": 1491
+        }
+      ],
+      "section_path": [
+        "Coliforms in the ditch, pond water, and shrimp samples"
+      ],
+      "type": "table",
+      "text": "Coliforms in the ditch, pond water, and shrimp samples\n\nTable 2. Results of the microbiological analyses of the pond water, the \"Bataoto\"- ditch water and the shrimp in the different ponds\n\n| Water sample      |   Total coliforms - (CFU 100 mL -1 ) |   Fecal coliforms - (CFU 100 mL -1 ) | Shrimp in pond   | Total coliforms - (number of colonies g -1 )   | Fecal coliforms - (number of colonies g -1 )   |\n|-------------------|--------------------------------------|--------------------------------------|------------------|------------------------------------------------|------------------------------------------------|\n| Pond 1            |                                   30 |                                   10 | 1                | 4800                                           | 640                                            |\n| Pond 2            |                                   50 |                                   20 | 2                | 50                                             | 20                                             |\n| Pond 3            |                                   30 |                                    0 | 3                | 1850                                           | 465                                            |\n| \"Bataoto\" - ditch |                                 1700 |                                  600 | -                | -                                              | -                                              |",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 244,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0018",
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00036",
+        "document_10_12911_22998993_157648_8e7de2f61848:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00036",
+          "start": 0,
+          "end": 974
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00037",
+          "start": 0,
+          "end": 796
+        }
+      ],
+      "section_path": [
+        "Coliforms in the ditch, pond water, and shrimp samples"
+      ],
+      "type": "text",
+      "text": "Coliforms in the ditch, pond water, and shrimp samples\n\nThe number of coliforms in the different shrimp ponds agreed with the Mexican Norm NOM-242SSA1-2009 representing a microbiological quality of water that is adequate for aquaculture. The rather low content of dissolved oxygen (0.31-1.39 mg L -1 in the ponds could be beneficial for reducing coliform bacteria. Despite the homogeneity of the pond water, the number of coliforms in shrimps varied clearly (Table 2) but coliforms are normal intestinal inhabitants, and the whole shrimp was used for the coliform analysis, but bioaccumulation of coliforms has been described in crustacean recently (Farrapeira et al. 2010). Only the shrimp of pond 2 matched with the Mexican Norm NOM-242-SSA1-2009 (maximum limit 443 CFU/g) and could be considered microbiologically safe. A high load of coliforms in shrimp may affect their health, and the owners of the shrimp farm observed a higher shrimp lethality in the studied season.\n\nColiforms in the ditch, pond water, and shrimp samples\n\nFirst detected in China in 2009, farmed juvenile shrimps suffered from a disease with a high mortality (Putth and Polchana, 2016). The Early Mortality Syndrome (EMS) or acute hepatopancreatic necrosis spread over Vietnam, Malaysia, Thailand, also to Mexico. Vibrio parahaemolyticus was finally identified as the trigger of EMS and regulations for better farming practices were introduced. EMS was mainly observed in ponds with pH range between 8.5 and 8.8 which corresponds with the measured pH values in the shrimp ponds in the conducted study. Thus, a good water quality and a high sanitation status in the ponds are essential to reduce the risk for an outbreak and spread of EMS and other diseases (Morales-Covarrubias, 2009, FAO, 2020).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 418,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0019"
+      ],
+      "table_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0019"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00038",
+        "document_10_12911_22998993_157648_8e7de2f61848:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00038",
+          "start": 0,
+          "end": 489
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00038",
+          "start": 489,
+          "end": 1109
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00039",
+          "start": 0,
+          "end": 799
+        }
+      ],
+      "section_path": [
+        "Coliforms in the ditch, pond water, and shrimp samples"
+      ],
+      "type": "text",
+      "text": "Coliforms in the ditch, pond water, and shrimp samples\n\nThe bacteria strain Vibrio parahaemolyticus causing the EMS disease was not identified in the conducted study, but other bacteria, such as Enterobacter agglomerans, Hafnia alvei, Klebsiella ozonae, Serratia liquefaciens, and Escherichia coli in pond 1; Hafnia alvei, Enterobacter agglomerans, Providencia stuartti, and Ewingella americana in pond 2; and in pond 3: Escherichia coli, Providencia stuarti, and Yersinia enterocolitica. Salmonella spp. was not detected in the \"Bataoto\" shrimp, although often reported as inherent part of the microflora of brackish cultured shrimp and linked with major concern for consumers, (Okocha et al. 2018). Most bacteria identified previously in the \"Michoacana\" drain (Ahumada-Santos et al., 2014) were also found in the shrimp of the \"Bataoto\" farm. Providencia stuartti, Ewingella americana, and Yersinia enterocolitica have been already isolated from marine organisms (Ababouch et al. 1991; Farrapeira et al. 2010; Ripabelli et al. 2004) which can reach the shrimp ponds during the tidal exchange with seawater.\n\nColiforms in the ditch, pond water, and shrimp samples\n\nIn case of disease outbreaks, antibiotics are the preferred and increasingly used tools to treat the cultivars (Schar et al. 2020). Some antimicrobial reagents and drugs, such as oxytetracyline are still approved for use in aquaculture by e.g. the U.S. Food and Drug Administration (FDA); others, like chloramphenicol, nitrofuran and fluoroquinolones have been prohibited but their application is sometimes tolerated due to missing alternatives to prevent or treat diseases and to protect wild populations (Bôto et al., 2016). As consequence of less controlled use of antibiotics, the spread of antimicrobial resistant bacteria increases rapidly and risks for human health become of global concern (Okocha et al., 2018; Thornber et al., 2020).",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 486,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00040",
+        "document_10_12911_22998993_157648_8e7de2f61848:00041",
+        "document_10_12911_22998993_157648_8e7de2f61848:00042",
+        "document_10_12911_22998993_157648_8e7de2f61848:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00040",
+          "start": 0,
+          "end": 248
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00041",
+          "start": 0,
+          "end": 630
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00042",
+          "start": 0,
+          "end": 358
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00043",
+          "start": 0,
+          "end": 170
+        }
+      ],
+      "section_path": [
+        "Selected antibiotics in shrimps"
+      ],
+      "type": "text",
+      "text": "Selected antibiotics in shrimps\n\nAs shown in Figure 2, the concentrations of the selected antibiotics in the shrimps were found much lower than those of the micro pollutants in ponds 1-3 and all were detected also in the shrimps of the supermarket.\n\nSelected antibiotics in shrimps\n\nAmoxicillin one of the most used antibiotics worldwide was detected slightly higher in the \"Bataoto\"- shrimps (Bottoni et al., 2005). However, this antibiotic is quite instable in water (DT 50 0.27-0.57 days, Cycoń et al., 2019). The prohibited antibiotics flumequine and ciprofloxacine were detected in the shrimps with concentrations between 1.4 to 2.5 µg kg -1 d.w. whereat ciprofloxacine was found significantly higher in the shrimps of the \"Bataoto\"-farm. Flumequine and chloramphenicol were detected in both types of shrimps at comparable concentrations of 1.4 µg kg -1 and 1.3 µg kg -1 d.w.\n\nSelected antibiotics in shrimps\n\nMuñoz et al. (2010) reported for a Spanish marine fish farm e.g. for flumequine 3.5×10 -5 µg kg -1 in fish at a water concentration of 0.13 ng L -1 , and atrazine was found in the fish at 1×10 -3 µg kg -1 at 0.2-1.5 ng L -1 . Both examples exhibited lower concentrations in the cultivated fish than were found in the shrimps.\n\nSelected antibiotics in shrimps\n\nPharmacokinetic investigations of ciprofloxacine in shrimp Litopenaeus vannamei (muscle tissue) reported a clearance time of about 4 days",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 391,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0024"
+      ]
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00044",
+        "document_10_12911_22998993_157648_8e7de2f61848:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00044",
+          "start": 0,
+          "end": 836
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00045",
+          "start": 0,
+          "end": 953
+        }
+      ],
+      "section_path": [
+        "Selected antibiotics in shrimps"
+      ],
+      "type": "text",
+      "text": "Selected antibiotics in shrimps\n\n(Flores-Miranda et al. , 2012). When 200 mg kg -1 of enrofloxacine was applied via shrimp feed, 30 to 360 µg kg -1 ciprofloxacine were found in muscle and hepatopacreas tissue. The concentration of ciprofloxacine determined in the \"Bataoto\"-shrimp was much lower by factor 10 to 100. Thus, a treatment with enro- or ciprofloxacin in the \"Bataoto\"- farm was not assumed or was carried out weeks ago. More probable was the exposure to the antibiotics contained in the drain water feeding the shrimp ponds. As Ahumada-Santos et al. (2022) reported, antibiotic-resistant bacteria (E. coli) occur in draining ditch water in Sinaloa. It was found that 47.5% of the bacterial strains were resistant and 5.9% even multidrug resistant, particularly to β-lactam (39.6%) and quinolone (9.9%) such as ciprofloxacin.\n\nSelected antibiotics in shrimps\n\nAntibiotics find their way into environment via municipal wastewater e.g. ciprofloxacine 3-5 µg L -1 (Ellingwood and Sanchez, 2010), with common feed for shrimp farms (Chen et al. 2015), or the prophylactic use of antibiotics during the shrimp breeding process (Islam et al., 2014). Compared to the concentrations found in refused entry lines of shrimps (e.g. 114 µg kg -1 ciprofloxacine, FDA, 2021), the antibiotics determined in the \"Bataoto\" shrimps seem to be more associated with the exposure to contaminated pond water. In both, the \"Bataoto\"- shrimps and the shrimps from the supermarket, chloramphenicol was determined at concentrations of 0.65 µg kg -1 and 0.46 µg kg -1 , respectively. Even low concentrations are of concern and associated with risks for human health and the spread of antibiotic resistance currently considered as an important threat to global health (Hatosy and Matiny, 2015; Hanekamp 2020).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 479,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00046",
+          "start": 0,
+          "end": 170
+        }
+      ],
+      "section_path": [
+        "Selected antibiotics in shrimps"
+      ],
+      "type": "caption",
+      "text": "Selected antibiotics in shrimps\n\nFigure 2. Selected antibiotics detected in shrimps of the \"Bataoto\"-farm shrimp of pond 3 and of shrimps bought from a German supermarket",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 41,
+      "related_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0022",
+        "document_10_12911_22998993_157648_8e7de2f61848:SEM_0023"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00047",
+        "document_10_12911_22998993_157648_8e7de2f61848:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00047",
+          "start": 0,
+          "end": 861
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00048",
+          "start": 0,
+          "end": 706
+        }
+      ],
+      "section_path": [
+        "CONCLUSIONS"
+      ],
+      "type": "text",
+      "text": "CONCLUSIONS\n\nThe cultivation of shrimp as fast growing industry generates problems in land use, water management and impacts natural habitats. The shrimp farm studied in Sinaloa received water from an agricultural draining ditch that contained untreated municipal wastewater from adjoining municipalities among pesticides released from the fields. Thus, wastewater related pollutants such as pharmaceutical residues, food ingredients and coliforms were introduced into the drain water that feeds a shrimp farm, and the cultivated shrimps were exposed to a great variety of biological active pollutants. The shrimp investigated in the conducted study contained traces of the selected pollutants and even antibiotics but the low concentrations suggested their exposure to contaminated drain water and less to an intentional application of antibiotics in the farm.\n\nCONCLUSIONS\n\nWhen in 2022, at least in the European Community, new regulations coming into force that prohibit all routine and prophylactic applications of antibiotics in (aqua)farming (Regulation (EU) 2019/6 on Veterinary Medicines, Regulation (EU) 2019/4 on Medicated Feed), other strategies than antibiotic use have to be established as for instance an improved quality and sanitation status of the water in the farm ponds. An efficient wastewater treatment in rural areas and in the shrimp farms would help to reduce the spread of anthropogenic pollutants and pathogens, contribute to more healthy cultivars, less demand to apply antibiotics, reduce risks for consumers, and the formation of superbugs.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 284,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00049",
+          "start": 0,
+          "end": 546
+        }
+      ],
+      "section_path": [
+        "Acknowledgments"
+      ],
+      "type": "text",
+      "text": "Acknowledgments\n\nThe authors thank the National Council for Science and Technology, Mexico (CONACYT I010/214/2012) and the German Academic Exchange Service (DAAD, Pestmex U455D813 KTR). Further thanks to Rito Vega-Aviña (School of agronomy, Autonomous University of Sinaloa) for his collaboration during sampling and Francisco Armando Chávez-Durán (National Water Commission, Government of Mexico) for his help to determine the water flow characteristics. The authors are grateful to the owners and operators of the shrimp farm for their support.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 120,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00050",
+        "document_10_12911_22998993_157648_8e7de2f61848:00051",
+        "document_10_12911_22998993_157648_8e7de2f61848:00052",
+        "document_10_12911_22998993_157648_8e7de2f61848:00053",
+        "document_10_12911_22998993_157648_8e7de2f61848:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00050",
+          "start": 0,
+          "end": 290
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00051",
+          "start": 0,
+          "end": 427
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00052",
+          "start": 0,
+          "end": 340
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00053",
+          "start": 0,
+          "end": 354
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00054",
+          "start": 0,
+          "end": 287
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nAbabouch L., Afilal M. E., Rhafiri S., Busta F. F. 1991. Identification of histamine-producing bacteria isolated from sardine (Sardina pilchardus) stored in ice and at ambient temperature (25°C). Food Microbiology, 8(2), 127-136. http://dx.doi. org/10.1016/0740-0020(91)90005-M.\n\nREFERENCES\n\nAhumada-Santos Y. P., Báez-Flores M. E., DíazCamacho S. P., Uribe-Beltrán M. de Jesús LópezAngulo G., Vega-Aviña R., Chávez-Duran F. A., Montes-Avila J., Carranza-Díaz O., Möder M., Kuschk P., Delgado-Vargas F. 2014. Spatio-temporal distribution of bacterial contamination of an agricultural-domestically affected drain water at Sinaloa (Mexico). Ciencias Marinas, 40, 277-289. https://doi.org/10.7773/cm.v40i4.2456\n\nREFERENCES\n\nAhumada-Santos Y. P., Delgado-Vargas F., BáezFlores M. E., López-Angulo G., Díaz-Camacho S. P., Moeder M., Parra-Unda J. R. 2022. Multidrug resistance and class 1 integron presence in Escherichia coli isolates from a polluted drainage ditch's water. Int. J. Environ. Health Research https://doi.org/10.1080/09603123.2022.2115468\n\nREFERENCES\n\nCamacho-Muñoz D., Petrie B., Lopardo L., Proctor K., Rice J., Youdan J., Barden R., KasprzykHordern B. 2019. Stereoisomeric profiling of chiral pharmaceutically active compounds in wastewaters and the receiving environment - a catchment scale and a laboratory study. Environment International, 127, 558-572. doi: 10.1016/j.envint.2019.03.050.\n\nREFERENCES\n\nCortés A., Casillas-Hernández R., Cambeses-Franco C., Bórquez-López R., Magallón-Barajas F., Quadros-Seiffert W., Feijoo G., Moreira M. T. 2021. Eco-efficiency assessment of shrimp aquaculture production in Mexico. Aquaculture, 544, 737145. http://hdl.handle.net/10347/26601.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 566,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00055",
+        "document_10_12911_22998993_157648_8e7de2f61848:00056",
+        "document_10_12911_22998993_157648_8e7de2f61848:00057",
+        "document_10_12911_22998993_157648_8e7de2f61848:00058",
+        "document_10_12911_22998993_157648_8e7de2f61848:00059",
+        "document_10_12911_22998993_157648_8e7de2f61848:00060",
+        "document_10_12911_22998993_157648_8e7de2f61848:00061",
+        "document_10_12911_22998993_157648_8e7de2f61848:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00055",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00056",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00057",
+          "start": 0,
+          "end": 202
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00058",
+          "start": 0,
+          "end": 272
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00059",
+          "start": 0,
+          "end": 355
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00060",
+          "start": 0,
+          "end": 238
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00061",
+          "start": 0,
+          "end": 369
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00062",
+          "start": 0,
+          "end": 97
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nBelton K., Schaefer E., Guiney P. D. 2019. A Review of the Environmental Fate and Effects of Acesulfame-Potassium. Integrated Environmental Assess & Management, 16/4, 421-437. https://doi. org/10.1002/ieam.4248.\n\nREFERENCES\n\nBôto M., Almeida C. M. R., Mucha A. P. 2016. Potential of Constructed Wetlands for Removal of Antibiotics from Saline Aquaculture Effluents. Water, 8, 465-479. doi:10.3390/w8100465.\n\nREFERENCES\n\nBottoni P., Caroli S., Caracciolo A. B. 2010. Pharmaceuticals as priority water contaminants. Toxicology & Environmental Chemistry, 92 (3), 549-565. https://doi.org/10.1080/02772241003614320\n\nREFERENCES\n\nCastronovo S., Wick A., Scheurer M., Nödler K., Schulz M., Ternes T. A. 2017. Biodegradation of the artificial sweetener acesulfame in biological wastewater treatment and sandfilters. Water Research, 110, 342-353. https://doi.org/10.1016/j. watres.2016.11.041.\n\nREFERENCES\n\nChen H., Shan Liu, Xiang-Rong Xu, Shuang-Shuang Liu, Guang-Jie Zhou, Kai-Feng Sun, Jian-Liang Zhao, Guang-Guo Ying, 2015. Antibiotics in typical marine aquaculture farms surrounding Hailing Island, South China: Occurrence, bioaccumulation and human dietary exposure. Marine Pollution Bulletin, 90, 181-187. doi: 10.1016/j.marpolbul.2014.10.053\n\nREFERENCES\n\nCycoń M., Mrozik A., Piotrowska-Seget Z. 2019. Antibiotics in the Soil Environment-Degradation and Their Impact on Microbial Activity and Diversity. Frontiers in Microbiology, 10, 338, https://doi. org/10.3389/fmicb.2019.00338\n\nREFERENCES\n\nDeWalt B. R., Ramírez Zavala J. R., Noriega L., Esthela González R. 2002. Shrimp aquaculture, the people and the environment in coastal Mexico. Report for the World Bank, Network of Aquaculture Centers in Asia-Pacific, World Wildlife Fund and Food and Agriculture Organization of the United Nations, Consortium Program on Shrimp Farming and the Environment.\n\nREFERENCES\n\nEllingwood K. and Sanchez C. 2010. Mexico cracks down on self-prescribed antibiotics.",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 583,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00063",
+        "document_10_12911_22998993_157648_8e7de2f61848:00064",
+        "document_10_12911_22998993_157648_8e7de2f61848:00065",
+        "document_10_12911_22998993_157648_8e7de2f61848:00066",
+        "document_10_12911_22998993_157648_8e7de2f61848:00067",
+        "document_10_12911_22998993_157648_8e7de2f61848:00068",
+        "document_10_12911_22998993_157648_8e7de2f61848:00069",
+        "document_10_12911_22998993_157648_8e7de2f61848:00070",
+        "document_10_12911_22998993_157648_8e7de2f61848:00071",
+        "document_10_12911_22998993_157648_8e7de2f61848:00072"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00063",
+          "start": 0,
+          "end": 90
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00064",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00065",
+          "start": 0,
+          "end": 82
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00066",
+          "start": 0,
+          "end": 54
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00067",
+          "start": 0,
+          "end": 348
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00068",
+          "start": 0,
+          "end": 191
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00069",
+          "start": 0,
+          "end": 354
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00070",
+          "start": 0,
+          "end": 335
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00071",
+          "start": 0,
+          "end": 113
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00072",
+          "start": 0,
+          "end": 208
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nhttps://www.latimes.com/archives/ la-xpm-2010-jun-14-la-fg-mexico-antibiotics-\n\nREFERENCES\n\n20100614-story.html (access April 16, 2021).\n\nREFERENCES\n\nFAO, 2020. The state of world fisheries and aquaculture. Available at:\n\nREFERENCES\n\nhttp://www.fao.org/3/ca9229en/ca9229en.pdf\n\nREFERENCES\n\nFarrapeira C. M. R., Mendes E. S., Dourado J., Guimaraes J. 2010. Coliform accumulation in Amphibalanus amphitrite (Darwin, 1854) (Cirripedia) and its use as an organic pollution bioindicator in the estuarine area of Recife, Pernambuco, Brazil. Brazilian Journal Biology, 70, 301-309. http://dx.doi. org/10.1590/S1519-69842010000200011.\n\nREFERENCES\n\nFDA U.S. Food and Drug Administration, FDA Renews Refusals of Antibiotic-Contaminated Shrimp, https://www.shrimpalliance.com/fda-renews-refusals-of-antibiotic-contaminated-shrimp/\n\nREFERENCES\n\nFerrari B., Mons R., Vollat B., Fraysse B., Paxéus N., Giudice R., Pollio A., Garric J. 2004. Environmental Risk Assessment of six human pharmaceuticals: are the current environmental risk assessment procedures sufficient for the protection of the aquatic environment? Environmental Toxicolology & Chemistry, 23, 1344-54, doi: 10.1897/03-246.\n\nREFERENCES\n\nFlores-Miranda B.M. , Espinosa-Plascencia A., Gómez-Jiménez S., López-Zavala A. A., GonzálezCarrillo H. H. Bermúdez-Almada M. C. 2012. Accumulation and Elimination of Enrofloxacin and Ciprofloxacin in Tissues of Shrimp Litopenaeus vannamei under Laboratory and Farm Conditions. ISRN Pharm. 374212. doi: 10.5402/2012/374212.\n\nREFERENCES\n\nFritts M. W., Deboer J. A., Fritts A. K., Kellock K. A., Bringolf R. B., Casper A. F. 2016. Survey of\n\nREFERENCES\n\nintersex occurrence in largemouth bass (Micropterus salmoides) from the Upper Illinois River Waterway. American Midland Naturalist, 176, 158-65. doi: http://dx.doi.org/10.1674/0003-0031-176.1.158.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 587,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00073",
+        "document_10_12911_22998993_157648_8e7de2f61848:00074",
+        "document_10_12911_22998993_157648_8e7de2f61848:00075",
+        "document_10_12911_22998993_157648_8e7de2f61848:00076",
+        "document_10_12911_22998993_157648_8e7de2f61848:00077",
+        "document_10_12911_22998993_157648_8e7de2f61848:00078",
+        "document_10_12911_22998993_157648_8e7de2f61848:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00073",
+          "start": 0,
+          "end": 294
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00074",
+          "start": 0,
+          "end": 257
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00075",
+          "start": 0,
+          "end": 371
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00076",
+          "start": 0,
+          "end": 200
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00077",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00078",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00079",
+          "start": 0,
+          "end": 276
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nGarcia R. N., Chung K. W., DeLorenzo M. E., Curran M. C. 2014. Individual and mixture effects of caffeine and sulfamethoxazole on the daggerblade grass shrimp Palaemonetes pugio following maternal exposure. Environmental Toxicology & Chemistry, 33(9), 2120-5. doi: 10.1002/etc.2669.\n\nREFERENCES\n\nGräslund S. and Bengtsson B.-E. 2001. Chemicals and biological products used in south-east Asia shrimp farming, and their potential impact on the environment - a review. Science Total Environment, 280, 93-131, doi: 10.1016/s0048-9697(01)00818-x.\n\nREFERENCES\n\nHan S., Choi K., Kim J., Ji K., Kim S., Ahn B., Yun J., Choi K., Khim J. S., Zhang X., Giesy J. P. 2010. Endocrine disruption and consequences of chronic exposure to ibuprofen in Japanese medaka (Oryzias latipes) and freshwater cladocerans Daphnia magna and Moina macrocopa. Aquatic Toxicolology, 98(3), 256-264. http://doi.org/10.1016(j. aquatox.2010.02.013.\n\nREFERENCES\n\nHanekamp J. C. 2020. Chloramphenicol in shrimp: Europe as food safety utopia. Global Aquaculture Advocate, accessed 8/13/2020. https://www.aquaculturealliance.org/advocate/chloramphenicol.\n\nREFERENCES\n\nHansen K. 2021. Shrimp farms spread in Sinaloa, https://earthobservatory.nasa.gov/images/148128/ shrimp-farms-spread-in-sinaloa.\n\nREFERENCES\n\nHatosy S. M. and Matiny A. C. 2015. The ocean as a global reservoir of antibiotic resistance genes. Applied Environmental Microbiology, 81(21), 7593-9, doi: 10.1128/AEM.00736-15.\n\nREFERENCES\n\nHernández-Cornejo R., Ruiz-Luna A. 2000. Development of shrimp farming in the coastal zone of southern Sinaloa (Mexico): operating characteristics, environmental issues, and perspectives. Ocean & Coastal Management, 43, 597-607, doi:10.1016/ S0964-5691(00)00049-1.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 535,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00080",
+        "document_10_12911_22998993_157648_8e7de2f61848:00081",
+        "document_10_12911_22998993_157648_8e7de2f61848:00082",
+        "document_10_12911_22998993_157648_8e7de2f61848:00083",
+        "document_10_12911_22998993_157648_8e7de2f61848:00084",
+        "document_10_12911_22998993_157648_8e7de2f61848:00085",
+        "document_10_12911_22998993_157648_8e7de2f61848:00086"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00080",
+          "start": 0,
+          "end": 297
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00081",
+          "start": 0,
+          "end": 285
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00082",
+          "start": 0,
+          "end": 219
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00083",
+          "start": 0,
+          "end": 104
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00084",
+          "start": 0,
+          "end": 395
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00085",
+          "start": 0,
+          "end": 261
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00086",
+          "start": 0,
+          "end": 270
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nIslam M. J., Liza A. A., Reza A. H. M. M., Reza M. S., Khan M. N. A., Kamal M. 2014. Source identification and entry pathways of banned antibiotics nitrofuran and chloramphenicol in shrimp value chain of Bangladesh. Eurasia Journal Bioscience, 8, 71-83. doi:10.5053/ejobios.2014.8.0.7.\n\nREFERENCES\n\nKahl S., Kleinsteuber S., Nivala J., van Afferden M., Reemtsma T. 2018. Emerging Biodegradation of the Previously Persistent Artificial Sweetener Acesulfame in Biological Wastewater Treatment. Environmental Science & Technology, 52, 2717-2725. doi: 10.1021/acs.est.7b05619.\n\nREFERENCES\n\nMathias F. T., Fockink D. H., Disner G. R., Prodocimo V., Coelho Ribas J. L., Pereira Ramos L., Cestari M. M., Silva de Assis H. C. 2018. Effects of low concentrations of ibuprofen on freshwater fish Rhamdia\n\nREFERENCES\n\nquelen. Environmental Toxicology Pharmacology, 59, 105-113. doi: 10.1016/j.etap.2018.03.008.\n\nREFERENCES\n\nMoeder M., Carranza-Diaz O., López-Angulo G., Vega-Aviña R., Chávez-Durán F. A., Jomaa S., Winkler U., Schrader S., Reemtsma T., Delgado-Vargas F. 2017. Potential of vegetated ditches to mitigate organic pollutants derived from agricultural runoff and domestic sewage: A case study in Sinaloa (Mexico). Science Total Environment, 598, 1106-1115, doi: 10.1016/j.scitotenv.2017.04.149.\n\nREFERENCES\n\nMorales-Covarrubias M. S., Hernández-Cornejo R., García-Gasca A. 2009. Study identifies white spot variants in Sinaloa, Mexico. Global Aquaculture Advocate, https://www.globalseafood.org/advocate/ study-identifies-white-spot-variants-sinaloa-mexico/\n\nREFERENCES\n\nMuñoz I. Martínez Bueno M. J., Agüera A. 2010. Fernández-Alba AR, Environmental and human health risk assessment of organic micro-pollutants occurring in a Spanish marine fish farm. Environmental Pollution, 158, 1809-1816. doi: 10.1016/j. envpol.2009.11.006.",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 582,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00087",
+        "document_10_12911_22998993_157648_8e7de2f61848:00088",
+        "document_10_12911_22998993_157648_8e7de2f61848:00089",
+        "document_10_12911_22998993_157648_8e7de2f61848:00090",
+        "document_10_12911_22998993_157648_8e7de2f61848:00091",
+        "document_10_12911_22998993_157648_8e7de2f61848:00092",
+        "document_10_12911_22998993_157648_8e7de2f61848:00093"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00087",
+          "start": 0,
+          "end": 278
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00088",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00089",
+          "start": 0,
+          "end": 169
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00090",
+          "start": 0,
+          "end": 406
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00091",
+          "start": 0,
+          "end": 274
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00092",
+          "start": 0,
+          "end": 317
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00093",
+          "start": 0,
+          "end": 197
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nNäslund J., Fick J., Asker N., Ekman E., Larsson D. G. J., Norrgren L. 2017. Diclofenac affects kidney histology in the three-spined stickleback (Gasterosteus aculeatus) at low µg/L concentrations. Aquatic Toxicology, 189, 87-96, doi: 10.1016/j. aquatox.2017.05.017.\n\nREFERENCES\n\nNOAA Fisheries' \"Fisheries of the United States\", report 2018, access: Feb 19th 2021, https://www. shrimpalliance.com/shrimp-hits-record-high-levels-of-consumption-in-united-states/\n\nREFERENCES\n\nOkocha R. C-, Olatoye I. O., Adedeji O. B. 2018. Food safty impacts of antimicrobial use and their residues in aquaculture. Public Health Reviews, 39, 21-43.\n\nREFERENCES\n\nPáez-Osuna F., Álvarez-Borrego S., Ruiz-Fernández A. C., García-Hernández J., Jara-Marini M. .E, Bergés-Tiznado M. E., Piñón-Gimate A., Alonso-Rodríguez R., Soto-Jiménez M. F., Frías-Espericueta M. G., Ruelas-Inzunza J. R., Green-Ruiz C. R., OsunaMartínez C. C., Sanchez-Cabeza J.-A. 2017. Environmental status of the Gulf of California: A pollution review. Earth-Science Reviews, 166, 181-205.\n\nREFERENCES\n\nPubChem - Kim S., Chen J., Cheng T., Gindulyte A., He J., He S., Li Q., Shoemaker B. A., Thiessen P. A., Yu B., Zaslavsky L., Zhang J., Bolton E. E. 2019. PubChem in 2021: new data content and improved web interfaces. Nucleic Acids Research, 47(D1), D1388-D1395.\n\nREFERENCES\n\nPutth S. and Polchana J. 2016. Current status and impact of early mortality syndrome (EMS)/acute hepatopancreatic necrosis disease (AHPND) and hepatopancreatic microsporidiosis (HPM) outbreaks on Thailand s shrimp farming. Proceedings of the ASEAN Regional Technical Consultation on EMS/ AHPND, pp. 79-87.\n\nREFERENCES\n\nPPDB Pesticide Properties DataBase, University of Hertfordshire, last updated: 02/11/2020 and VSDB Veterinary Substances Data Base, University of Hertfordshire, last updated: 02/04/2018",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 600,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00094",
+        "document_10_12911_22998993_157648_8e7de2f61848:00095",
+        "document_10_12911_22998993_157648_8e7de2f61848:00096",
+        "document_10_12911_22998993_157648_8e7de2f61848:00097",
+        "document_10_12911_22998993_157648_8e7de2f61848:00098",
+        "document_10_12911_22998993_157648_8e7de2f61848:00099",
+        "document_10_12911_22998993_157648_8e7de2f61848:00100"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00094",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00095",
+          "start": 0,
+          "end": 291
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00096",
+          "start": 0,
+          "end": 213
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00097",
+          "start": 0,
+          "end": 288
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00098",
+          "start": 0,
+          "end": 231
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00099",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00100",
+          "start": 0,
+          "end": 178
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nRegulation (EU) 2019/6 on Veterinary Medicines, Regulation (EU) 2019/4 on Medicated Feed, https://eur-lex.europa.eu/eli/reg/2019/6/oj and https://eur-lex.europa.eu/legal-content/EN/ TXT/?uri=CELEX-32019R0004.\n\nREFERENCES\n\nRipabelli G., Sammarco M. L., Fanelli I., Grasso G. M. 2004. Detection of Salmonella, Listeria spp., Vibrio spp., and Yersinia enterocolitica in frozen seafood and comparison with enumeration for faecal indicators: implication for public health. http://hdl. handle.net/11695/329.\n\nREFERENCES\n\nSchar D., Klein E. Y., Laxminarayan R., Gilbert M., Van Boeckel T. P. 2020. Global trends in antimicrobial use in aquaculture. Scientific reports, 10, 21878. https://doi.org/10.1038/s41598-020-78849-3.\n\nREFERENCES\n\nStancova V., Zikova A., Svobodova Z., Kloas W. 2015. Effects of the non-steroidal anti-inflammatory drug (NSAID) naproxen on gene expression on antioxidant enzymes in zebrafish (Danio rerio). Environmental Toxicology Pharmacology, 40, 343-348. doi: 10.1016/j.etap.2015.07.009.\n\nREFERENCES\n\nSucahyo D., van Straalen N. M., Krave A., van Gestel C. A. M. 2008. Acute toxicity of pesticides to the tropical freshwater shrimp Caridina laevis. Ecotox Environ Safety, 69, 421-427. doi: 10.1016/j. ecoenv.2007.06.003.\n\nREFERENCES\n\nThornber K., Verner-Jeffreys D., Hinchliffe S., Meezanur Rahman M., Bass D., Tyler C. R. 2020. Evaluating antimicrobial resistance in the global shrimp industry. Reviews in Aquaculture, 12, 966-986. doi: 10.1111/raq.12367.\n\nREFERENCES\n\nTrapp, S. 2004. Plant uptake and Transport Models for neutral and Ionic Chemicals. Environmental Science Pollution Research, 11, 33-39. doi: 10.1065/ espr2003.08.169.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 538,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_12911_22998993_157648_8e7de2f61848:00101",
+        "document_10_12911_22998993_157648_8e7de2f61848:00102",
+        "document_10_12911_22998993_157648_8e7de2f61848:00103"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00101",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00102",
+          "start": 0,
+          "end": 294
+        },
+        {
+          "source_chunk_id": "document_10_12911_22998993_157648_8e7de2f61848:00103",
+          "start": 0,
+          "end": 255
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nWojcieszyńska D. and Guzik U.,(2020. Naproxen in the environment: its occurrence, toxicity to nontarget organisms and biodegradation. Applied Microbiology Biotechnology, 104, 1849-1857. doi: 10.1007/s00253-019-10343-x.\n\nREFERENCES\n\nYokota H., Taguchi Y., Tanaka Y., Uchiyama M., Kondo M., Tsuruda Y., Suzuki T., Eguchi S. 2018. Chronic exposure to diclofenac induces delayed mandibular defects in medaka (Oryzias latipes in a sex dependent manner. Chemosphere, 210, 139-146. doi: 10.1016/j.chemosphere.2018.07.016.\n\nREFERENCES\n\nXie Z., Lu G., Liu J., Yan Z., Ma B., Zhang Z., Chen W. 2015. Occurrence, bioaccumulation, and trophic magnification of pharmaceutically active compounds in Taihu Lake, China. Chemosphere, 138, 140-147. doi: 10.1016/j. chemosphere.2015.05.086.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 260,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

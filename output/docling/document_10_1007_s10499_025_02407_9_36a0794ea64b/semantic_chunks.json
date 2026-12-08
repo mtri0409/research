@@ -1,0 +1,1747 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "58c5fca7a5911ecd18675cfe7caae749b806fe4042af75241180a1c8fe206f0f",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00001",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00002"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00001",
+          "start": 0,
+          "end": 219
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00002",
+          "start": 0,
+          "end": 212
+        }
+      ],
+      "section_path": [
+        "Polychaetes as aquaculture feed: feeding experiments and nutritional value analysis of Eurythoe spp."
+      ],
+      "type": "text",
+      "text": "Polychaetes as aquaculture feed: feeding experiments and nutritional value analysis of Eurythoe spp.\n\nArne Valentin Heydtmann 1,2 · Constanze von Waldthausen 2 · Sabine Keuter 2,3 · Andreas Kunzmann 2 · Lara Stuthmann 2\n\nPolychaetes as aquaculture feed: feeding experiments and nutritional value analysis of Eurythoe spp.\n\nReceived: 9 October 2025 / Accepted: 8 December 2025 / Published online: 26 December 2025 © The Author(s) 2025",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 127,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00003",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00004",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00005",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00006",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00007",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00008",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00003",
+          "start": 0,
+          "end": 907
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00003",
+          "start": 907,
+          "end": 1861
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00004",
+          "start": 0,
+          "end": 95
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00005",
+          "start": 0,
+          "end": 40
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00006",
+          "start": 0,
+          "end": 65
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00007",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00008",
+          "start": 0,
+          "end": 111
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00009",
+          "start": 0,
+          "end": 83
+        }
+      ],
+      "section_path": [
+        "Abstract"
+      ],
+      "type": "text",
+      "text": "Abstract\n\nAquaculture needs more environmentally friendly alternatives to fishmeal-based feed. Polychaetes could be part of a solution, since they are comparatively easy to cultivate. Eurythoe sp. and especially the species complex Eurythoe complanata is widely distributed across tropical coasts and aquaria. However, studies on the biology, needed for a targeted cultivation, are rare. In order to evaluate the species' potential as an aquaculture species, an understanding especially of their feeding preferences and proximate composition, namely lipid, carbohydrate and protein content, is essential. Here, we present a-to the best of our knowledge-first adapted protocol to quantify lipid, carbohydrate and protein content in Eurythoe spp., as well as a comparison of female and male individuals of two species of the genus, referred to as spec. 1 (Eurythoe cf. complanata) and spec. 2 (Eurythoe sp.). Overall, the values of the lipid content ranged between 7 and 13% of the dry weight (DW) with the male polychaetes of spec. 1 showing lower lipid concentrations compared to the other species. Additionally, the male polychaetes showed higher carbohydrate levels than females or individuals of the other species. Carbohydrate concentrations between 3 and 10% DW were measured. The protein content of all specimens was between 27 and 37% DW. A 90-day feeding experiment revealed highest specific growth rates (SGR) of the group fed with a control of pellets, compared to algae commercially available as fish feed and spinach. Spontaneous fragmentation, known as a form of asexual reproduction among annelids, occurred over the experimental run. Despite the revealed high potential as a feed source for aquaculture purposes, more detailed investigations are necessary, especially regarding the targeted feeding and potential complications due to their venom.\n\nAbstract\n\nKeywords Polychaetes · Proximate composition · Aquaculture feed · Feeding preferences\n\nAbstract\n\nHandling Editor: Ercument Genc\n\nAbstract\n\n* Arne Valentin Heydtmann arne.heydtmann@leibniz-zmt.de\n\nAbstract\n\n1 University of Bremen, Bibliothekstraße 1, 28359 Bremen, Germany\n\nAbstract\n\n2 Leibniz Centre for Tropical Marine Research (ZMT) Bremen, Fahrenheitstraße 6, 28359 Bremen, Germany\n\nAbstract\n\n3 Helmholtz Centre Hereon, Max-Planck-Straße 1, 21502 Geesthacht, Germany",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 530,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00010"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00010",
+          "start": 0,
+          "end": 510
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00010",
+          "start": 510,
+          "end": 1384
+        }
+      ],
+      "section_path": [
+        "Introduction"
+      ],
+      "type": "text",
+      "text": "Introduction\n\nAquaculture is becoming increasingly important for the global food supply. However, for a sustainable growth of the sector more environmentally friendly and reliable alternatives to fishmeal-based feed are needed. Polychaetes could be part of a solution due to their high content of proteins, essential amino acids and polyunsaturated fatty acids (Wang et al. 2019a; Jerómino et al. 2021); Pan et al. 2021), as well as their relatively easy (co-)cultivability (Brown et al. 2011; Nederlof 2022). Besides, deposit feeding polychaetes can retain wasted essential fatty acids, like EPA and DHA, and turn waste material in general in highquality proteins and lipids making them an interesting species for integration in integratedmulti trophic systems (Jerónimo et al. 2021). Hence, a further introduction of polychaetes in the aquaculture sector could become key for environmentally sustainable feed stuff, as well as a driver towards circular principles (Panteli et al. 2025). Polychaetes are already used as a nutritional resource for crustaceans broodstocks (Wang et al. 2025; Panteli et al. 2025) and their use as supplements for other species has been investigated (Díaz-Castañeda and Reish 2009; Dorgham et al. 2015; Panteli et al. 2025). However, the majority are harvested from the wild with only a few species being cultivated (Cole et al. 2018; Wang et al. 2025).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 341,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00011",
+          "start": 0,
+          "end": 499
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00011",
+          "start": 499,
+          "end": 1147
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00011",
+          "start": 1147,
+          "end": 1923
+        }
+      ],
+      "section_path": [
+        "Introduction"
+      ],
+      "type": "text",
+      "text": "Introduction\n\nSpecies of the genus Eurythoe are distributed in all tropical seas (GBIF 2025). Eurythoe complanata is a known species of the genus. The existence of E. complanata in the Mediterranean was proven and the species complex was divided into the two so-called \"morphospecies\" E. complanata, consisting of two cryptic species, and E. laevisetis (Arias et al. 2013). They belong to the family Amphinomidae, which are commonly known as fireworms, due to the venom contained in their bristles. In the case of E. complanata, it is the neurotoxin complanin (Nakamura et al. 2008). E. complanata is bisexual combining sexual and asexual reproduction (Kudenov 1974; Müller et al. 2003). A weakly developed sexual dimorphism has been observed, meaning that male and female individuals only differ in their colouration, with females being pinkish red and males whitish, especially on their dorsolateral surfaces, which has been attributed to the different gametes produced (Kudenov 1974). E. complanata reproduces via a combination of sexual reproduction through mating and asexual reproduction by fragmentation with subsequent rapid regeneration. It is one of two species within the amphinomids, where bidirectional regeneration was observed (Kudenov 1974; Yáñez-Rivera and Méndez 2014; Toso et al. 2024). The ex-novo production of the anterior body part requires that the fragments rely on their energy reserves. This starvation period can last for at least 50 days with a notable depletion of energy reserves compared to the beginning of the regeneration (Yáñez-Rivera and Méndez 2014; Toso et al. 2024). While fragmentation appears to occur spontaneously (Pardo and Amaral 2005), the exact triggers remain unknown. Hence, fragmentation and following regeneration could have a notable impact on yields in case of a targeted aquaculture of these species, making an understanding of factors causing fragmentation essential.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 451,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00012",
+          "start": 0,
+          "end": 701
+        }
+      ],
+      "section_path": [
+        "Introduction"
+      ],
+      "type": "text",
+      "text": "Introduction\n\nThe nocturnal or crepuscular worms are usually found in shallow waters and the intertidal zone, where they are hiding below stones or in corals (Pardo and Amaral 2005). Although E. complanata is relatively well studied, their diet remains controversial (Engel et al. 2023). The species was described as a carnivorous or omnivorous scavenger (Blake et al. 1995, Pardo and Amaral 2005). Laboratory observations of Pardo and Amaral (2005) report feeding on pieces of fish using chemosensory perception, whereas the use of stable isotope and fatty acid markers reveals a low trophic position with a diet mainly consisting of plant material, like algae (Engel et al. 2023, Pérez-Posada et al.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 172,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00013"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00013",
+          "start": 0,
+          "end": 1168
+        }
+      ],
+      "section_path": [
+        "Introduction"
+      ],
+      "type": "table",
+      "text": "Introduction\n\nTable 1 Lipid-, protein- and carbohydrate concentrations standardized as % of the dry weight (DW) of different species of polychaetes\n\n| Species                 |   Lipids [% DW] |   Proteins |   Carbohydrates | Reference              |\n|-------------------------|-----------------|------------|-----------------|------------------------|\n| Diopatra neapolitana    |           26.31 |      51.87 |           18.58 | Selvam (2021)          |\n| Glycera sp.             |           20.99 |      50.50 |            2.04 | Bharath et al. (2021)  |\n| Hediste diversicolor    |           11.00 |      60.00 |           18.00 | Wang et al. (2019a, b) |\n| Halla parthenopeia      |           25.65 |      50.06 |           21.76 | Selvam (2021)          |\n| Marphysa mossambica     |           27.98 |      51.14 |           17.76 | Selvam (2021)          |\n| Nereis virens           |           32.31 |      49.04 |            2.67 | Bharath et al. (2021)  |\n| Perinereis cultrifera   |           11.99 |      53.62 |           17.53 | Bharath et al. (2021)  |\n| Perinereis quatrefagesi |           24.08 |      49.32 |           24.61 | Selvam (2021)          |",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 368,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0007",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00014",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00015",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00014",
+          "start": 0,
+          "end": 791
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00015",
+          "start": 0,
+          "end": 476
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00016",
+          "start": 0,
+          "end": 660
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00016",
+          "start": 660,
+          "end": 1450
+        }
+      ],
+      "section_path": [
+        "Introduction"
+      ],
+      "type": "text",
+      "text": "Introduction\n\n2025). The authors presume that the species likely ingests sediment without targeting specific compounds (Engel et al. 2023). However, the feeding could also depend on the choices the animals have. An understanding of the feeding ecology is essential when cultivating the organisms for their potential use as feed stuff, since their nutritional composition likely depends on their diet (Asghari et al. 2017; Wibowo et al. 2020). The choice of diet further contributes essentially to the sustainability of the production of the polychaetes. Therefore, we chose plant-based feed options as treatments for the feeding experiments in order to evaluate the potential of Eurythoe spp. to upcycle plantderived nutrients as well as their ability to utilize plant-based feed for growth.\n\nIntroduction\n\nIn order to be able to make statements about the utilisation potential of Eurythoe spp., the body composition has to be assessed first. Currently, not much is known about the composition of Eurythoe in general and the species complex of E. complanata especially. However, literature data show that for most polychaete species proteins make up the largest part of the body composition with ~ 50-60% dry weight (DW), followed by lipids and carbohydrates (Table 1).\n\nIntroduction\n\nThis study aims to analyse the utilisation potential of Eurythoe spp. as fish feed in aquaculture, and to provide a basis to link the species' composition with their feeding. Hence, it introduces (1) a reliable and reproducible protocol for measuring lipid, protein and carbohydrate concentrations of polychaetes, adapted for the quantification of Eurythoe spp. (2) The method is then applied to the population thriving at the aquaculture facilities of Leibniz Centre for Tropical Marine Research (ZMT) in Bremen for decades. Distinction was made between two kinds of Eurythoe, as well as between male and female individuals of the larger group. We hypothesize that the different sexes and sizes will exhibit differences in the proximate composition due to their requirements for gamete production (sexual dimorphism) and potentially different target food sources. (3) In a long-term laboratory experiment, the species' growth and composition were linked with three different food items. Observations regarding fragmentation of the species contribute to a basic understanding for establishment of a potential aquaculture of the organisms. Based on recent studies (Engel et al. 2023, Pérez-Posada et al. 2025), we hypothesize that E. complanata will be able to use the plant-derived nutrients for growth, but that commercial pellets, used as a control, will result in higher specific growth rates (SGRs), due to the easier digestibility.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 568,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0006"
+      ],
+      "table_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0006"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00017",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00017",
+          "start": 0,
+          "end": 1080
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00018",
+          "start": 0,
+          "end": 946
+        }
+      ],
+      "section_path": [
+        "Biomass and cultivation of Eurythoe spp."
+      ],
+      "type": "text",
+      "text": "Biomass and cultivation of Eurythoe spp.\n\nEurythoe spp. were cultivated in a tank with a sediment layer (5-10 cm) connected to a circulation system containing several other organisms (fish, seaweed, molluscs, crustaceans) in the aquaria facilities of the Leibniz Centre for Tropical Marine Research (ZMT; Marine Experimental Ecology, MAREE). The recirculated water was treated through a skimmer, an ultra-violet (UV) tube and biofilter material with nitrifying bacteria. The experimental aquaria were filled with artificial seawater, which was kept at constant temperature (T), salinity ­(S A ) and pH values (T 24.7 ± 0.3 °C; ­S A 34.5 ± 0.1; pH 8.1 ± 0.1) via a heating rod and an automatic refill system. Approximately one third of the system water was replaced weekly. Worms were fed mainly with commercial pellets usually used for herbivores (Marine Grazer mini, Vitalis Aquatic Nutrition, Thorne, UK). The pellets sank to the floor after feeding and worms were observed to flock around and consume them. Hence, these pellets were used as a control in the feeding experiment.\n\nBiomass and cultivation of Eurythoe spp.\n\nTo identify the polychaete species in the aquaria at ZMT, DNA was extracted from a large and a small polychaete specimen using a DNA extraction kit (Monarch Spin gDNA Extraction Kit, New England Biolabs GmbH, Germany). The cytochrome oxidase subunit I (COI) was amplified using polymerase chain reactions (PCR), cleaned using a clean-up kit (Monarch Spin PCR & DNA Cleanup Kit, New England Biolads GmbH, Germany) and Sanger sequenced. It could also be concluded from sequence analysis that the larger specimen probably belonged to the species complex Eurythoe complanata. However, the smaller polychaete showed significant deviations in the COI sequence and could therefore not be assigned to the species complex of Eurythoe complanata with certainty. For this reason, in the following the larger species is referred to as Eurythoe cf. complanata (spec. 1) and the smaller as Eurythoe (spec. 2) (Fig. 1).",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 497,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0009"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0009"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00019",
+          "start": 0,
+          "end": 299
+        }
+      ],
+      "section_path": [
+        "Biomass and cultivation of Eurythoe spp."
+      ],
+      "type": "caption",
+      "text": "Biomass and cultivation of Eurythoe spp.\n\nFig. 1 Polychaetes in the aquaria at the Leibniz Centre for Tropical Marine Research (ZMT). Depicted is an individual of the bigger species (Eurythoe spec. 1, male, blue arrow) and several individuals of the smaller species (Eurythoe spec. 2, orange arrows)",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 83,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0008",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0023"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00020",
+          "start": 0,
+          "end": 762
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00020",
+          "start": 762,
+          "end": 1655
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "text",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nFor determination of potential differences in the lipid, carbohydrate and protein composition of spec. 1 male and female, as well as spec. 2 organisms, four polychaetes of each group were isolated in glass jars (1 L) set-up in a constant climate room (25 °C) of the biology lab at ZMT Bremen for two weeks (Fig. 2). The jars were equipped with a bubble stone with aeration, two PVC tubes attached with a cable tie to provide a place for the animals to hide and a cover for the jar. A LED lamp (Aquaillumination, Hydra, Germany, 12:12 dark:light cycle at ~ 50 µmol ­photons -2 ­s -1 ) was positioned above the jars and the overall set-up was covered by a wooden framework with black fabric attached. In accordance with the crepuscular/nocturnal nature of the animals, the light:dark cycle was run contradictory to the sun. This enabled a feeding of the animals during their perceived night time. The animals were fed with pellets (Vitalis Aquatic Nutrition, United Kingdom) until three days before freezing in liquid nitrogen with subsequent storage at - 80 °C. Prior to freezing, the wet weight (WWs) of the worms was taken, after carefully damping them on a tissue. After freezing for at least 24 h, the worms were freeze-dried (Alpha 1-4 LDplus, Martin Christ Gefriertrocknungsanlagen GmbH, Osterode am Harz, Germany). The dry weight (DW) was quantified after the process. The ratio of WW to DW was calculated afterwards. The lipid, protein and carbohydrate measurements were conducted following the protocol described in the \"Homogenisation of biomass\" to \"Total protein content\" sections.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 389,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0012"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00021",
+          "start": 0,
+          "end": 713
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nThe feeding experiment was conducted between February and June 2024 in a similar set-up as described in the \"Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\" section. During the experiment three different food items were fed to four replicates, respectively. Fish pellets that were fed to worms during the pre-culture were used as a control (Vitalis Aquatic Nutrition). Besides, purchased algae used as supplement feed for herbivorous fish was used (Green Marine Algae, Ocean Nutrition, Essen, Belgium), referred to as \"Algae\" in the following. Frozen spinach was used as a plant-based alternative (REWE Bio Blattspinat, REWE Markt GmbH, Köln, Germany), referred to as \"Spinach\".",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 162,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00022",
+          "start": 0,
+          "end": 169
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "caption",
+      "text": "Feeding experiment\n\nFig. 2 Nine of the twelve glass jars used for the isolation of the polychaetes with bubble stones and PVC tubes placed in a constant temperature room",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 36,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0010",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0011"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00023",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00023",
+          "start": 0,
+          "end": 511
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00023",
+          "start": 511,
+          "end": 1080
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00024",
+          "start": 0,
+          "end": 169
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nTwelve individuals of E. spec. 1 were chosen from the stock at ZMT (see \"Biomass and cultivation of Eurythoe spp.\") with an initial weight of 3.43 ± 0.86 g. In this experiment we did not differentiate between sexes. For acclimation, the animals were positioned each in a glass jar on 29.02.24 and kept there until the start of the experiment on 26.03.24, being fed with fish feed pellets (Vitalis Aquatic Nutrition). The worms were starved for six days prior to the start of the experiment. On feeding days, the animals were first weighed (balance: TE214S-0CE, Sartorius AG, Göttingen, Germany) and afterwards fed with one of three respective items, depending on their treatment. Feeding took place ad libitum in a time frame of 4-24 h, by placing the respective food item in the jar. The feeding time differed between days; however, it was kept constant for all the experimental jars. Feeding took place on experiment days 10, 16, 21, 27, 35, 41, 48, 57, 62, 69, 77, 83 and 90. After each feeding period, water was exchanged to remove uneaten feed and faeces.\n\nFeeding experiment\n\nThe specific growth rate (SGR, ­d -1 ) was calculated based on the wet weight of the individual organisms, following the formula (Wang et al. 2019b):",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 333,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00025",
+          "start": 0,
+          "end": 121
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "formula",
+      "text": "Feeding experiment\n\n$$\nS G R ( d ^ { - 1 } ) \\, = \\, ( ( \\ln ( W W _ { t } ) - \\ln ( W W _ { 0 } ) ) / t ) \\quad ( 1 )\n$$",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 58,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00026",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00026",
+          "start": 0,
+          "end": 213
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00027",
+          "start": 0,
+          "end": 551
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nwith ­WW t referring to WW (g) at the respective experimental day and ­WW 0 rereferring to the initial WW (g) at the start if the experiment, so t refers to the respective experimental day (d).\n\nFeeding experiment\n\nDuring the experiment spontaneous fragmentations of the organisms were observed. The SGR was quantified based on the sum of all fragments of the respective replicate. However, when fragmentation happened, the weight and number of the separate fragments was noted. To analyse the mode of fragmentation, the percentage of total weight for each fragment was calculated and the fragments sorted by weight, with 1 being the heaviest and 4 being the lightest (based on WW). Percent of total weight (%) was based on the following formula:",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 158,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00028",
+          "start": 0,
+          "end": 169
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "formula",
+      "text": "Feeding experiment\n\n$$\nP e r c e n t \\, o f \\, t o t a l \\, w e i g h t \\, ( \\% ) \\, = \\, ( 1 0 0 / W W _ { t o t a l } ) * W W _ { f r a g m e n t \\, x } \\quad ( 2 )\n$$",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 85,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00029",
+          "start": 0,
+          "end": 826
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nwith ­WW total referring to the wet weight of the whole individual or rather all fragments and ­WW fragment referring to the WW of the respective fragment. The experiment was conducted over a period of 90 days and on 17.06.24, E. spec. 1 individuals were weighed and frozen for further analysis (n = 4). Prior to this, worms were starved for seven days in order to ensure that their stomachs had been emptied. The worms' WW and DW were taken before freezing (- 80 °C) and freeze-drying (Alpha 1-4 LDplus, Martin Christ Gefriertrocknungsanlagen GmbH, Osterode am Harz, Germany). The ratio of WW to DW was quantified using the sum of all fragments per initial replicate, respectively. The worms' compositions were quantified as described in the \"Homogenisationof biomass\" to \"Total protein content\" sections.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 194,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00030",
+          "start": 0,
+          "end": 600
+        }
+      ],
+      "section_path": [
+        "Homogenisation of biomass"
+      ],
+      "type": "text",
+      "text": "Homogenisation of biomass\n\nFor the proximate analysis fresh polychaetes were frozen in liquid nitrogen. A Ultra-Turrax (T 10 basic ULTRA-TURRAX, IKA-Werke GmbH & CO. KG, Staufen im Breisgau, Germany) was used for homogenization and a 1:20 dilution (w:v) based on the WW was prepared using a sodium phosphate buffer (0.1 M K2HPO4; 0.1 M KH2PO4; pH 7.5). Homogenization was then carried out 6 times for 20 s each at level 4 of the Ultra-Turrax on ice. After homogenization aliquots for total lipid, carbohydrate and total protein content measurements were taken and stored at - 80 °C until further use.",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 174,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00031",
+          "start": 0,
+          "end": 698
+        }
+      ],
+      "section_path": [
+        "Total lipid content"
+      ],
+      "type": "text",
+      "text": "Total lipid content\n\nThe total lipid content was analysed following Bligh and Dyer (1959), with glycerol tripalmitate in chloroform as a standard (concentrations of 0, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 2.4 mg ­mL -1 ). A total of 300 µL of the homogenate obtained from the polychaetes was diluted with 500 µL chloroform, 500 µL methanol and 250 µL ultrapure water before being centrifuged (10 min, room temperature, 1000 g). The lower phase was transferred and diluted 1:2 with chloroform. 500 µL of sulphuric acid was added to the samples before incubation (200 °C, 20 min). After cooling down, 1.5 mL ultrapure water was added to the samples and absorbance was measured at 375 nm (200 µL of sample).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 223,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00032",
+          "start": 0,
+          "end": 676
+        }
+      ],
+      "section_path": [
+        "Carbohydrate content"
+      ],
+      "type": "text",
+      "text": "Carbohydrate content\n\nTotal carbohydrates were measured based on De Coen and Janssen (1997). Glucose in ultrapure water was used as a standard (concentrations of 0, 0.0078, 0.016, 0.032, 0.0625, 0.125, 0.25 mg ­mL -1 ). Trichloroacetic acid (100 µL, 15%) was added to 300 µL homogenate and incubated at - 20 °C for 10 min. The samples were then centrifuged (10 min, 4 °C, 1000 g). The remaining pellet was further used for protein analysis (see \"Carbohydrate content\"). For the measurements, 50 µL phenol and 200 µL sulphuric acid were added to 50 µL of the diluted samples (1:5 with KP buffer) before incubation (30 min., room temperature). Absorbance was measured at 492 nm.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 216,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00033",
+          "start": 0,
+          "end": 635
+        }
+      ],
+      "section_path": [
+        "Total protein content"
+      ],
+      "type": "text",
+      "text": "Total protein content\n\nThe determination of the total protein content was based on Bradford (1976). Bovine serum albumin in ultrapure water was used as a standard (concentrations of 0, 0.0155, 0.0313, 0.0625, 0.125, 0.25, 0.5, 0.75, 1.0 mg ­mL -1 ). The pellet (see \"Total lipid content\") was resuspended in 500 µL NaOH (1 M) and incubated (30 min., 60 °C). pH was adjusted to 6-8 by adding 1.67 N HCl. Afterwards samples were diluted with KP buffer (1:5). After adding 270 µL Bio-Rad Protein Assay Reagent to 30 µL of each sample, they were incubated (30 min, room temperature) in the dark. The absorbance was then measured at 592 nm.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 207,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00034",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00034",
+          "start": 0,
+          "end": 786
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00035",
+          "start": 0,
+          "end": 563
+        }
+      ],
+      "section_path": [
+        "Statistical analyses"
+      ],
+      "type": "text",
+      "text": "Statistical analyses\n\nThe data were analysed using R Studio (R Core Team 2022, R Studio: Integrated Development for R Studio, PBC, Boston, USA, Version 2022.02.1) and packages tidyverse (Wickham 2019), ggplot2 (Wickham et al. 2019a) and dyplr (Wickham et al. 2019b). Outliers were determined using Grubb's test (alpha = 0.05) in a web-based version of GraphPad (https://www.graphpad.com/quickcalcs/grubbs1/). For the comparison of males and females of spec. 1 and individuals of spec. 2, as well as of different feeding treatments on a single day in the feeding experiment, WW to DW ratio after the experimental run and percent of total of fragments, a one-way analysis of variance (one-way ANOVA) was performed with a subsequent post hoc test (TukeyHSD, Honest Significant Difference).\n\nStatistical analyses\n\nHomogeneity and normality assumption were tested using Levene's test and the Shapiro-Wilk test, respectively. When assumptions were not met, a Kruskal-Wallis test and a subsequent post hoc test (Dunn's) were run. Different letters indicate significant differences (alpha = 0.05). The data are presented as mean ± standard deviation (SD) if not indicated differently. For the composition of the worms, the units mg protein/lipid/carbohydrates mg ­DW -1 were used synonymous with % DW. Statistical outputs are presented in Supplements II - XI.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 333,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00036",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00037",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00038",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00036",
+          "start": 0,
+          "end": 687
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00037",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00038",
+          "start": 0,
+          "end": 224
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00039",
+          "start": 0,
+          "end": 463
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "text",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nThe two different species could be distinguished by their size. Additionally, spec. 2 showed a slightly different colour pattern. They had a dark line in the middle of their dorsal side, which was missing in the first and last quarters of spec. 1. Under the blue lights of the aquaria, the different sexes in spec. 1 could be distinguished according to Kudenov (1974), with the females showing a pinkish and the males a whitish colouration, especially at the posterior quarter of the body. However, with the lighting that was used for taking photos, the males of spec. 1 appeared greyer and darker than the females (Fig. 1).\n\nComparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nOverall, the values of the lipid, carbohydrates and protein ranged between 7 and 13% of the dry weight (DW), 3 and 10% DW and 27 and 37% DW, respectively.\n\nComparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nAll sexes of spec. 1 (female: 3.85 ± 0.15, male: 4.25 ± 0.09), as well as spec. 2 (4.33 ± 0.91) showed similar ratios of WW to DW ­(Chi 2 (2) = 5.12, p = 0.077).\n\nComparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nThe mean lipid concentration of spec. 2 (0.108 ± 0.02 mg lipid mg ­DW -1 ) was significantly (F(9,2) = 4.998, p < 0.05) higher compared to the male polychaetes of spec. 1 (0.077 ± 0.006 mg lipid mg ­DW -1 ; Fig. 3A). Even though the sex did not have a significant impact on the lipid content of spec. 1, there was a trend of higher values for the females (0.09 ± 0.011 mg lipid mg ­DW -1 , Fig. 3 A).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 474,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0009",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0026"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0009",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0026"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00040",
+          "start": 0,
+          "end": 714
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "text",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nThe protein content between the sexes of spec. 1 was similar (spec 1 female: 0.323 ± 0.036 mg protein mg ­DW -1 and male: 0.314 ± 0.018 mg protein mg ­DW -1 ) with significantly ­(Chi 2 (2) = 7.54, p < 0.05) lower values for spec. 2 (0.279 ± 0.003 mg protein mg ­DW -1 , Fig. 3B) compared to the female individuals of spec. 1. The average carbohydrate concentration of the male polychaetes of species spec. 1 (0.089 ± 0.01 mg carbohydrates mg ­DW -1 ) was significantly higher (F(9,2) = 14.27, p < 0.01) compared to the mean of the females (0.046 ± 0.017 mg carbohydrates mg ­DW -1 ) and of species spec. 2 (0.057 ± 0.007 mg carbohydrates mg ­DW -1 ).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 243,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00041",
+          "start": 0,
+          "end": 569
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00041",
+          "start": 569,
+          "end": 968
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nPolychaetes of all treatments lost weight during the acclimation phase, indicated by negative SGRs at the start of the experiment (Fig. 4A). E. spec. 1 of the control increased slightly in their growth over 90 days (Fig. 4A), compared to worms fed with spinach and algae that overall lost weight. Spec. 1 fed with algae showed the significantly lowest SGRs on experimental day 48 (F(9,2) = 12.89, p < 0.01). However, decreasing SGRs of worms fed with spinach resulted in similar rates with values of algae-fed animals from day 57 onwards (Fig. 4A). At the end of the experiment, the Control showed a positive SGR (0.0011 ± 0.0007 ­day -1 ) and significantly higher means (F(9,2) = 23.56, p < 0.001), than those treatments fed with spinach (- 0.0040 ± 0.0007 ­d -1 ) and algae (- 0.0052 ± 0.0022 ­d -1 ). The ratio of WW to DW was similar across all treatments (Control 3.7 ± 0.17, Algae 3.90 ± 0.14, Spinach 3.92 ± 0.05; F(9,2) = 2.349, p = 0.151).",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 311,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0026"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00042",
+          "start": 0,
+          "end": 834
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "caption",
+      "text": "Feeding experiment\n\nFig. 3 Lipid (A), protein (B), and carbohydrate (C) concentrations (mg component per mg dry weight (DW)) for females (F) and males (M) of Eurythoe spec. 1 and spec. 2, respectively (n = 4). Individual values are represented by dots. The horizontal line in the boxplot represents the median and the box the interquartile range, with the upper end of the box at the 3rd quartile and the lower end at the 1 st quartile. The vertical lines indicate the range of measured concentrations. A single point outside this range represents an outlier. Significant differences are marked with different letters based on a one-way ANOVA (carbohydrates, lipids) or a Kruskal-Wallis test (protein) (alpha = 0.05). To avoid overlap of data points a small amount of noise was added to each point using the jitter function in RStudio",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 203,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0023",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0025",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0027"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00043",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00043",
+          "start": 0,
+          "end": 552
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00044",
+          "start": 0,
+          "end": 530
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00044",
+          "start": 530,
+          "end": 1065
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00044",
+          "start": 1065,
+          "end": 1916
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nIndividuals of spec. 1 fragmented throughout the experimental run. One specimen of spec. 1 already fragmented during the acclimation phase explaining the initial fragment size of five instead of four for feeding treatment Algae (Fig. 4B). Two individuals of spec. 1 of the Control were found on the 27th experimental day to have fragmented in two and three pieces, respectively, leading to overall seven fragments in this treatment. Worms of treatment Algae fragmented on day 69, when one organism separated in two pieces (Fig. 4B).\n\nFeeding experiment\n\nAfter 90 days all individuals of spec. 1 fragmented at least into two pieces, with the exception of one individual of the treatment Algae (Fig. 4B). At the end of the experiment spec. 1 fed with spinach had in sum the highest number of fragments (14), followed by those of treatments Control (13) and Algae (10). However, the distribution of fragments between replicates showed a different trend, indicated by the means of the respective group (Spinach: 3.50 ± 0.58, Control: 3.25 ± 1.26, Algae: 2.50 ± 1.29). The first fragmentation into two fragments (5 worms), followed by fragmentation into 3 pieces (3 worms) and four pieces (2 worms, Fig. 5). In case of two pieces, one fragment showed a significantly higher percentage of the total weight with values around 55-75%, compared to the smaller one (F(8,1) = 47.89, p < 0.001, Fig. 5). In case of fragmentation Fig. 4 A Specific growth rate (SGR, ­d -1 ) of Eurythoe cf. complanata (spec. 1) over a feeding experiment of 90 days with treatments Control (commercial pellet), Algae and Spinach. Organisms were fed with the respective feeding treatment on days indicated on x-axis with prior acclimation under feeding with fish pellets. SGRs are based on wet weight (WW) of worms at the start of the experiment and the respective measurement day. SGRs of the initial day are based on the start of the acclimation phase. Data are presented as mean ± standard deviation with n = 4. Different letters indicate significant differences based on a one-way ANOVA with Tukey's HSD post hoc test (alpha = 0.05). The grey dashed line indicates a SGR of 0. B Sum of fragments of the similar experiment. Data are presented as sum of the fragments with an initial count of one worm per replicate per treatment. The grey dashed line indicates the initial of four fragments, with one individual of treatment Algae already fragmented during the acclimation period",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 586,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0026",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00045",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00045",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00046",
+          "start": 0,
+          "end": 578
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\ninto three pieces, one fragment showed a significantly larger weight, relative to the other two (Fig. 5, F(6,2) = 119.9, p < 0.001, Fig. 5).\n\nFeeding experiment\n\nThe lipid and protein content of E. spec. 1 was similar between different feeding treatments (Control: 0.086 ± 0.019; Algae: 0.061 ± 0.015, Spinach: 0.076 ± 0.012 mg lipid ­mg -1 DW; Control: 0.318 ± 0.022, Algae: 0.278 ± 0.094, Spinach: 0.311 ± 0.071 mg protein ­mg -1 DW, Fig. 6A, B). The treatment Control showed significantly (F(9,2) = 12.13, p < 0.001, Fig. 6C) higher values of carbohydrates (0.045 ± 0.008 mg carbohydrates ­mg -1 DW), compared to means of the other treatments (Algae: 0.021 ± 0.011, Spinach: 0.020 ± 0.004 mg carbohydrates ­mg -1 DW).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 265,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00047",
+          "start": 0,
+          "end": 980
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nThe aim of this research was to link the species' composition with their feeding patterns in order to provide a basis for the species' targeted cultivation and their use in the context of aquaculture. Overall, the quantified compositions of E. cf. complanata (spec. 1) and Eurythoe spec. 2 were at the lower range of other polychaete species following the typical pattern of macronutrient composition (Wang et al. 2019b; Selvam 2021; Bharath et al. 2021, Table 1). However, protein concentrations quantified in this study were considerably below the reported range for other polychaetes and only a smaller proportion of the DW could be broken down in this study compared to the previously cited studies (Table 1). This might be explained by variations between protocols, as well as Eurythoes' high proportion of inorganic material due to its particularly large number of bristles, which are mainly made up of calcium carbonate and apatite clusters (Righi et al. 2021).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 227,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0006"
+      ],
+      "table_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0006"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00048",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00048",
+          "start": 0,
+          "end": 1037
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00049",
+          "start": 0,
+          "end": 64
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "text",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nThe results confirmed the hypothesis that the species composition differs between sexes and between spec. 1 and spec. 2. The sexes of the species spec. 1 were differentiated based on Kudenov (1974) using the described different colourations. In contrast to Kudenov (1974), who reported that mainly the dorsolateral, interramal and ventral sides should be coloured-in both male and female polychaetes-the clearest colourations were found on the dorsal side of the posterior quarter. In general, colour differences between the sexes are known in some polychaete species. Male polychaetes are usually whitish and the females pink to reddish in colour (Simon 1967; Pernet 2000; Chatelain et al. 2008), which is due to the different gametes developed in the tissue of the coelom and gut. While Chatelain et al. (2008) also observed reddish-coloured female individuals, the male polychaetes of the species N. virens were dark-coloured, similarly to the observations in this study.\n\nComparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\n▸",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 270,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00050",
+          "start": 0,
+          "end": 877
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00050",
+          "start": 877,
+          "end": 1676
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00050",
+          "start": 1676,
+          "end": 2428
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "text",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nTo the best of our knowledge, this study investigated the compositional differences between the sexes in polychaetes for the first time. Aligning with our expectations we found some form of sexual dimorphism regarding the proximate composition in spec. 1, which might be explained by behavioural differences or more likely by the different requirements of gamete production. Female individuals often require lipids for oocyte production and therefore have correspondingly higher lipid reserves (Giese 1966; Pocock et al. 1971; Kudenov 1974). In addition, the highest lipid concentrations within polychaetes have been found in oocytes (Giese 1966; Pocock et al. 1971; Lee et al. 2005; Schenk et al. 2006), which could relate to the trend of higher lipid concentrations in females of spec. 1, compared to the males. Additionally, we were also able to show the hypothesized different proximate composition of spec. 2, probably as a result of different feeding habits. Spec. 2 could naturally be subject to higher predation pressure due to its smaller size, potentially resulting in a higher stress level and lipid accumulation for adequate energy reserves. The largest proportion of protein mass is accounted for by proteins that form muscles and perform structural functions (Adams 1978; Hooper and Thuma 2005; Righi et al. 2021). Therefore, the protein concentration appears to be biologically robust, which explains similar concentrations between sexes of spec. 1. The trend of higher carbohydrate and lower protein concentrations in spec. 2 could be due to different feeding habits or energy storage mechanisms. Besides, significantly highest carbohydrate concentrations of male polychaetes of species spec. 1 could be explained by different feeding strategies or the need for quickly available energy for possible fights or general competitive advantages. This kind of competition among males has already been demonstrated for some species of polychaetes (Premoli and Sella 1995). Further studies could be conducted to verify the reported differences between the sexes and further link them to the hypothesised biological functions. Additionally, future assessments of detailed fatty acid and amino acid profiles could refine the understanding of those nutritional differences and support a more complete evaluation of their suitability as feed protein resources.",
+      "page_numbers": [
+        11,
+        12,
+        13
+      ],
+      "token_count": 491,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00051"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00051",
+          "start": 0,
+          "end": 745
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "caption",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nFig. 5 Percent of total weight (%) of fragments (sorted by wet weight, WW) at first fragmentation of Eurythoe cf. complanata (spec. 1) independently of experimental day. The groups are differentiated by the number of fragments that worms were found to have after first fragmentation. Data are presented as mean ± standard deviation, SD (n = 2-5). Different letters indicate significant differences based on one-way ANOVA with Tukey's HSD post hoc test (alpha = 0.05). For one group no statistical test was conducted, because of the low number of replicates (n = 2). To avoid overlap of data points a small amount of noise was added to each point using the jitter function in RStudio",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 174,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0027",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0028",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0031",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00052",
+          "start": 0,
+          "end": 853
+        }
+      ],
+      "section_path": [
+        "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2"
+      ],
+      "type": "caption",
+      "text": "Comparative nutrient analysis of Eurythoe spec. 1 and spec. 2\n\nFig. 6 Lipid (A), protein (B) and carbohydrate (C) concentrations (mg component ­mg -1 dry weight (DW)) of Eurythoe cf. complanata (spec.1) fed over 90 days with different feeding treatments (Control, Algae, Spinach, n = 4). Individual values are represented by dots. The horizontal line in the boxplot represents the median and the box the interquartile range, with the upper end of the box at the 3rd quartile and the lower end at the 1 st quartile. The vertical lines indicate the range of measured concentrations. A single point outside this range represents an outlier. Significant differences are marked with different letters based on a one-way ANOVA (alpha = 0.05). To avoid overlap of data points a small amount of noise was added to each point using the jitter function in RStudio",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 207,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00053",
+          "start": 0,
+          "end": 637
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00053",
+          "start": 637,
+          "end": 1524
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00053",
+          "start": 1524,
+          "end": 2128
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00053",
+          "start": 2128,
+          "end": 2651
+        }
+      ],
+      "section_path": [
+        "Feeding experiment"
+      ],
+      "type": "text",
+      "text": "Feeding experiment\n\nThe long-term laboratory experiment was designed to increase the understanding of the basic feeding ecology and biology of E. cf. complanata (spec. 1) and to draw conclusions for the practical application of targeted cultivation. The hypothesis that spec. 1 will be able to use the plant-derived nutrients for growth, but that pellets will result in higher specific growth rates (SGRs), can be partially confirmed. The SGRs in this experiment were considerably lower than those reported, e.g. from polychaete H. diversicolor, ranging from 0.0025 to 0.058 ­d -1 (Bischoff 2007; Pajand et al. 2017; Wang et al. 2019b). Significantly higher SGRs of spec. 1 from the Control treatment compared to those fed with spinach and algae might have occurred, because the diets were not designed isoenergetic and pellets containing fish and fish by-products are energy-denser than plant-based Algae and Spinach feed (Supplements XII). The different feed was offered for at least four hours, which should have been enough time for polychaetes to prey on the items, considering that Pardo and Amaral (2005) found the species to detect fish pieces within 5 min. However, the absence of sediment in the experimental set-up could have influenced the feeding choices of the worms, considering that Engel et al. (2023) reported fatty acid and isotopic markers indicating a predominately herbivorous or omnivorous diet that polychaetes might have ingested dominantly non-selectively through the sediment (Engel et al. 2023). Future experiments could consider the effect of the surrounding on the feeding strategies of E. complanata. Even though the observed spontaneous fragmentation throughout the experiment seems to be typical behaviour for the species complex (Pardo and Amaral 2005), the effect on the nutrient uptake of the species is likely immense. After fragmentation one piece of the worm relies on the energy reserves until the anterior part is regenerated (Yáñez-Rivera and Méndez 2014; Toso et al. 2024). Therefore, the fragmentation rate could have led to the low or rather negative growth rates in the experiment. Interestingly, the size of the individual fragments, expressed as percent of total weight (%) seemed to be depending on the number of fragments that the worm disintegrated into (Fig. 5). There could be a connection between the size of the fragment and whether this was the anterior or posterior piece, bearing important information for utilisation in aquaculture. However, since the animals were not checked daily for potential new fragmentations, it cannot be ruled out, that the animals were fragmenting in several steps.",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 572,
+      "related_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0032"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00054",
+          "start": 0,
+          "end": 643
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00054",
+          "start": 643,
+          "end": 1480
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00054",
+          "start": 1480,
+          "end": 2243
+        }
+      ],
+      "section_path": [
+        "Implications for the aquaculture sector"
+      ],
+      "type": "text",
+      "text": "Implications for the aquaculture sector\n\nPolychaetes have great potential as an alternative to fish meal in fish feed. The high protein content of up to 37% DW of both Eurythoe species demonstrated in this study makes them a promising option for this purpose. Compared to other promising alternative sources for fish feed, Eurythoe spp. fall in the lower range of resources like microalgae (3-80% protein, Ahmad et al. 2022) or the black soldier fly (32-53% protein, Lu et al. 2022) regarding their protein content. Even though, direct comparisons should be taken with care, since the composition of macronutrients depends on several factors. However, this highlights the huge utilisation potential of efficiently producing high-quality protein using low-cost feed. Since the highest protein concentrations were found in polychaetes of the species Eurythoe spec. 1, those seem to be the best option. However, additional analyses of the fatty acid and amino acid composition would be necessary for further recommendations. E. cf. complanata could be a particularly suitable candidate due to the easy cultivation already observed at ZMT. Both the fact that E. cf. complanata is omnivorous and its high habitat diversity could be an additional advantage, as it is well known that the composition of polychaetes, especially that of the fatty acids, can be manipulated by the feed and the substrate on which they are kept (Asghari et al. 2017; Pajand et al. 2020; Wibowo et al. 2020). Accordingly, the respective components could be adjusted depending on the intended area of application. In addition, the significant differences observed between the feeding groups (Fig. 4A) could be utilize to tailor the feed composition according to specific applications. The fragmentation of E. cf. complanata in the context of aquaculture could lead to decreases in biomass accumulation, since one fragment is unable to feed until the development of a new anterior. Therefore, triggers for fragmentation need to be investigated further in order to keep the fragmentation rates low. On the other hand, this behaviour could make reproductive efforts during cultivation obsolete. In order to decide for the most efficient strategy, further research is required.",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "token_count": 471,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00055",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00056"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00055",
+          "start": 0,
+          "end": 739
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00055",
+          "start": 739,
+          "end": 1117
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00056",
+          "start": 0,
+          "end": 1109
+        }
+      ],
+      "section_path": [
+        "Implications for the aquaculture sector"
+      ],
+      "type": "text",
+      "text": "Implications for the aquaculture sector\n\nBesides, the polychaetes could be used to upcycle waste or low-value feed. For example, Nederlof et al. (2019) were able to detect high concentrations of polyunsaturated fatty acids in polychaetes that were fed with feed only containing low concentrations of these. In addition, synthesis pathways for valuable fatty acids in polychaetes are known (Olive et al. 2009; Pairohakul et al. 2021, Villena-Rodríguez et al. 2025). Furthermore, Anglade et al. (2024) were able to retrace the nutrient uptake of Hediste diversicolor fed smolt sludge and found that the polychaetes could efficiently take up nutrients for growth, validating similar previous results (Wang et al. 2019a; Anglade et al. 2023). An integrated aquaculture approach promises efficient biomass production of polychaetes that can later be used as a high-value aquaculture feed resource, hence contributing to an increase in aquaculture (or production) income. In case of E. cf. complanata, a fast accumulation of biomass in an integrated multi-trophic aquaculture system (IMTA) could already be observed at ZMT.\n\nImplications for the aquaculture sector\n\nHowever, there are still hurdles in the use of polychaetes as animal feed. First of all, polychaetes are known to accumulate harmful substances (Méndez and Páez-Osuna 1998; Roveta et al. 2021; Watson et al. 2024), which is why a controlled rearing of the animals would be essential. In addition, due to the presence of complanin the bristles of E.cf. complanata would have to be removed before further processing. In future studies, controlled feeding trials with aquaculture species could investigate how the inclusion of E. complanata in formulated diets affects growth performance, feed efficiency, and overall animal health, thereby clarifying its practical role as a feed ingredient. Once both the practical and biological aspects are better understood, polychaetes could be a valuable source of protein not only in aquaculture, but also in livestock feed. In case of Eurythoe, some further research focusing on different sexes and the two different (sub)species will have to be carried out before then, for which an important foundation was laid with this study.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 523,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00057",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00058",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00059",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00060",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00061",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00057",
+          "start": 0,
+          "end": 1310
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00058",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00059",
+          "start": 0,
+          "end": 357
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00060",
+          "start": 0,
+          "end": 628
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00061",
+          "start": 0,
+          "end": 78
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00062",
+          "start": 0,
+          "end": 172
+        }
+      ],
+      "section_path": [
+        "Conclusion"
+      ],
+      "type": "text",
+      "text": "Conclusion\n\nThe proximate composition of Eurythoe spp., as well as the comparably easy cultivation and the promising application in multi-trophic set-ups support the high potential of these organisms for the aquaculture feed sector. Two species of Eurythoe spp. were identified visually distinguishable by their size. Male organisms of the larger sized species E. cf. complanata showed significantly higher content of carbohydrates, compared to the females. The differences in composition between the sexes of the larger species suggest that organisms can be chosen based on the needs for the specific feed. The feeding experiment run with E. cf. complanata showed that feeding with commercially available pellets led to higher SGR, compared to spinach and algae. However, a deeper understanding of the fragmentation and feeding behaviour of the species is required in order to reliably cultivate the worms in a controlled environment on a larger scale and with sustainable feedstuff. Additionally, further validations of our results as well as additional studies investigating the species detailed composition as well as their application potential are warranted. The presented adapted protocol to quantify protein, lipid and carbohydrate content of Eurythoe spp. will support further research in this regard.\n\nConclusion\n\nSupplementary Information The online version contains supplementary material available at https://doi. org/10.1007/s10499-025-02407-9.\n\nConclusion\n\nAcknowledgements The authors were happy to receive financial support from the core budget of ZMT (inhouse funding Recycling 8907). The authors thank PD Dr. Ekin Tilic (Senckenberg Research Institute and Natural History Museum, Head of Section-Marine Invertebrates II) for the support with the interpretation of the sequence data of Eurythoe spp.\n\nConclusion\n\nAuthor contributions Arne Valentin Heydtmann: conceptualization, methodology, formal analysis, investigation, data curation, writing-original draft, visualisation; Constanze von Waldthausen: conceptualization, methodology, investigation, resources, writing-review and editing; Sabine Keuter: methodology, investigation, writing-review and editing; Andreas Kunzmann: conceptualization, writing-review and editing, supervision, project administration, funding acquisition; Lara Stuthmann: conceptualization, methodology, formal analysis, investigation, data curation, writing-original draft, visualisation, supervision\n\nConclusion\n\nFunding Open Access funding enabled and organized by Projekt DEAL.\n\nConclusion\n\nData availability The data were uploaded to Open Science Framework and can be accessed via the website at https://doi.org/https://doi.org/10.17605/OSF.IO/S4ANG.",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 522,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00063",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00064"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00063",
+          "start": 0,
+          "end": 77
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00064",
+          "start": 0,
+          "end": 864
+        }
+      ],
+      "section_path": [
+        "Declarations"
+      ],
+      "type": "text",
+      "text": "Declarations\n\nCompeting interests The authors declare no competing interests.\n\nDeclarations\n\nOpen Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 175,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00065",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00066",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00067",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00068",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00069",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00070",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00071"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00065",
+          "start": 0,
+          "end": 203
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00066",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00067",
+          "start": 0,
+          "end": 292
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00068",
+          "start": 0,
+          "end": 298
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00069",
+          "start": 0,
+          "end": 294
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00070",
+          "start": 0,
+          "end": 260
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00071",
+          "start": 0,
+          "end": 224
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAdams E (1978) Invertebrate collagens: marked differences from vertebrate collagens appear in only a few invertebrate groups. Science 202(4368):591-598. https://doi.org/10.1126/science.212833\n\nReferences\n\nAhmad A, Hassan SW, Banat F (2022) An overview of microalgae biomass as a sustainable aquaculture feed ingredient: food security and circular economy. Bioengineered 13(4):9521-9547. https://doi.org/ 10.1080/21655979.2022.2061148\n\nReferences\n\nAnglade I, Dahl TH, Kristensen BSB, Hagemann A, Malzahn AM, Reitan KI (2023) Biochemical composition of Hediste diversicolor (OF Müller 1776) (Annelida: Nereidae) reared on different types of aquaculture sludge. Front Mar Sci 10:1197052. https://doi.org/10.3389/fmars.2023.1197052\n\nReferences\n\nAnglade I, Sæther HOE, Hagemann A, Reitan KI, Malzahn AM (2024) Nutrient upcycling and flows of carbon, nitrogen, and phosphorus in Hediste diversicolor (OF Müller, 1776) (Annelida: Nereididae) fed aquaculture sludge. Front Mar Sci 11:1458426. https://doi.org/10.3389/fmars.2024.1458426\n\nReferences\n\nArias A, Barroso R, Anadón N, Paiva PC (2013) On the occurrence of the fireworm Eurythoe complanata complex (Annelida, Amphinomidae) in the Mediterranean Sea with an updated revision of the alien Mediterranean amphinomids. ZooKeys 337:19-33. https://doi.org/10.3897/zookeys.337.5811\n\nReferences\n\nAsghari S, Salarzadeh AR, Rohani K, Yahyavi M, Mohammadizadeh F (2017) Fatty acid profile of wild and farmed sandworms, Perinereis nuntia, in the Coast of Bandar Abbas, Iran. Turk J Fish Aquat Sci 17:1049-1053. https://doi.org/10.4194/1303-2712-v17\n\nReferences\n\nBharath J, Priya A, Stella C (2021) A comparative study on the nutritional value of three polychaete species used in shrimp aquaculture. Sustain Agri Food Env Res 9(4). https://doi.org/10.7770/safer-v0n0-art21 88",
+      "page_numbers": [
+        16,
+        17
+      ],
+      "token_count": 596,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00072",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00073",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00074",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00075",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00076",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00077",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00078",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00072",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00073",
+          "start": 0,
+          "end": 245
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00074",
+          "start": 0,
+          "end": 252
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00075",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00076",
+          "start": 0,
+          "end": 335
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00077",
+          "start": 0,
+          "end": 163
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00078",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00079",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nBischoff, AA (2007) Solid waste reduction of closed recirculated aquaculture systems by secondary culture of detritivorous organisms. PhD-Thesis at the leibniz-institute of marine sciences, Kiel, Germany, p 26\n\nReferences\n\nBrown N, Eddy S, Plaud S (2011) Utilization of waste from a marine recirculating fish culture system as a feed source for the polychaete worm, Nereis virens. Aquaculture 322:177-183. https://doi.org/10. 1016/j.aquaculture.2011.09.017\n\nReferences\n\nChatelain ÉH, Breton S, Lemieux H, Blier PU (2008) Epitoky in Nereis (Neanthes) virens (Polychaeta: Nereididae): a story about sex and death. Comp Biochem Physiol B Biochem Mol Biol 149(1):202-208. https://doi.org/10.1016/j.cbpb.2007.09.006\n\nReferences\n\nCole VJ, Chick RC, Hutchings PA (2018) A review of global fisheries for polychaete worms as a resource for recreational fishers: diversity, sustainability and research needs. Rev Fish Biol Fish 28:543-565. https://doi.org/10.1007/s11160-018-9523-4\n\nReferences\n\nEngel et al. 2023: Engel N, Aguado MT, Maraun M (2023) Trophic ecology of three marine polychaete species: Evidence from laboratory experiments using stable isotope (15N, 13C), fatty acid (NLFA) analyses, and C and N stoichiometry. Marine Environmental Research, 185, 105878.https://doi.org/10. 1016/j.marenvres.2023.105878\n\nReferences\n\nDíaz-Castañeda V, Reish D (2009) Polychaetes in environmental studies. Annelids in Modern Biology 7:203-227. https://doi.org/10.1002/9780470455203.ch11\n\nReferences\n\nDorgham MM, Hamdy R, Hassan H, Atta MM (2015) Biochemical composition of the nereidid Perinereis cultrifera from the Egyptian Mediterranean Coast. Rev Biol Mar Oceanogr 50(3):535-543. https://doi. org/10.4067/S0718-19572015000400011\n\nReferences\n\nGBIF.org (27 August 2025) GBIF occurrence download. https://doi.org/10.15468/dl.5evbfc",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 580,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00080",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00081",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00082",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00083",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00084",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00085",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00086"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00080",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00081",
+          "start": 0,
+          "end": 168
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00082",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00083",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00084",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00085",
+          "start": 0,
+          "end": 360
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00086",
+          "start": 0,
+          "end": 247
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nGiese AC (1966) Lipids in the economy of marine invertebrates. Physiol Rev 46(2):244-298. https://doi. org/10.1152/physrev.1966.46.2.244\n\nReferences\n\nHooper SL, Thuma JB (2005) Invertebrate muscles: muscle specific genes and proteins. Physiol Rev 85(3):1001-1060. https://doi.org/10.1152/physrev.00019.2004\n\nReferences\n\nJerónimo D, Lillebø AI, Maciel E, Domingues MRM, Cremades J, Calado R (2021) Unravelling the fatty acid profiles of different polychaete species cultured under integrated multi-trophic aquaculture (IMTA). Sci Rep 11(1):10812. https://doi.org/10.1038/s41598-021-90185-8\n\nReferences\n\nKudenov JD (1974) The reproductive biology of Eurythoe complanata (Pallas, 1766), (Polychaeta: Amphinomidae). PhD thesis, The University of Arizona, Tucson, AZ, USA,128 pp\n\nReferences\n\nLee RF, Walker A, Reish DJ (2005) Characterization of lipovitellin in eggs of the polychaete Neanthes arenaceodentata. Comp Biochem Physiol B Biochem Mol Biol 140(3):381-386. https://doi.org/10.1016/j. cbpc.2004.11.002\n\nReferences\n\nLu S, Taethaisong N, Meethip W, Surakhunthod J, Sinpru B, Sroichak T, Archa P, Thongpea S, Paengkoum S, Purba RAP, Paengkoum P (2022) Nutritional composition of black soldier fly larvae (Hermetia illucens L.) and its potential uses as alternative protein sources in animal diets: a review. Insects 13(9):831. https://doi.org/10.3390/insects13090831\n\nReferences\n\nMéndez N, Páez-Osuna F (1998) Trace metals in two populations of the fireworm Eurythoe complanata from Mazatlan Bay: effect of body size on concentrations. Environ Pollut 102(2-3):279-285. https:// doi.org/10.1016/S0269-7491(98)00061-X",
+      "page_numbers": [
+        17
+      ],
+      "token_count": 548,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00087",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00088",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00089",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00090",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00091",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00092"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00087",
+          "start": 0,
+          "end": 284
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00088",
+          "start": 0,
+          "end": 252
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00089",
+          "start": 0,
+          "end": 224
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00090",
+          "start": 0,
+          "end": 301
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00091",
+          "start": 0,
+          "end": 258
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00092",
+          "start": 0,
+          "end": 252
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nMüller MC, Berenzen A, Westheide W (2003) Experiments on anterior regeneration in Eurythoe complanata (\"Polychaeta\", Amphinomidae): reconfiguration of the nervous system and its function for regeneration. Zoomorphology 122:95-103. https://doi.org/10.1007/s00435-003-0073-4\n\nReferences\n\nNakamura K, Tachikawa Y, Kitamura M, Ohno O, Suganuma M, Uemura D (2008) Complanine, an inflammation-inducing substance isolated from the marine fireworm Eurythoe complanata. Org Biomol Chem 6(12):2058-2060. https://doi.org/10.1039/B803107J\n\nReferences\n\nNederlof MA (2022) Integrated multi-trophic aquaculture: nutrient retention efficiency and valorisation of waste nutrients. PhD thesis, Wageningen University and Research, 191 pp. https://doi.org/10.18174/ 564056\n\nReferences\n\nNederlof MA, Jansen HM, Dahlgren TG, Fang J, Meier S, Ivind Strand A, Sveier H, Verdegem MCJ, Smaal AC (2019) Application of polychaetes in (de) coupled integrated aquaculture: production of a highquality marine resource. Aquac Environ Interact 11:221-237. https://doi.org/10.3354/aei00309\n\nReferences\n\nOlive PJ, Duangchinda T, Ashforth E, Craig S, Ward AC, Davies SJ (2009) Net gain of long-chain polyunsaturated fatty acids (PUFA) in a lugworm Arenicola marina bioturbated mesocosm. Mar Ecol Prog Ser 387:223-239. https://doi.org/10.3354/meps08088\n\nReferences\n\nPairohakul S, Olive PJ, Bentley MG, Caldwell GS (2021) Trophic upgrading of long-chain polyunsaturated fatty acids by polychaetes: a stable isotope approach using Alitta virens. Mar Biol 168:1-13. https:// doi.org/10.1007/s00227-021-03874-3",
+      "page_numbers": [
+        17,
+        18
+      ],
+      "token_count": 494,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00093",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00094",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00095",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00096",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00097",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00098"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00093",
+          "start": 0,
+          "end": 354
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00094",
+          "start": 0,
+          "end": 361
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00095",
+          "start": 0,
+          "end": 286
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00096",
+          "start": 0,
+          "end": 330
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00097",
+          "start": 0,
+          "end": 265
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00098",
+          "start": 0,
+          "end": 193
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPajand ZO, Soltani M, Kamali A, Bahmani M (2020) Growth, survival and fatty acids profile of polychaete, Nereis diversicolor (Müller, 1776) cultured using waste water of great sturgeon, Huso huso (Linnaeus, 1758) at different densities in an integrated farming system. Iran J Fish Sci 19(1):234-247. https://doi. org/10.22092/ijfs.2019.118779\n\nReferences\n\nPan YL, Rodrigues MJ, Pereira CG, Engrola S, Colen R, Mansinhos I, Romano A, Andrade PB, Fernandes F, Custódio L (2021) Exploring the biotechnological value of marine invertebrates: a closer look at the biochemical and antioxidant properties of Sabella spallanzanii and microcosmus squamiger. Animals 11(12):3557. https://doi.org/10.3390/ani11123557\n\nReferences\n\nPanteli N, Kousoulaki K, Antonopoulou E, Carter CG, Nengas I, Henry M, Karapanagiotidis IT, Mente E (2025) Which novel ingredient should be considered the \"holy grail\" for sustainable production of finfish aquafeeds? Rev Aquac 17(1):e12969. https://doi.org/10.1111/raq.12969\n\nReferences\n\nPajand ZO, Soltani M, Bahmani M, Kamali A (2017) The role of polychaete Nereis diversicolor in bioremediation of wastewater and its growth performance and fatty acid composition in an integrated culture system with Huso huso (Linnaeus, 1758). Aquaculture Research, 48(10), 5271-5279. https://doi. org/10.1111/are.13340\n\nReferences\n\nPérez-Posada I, Cabanillas-Terán N, Carrera-Parra LF, Lizcano DJ, Sánchez A (2025) Trophic ecology of Caribbean polychaetes: responses to environmental changes driven by massive Sargassum arrivals. Food Webs. https://doi.org/10.1016/j.fooweb.2025.e00411\n\nReferences\n\nPernet B (2000) Reproduction and development of three symbiotic scale worms (Polychaeta: Polynoidae). Invertebr Biol 119(1):45-57. https://doi.org/10.1111/j.1744-7410.2000.tb00173.x",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 573,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00099",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00100",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00101",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00102",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00103",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00104",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00105",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00099",
+          "start": 0,
+          "end": 226
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00100",
+          "start": 0,
+          "end": 149
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00101",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00102",
+          "start": 0,
+          "end": 263
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00103",
+          "start": 0,
+          "end": 229
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00104",
+          "start": 0,
+          "end": 255
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00105",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00106",
+          "start": 0,
+          "end": 262
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPocock DME, Marsden JR, Hamilton JG (1971) Lipids in an intertidal polychaete and their relation to maturation of the worm. Comp Biochem Physiol A Physiol 39(4):683-697. https://doi.org/10.1016/0300-9629(71)90192-7\n\nReferences\n\nPremoli MC, Sella G (1995) Sex economy in benthic polychaetes. Ethol Ecol Evol 7(1):27-48. https://doi. org/10.1080/08927014.1995.9522968\n\nReferences\n\nRighi S, Savioli M, Prevedelli D, Simonini R, Malferrari D (2021) Unravelling the ultrastructure and mineralogical composition of fireworm stinging bristles. Zoology 144:125851. https://doi.org/10.1016/j. zool.2020.125851\n\nReferences\n\nRoveta C, Annibaldi A, Afghan A, Calcinai B, Di Camillo CG, Gregorin C, Illuminati S, Mantas TP, Truzzi C, Puce S (2021) Biomonitoring of heavy metals: the unexplored role of marine sessile taxa. Appl Sci 11(2):580. https://doi.org/10.3390/app11020580\n\nReferences\n\nSchenk S, Harris JR, Hoeger U (2006) A discoidal lipoprotein from the coelomic fluid of the polychaete Nereis virens. Comp Biochem Physiol B Biochem Mol Biol 143(2):236-243. https://doi.org/10.1016/j. cbpb.2005.11.012\n\nReferences\n\nSelvam SB (2021) Proximate analysis of bait polychaetes from Port Dickson, Malaysia as prospectus replacement for aquaculture feed. International Journal of Forest, Animal and Fisheries Research 5(1):25-39. https://doi.org/10.22161/ijfaf.5.1.4\n\nReferences\n\nSimon JL (1967) Reproduction and larval development of Spio setosa (Spionidae; Polychaeta). Bull Mar Sci 17(2):398-431\n\nReferences\n\nToso A, Mammone M, Rossi S, Piraino S, Giangrande A (2024) Effect of temperature and body size on anterior and posterior regeneration in Hermodice carunculata (Polychaeta, Amphinomidae). Mar Biol 171(8):152. https://doi.org/10.1007/s00227-024-04468-5",
+      "page_numbers": [
+        18
+      ],
+      "token_count": 593,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00107",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00108",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00109",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00110",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00111",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00112"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00107",
+          "start": 0,
+          "end": 395
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00108",
+          "start": 0,
+          "end": 288
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00109",
+          "start": 0,
+          "end": 346
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00110",
+          "start": 0,
+          "end": 267
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00111",
+          "start": 0,
+          "end": 278
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00112",
+          "start": 0,
+          "end": 285
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nVillena-Rodríguez A, Navarro JC, Hontoria F, Castro LF, Malzahn AM, Hagemann A, Monroig Ó (2025) Biosynthesis of long-chain polyunsaturated fatty acids in the nereid polychaete Hediste diversicolor: molecular cloning and functional characterisation of three fatty acyl elongases and two front-end desaturases. Aquaculture 595:741497. https://doi.org/10.1016/j.aquaculture.2024.741497\n\nReferences\n\nWang H, Hagemann A, Reitan KI, Ejlertsson J, Wollan H, Handå A, Malzahn AM (2019a) Potential of the polychaete Hediste diversicolor fed on aquaculture and biogas side streams as an aquaculture food source. Aquacult Environ Interact 11:551-562. https://doi.org/10.3354/aei00331\n\nReferences\n\nWang H, Seekamp I, Malzahn A, Hagemann A, Carvajal AK, Slizyte R, Standal IB, Handå A, Reitan KI (2019b) Growth and nutritional composition of the polychaete Hediste diversicolor (OF Müller, 1776) cultivated on waste from land-based salmon smolt aquaculture. Aquaculture 502:232-241. https://doi. org/10.1016/j.aquaculture.2018.12.047\n\nReferences\n\nWang X, Sui Z, Xu X, Chai Y, Wang H (2025) Nutritional value and biochemical composition of two new tropical polychaete species: Potential use as feed ingredients. Journal of the World Aquaculture Society, 56(1), e13122. https://doi.org/10.1111/jwas.13122\n\nReferences\n\nWatson GJ, White S, Gobert S, Lepoint G, Sturaro N, Richir J (2024) Trace element contamination biomonitoring: a comparative study between the polychaetes Alitta virens and Hediste diversicolor. Environ Pollut 363:125116. https://doi.org/10.1016/j.envpol.2024.125116\n\nReferences\n\nWibowo ES, Yuwono E, Sukardi P, Siregar AS (2020) Survival rate, growth, and chemical content of Dendronereis pinnaticirris (Polychaeta, Nereidae) in maintenance with different feeds and substrates. Indones J Mar Sci 25(2):75-84. https://doi.org/10.14710/ik.ijms.25.2.75-84",
+      "page_numbers": [
+        18,
+        19
+      ],
+      "token_count": 597,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00113",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00114",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00115",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00116",
+        "document_10_1007_s10499_025_02407_9_36a0794ea64b:00117"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00113",
+          "start": 0,
+          "end": 104
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00114",
+          "start": 0,
+          "end": 245
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00115",
+          "start": 0,
+          "end": 168
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00116",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_1007_s10499_025_02407_9_36a0794ea64b:00117",
+          "start": 0,
+          "end": 147
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nWickham H (2019) Tidyverse: easily install and load the 'Tidyverse'. R package version 2.0.0\n\nReferences\n\nWickham H, Chang W, Henry L, Pedersen TL, Takahashi K, Wilke C, Woo K, Yutani H (2019a) ggplot2: create elegant data visualisations using the grammar of graphics. R package version 3.5.1 https://doi. org/10.32614/cran.package.ggplot2\n\nReferences\n\nWickham H, François R, Henry L, Müller K (2019b) dplyr: a grammar of data manipulation. R package version 3.5.0. https://doi.org/10.32614/cran.package.dplyr\n\nReferences\n\nYáñez-Rivera B, Méndez N (2014) Regeneration in the stinging fireworm Eurythoe (Annelida): lipid and triglyceride evaluation. J Exp Mar Biol Ecol 459:137-143. https://doi.org/10.1016/j.jembe.2014.05. 023\n\nReferences\n\nPublisher's Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+      "page_numbers": [
+        19
+      ],
+      "token_count": 270,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

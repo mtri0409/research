@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1038_s41598-023-36892-w.pdf",
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-023-36892-w",
+  "title": "Host-pathogen interaction unveiled by immune, oxidative stress, and cytokine expression analysis to experimental Saprolegnia parasitica infection in Nile tilapia.",
+  "keywords": "white spot syndrome virus",
+  "authors": "El Gamal SA; Adawy RS; Zaki VH; Zahran E",
+  "year": 2023,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 11,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6",
+  "pdf_sha256": "fbf88f6efacb01da1766679295d3af7f1fef1872e9e480bcc3a3e87ded0085b0",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "c39614308e4353bcf11bfceb30529d44cd49052e8327a449fafa978d77833e43"
+}

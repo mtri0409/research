@@ -1,0 +1,3795 @@
+{
+  "schema_version": 1,
+  "document_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645",
+  "doi": "10.1088/1755-1315/1476/1/012018",
+  "validation": "Source and structure checks; scientific interpretation is not independently verified.",
+  "nodes": [
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "type": "study",
+      "label": "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay",
+      "properties": {
+        "doi": "10.1088/1755-1315/1476/1/012018"
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6f97dd6521118b2a0a7663a0",
+      "type": "assertion",
+      "label": "cytotoxicity assessment",
+      "properties": {
+        "subject": "brine shrimp lethality assay",
+        "relation": "cytotoxicity assessment",
+        "statement": "To cite this article: N B Maulydia et al 2025 IOP Conf.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:92c6e9d4206981cb9122537b",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b1f34bb0f23542bf65dd75b9",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bdf830a23901c7c12e32c5",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c50a4ed1c7470c0f7a4bcc15"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:6f5d4090f45e4c9172a1a161",
+      "type": "entity",
+      "label": "brine shrimp lethality assay",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:832ded372e15247282af0fd0",
+      "type": "relation",
+      "label": "cytotoxicity assessment",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:d7243f12f7a56159be2cc393",
+      "type": "assertion",
+      "label": "case study",
+      "properties": {
+        "subject": "Vegetation and carbon storage in mature natural forest stand areas",
+        "relation": "case study",
+        "statement": "Vegetation and carbon storage in mature natural forest stand areas (case study at one of the industrial forest plantation companies in Bener Meriah District, Aceh Province) -",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fc9d8741324abe119efd6795"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b6e3b27a42d74c21a0521ac0",
+      "type": "entity",
+      "label": "Vegetation and carbon storage in mature natural forest stand areas",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:fce4b11d2b45297f53aa4396",
+      "type": "relation",
+      "label": "case study",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:82f1709337309c0d8a059f27",
+      "type": "assertion",
+      "label": "authors",
+      "properties": {
+        "subject": "A M Muslih, Darmansyah, I A Manur: et al.",
+        "relation": "authors",
+        "statement": "A M Muslih, Darmansyah, I A Manurung et al.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:74c95ceab6f1094fc3ef57f8"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:58cc36dbe8d9704a4eccc3a6",
+      "type": "entity",
+      "label": "A M Muslih, Darmansyah, I A Manur: et al.",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:a3c4c97d671c47bdef9e1867",
+      "type": "relation",
+      "label": "authors",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f6bdcd3f40603dab26085e08",
+      "type": "assertion",
+      "label": "study focus",
+      "properties": {
+        "subject": "Free radical scavenging and antimicrobial activities of lactic acid bacteria isolated from Indonesian traditional fermented soy food against food-borne pathogens",
+        "relation": "study focus",
+        "statement": "Free radical scavenging and antimicrobial activities of lactic acid bacteria isolated from Indonesian traditional fermented soy food against food-borne pathogens -",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0184f228a3b016f80ce4de03"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:7a56ba79be9d9acfcc99f7a2",
+      "type": "entity",
+      "label": "Free radical scavenging and antimicrobial activities of lactic acid bacteria isolated from Indonesian traditional fermented soy food against food-borne pathogens",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7fba40256330dc87d8707fbe",
+      "type": "relation",
+      "label": "study focus",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f25bed3c3cd8df8b9f5ccf65",
+      "type": "assertion",
+      "label": "authors",
+      "properties": {
+        "subject": "N Fitrianto, H Nufus, A Frediansyah: et al.",
+        "relation": "authors",
+        "statement": "N Fitrianto, H Nufus, A Frediansyah et al.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a8e1cef06bd5e73188f2a86b"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:494ff0e6b6605fa851704d1a",
+      "type": "entity",
+      "label": "N Fitrianto, H Nufus, A Frediansyah: et al.",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:94c97e68fd09ca30dc15d8c8",
+      "type": "assertion",
+      "label": "study focus",
+      "properties": {
+        "subject": "Comparison of sweet-taste amino acids between two different type muscles of aceh cattle",
+        "relation": "study focus",
+        "statement": "Comparison of sweet-taste amino acids between two different type muscles of aceh cattle H Sofyan, T Z Helmi, A S Pinayungan et al. -",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:89c1409b7f3bd2efc6ed8d31"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:84bc3bb4d12af29c4dd4fda4",
+      "type": "entity",
+      "label": "Comparison of sweet-taste amino acids between two different type muscles of aceh cattle",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:2cfe4768375b60bf447a8fef",
+      "type": "assertion",
+      "label": "toxicity",
+      "properties": {
+        "subject": "medicinal plants",
+        "relation": "toxicity",
+        "statement": "The cytotoxicity profile of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, was assessed using the brine shrimp lethality assay (BSLA).",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:513e3eb23a97d7e9be614ce4",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:ab36a9d0b294fab1a4854f5a",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b5af65a50bc334a0e3103f4a"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:a386bf15d11b7d42c61dea97",
+      "type": "entity",
+      "label": "medicinal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e4d824c9c015108d22198146",
+      "type": "relation",
+      "label": "toxicity",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:aac21b8374ab12ba8a56f2b8",
+      "type": "assertion",
+      "label": "has potential for",
+      "properties": {
+        "subject": "medicinal plants",
+        "relation": "has potential for",
+        "statement": "The increasing awareness of the enormous potential of bioactive substances originating from plants has led to a major increase in interest in the investigation of natural products for medicinal applications [1,2].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6dcfbed6aab7fb8aad49d3db",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7fef38ca673598e7290e6d73",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb337d26f628f0f3bb4d11cb",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:c2abd44f2059b6b3080ffe60",
+      "type": "entity",
+      "label": "medicinal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:4e9c1dda13953c1f73abdab4",
+      "type": "relation",
+      "label": "has potential for",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9420633f05e23c3d3c31a031",
+      "type": "assertion",
+      "label": "expose plants to",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "expose plants to",
+        "statement": "Particularly in regions with unique environmental conditions, such as geothermal areas, plants are exposed to extreme temperatures, high mineral content, and variable pH levels [7,8].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "type": "entity",
+      "label": "geothermal areas",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:155d7e58298c9186dfa0e32c",
+      "type": "relation",
+      "label": "expose plants to",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:706770a0a791f988db06754d",
+      "type": "assertion",
+      "label": "characterized by",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "characterized by",
+        "statement": "Geothermal areas, characterized by hot springs and volcanic soils, represent one such environment where plant species may develop specialized adaptations [11,12].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d2dea3d978637c11b373b765",
+      "type": "relation",
+      "label": "characterized by",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b5abaf31415dc39a8a8207a9",
+      "type": "assertion",
+      "label": "represent key sustainable resource",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "represent key sustainable resource",
+        "statement": "Geothermal stands as a key sustainable resource in the global shift toward renewable energy.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:cd56ee786c309c62f3fe66a3",
+      "type": "relation",
+      "label": "represent key sustainable resource",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8f68f73721ddc5a27e217c6",
+      "type": "assertion",
+      "label": "have high demand for",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "have high demand for",
+        "statement": "As the world confronts growing energy demands and the urgent need to cut carbon emissions, the development of geothermal resources has gained momentum due to their reliability and low environmental impact [13,14].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e21b32308563b9c32143b358",
+      "type": "relation",
+      "label": "have high demand for",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:54c3aa4c42b163f563c5b920",
+      "type": "assertion",
+      "label": "may develop specialized adaptations",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "may develop specialized adaptations",
+        "statement": "The adaptations in geothermal regions often involve the presence of unique compounds as defence mechanisms against harsh conditions, potentially resulting in potent bioactivities [15].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d014942b8703a57d7f8a0e5a",
+      "type": "relation",
+      "label": "may develop specialized adaptations",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:047b1e098581ec0ecc797078",
+      "type": "assertion",
+      "label": "could be rich source of",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "could be rich source of",
+        "statement": "Research has indicated that plants from such extreme environments could be a rich source of novel pharmacologically active compounds [16].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e1ca713e69109747d704623c",
+      "type": "relation",
+      "label": "could be rich source of",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6335c9d99be5067ccbdee450",
+      "type": "assertion",
+      "label": "may harbour novel bioactive compounds",
+      "properties": {
+        "subject": "geothermal areas",
+        "relation": "may harbour novel bioactive compounds",
+        "statement": "Consequently, plants from these environments may harbour novel bioactive compounds with unique therapeutic potential.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:13ef9c5ac27439b95c94805d",
+      "type": "relation",
+      "label": "may harbour novel bioactive compounds",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b66083d33dd01d7a09e0620f",
+      "type": "assertion",
+      "label": "may present toxicity risks",
+      "properties": {
+        "subject": "geothermal plants",
+        "relation": "may present toxicity risks",
+        "statement": "However, alongside their potential benefits, these bioactive compounds may also present toxicity risks, highlighting the need for comprehensive toxicological assessments before therapeutic use [9].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c191b84a0932794684a46579"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4e770b9b1303a92d78023917",
+      "type": "entity",
+      "label": "geothermal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:87af33280d57725f356a30e8",
+      "type": "relation",
+      "label": "may present toxicity risks",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:921ac6ddfb1030ff8a3ff1f5",
+      "type": "assertion",
+      "label": "are screened for cytotoxicity",
+      "properties": {
+        "subject": "plant extracts",
+        "relation": "are screened for cytotoxicity",
+        "statement": "An essential first step in determining the safety and possible effectiveness of plant extracts is cytotoxicity screening.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:353f424c46cf7aa18130f07b"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:ee4fac495e9de114dc32db74",
+      "type": "entity",
+      "label": "plant extracts",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:ca1694d870a481e63b2b13e5",
+      "type": "relation",
+      "label": "are screened for cytotoxicity",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7426b7bdf41788ee9ed05da3",
+      "type": "assertion",
+      "label": "is used for determining toxicity",
+      "properties": {
+        "subject": "brine shrimp lethality assay (BSLA)",
+        "relation": "is used for determining toxicity",
+        "statement": "The brine shrimp lethality assay (BSLA) is a popular and economical technique for determining how poisonous plant extracts are generally [17].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:26a304efa00fced99081a537"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d8ae017297c3b7c443707729",
+      "type": "entity",
+      "label": "brine shrimp lethality assay (BSLA)",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:593bf56b309611c15a585b2d",
+      "type": "relation",
+      "label": "is used for determining toxicity",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:5a091d7d2ad55a49319f7877",
+      "type": "assertion",
+      "label": "involves exposing brine shrimp larvae",
+      "properties": {
+        "subject": "brine shrimp lethality assay (BSLA)",
+        "relation": "involves exposing brine shrimp larvae",
+        "statement": "The assay involves exposing brine shrimp larvae (Artemia salina Linn) to plant extracts and measuring mortality rates, which provide an initial indication of the extract's toxicity [18].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5eefd93520979bd8f824f9ea"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c1e83b33a13537d2c976e74c",
+      "type": "relation",
+      "label": "involves exposing brine shrimp larvae",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ec46f6140eb8aa779c396e75",
+      "type": "assertion",
+      "label": "provides initial indication of toxicity",
+      "properties": {
+        "subject": "brine shrimp lethality assay (BSLA)",
+        "relation": "provides initial indication of toxicity",
+        "statement": "This makes the BSLA a valuable preliminary tool for screening natural products for both therapeutic potential and toxicity.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5a196f8977f54c519d76d438"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:fa283d1d430723b5d24f4d56",
+      "type": "relation",
+      "label": "provides initial indication of toxicity",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b3edd280913523450176cb9b",
+      "type": "assertion",
+      "label": "collected from geothermal areas",
+      "properties": {
+        "subject": "15 medicinal plants",
+        "relation": "collected from geothermal areas",
+        "statement": "In this study, we aimed to assess the cytotoxicity profiles of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, using the BSLA.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:870d7188c16f1390a83d3123"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b8df492af42cdc1e5ce731c3",
+      "type": "entity",
+      "label": "15 medicinal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:2711e6c16b092090ef405e7e",
+      "type": "relation",
+      "label": "collected from geothermal areas",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:63b767fa90eb063813015f06",
+      "type": "assertion",
+      "label": "may have medicinal and toxic properties",
+      "properties": {
+        "subject": "geothermal plants",
+        "relation": "may have medicinal and toxic properties",
+        "statement": "The study's focus on geothermal plants is driven by the hypothesis that the unique environmental conditions in these areas may lead to the development of bioactive compounds with both medicinal and toxic properties.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6ff832571651efdefd2858a9"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:04d95b8dafd2e64078c85f14",
+      "type": "relation",
+      "label": "may have medicinal and toxic properties",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:876da2d9c1f557f8207f30b4",
+      "type": "assertion",
+      "label": "are essential for safety and therapeutic viability",
+      "properties": {
+        "subject": "geothermal plants",
+        "relation": "are essential for safety and therapeutic viability",
+        "statement": "Understanding the cytotoxicity of these plants is essential for determining their safety and therapeutic viability, especially for traditional medicine practices in the region.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:70885c0673728fc9c0c9d02f"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:ffec7424d39f1191e91e0c5d",
+      "type": "relation",
+      "label": "are essential for safety and therapeutic viability",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:c5678a5bc09a629d87a38192",
+      "type": "assertion",
+      "label": "located_in",
+      "properties": {
+        "subject": "geothermal manifestation areas",
+        "relation": "located_in",
+        "statement": "Sampling was conducted at three geothermal manifestation areas, namely Ie-Seu'um (5º32'50''N - 95º32'45''E), Ie-Brouk (5º31'48''N - 95º37'17''E), and Ie-Jue (5º32'23''N - 95º37'45''E) in Seulawah Agam, Aceh Besar District, Aceh Province, Indonesia [15].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:68b391a43807b2aa4a8c2388"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:c1e137301382e055172d910f",
+      "type": "entity",
+      "label": "geothermal manifestation areas",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7f6153756d90924730775cec",
+      "type": "relation",
+      "label": "located_in",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:61d569d63abb42b902325ec8",
+      "type": "assertion",
+      "label": "collected",
+      "properties": {
+        "subject": "plant materials",
+        "relation": "collected",
+        "statement": "The study entailed collecting plant materials such as branches, leaves, and flowers, which were completely washed, air-dried, powdered into ground dry samples, mixed with ethanol, and left to soak for three days to produce an ethanol extract [9].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:58dd705dc0beaee62055923b"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d1b1028a5acff319d30b578d",
+      "type": "entity",
+      "label": "plant materials",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:98a7dcc1092d2c74dce32172",
+      "type": "relation",
+      "label": "collected",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:723491a6ab7af5cbbea64994",
+      "type": "assertion",
+      "label": "used to test cytotoxic action of plant ethanolic extracts",
+      "properties": {
+        "subject": "Artemia salina brine shrimp nauplii",
+        "relation": "used to test cytotoxic action of plant ethanolic extracts",
+        "statement": "Artemia salina brine shrimp nauplii were used to test the cytotoxic action of plant ethanolic extracts and determine the lethal concentration (LC50) at which half of the organisms are predicted to die [19].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7b8d0dcbdffa861b21296867"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:3ccdbb65caf4f1cc1995dc7b",
+      "type": "entity",
+      "label": "Artemia salina brine shrimp nauplii",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:1e779ad25eb1e93840e47e8a",
+      "type": "relation",
+      "label": "used to test cytotoxic action of plant ethanolic extracts",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9c774abab65d5db65681295a",
+      "type": "assertion",
+      "label": "made: 10, 100, and : 1000 mg/mL",
+      "properties": {
+        "subject": "Three various concentrations of extracts",
+        "relation": "made: 10, 100, and : 1000 mg/mL",
+        "statement": "Three various concentrations of extracts were made: 10, 100, and 1000 mg/mL.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:be9b0c054a5cbb2e65f34bb2"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:de18bb22f0b4450017afa587",
+      "type": "entity",
+      "label": "Three various concentrations of extracts",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:8f7f25a467c69c7af4105878",
+      "type": "relation",
+      "label": "made: 10, 100, and : 1000 mg/mL",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:27fa8bd900bd1b3f31d7446a",
+      "type": "assertion",
+      "label": "placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide",
+      "properties": {
+        "subject": "Two milliliters of each extract",
+        "relation": "placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide",
+        "statement": "Two milliliters of each extract were placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:18678261638fbd2aea1b9ae7"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:a6dda61c7dc403d3bb1b2083",
+      "type": "entity",
+      "label": "Two milliliters of each extract",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d6075a12b23db435c73dbb3a",
+      "type": "relation",
+      "label": "placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7e652204e70dcaf44069f4f9",
+      "type": "assertion",
+      "label": "hatched in saline solution within a partitioned, aerated container",
+      "properties": {
+        "subject": "Brine shrimp eggs",
+        "relation": "hatched in saline solution within a partitioned, aerated container",
+        "statement": "Brine shrimp eggs were hatched in saline solution within a partitioned, aerated container.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b936747a9bf1235a63103b31"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:973114920b13242abece4e97",
+      "type": "entity",
+      "label": "Brine shrimp eggs",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c979f0ed7cc9203624c34f6d",
+      "type": "relation",
+      "label": "hatched in saline solution within a partitioned, aerated container",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8e1a8d76dcfbbf0d53940723",
+      "type": "assertion",
+      "label": "moved to the smaller, lit section after 48 hours",
+      "properties": {
+        "subject": "Mature nauplii",
+        "relation": "moved to the smaller, lit section after 48 hours",
+        "statement": "After 48 hours, mature nauplii moved to the smaller, lit section.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:9af953e7b6a6816707ec0f3e"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:54399e96be4bd35694bc7739",
+      "type": "entity",
+      "label": "Mature nauplii",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e9cd305bc93b85c468c25e50",
+      "type": "relation",
+      "label": "moved to the smaller, lit section after 48 hours",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:e9f70adb2770c1f841f2070a",
+      "type": "assertion",
+      "label": "added to each vial, saline solution used to adjust volume to 2 mL",
+      "properties": {
+        "subject": "Ten nauplii",
+        "relation": "added to each vial, saline solution used to adjust volume to 2 mL",
+        "statement": "Ten nauplii were added to each vial, and saline solution was used to adjust the volume to 2 mL.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6417b30f29f32120a307352a"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d311b781fca3130df5278d90",
+      "type": "entity",
+      "label": "Ten nauplii",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:14d5b90addcfbed36835fa7c",
+      "type": "relation",
+      "label": "added to each vial, saline solution used to adjust volume to 2 mL",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:1e3bab751d19e8c9a63e7020",
+      "type": "assertion",
+      "label": "nauplii survival rates recorded",
+      "properties": {
+        "subject": "Vials kept at 25°C for 24 hours",
+        "relation": "nauplii survival rates recorded",
+        "statement": "The vials were kept at 25°C for 24 hours, and nauplii survival rates were recorded [17,20].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:023baca6ec9fb9c480ebc9de"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:23abe3d2389e28a7016cb5e0",
+      "type": "entity",
+      "label": "Vials kept at 25°C for 24 hours",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7bea70e09fe900d5ec3d8368",
+      "type": "relation",
+      "label": "nauplii survival rates recorded",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6008e95f9bc7b2cbb282421e",
+      "type": "assertion",
+      "label": "adjusted using Abbott's formula",
+      "properties": {
+        "subject": "Mortality rates",
+        "relation": "adjusted using Abbott's formula",
+        "statement": "The mortality rates were adjusted using Abbott's formula:",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3daeab4633331ccc3b50bd15"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:e2d4625f0e377b9d81491e42",
+      "type": "entity",
+      "label": "Mortality rates",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:97f129a9965c5f85d3d716e2",
+      "type": "relation",
+      "label": "adjusted using Abbott's formula",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:88579d247e853280092f341c",
+      "type": "assertion",
+      "label": "formula",
+      "properties": {
+        "subject": "Percentage of death",
+        "relation": "formula",
+        "statement": "2.3. Brine shrimp lethality assays\n\n$$\nP e r c e n t a g e \\ o f \\ d e a t h = \\, \\frac { t e s t \\ g r o u p - c o n t r o l \\ g r o u p } { \\ c o n t r o l \\ g r o u p } \\ x \\ 1 0 0 \\%\n$$",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f7ff2d2f4d20a977255e47fd"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:656cb32db27d7f1f048238c7",
+      "type": "entity",
+      "label": "Percentage of death",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:acab63a04b58a9c87783d913",
+      "type": "relation",
+      "label": "formula",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:01d7ec1b6eebbfcadcd4574e",
+      "type": "assertion",
+      "label": "is classified",
+      "properties": {
+        "subject": "plant extract toxicity",
+        "relation": "is classified",
+        "statement": "Plant extract toxicity is classified using the lethal concentration 50% (LC50) values in the Brine Shrimp Lethality Assay (BSLA) [17,18].",
+        "conditions": [
+          "lethal concentration 50% (LC50) values in the Brine Shrimp Lethality Assay (BSLA)",
+          "highly toxic (LC50 ≤ 12 ppm), moderately toxic (12 < LC50 ≤ 100 ppm), mildly toxic (100 < LC50 ≤ 500 ppm), and essentially non-toxic (LC50 > 500 ppm)"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0734cd47b2285fd6aa7eef35",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a5f39c613706efdc10559420"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:7cbe8ca678b350c6afcf0ee4",
+      "type": "entity",
+      "label": "plant extract toxicity",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d98c428e8e402c490ccfd9b5",
+      "type": "relation",
+      "label": "is classified",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:feb2c8ae731c4a0afc553c8c",
+      "type": "assertion",
+      "label": "are evaluated",
+      "properties": {
+        "subject": "medicinal plants",
+        "relation": "are evaluated",
+        "statement": "In this study, we evaluated the cytotoxic potential of fifteen medicinal herbs based on our previous study [15] (Figure 1).",
+        "conditions": [
+          "fifteen medicinal herbs based on our previous study [15]"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:607e4a0e89197af46d0d02dc"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:f29ace48af11565e2ed670cf",
+      "type": "entity",
+      "label": "medicinal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3764b571c3479c7b14393788",
+      "type": "relation",
+      "label": "are evaluated",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7803cbbf8bb3500c3b95d28a",
+      "type": "assertion",
+      "label": "are categorized",
+      "properties": {
+        "subject": "fifteen medicinal plants",
+        "relation": "are categorized",
+        "statement": "Fifteen medicinal plants from three geothermal areas are highly toxic (0%), moderately toxic (26.67%), midly toxic (6.67%), and essentially non-toxic (66.67%) (Figure 2).",
+        "conditions": [
+          "highly toxic (0%), moderately toxic (26.67%), midly toxic (6.67%), and essentially non-toxic (66.67%)"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:37630305d502a94a38db34cf"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b54f90ab5c469dc5d09d501a",
+      "type": "entity",
+      "label": "fifteen medicinal plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:72df3e0b98fd7eff9ba19554",
+      "type": "relation",
+      "label": "are categorized",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7310aa49f737f0b823202693",
+      "type": "assertion",
+      "label": "is correlated",
+      "properties": {
+        "subject": "lethality level",
+        "relation": "is correlated",
+        "statement": "It was found that the lethality level was directly correlated with the extract concentration.",
+        "conditions": [
+          "extract concentration"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f529cb42f541e38b01200916"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:2762ce6cc28b23c645bc737b",
+      "type": "entity",
+      "label": "lethality level",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:40fc781076645029d6164f24",
+      "type": "relation",
+      "label": "is correlated",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ab0973a24a173542a364350d",
+      "type": "assertion",
+      "label": "is of concern",
+      "properties": {
+        "subject": "Ocimum americanum",
+        "relation": "is of concern",
+        "statement": "The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern.",
+        "conditions": [
+          "lowest ppm values"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:28cd445f193bf038519417d0",
+      "type": "entity",
+      "label": "Ocimum americanum",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3100ebe63643772e6c0ecc71",
+      "type": "relation",
+      "label": "is of concern",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6ed5e4cc36e7425469bd2dd4",
+      "type": "assertion",
+      "label": "is of concern",
+      "properties": {
+        "subject": "Blumea balsamifera",
+        "relation": "is of concern",
+        "statement": "The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern.",
+        "conditions": [
+          "lowest ppm values"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:5059a6419c7a868f769fec72",
+      "type": "entity",
+      "label": "Blumea balsamifera",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:efe58bff2bcc4e3a0bf98046",
+      "type": "assertion",
+      "label": "is of concern",
+      "properties": {
+        "subject": "Chromolaena odorata",
+        "relation": "is of concern",
+        "statement": "The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern.",
+        "conditions": [
+          "lowest ppm values"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:adace0b8c50f8300b58f7667",
+      "type": "entity",
+      "label": "Chromolaena odorata",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8ab4edb5ae43cb9f40d88835",
+      "type": "assertion",
+      "label": "is of concern",
+      "properties": {
+        "subject": "Tridax procumbens",
+        "relation": "is of concern",
+        "statement": "The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern.",
+        "conditions": [
+          "lowest ppm values"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:0954b9dc0176371a90fc30f2",
+      "type": "entity",
+      "label": "Tridax procumbens",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:628515489273667f5ecb82fc",
+      "type": "assertion",
+      "label": "may vary",
+      "properties": {
+        "subject": "moderately active extracts",
+        "relation": "may vary",
+        "statement": "Although the toxicity level of moderately active extracts might vary greatly depending on the plant organ or tissue, harvest time, collecting location, and extraction solvent [22].",
+        "conditions": [
+          "depending on the plant organ or tissue, harvest time, collecting location, and extraction solvent"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d300410d684e09f0782e7c26"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:16e58fba1f57f2f3cf0cd221",
+      "type": "entity",
+      "label": "moderately active extracts",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c37777b00e7e036cb9983175",
+      "type": "relation",
+      "label": "may vary",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f42db262d0f0cd4e2cc7c733",
+      "type": "assertion",
+      "label": "have potential",
+      "properties": {
+        "subject": "moderately toxic plants",
+        "relation": "have potential",
+        "statement": "Moderately toxic suggests that these plants have the potential to exhibit significant cytotoxic or insecticidal properties within this range, which is reason they are frequently explored further in drug discovery.",
+        "conditions": [
+          "to exhibit significant cytotoxic or insecticidal properties within this range"
+        ],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3fa2e9441d87a4ff5b1243a1"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:2059a3bd99742208d42dabcc",
+      "type": "entity",
+      "label": "moderately toxic plants",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:245221a4d13688d6b2701016",
+      "type": "relation",
+      "label": "have potential",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8fecec961e4ab65bb66e1e2b",
+      "type": "assertion",
+      "label": "toxicity level",
+      "properties": {
+        "subject": "C. odorata",
+        "relation": "toxicity level",
+        "statement": "The same plant species, such as Chromolaena odorata (local name: seurapoh) [23], shows varying toxicity levels across different areas, indicating that local environmental factors, like soil composition and ecological conditions, strongly influence plant toxicity.",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:238a70d41f836b3545e5c564",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb0aae5c21f87a25deddc2a1",
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bef1766152ffb88671b22f"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4ccfa6950694c3cb6a6a7dce",
+      "type": "entity",
+      "label": "C. odorata",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:66066f0ac1045b9e7f2fb31b",
+      "type": "relation",
+      "label": "toxicity level",
+      "properties": {}
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8bbcc4d684575b0f9b4063d",
+      "type": "assertion",
+      "label": "LC50 values",
+      "properties": {
+        "subject": "C. odorata",
+        "relation": "LC50 values",
+        "statement": "Another study conducted that the LC50 values using brine shrimp were 324 ppm for the aqueous extract and 392 ppm for the ethanolic extract, indicating relatively low cytotoxicity [24].",
+        "conditions": [],
+        "statistics": [],
+        "table_context": "",
+        "source_ids": [
+          "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:01dbfdde07aa33f86d84ecfa"
+        ],
+        "bindings": [],
+        "exportable": true
+      }
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:09632bf891b328f112b281af",
+      "type": "relation",
+      "label": "LC50 values",
+      "properties": {}
+    }
+  ],
+  "edges": [
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:56098203340625c763719d6d",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6f97dd6521118b2a0a7663a0",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:92c6e9d4206981cb9122537b",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b1f34bb0f23542bf65dd75b9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bdf830a23901c7c12e32c5",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c50a4ed1c7470c0f7a4bcc15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e6f9d2e619d49259f86ad045",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6f97dd6521118b2a0a7663a0",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:6f5d4090f45e4c9172a1a161",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:92c6e9d4206981cb9122537b",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b1f34bb0f23542bf65dd75b9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bdf830a23901c7c12e32c5",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c50a4ed1c7470c0f7a4bcc15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:2a877ec11621bd66095b1bff",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6f97dd6521118b2a0a7663a0",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:832ded372e15247282af0fd0",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:92c6e9d4206981cb9122537b",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b1f34bb0f23542bf65dd75b9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bdf830a23901c7c12e32c5",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c50a4ed1c7470c0f7a4bcc15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:87e45e9d138b06d38267bbf5",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:d7243f12f7a56159be2cc393",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fc9d8741324abe119efd6795"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:1230753bd46c4a90dff0ed90",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:d7243f12f7a56159be2cc393",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b6e3b27a42d74c21a0521ac0",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fc9d8741324abe119efd6795"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3c864e6750e21a3b327e99f9",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:d7243f12f7a56159be2cc393",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:fce4b11d2b45297f53aa4396",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fc9d8741324abe119efd6795"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:c98612a97f7bdab3af220946",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:82f1709337309c0d8a059f27",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:74c95ceab6f1094fc3ef57f8"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:afd7220009da13a7edb64849",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:82f1709337309c0d8a059f27",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:58cc36dbe8d9704a4eccc3a6",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:74c95ceab6f1094fc3ef57f8"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:85edece879031fccb263e88d",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:82f1709337309c0d8a059f27",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:a3c4c97d671c47bdef9e1867",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:74c95ceab6f1094fc3ef57f8"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:8523549364c01d5d83cd8f59",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f6bdcd3f40603dab26085e08",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0184f228a3b016f80ce4de03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:99aed233937e6765cffee94d",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f6bdcd3f40603dab26085e08",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:7a56ba79be9d9acfcc99f7a2",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0184f228a3b016f80ce4de03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9eda55ecb5fb850f9fa9bc27",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f6bdcd3f40603dab26085e08",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7fba40256330dc87d8707fbe",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0184f228a3b016f80ce4de03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:43535d941246d141b536ab02",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f25bed3c3cd8df8b9f5ccf65",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a8e1cef06bd5e73188f2a86b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:001afb1d5f03acf46e288c0a",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f25bed3c3cd8df8b9f5ccf65",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:494ff0e6b6605fa851704d1a",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a8e1cef06bd5e73188f2a86b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9140ea03163e929efe60fb8d",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f25bed3c3cd8df8b9f5ccf65",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:a3c4c97d671c47bdef9e1867",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a8e1cef06bd5e73188f2a86b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e885e29c76bc0fd71f4b3b89",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:94c97e68fd09ca30dc15d8c8",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:89c1409b7f3bd2efc6ed8d31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:1ff0892df1656432122a0395",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:94c97e68fd09ca30dc15d8c8",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:84bc3bb4d12af29c4dd4fda4",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:89c1409b7f3bd2efc6ed8d31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:fcf0b4e487948da1af0f30ea",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:94c97e68fd09ca30dc15d8c8",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7fba40256330dc87d8707fbe",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:89c1409b7f3bd2efc6ed8d31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ded56e63e2f7fb066852e04c",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:2cfe4768375b60bf447a8fef",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:513e3eb23a97d7e9be614ce4",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:ab36a9d0b294fab1a4854f5a",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b5af65a50bc334a0e3103f4a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:b835a6864db399c0ee41c2a2",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:2cfe4768375b60bf447a8fef",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:a386bf15d11b7d42c61dea97",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:513e3eb23a97d7e9be614ce4",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:ab36a9d0b294fab1a4854f5a",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b5af65a50bc334a0e3103f4a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:801a07d850a9c9c767336177",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:2cfe4768375b60bf447a8fef",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e4d824c9c015108d22198146",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:513e3eb23a97d7e9be614ce4",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:ab36a9d0b294fab1a4854f5a",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b5af65a50bc334a0e3103f4a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:86106c38926ca87b7ae291cf",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:aac21b8374ab12ba8a56f2b8",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6dcfbed6aab7fb8aad49d3db",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7fef38ca673598e7290e6d73",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb337d26f628f0f3bb4d11cb",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:6b4ef8131c1fcbfceebd7fa6",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:aac21b8374ab12ba8a56f2b8",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:c2abd44f2059b6b3080ffe60",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6dcfbed6aab7fb8aad49d3db",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7fef38ca673598e7290e6d73",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb337d26f628f0f3bb4d11cb",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:cb7ac49149e2dc93f1393edc",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:aac21b8374ab12ba8a56f2b8",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:4e9c1dda13953c1f73abdab4",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6dcfbed6aab7fb8aad49d3db",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7fef38ca673598e7290e6d73",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb337d26f628f0f3bb4d11cb",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7020d6e03fe7b39a01ecaf41",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9420633f05e23c3d3c31a031",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ef112359c96b00b0a1659e22",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9420633f05e23c3d3c31a031",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:18661dc0c3d96086697b90ef",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9420633f05e23c3d3c31a031",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:155d7e58298c9186dfa0e32c",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7d915238d9e71abc27d44ea2",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:706770a0a791f988db06754d",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3a41645daa52fde06ee6c9fa",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:706770a0a791f988db06754d",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:acf05b69a97b94f40477fd27",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:706770a0a791f988db06754d",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d2dea3d978637c11b373b765",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:36a1a34738d65213e5d06c8e",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b5abaf31415dc39a8a8207a9",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:667c1bc1f80132d707f742bf",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b5abaf31415dc39a8a8207a9",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:06f0b451c079b4d5ee9fcac1",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b5abaf31415dc39a8a8207a9",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:cd56ee786c309c62f3fe66a3",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e0d40fc696a6d761b4ebb4c5",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8f68f73721ddc5a27e217c6",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a82bc851300acb667c7ce8b6",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8f68f73721ddc5a27e217c6",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a4b7ad4ed2372bfe03dbde40",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8f68f73721ddc5a27e217c6",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e21b32308563b9c32143b358",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ba697630f96b34014f5fe017",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:54c3aa4c42b163f563c5b920",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:90bf55d0222b4b071ba14ff3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:54c3aa4c42b163f563c5b920",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:2be8ffb1be12b8ac8bdf1217",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:54c3aa4c42b163f563c5b920",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d014942b8703a57d7f8a0e5a",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:01f2ffa2cfb5453b5768beec",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:047b1e098581ec0ecc797078",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a33b4238c3d32148c2a8fe8c",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:047b1e098581ec0ecc797078",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:bfa997f1d9326cae1224c780",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:047b1e098581ec0ecc797078",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e1ca713e69109747d704623c",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:b1b68e1abecf18feaac888f1",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6335c9d99be5067ccbdee450",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3d5168c2d21db9aac89b8f6f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6335c9d99be5067ccbdee450",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:73e22089a55c510f3720ae19",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a1296a8fd3080ce4145e0e38",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6335c9d99be5067ccbdee450",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:13ef9c5ac27439b95c94805d",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a195b50798181178f6c04269",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b66083d33dd01d7a09e0620f",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c191b84a0932794684a46579"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:2237ef5f6ae505592f432d03",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b66083d33dd01d7a09e0620f",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4e770b9b1303a92d78023917",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c191b84a0932794684a46579"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:d0d66e3424755b52946b3f1f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b66083d33dd01d7a09e0620f",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:87af33280d57725f356a30e8",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c191b84a0932794684a46579"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ea9e8a97c53b4182ccbe3672",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:921ac6ddfb1030ff8a3ff1f5",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:353f424c46cf7aa18130f07b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:cc03aab68929c0f898062344",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:921ac6ddfb1030ff8a3ff1f5",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:ee4fac495e9de114dc32db74",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:353f424c46cf7aa18130f07b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:263df33c62fa7d8ecabd3ee8",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:921ac6ddfb1030ff8a3ff1f5",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:ca1694d870a481e63b2b13e5",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:353f424c46cf7aa18130f07b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:1abc1121aff02a08909ac9f7",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7426b7bdf41788ee9ed05da3",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:26a304efa00fced99081a537"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7558bf2ff69302f4a8ab1362",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7426b7bdf41788ee9ed05da3",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d8ae017297c3b7c443707729",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:26a304efa00fced99081a537"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:75ee0e72c1947882199524ac",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7426b7bdf41788ee9ed05da3",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:593bf56b309611c15a585b2d",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:26a304efa00fced99081a537"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:239cf30c953790e18bfc3738",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:5a091d7d2ad55a49319f7877",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5eefd93520979bd8f824f9ea"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:cdc82e7d1e10a441ca4b0b14",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:5a091d7d2ad55a49319f7877",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d8ae017297c3b7c443707729",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5eefd93520979bd8f824f9ea"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:26130eb88c688a06cfb2e56b",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:5a091d7d2ad55a49319f7877",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c1e83b33a13537d2c976e74c",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5eefd93520979bd8f824f9ea"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:39517cdccedbd592e2711ed0",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ec46f6140eb8aa779c396e75",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5a196f8977f54c519d76d438"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e3daedcb19e88b040c91e3bd",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ec46f6140eb8aa779c396e75",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d8ae017297c3b7c443707729",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5a196f8977f54c519d76d438"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:68b2394cd4bfd7c129e724fc",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ec46f6140eb8aa779c396e75",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:fa283d1d430723b5d24f4d56",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5a196f8977f54c519d76d438"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:88ae6cfa188ed0251356e7ce",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b3edd280913523450176cb9b",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:870d7188c16f1390a83d3123"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:02d5f72a657e14ca8972209f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b3edd280913523450176cb9b",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b8df492af42cdc1e5ce731c3",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:870d7188c16f1390a83d3123"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9d1b545e499e2867fcebf90b",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b3edd280913523450176cb9b",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:2711e6c16b092090ef405e7e",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:870d7188c16f1390a83d3123"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:2e4578a8413cbe19dbfee328",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:63b767fa90eb063813015f06",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6ff832571651efdefd2858a9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:830d463f6b6c3c89fba5c16a",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:63b767fa90eb063813015f06",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4e770b9b1303a92d78023917",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6ff832571651efdefd2858a9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e0e22cd49faf106f525b91d7",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:63b767fa90eb063813015f06",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:04d95b8dafd2e64078c85f14",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6ff832571651efdefd2858a9"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:063b08a1e1177d1936d6a4b1",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:876da2d9c1f557f8207f30b4",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:70885c0673728fc9c0c9d02f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:91628b195d7fb67d5c22d593",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:876da2d9c1f557f8207f30b4",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4e770b9b1303a92d78023917",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:70885c0673728fc9c0c9d02f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:d0c1f0efaf9a72685688f616",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:876da2d9c1f557f8207f30b4",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:ffec7424d39f1191e91e0c5d",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:70885c0673728fc9c0c9d02f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:25a21f5fc847922030f068c2",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:c5678a5bc09a629d87a38192",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:68b391a43807b2aa4a8c2388"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9771fd075795d204c243c576",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:c5678a5bc09a629d87a38192",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:c1e137301382e055172d910f",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:68b391a43807b2aa4a8c2388"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:46310be31b0fb8c5a0295c6f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:c5678a5bc09a629d87a38192",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7f6153756d90924730775cec",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:68b391a43807b2aa4a8c2388"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:4ecb9a1e5bd7d9c570773917",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:61d569d63abb42b902325ec8",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:58dd705dc0beaee62055923b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:420eb13fd89fa18a193c40c3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:61d569d63abb42b902325ec8",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d1b1028a5acff319d30b578d",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:58dd705dc0beaee62055923b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:dc5459bc04f0769a3275e254",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:61d569d63abb42b902325ec8",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:98a7dcc1092d2c74dce32172",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:58dd705dc0beaee62055923b"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7fc387b1eba5b0a63a4b7b3b",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:723491a6ab7af5cbbea64994",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7b8d0dcbdffa861b21296867"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9c71bcd2d508510ea8220420",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:723491a6ab7af5cbbea64994",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:3ccdbb65caf4f1cc1995dc7b",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7b8d0dcbdffa861b21296867"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:05ace7152d187f63587a1c5a",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:723491a6ab7af5cbbea64994",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:1e779ad25eb1e93840e47e8a",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7b8d0dcbdffa861b21296867"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:4b20825e07b94f3d473a4a6f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9c774abab65d5db65681295a",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:be9b0c054a5cbb2e65f34bb2"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:313ec21842aec51f9b179a5c",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9c774abab65d5db65681295a",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:de18bb22f0b4450017afa587",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:be9b0c054a5cbb2e65f34bb2"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:a0b952d08d86a163920ff3fa",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:9c774abab65d5db65681295a",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:8f7f25a467c69c7af4105878",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:be9b0c054a5cbb2e65f34bb2"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:15b5e8c8290481420a090ae6",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:27fa8bd900bd1b3f31d7446a",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:18678261638fbd2aea1b9ae7"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:77b80bd24a943c18c57b00b1",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:27fa8bd900bd1b3f31d7446a",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:a6dda61c7dc403d3bb1b2083",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:18678261638fbd2aea1b9ae7"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7b7f8d206647782ae5435b47",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:27fa8bd900bd1b3f31d7446a",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d6075a12b23db435c73dbb3a",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:18678261638fbd2aea1b9ae7"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:651e3b5799949b55e3fd0678",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7e652204e70dcaf44069f4f9",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b936747a9bf1235a63103b31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:cae88e21f4faa93d90499800",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7e652204e70dcaf44069f4f9",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:973114920b13242abece4e97",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b936747a9bf1235a63103b31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:b60218e96fd5558edb5012ca",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7e652204e70dcaf44069f4f9",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c979f0ed7cc9203624c34f6d",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b936747a9bf1235a63103b31"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:8b714f9d66f6bd277c95b829",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8e1a8d76dcfbbf0d53940723",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:9af953e7b6a6816707ec0f3e"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:43a2662465befdb889896529",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8e1a8d76dcfbbf0d53940723",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:54399e96be4bd35694bc7739",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:9af953e7b6a6816707ec0f3e"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:50df55d26f789bd43b7f6cd8",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8e1a8d76dcfbbf0d53940723",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:e9cd305bc93b85c468c25e50",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:9af953e7b6a6816707ec0f3e"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:771e3e1901beffcd1d5a508b",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:e9f70adb2770c1f841f2070a",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6417b30f29f32120a307352a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:fad32624936734bbec5ec9fd",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:e9f70adb2770c1f841f2070a",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:d311b781fca3130df5278d90",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6417b30f29f32120a307352a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:1f1ca3d782646057e0efd4d2",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:e9f70adb2770c1f841f2070a",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:14d5b90addcfbed36835fa7c",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6417b30f29f32120a307352a"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:27a3fa85aca0624f10380ac7",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:1e3bab751d19e8c9a63e7020",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:023baca6ec9fb9c480ebc9de"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:d419734cae5ba526576b1ef9",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:1e3bab751d19e8c9a63e7020",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:23abe3d2389e28a7016cb5e0",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:023baca6ec9fb9c480ebc9de"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:2d8bcf2a50e6f302b0986669",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:1e3bab751d19e8c9a63e7020",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:7bea70e09fe900d5ec3d8368",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:023baca6ec9fb9c480ebc9de"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:8e37e4c03cc29913df4bcc74",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6008e95f9bc7b2cbb282421e",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3daeab4633331ccc3b50bd15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9b355719040e2cea432f41c0",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6008e95f9bc7b2cbb282421e",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:e2d4625f0e377b9d81491e42",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3daeab4633331ccc3b50bd15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:c8023587a783fe7f0cfb73f4",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6008e95f9bc7b2cbb282421e",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:97f129a9965c5f85d3d716e2",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3daeab4633331ccc3b50bd15"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:d332e3277f68a335719246f3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:88579d247e853280092f341c",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f7ff2d2f4d20a977255e47fd"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7d27d5b09fe79fdc801f9153",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:88579d247e853280092f341c",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:656cb32db27d7f1f048238c7",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f7ff2d2f4d20a977255e47fd"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:5b9358b7d8efa8654f9b2fa3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:88579d247e853280092f341c",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:acab63a04b58a9c87783d913",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f7ff2d2f4d20a977255e47fd"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3f346f82bc4e8a1101a0ab1c",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:01d7ec1b6eebbfcadcd4574e",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0734cd47b2285fd6aa7eef35",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a5f39c613706efdc10559420"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7928fca1fee27f48c744f6f8",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:01d7ec1b6eebbfcadcd4574e",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:7cbe8ca678b350c6afcf0ee4",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0734cd47b2285fd6aa7eef35",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a5f39c613706efdc10559420"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ad392192b513e9e00423b823",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:01d7ec1b6eebbfcadcd4574e",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:d98c428e8e402c490ccfd9b5",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0734cd47b2285fd6aa7eef35",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a5f39c613706efdc10559420"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e595e6dd0931aa8e6a5ac013",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:feb2c8ae731c4a0afc553c8c",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:607e4a0e89197af46d0d02dc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:416141908e82a0b8bdee9c22",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:feb2c8ae731c4a0afc553c8c",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:f29ace48af11565e2ed670cf",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:607e4a0e89197af46d0d02dc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:bb0043181f8a81450dd4da81",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:feb2c8ae731c4a0afc553c8c",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3764b571c3479c7b14393788",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:607e4a0e89197af46d0d02dc"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:47ef2b0e3fdabaf5eee068a9",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7803cbbf8bb3500c3b95d28a",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:37630305d502a94a38db34cf"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:50454aa0d51f048372e4b0d4",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7803cbbf8bb3500c3b95d28a",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:b54f90ab5c469dc5d09d501a",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:37630305d502a94a38db34cf"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ab614f396f155abcea3c9bba",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7803cbbf8bb3500c3b95d28a",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:72df3e0b98fd7eff9ba19554",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:37630305d502a94a38db34cf"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:aab6d8ffb54de9ea6cf768b7",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7310aa49f737f0b823202693",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f529cb42f541e38b01200916"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:c62bd8cd6871072a137239a7",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7310aa49f737f0b823202693",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:2762ce6cc28b23c645bc737b",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f529cb42f541e38b01200916"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ee51fb66e108f4892f748955",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:7310aa49f737f0b823202693",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:40fc781076645029d6164f24",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f529cb42f541e38b01200916"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3a0c83c2129d0935019f505c",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ab0973a24a173542a364350d",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:659c65faf635bb78849c9464",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ab0973a24a173542a364350d",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:28cd445f193bf038519417d0",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:4ca7a7f0d4736b08dde47676",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:ab0973a24a173542a364350d",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3100ebe63643772e6c0ecc71",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:c5d73fdb803a3b921db371d0",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6ed5e4cc36e7425469bd2dd4",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:953c5ef17592d62ff685cc1a",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6ed5e4cc36e7425469bd2dd4",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:5059a6419c7a868f769fec72",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9aa0fb5390ba3b14be946467",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:6ed5e4cc36e7425469bd2dd4",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3100ebe63643772e6c0ecc71",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:01ed6865f9ce9c9f99d58adf",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:efe58bff2bcc4e3a0bf98046",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:706b8b3ea41155c928522ae3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:efe58bff2bcc4e3a0bf98046",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:adace0b8c50f8300b58f7667",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:4c51ed922f269fa7c12227c6",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:efe58bff2bcc4e3a0bf98046",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3100ebe63643772e6c0ecc71",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:e867df3fe693473761a6e754",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8ab4edb5ae43cb9f40d88835",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:f24c7c1f9c8e992b90fc083e",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8ab4edb5ae43cb9f40d88835",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:0954b9dc0176371a90fc30f2",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:f409f69b198cef3db56f82da",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8ab4edb5ae43cb9f40d88835",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:3100ebe63643772e6c0ecc71",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:d9c191376b346eb5a1a67f4f",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:628515489273667f5ecb82fc",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d300410d684e09f0782e7c26"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:6f24e72b554a47769c19e1e3",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:628515489273667f5ecb82fc",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:16e58fba1f57f2f3cf0cd221",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d300410d684e09f0782e7c26"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:3f8657986a2a66fc7a947b14",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:628515489273667f5ecb82fc",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:c37777b00e7e036cb9983175",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d300410d684e09f0782e7c26"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:9dfd33662b33c1c90dd2f359",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f42db262d0f0cd4e2cc7c733",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3fa2e9441d87a4ff5b1243a1"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:92546d0b845c8d531ac5f373",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f42db262d0f0cd4e2cc7c733",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:2059a3bd99742208d42dabcc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3fa2e9441d87a4ff5b1243a1"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:ee7e4a1d85af396ffdc8500a",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:f42db262d0f0cd4e2cc7c733",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:245221a4d13688d6b2701016",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3fa2e9441d87a4ff5b1243a1"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:aaa3236e4a964df5c42580cb",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8fecec961e4ab65bb66e1e2b",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:238a70d41f836b3545e5c564",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb0aae5c21f87a25deddc2a1",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bef1766152ffb88671b22f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:99562ca1f0464aea4579ee83",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8fecec961e4ab65bb66e1e2b",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4ccfa6950694c3cb6a6a7dce",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:238a70d41f836b3545e5c564",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb0aae5c21f87a25deddc2a1",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bef1766152ffb88671b22f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7977fd4a74a864376457d7a9",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:8fecec961e4ab65bb66e1e2b",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:66066f0ac1045b9e7f2fb31b",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:238a70d41f836b3545e5c564",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb0aae5c21f87a25deddc2a1",
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bef1766152ffb88671b22f"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:7b1fde3a2020ff44cd37b055",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8bbcc4d684575b0f9b4063d",
+      "predicate": "reported_in",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:study:c8aa6fc5dde4083a41c2decc",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:01dbfdde07aa33f86d84ecfa"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:202428b8353b649f7a862142",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8bbcc4d684575b0f9b4063d",
+      "predicate": "about",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:entity:4ccfa6950694c3cb6a6a7dce",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:01dbfdde07aa33f86d84ecfa"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:edge:25bbd4bdcbd58e09915d5e35",
+      "subject_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:assertion:b8bbcc4d684575b0f9b4063d",
+      "predicate": "has_relation",
+      "object_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:relation:09632bf891b328f112b281af",
+      "source_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:01dbfdde07aa33f86d84ecfa"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:92c6e9d4206981cb9122537b",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001",
+      "text": "To cite this article: N B Maulydia et al 2025 IOP Conf. ",
+      "span": [
+        112,
+        168
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00001"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b1f34bb0f23542bf65dd75b9",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001",
+      "text": "Ser.: Earth Environ. ",
+      "span": [
+        168,
+        189
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00001"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bdf830a23901c7c12e32c5",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001",
+      "text": "Sci. 1476 012018\n\n",
+      "span": [
+        189,
+        207
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00001"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c50a4ed1c7470c0f7a4bcc15",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001",
+      "text": "View the article online for updates and enhancements.",
+      "span": [
+        319,
+        372
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00002"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "Cytotoxicity assessment of medicinal plants from three geothermal areas using the brine shrimp lethality assay"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fc9d8741324abe119efd6795",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "text": "Vegetation and carbon storage in mature natural forest stand areas (case study at one of the industrial forest plantation companies in Bener Meriah District, Aceh Province) -\n\n",
+      "span": [
+        19,
+        195
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00003"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "You may also like"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:74c95ceab6f1094fc3ef57f8",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "text": "A M Muslih, Darmansyah, I A Manurung et al.\n\n",
+      "span": [
+        214,
+        259
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00004"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "You may also like"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0184f228a3b016f80ce4de03",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "text": "Free radical scavenging and antimicrobial activities of lactic acid bacteria isolated from Indonesian traditional fermented soy food against food-borne pathogens -\n\n",
+      "span": [
+        278,
+        443
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00005"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "You may also like"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a8e1cef06bd5e73188f2a86b",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "text": "N Fitrianto, H Nufus, A Frediansyah et al.\n\n",
+      "span": [
+        462,
+        506
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00006"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "You may also like"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:89c1409b7f3bd2efc6ed8d31",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002",
+      "text": "Comparison of sweet-taste amino acids between two different type muscles of aceh cattle H Sofyan, T Z Helmi, A S Pinayungan et al. -",
+      "span": [
+        525,
+        657
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00007"
+      ],
+      "pages": [
+        1
+      ],
+      "heading_path": [
+        "You may also like"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:513e3eb23a97d7e9be614ce4",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0004",
+      "text": "The cytotoxicity profile of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, was assessed using the brine shrimp lethality assay (BSLA). ",
+      "span": [
+        263,
+        487
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00013"
+      ],
+      "pages": [
+        2
+      ],
+      "heading_path": [
+        "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:ab36a9d0b294fab1a4854f5a",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0004",
+      "text": "The results of this study revealed a broad spectrum of toxicity among the plants tested, with classifications ranging from highly toxic (0%), moderately toxic (26.67%), mildly toxic (6.67%), and essentially non-toxic (66.67%). ",
+      "span": [
+        487,
+        714
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00013"
+      ],
+      "pages": [
+        2
+      ],
+      "heading_path": [
+        "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b5af65a50bc334a0e3103f4a",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0004",
+      "text": "The variations in toxicity for the same species namely Chromolaena odorata suggest that local environmental conditions, such as soil type and ecosystem interactions, play a key role in determining the toxicity levels of plants. ",
+      "span": [
+        714,
+        942
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00013"
+      ],
+      "pages": [
+        2
+      ],
+      "heading_path": [
+        "N B Maulydia 1 , K Khairan 2,3 , R Idroes 2,3,* , and T E Tallei 4"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6dcfbed6aab7fb8aad49d3db",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "The increasing awareness of the enormous potential of bioactive substances originating from plants has led to a major increase in interest in the investigation of natural products for medicinal applications [1,2]. ",
+      "span": [
+        17,
+        231
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7fef38ca673598e7290e6d73",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Medicinal plants have been a cornerstone in traditional medicine for centuries, contributing to the discovery of many modern pharmaceutical applications such as anti-hypercholesterolemia [3], dentistry [4,5] and many more [6]. ",
+      "span": [
+        231,
+        458
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:54202aaf80a729b0821a9630",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Particularly in regions with unique environmental conditions, such as geothermal areas, plants are exposed to extreme temperatures, high mineral content, and variable pH levels [7,8]. ",
+      "span": [
+        458,
+        642
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb337d26f628f0f3bb4d11cb",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Stressors have the ability to stimulate the synthesis of secondary metabolites, such as terpenoids, flavonoids, and alkaloids, which are recognized for their potential therapeutic benefits [9,10]. ",
+      "span": [
+        642,
+        839
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:2cf6c8aa3d286de9dd7bea03",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Geothermal areas, characterized by hot springs and volcanic soils, represent one such environment where plant species may develop specialized adaptations [11,12]. ",
+      "span": [
+        839,
+        1002
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d2e374d7ee31d7041c864193",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Geothermal stands as a key sustainable resource in the global shift toward renewable energy. ",
+      "span": [
+        1002,
+        1095
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bd5b38604ae7ba238f3c61",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "As the world confronts growing energy demands and the urgent need to cut carbon emissions, the development of geothermal resources has gained momentum due to their reliability and low environmental impact [13,14]. ",
+      "span": [
+        1095,
+        1309
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d7bd62f39f4ebdb767a379fc",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "The adaptations in geothermal regions often involve the presence of unique compounds as defence mechanisms against harsh conditions, potentially resulting in potent bioactivities [15]. ",
+      "span": [
+        1309,
+        1494
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:43238d83e0b193185fe7ebd9",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Research has indicated that plants from such extreme environments could be a rich source of novel pharmacologically active compounds [16]. ",
+      "span": [
+        1494,
+        1633
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:fe7027961cad9d942d788b14",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Consequently, plants from these environments may harbour novel bioactive compounds with unique therapeutic potential. ",
+      "span": [
+        1633,
+        1751
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:c191b84a0932794684a46579",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "However, alongside their potential benefits, these bioactive compounds may also present toxicity risks, highlighting the need for comprehensive toxicological assessments before therapeutic use [9].\n\n",
+      "span": [
+        1751,
+        1950
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00014"
+      ],
+      "pages": [
+        2,
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:353f424c46cf7aa18130f07b",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "An essential first step in determining the safety and possible effectiveness of plant extracts is cytotoxicity screening. ",
+      "span": [
+        1967,
+        2089
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:26a304efa00fced99081a537",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "The brine shrimp lethality assay (BSLA) is a popular and economical technique for determining how poisonous plant extracts are generally [17]. ",
+      "span": [
+        2089,
+        2232
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5eefd93520979bd8f824f9ea",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "The assay involves exposing brine shrimp larvae (Artemia salina Linn) to plant extracts and measuring mortality rates, which provide an initial indication of the extract's toxicity [18]. ",
+      "span": [
+        2232,
+        2419
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:5a196f8977f54c519d76d438",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "This makes the BSLA a valuable preliminary tool for screening natural products for both therapeutic potential and toxicity.\n\n",
+      "span": [
+        2419,
+        2544
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00015"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:870d7188c16f1390a83d3123",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "In this study, we aimed to assess the cytotoxicity profiles of 15 medicinal plants collected from three geothermal areas (Ie-Brouk, Ie-Jue, and Ie-Seu'um) in Seulawah Agam Mountain, Aceh, Indonesia, using the BSLA. ",
+      "span": [
+        2561,
+        2776
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00016"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6ff832571651efdefd2858a9",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "The study's focus on geothermal plants is driven by the hypothesis that the unique environmental conditions in these areas may lead to the development of bioactive compounds with both medicinal and toxic properties. ",
+      "span": [
+        2776,
+        2992
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00016"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:70885c0673728fc9c0c9d02f",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005",
+      "text": "Understanding the cytotoxicity of these plants is essential for determining their safety and therapeutic viability, especially for traditional medicine practices in the region.",
+      "span": [
+        2992,
+        3168
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00016"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "1. Introduction"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:68b391a43807b2aa4a8c2388",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0006",
+      "text": "Sampling was conducted at three geothermal manifestation areas, namely Ie-Seu'um (5º32'50''N - 95º32'45''E), Ie-Brouk (5º31'48''N - 95º37'17''E), and Ie-Jue (5º32'23''N - 95º37'45''E) in Seulawah Agam, Aceh Besar District, Aceh Province, Indonesia [15].",
+      "span": [
+        22,
+        275
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00017"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.1. Sampling points"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:58dd705dc0beaee62055923b",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0007",
+      "text": "The study entailed collecting plant materials such as branches, leaves, and flowers, which were completely washed, air-dried, powdered into ground dry samples, mixed with ethanol, and left to soak for three days to produce an ethanol extract [9].",
+      "span": [
+        26,
+        272
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00018"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.2. Plants preparations"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:7b8d0dcbdffa861b21296867",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "Artemia salina brine shrimp nauplii were used to test the cytotoxic action of plant ethanolic extracts and determine the lethal concentration (LC50) at which half of the organisms are predicted to die [19]. ",
+      "span": [
+        36,
+        243
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:be9b0c054a5cbb2e65f34bb2",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "Three various concentrations of extracts were made: 10, 100, and 1000 mg/mL. ",
+      "span": [
+        243,
+        320
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:18678261638fbd2aea1b9ae7",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "Two milliliters of each extract were placed in vials, evaporated for 48 hours, and dissolved in dimethyl sulfoxide. ",
+      "span": [
+        320,
+        436
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:b936747a9bf1235a63103b31",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "Brine shrimp eggs were hatched in saline solution within a partitioned, aerated container. ",
+      "span": [
+        436,
+        527
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:9af953e7b6a6816707ec0f3e",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "After 48 hours, mature nauplii moved to the smaller, lit section. ",
+      "span": [
+        527,
+        593
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:6417b30f29f32120a307352a",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "Ten nauplii were added to each vial, and saline solution was used to adjust the volume to 2 mL. ",
+      "span": [
+        593,
+        689
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:023baca6ec9fb9c480ebc9de",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "The vials were kept at 25°C for 24 hours, and nauplii survival rates were recorded [17,20]. ",
+      "span": [
+        689,
+        781
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3daeab4633331ccc3b50bd15",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008",
+      "text": "The mortality rates were adjusted using Abbott's formula:",
+      "span": [
+        781,
+        838
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00019"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f7ff2d2f4d20a977255e47fd",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0009",
+      "text": "2.3. Brine shrimp lethality assays\n\n$$\nP e r c e n t a g e \\ o f \\ d e a t h = \\, \\frac { t e s t \\ g r o u p - c o n t r o l \\ g r o u p } { \\ c o n t r o l \\ g r o u p } \\ x \\ 1 0 0 \\%\n$$",
+      "span": [
+        0,
+        189
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00020"
+      ],
+      "pages": [
+        3
+      ],
+      "heading_path": [
+        "2.3. Brine shrimp lethality assays"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:0734cd47b2285fd6aa7eef35",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "Plant extract toxicity is classified using the lethal concentration 50% (LC50) values in the Brine Shrimp Lethality Assay (BSLA) [17,18]. ",
+      "span": [
+        402,
+        540
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a5f39c613706efdc10559420",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "The different categories and their corresponding LC50 range values in toxicity can be categorized as highly toxic (LC50 ≤ 12 ppm), moderately toxic (12 < LC50 ≤ 100 ppm), mildly toxic (100 < LC50 ≤ 500 ppm), and essentially non-toxic (LC50 > 500 ppm) [19]. ",
+      "span": [
+        540,
+        797
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:607e4a0e89197af46d0d02dc",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "In this study, we evaluated the cytotoxic potential of fifteen medicinal herbs based on our previous study [15] (Figure 1). ",
+      "span": [
+        797,
+        921
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:37630305d502a94a38db34cf",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "Fifteen medicinal plants from three geothermal areas are highly toxic (0%), moderately toxic (26.67%), midly toxic (6.67%), and essentially non-toxic (66.67%) (Figure 2). ",
+      "span": [
+        921,
+        1092
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:f529cb42f541e38b01200916",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "It was found that the lethality level was directly correlated with the extract concentration. ",
+      "span": [
+        1092,
+        1186
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d0a8074729fb86eb8214234c",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "The plants with the lowest ppm values, like Ocimum americanum and Blumea balsamifera (in Ie-Jue), Chromolaena odorata (in Ie-Brouk), and Tridax procumbens (Ie-Seu'um), are of particular concern. ",
+      "span": [
+        1186,
+        1381
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:d300410d684e09f0782e7c26",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "Although the toxicity level of moderately active extracts might vary greatly depending on the plant organ or tissue, harvest time, collecting location, and extraction solvent [22]. ",
+      "span": [
+        1467,
+        1648
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:3fa2e9441d87a4ff5b1243a1",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010",
+      "text": "Moderately toxic suggests that these plants have the potential to exhibit significant cytotoxic or insecticidal properties within this range, which is reason they are frequently explored further in drug discovery.",
+      "span": [
+        1648,
+        1861
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00021"
+      ],
+      "pages": [
+        4
+      ],
+      "heading_path": [
+        "3. Results and discussion"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:238a70d41f836b3545e5c564",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012",
+      "text": "The same plant species, such as Chromolaena odorata (local name: seurapoh) [23], shows varying toxicity levels across different areas, indicating that local environmental factors, like soil composition and ecological conditions, strongly influence plant toxicity. ",
+      "span": [
+        15,
+        279
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023"
+      ],
+      "pages": [
+        5
+      ],
+      "heading_path": [
+        "Ie-Brouk Area"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:eb0aae5c21f87a25deddc2a1",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012",
+      "text": "The results showed that C. odorata in IeBrouk: 44 ppm (moderately toxic), Ie-Jue: 723 ppm and Ie-Seu'um: 1000 ppm (essentially non-toxic). ",
+      "span": [
+        279,
+        418
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023"
+      ],
+      "pages": [
+        5
+      ],
+      "heading_path": [
+        "Ie-Brouk Area"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:a0bef1766152ffb88671b22f",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012",
+      "text": "Based on this, the results suggest that local environmental factors (such as soil, climate, or regions) might influence the toxicity levels.",
+      "span": [
+        756,
+        896
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023"
+      ],
+      "pages": [
+        5
+      ],
+      "heading_path": [
+        "Ie-Brouk Area"
+      ]
+    },
+    {
+      "id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:source:01dbfdde07aa33f86d84ecfa",
+      "doi": "10.1088/1755-1315/1476/1/012018",
+      "pdf": "10.1088_1755-1315_1476_1_012018.pdf",
+      "chunk_id": "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012",
+      "text": "Another study conducted that the LC50 values using brine shrimp were 324 ppm for the aqueous extract and 392 ppm for the ethanolic extract, indicating relatively low cytotoxicity [24]. ",
+      "span": [
+        571,
+        756
+      ],
+      "structural_chunk_ids": [
+        "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:00023"
+      ],
+      "pages": [
+        5
+      ],
+      "heading_path": [
+        "Ie-Brouk Area"
+      ]
+    }
+  ],
+  "coverage": {
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0001": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0002": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0003": {
+      "status": "failed",
+      "errors": [
+        "E002–E010: unknown evidence IDs E0010"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0004": {
+      "status": "partial",
+      "errors": [
+        "E002–E007: claim excerpt does not match its primary evidence"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0005": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0006": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0007": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0008": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0009": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0010": {
+      "status": "ok",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0011": {
+      "status": "failed",
+      "errors": [
+        "E002–E002: missing evidence from the primary extraction scope",
+        "E002–E002: missing evidence from the primary extraction scope"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0012": {
+      "status": "partial",
+      "errors": [
+        "E002–E006: claim excerpt does not match its primary evidence",
+        "E002–E006: claim excerpt does not match its primary evidence"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0013": {
+      "status": "failed",
+      "errors": [
+        "E002–E002: missing evidence from the primary extraction scope",
+        "E002–E002: missing evidence from the primary extraction scope"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0014": {
+      "status": "failed",
+      "errors": [
+        "E002–E005: unknown evidence IDs E:005"
+      ]
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0015": {
+      "status": "empty",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0016": {
+      "status": "empty",
+      "errors": []
+    },
+    "document_10_1088_1755_1315_1476_1_012018_487a14fc0645:SEM_0017": {
+      "status": "empty",
+      "errors": []
+    }
+  }
+}

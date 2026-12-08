@@ -1,0 +1,1004 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "ba2fc223de6c396223f270ef1b5a9d483363bb06657d6176250e2a89e1dbd602",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00001",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00002",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00003"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00001",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00002",
+          "start": 0,
+          "end": 112
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00003",
+          "start": 0,
+          "end": 74
+        }
+      ],
+      "section_path": [
+        "PAPER · OPEN ACCESS"
+      ],
+      "type": "text",
+      "text": "PAPER · OPEN ACCESS\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\nPAPER · OPEN ACCESS\n\nTo cite this article: P Satanwat et al 2025 IOP Conf. Ser.: Earth Environ. Sci. 1500 012074\n\nPAPER · OPEN ACCESS\n\nView the article online for updates and enhancements.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 87,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00004",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00005",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00006",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00007",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00008",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00004",
+          "start": 0,
+          "end": 160
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00005",
+          "start": 0,
+          "end": 61
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00006",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00007",
+          "start": 0,
+          "end": 53
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00008",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00009",
+          "start": 0,
+          "end": 56
+        }
+      ],
+      "section_path": [
+        "You may also like"
+      ],
+      "type": "text",
+      "text": "You may also like\n\nThe Abundance and Potential Activity of Nitrifying, Denitrifying, and Nitrateammonifying Bacteria in the Vanamae Shrimp Culture in Karawang -\n\nYou may also like\n\nR K Alfisah, I Rusmana, T Widiyanto et al.\n\nYou may also like\n\nSynergetic of nitrifying and denitrifying bacteria isolates derived from catfish, Pangasius sp. culture pond -\n\nYou may also like\n\nYosmaniar, E Setiadi and Mulyasari\n\nYou may also like\n\nEffects of different times of probiotic additions on floc abundance and growth of white leg shrimp (Litopenaeus vannamei): Laboratory scale cultivation -\n\nYou may also like\n\nG M Samadan, Yuliana, R Masril et al.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 172,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00010",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00011",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00012",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00013",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00014",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00015",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00010",
+          "start": 0,
+          "end": 264
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00011",
+          "start": 0,
+          "end": 257
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00012",
+          "start": 0,
+          "end": 202
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00013",
+          "start": 0,
+          "end": 174
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00014",
+          "start": 0,
+          "end": 263
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00015",
+          "start": 0,
+          "end": 265
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00016",
+          "start": 0,
+          "end": 153
+        }
+      ],
+      "section_path": [
+        "Acclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation"
+      ],
+      "type": "text",
+      "text": "Acclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\nP Satanwat 1* , T Boonprasertsakul 2,3 , P Yocawibun 2,3 , P Chumtong 2,3 , P Tapaneeyaworawong 2,3 , S Powtongsook 2,3 and R Vanichviriyakit 4\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\n1 Department of Civil Engineering, Faculty of Engineering, Thammasat School of Engineering, Thammasat University, Pathum Thani, Thailand\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\n2 National Center for Genetic Engineering and Biotechnology, National Science and\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\nTechnology Development Agency, Pathum Thani, Thailand\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\n3 Center of Excellence for Marine Biotechnology, Department of Marine Science, Faculty of Science, Chulalongkorn University, Bangkok, Thailand\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\n4 Center of Excellence for Shrimp Molecular Biology and Biotechnology (Centex Shrimp), Faculty of Science, Mahidol University, Bangkok, Thailand\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\n* E-mail: Spenpich@engr.tu.ac.th",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 400,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00017",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00017",
+          "start": 0,
+          "end": 685
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00017",
+          "start": 685,
+          "end": 1544
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00018",
+          "start": 0,
+          "end": 239
+        }
+      ],
+      "section_path": [
+        "Acclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation"
+      ],
+      "type": "text",
+      "text": "Acclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\nAbstract. This research study aimed to apply acclimated chitosan for inorganic nitrogen removal in the recirculating aquaculture system (RAS). The chitosan flakes were acclimated under conditions with the presence of ammonia and nitrite at a salinity of 15-20 ppt to activate the nitrification activity. Ammonia oxidation was rapidly initiated after one week of acclimation, while nitrite oxidation required ten weeks to complete. The indices of total ammonia nitrogen (TAN) and nitrite removal rates were 0.09±0.03 and 0.05±0.0 mg-N/g-chitosan/day, respectively. The abundance of ammonia-oxidizing bacteria (AOB) amoA gene was relatively constant (8.41 to 15.14 copies/g-chitosan), while nitrite-oxidizing bacteria (NOB) nrxB gene increased to 2.30 × 10 4 copies/g-chitosan. Acclimated chitosan was subsequently installed as a biofilter unit in the RAS for Penaeus vannamei cultivation, operated for two months under a zerodischarge scheme. The control tanks with non-acclimated chitosan showed elevated concentrations of ammonia (0.9 ± 0.3 mg-N/L) and nitrite (4.4 ± 0.8 mgN/L) during the first month of shrimp cultivation. In contrast, the acclimated chitosan effectively controlled ammonia (0.2 ± 0.1 mg-N/L) and nitrite (0.2 ± 0.2 mg-N/L) concentrations within acceptable limits throughout the cultivation period, resulting in significantly higher shrimp productivity in terms of weight and specific growth rate (SGR).\n\nAcclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation\n\nKeywords: Acclimated chitosan, Nitrification, Ammonia-oxidizing bacteria, Nitrospira, Recirculating aquaculture system",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 452,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00019",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00019",
+          "start": 0,
+          "end": 858
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00020",
+          "start": 0,
+          "end": 756
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00020",
+          "start": 756,
+          "end": 1395
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nThe recirculating aquaculture system (RAS) plays a pivotal role in high-density aquatic cultivation by integrating a treatment unit that facilitates water reuse without discharging wastewater into the environment. A key focus of RAS treatment units is the removal of inorganic nitrogen, the primary waste generated from uneaten feed and excretion by aquatic organisms. Water quality control in RAS is achieved through nitrification, where ammonia is oxidized to nitrite, followed by the conversion of nitrite to nitrate as the final product. This process relies on the activity of two main bacterial groups: ammonia-oxidizing bacteria (AOB) and nitriteoxidizing bacteria (NOB). Given that autotrophic nitrifiers are slow-growing microorganisms, biological filtration is commonly used in RAS to support their attachment and proliferation [1].\n\n1. Introduction\n\nPlastic media is widely utilized as both fixed-bed and moving-bed biofilters for nitrification [2,3]. Its high specific surface area contributes to effectiveness, with fibrous plastic media demonstrating high nitrogen removal rates, ranging from 25 to 80 mg-N/m 2 /day [2]. However, prolonged use across multiple production cycles can lead to the degradation of plastic media, contributing to microplastic (MP) bioaccumulation in aquatic animals and posing a significant risk to food safety. These concerns highlight the need to explore sustainable alternative materials for biofilter media. Chitosan, a biopolymer derived from crustacean waste, offers a promising alternative due to its biodegradable, cationic, and non-toxic properties. It has been extensively employed in aquaculture to improve water quality through adsorption, coagulation, and flocculation processes [4,5]. Additionally, chitosan has demonstrated its potential as a bio-media for nitrifying bacteria. Previous studies have shown successful attachment of AOB cell suspension, such as Nitrosomonas europaea, on chitosan-magnetite [6], as well as the transfer of NOB from immobilized plastic media onto chitosan flakes [7]. Although these methods successfully facilitated the attachment of active bacteria to chitosan surfaces, they required the preparation of inoculum before initiating the transfer process.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 459,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00021",
+          "start": 0,
+          "end": 840
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nConsequently, this study proposed a simplified method for chitosan acclimation, which can be directly implemented on farms using the existing bacterial flora in aquaculture systems, without the need for additional inoculum. Chitosan acclimation was conducted, and its efficiency in water quality control was evaluated within a RAS for Penaeus vannamei cultivation. Variations in inorganic nitrogen profiles were monitored during both acclimation and shrimp cultivation phases, with concurrent assessments of nitrification activity and autotrophic nitrifier abundance, using real-time PCR. This approach offers a simple alternative for preparing biodegradable nitrification media and provides a practical solution for reducing inorganic nitrogen concentrations in aquaculture systems, particularly in lower-income countries.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 157,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00022",
+          "start": 0,
+          "end": 912
+        }
+      ],
+      "section_path": [
+        "2.1 Acclimation of chitosan flakes"
+      ],
+      "type": "text",
+      "text": "2.1 Acclimation of chitosan flakes\n\nChitosan flakes (1.5 mm size; Marine Bioresource, Thailand) were dried at 103-105 °C until a constant weight was reached before acclimated in the 100 L tank containing 5% water from a mature Penaeus vannamei cultivation system. At the initial acclimation period, nitrogen source, including NH4Cl, NaNO2, and artificial feed powder, were introduced. NH4Cl and NaNO2 were added at the concentrations of 1-2 mg-N/L [3], while artificial feed powder with 38% protein was supplied at 1.6-3.3 g. Moreover, NH4Cl was periodically replenished to compensate for ammonia depletion during chitosan acclimation in the system. The acclimation process was operated for 98 days to allow the attachment of nitrifying bacteria on chitosan flakes, under controlled conditions: dissolved oxygen (DO) > 6 mg/L, alkalinity of 100-150 mg/L as CaCO3 (by supplying NaHCO3), and salinity of 15-20 ppt.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 241,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00023",
+          "start": 0,
+          "end": 658
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00023",
+          "start": 658,
+          "end": 1219
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00023",
+          "start": 1219,
+          "end": 1619
+        }
+      ],
+      "section_path": [
+        "2.2 Evaluation of acclimated chitosan in shrimp cultivation"
+      ],
+      "type": "text",
+      "text": "2.2 Evaluation of acclimated chitosan in shrimp cultivation\n\nThe application of chitosan for inorganic nitrogen control was performed in the 200 L indoor tank containing two 7-L plastic chambers (17.2 cm diameter and 30 cm depth), functioning as solid removal and chitosan-containing units. Each chamber featured a total open channel area of 800 cm 2 (two channel, each 20 cm width and length). Nylon fabric was sealed over the open channels, with mesh size of 150 μm for solid removal unit [3] and 500 μm for chitosan unit. In the first chamber (150 μm mesh size), water was flowed through PVC pipe, with air flow injected to pushed water into the chamber. Clear water was filtered through the nylon fabric, leaving solids retained within the chamber. In the second chamber (500 μm mesh size), 150 g of chitosan was added, allowing for comparisons between control tanks (non-acclimated chitosan) and treatment tanks (acclimated chitosan). An air diffuser was installed to ensure adequate DO levels and to maintain a moving bed condition within the chamber. Penaeus vannamei post-larvae, with the average weight of 5.2 ± 0.2 g and length of 9.3 ± 0.1 cm, were cultivated at the initial stocking density of 0.8 kg/m 3 . Shrimp were fed artificial feed pallets with 38% protein at a rate of 3-5 % of total shrimp weight. The shrimp cultivation tanks were operated in triplicate for 60 days under a zerodischarge system, maintaining the same conditions as during the acclimation period. All animal procedures were approved by the Institutional Animal Care and Use Committee (IACUC) under protocol number BT-Animal 24/2565.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 387,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00024",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00024",
+          "start": 0,
+          "end": 519
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00025",
+          "start": 0,
+          "end": 784
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00025",
+          "start": 784,
+          "end": 1122
+        }
+      ],
+      "section_path": [
+        "2.3 Nitrification rate assessment and nitrifying bacteria analysis"
+      ],
+      "type": "text",
+      "text": "2.3 Nitrification rate assessment and nitrifying bacteria analysis\n\nSample of chitosan flakes were collected during both acclimation and shrimp cultivation periods to assess nitrification rate indices. The chitosan sample was placed in the 1 L chamber containing 1 mg-N/L of NH4Cl and NaNO2 to evaluate the removal rates of total ammonia nitrogen (TAN) and nitrite, respectively. The batch experiment was conducted over 6-8 hours, monitoring decrease in TAN and nitrite under controlled conditions of DO and alkalinity.\n\n2.3 Nitrification rate assessment and nitrifying bacteria analysis\n\nFor nitrifying bacteria analysis, chitosan samples were transferred for DNA extraction using FastDNA TM spin kit for soil (MP Biomedicals, United States). Changes in the abundance of AOB and NOB were quantified using real-time PCR. The primers amoA1F (5′- GGGGTTTCTACTGGTGGT-3′) and amoA2R (5′-CCCCTCKGSAAAGCCTTCTTC-3′) targeted the amoA gene for AOB in Betaproteobacteria [8]. The primers nxrB169F (5′-TACATGTGGTGGAACA-3′) and nxrB638R (5′-CGGTTCTGGTCRATCA-3′) were used to quantify the nrxB gene for NOB Nitrospira [9]. A standard curve for the target genes was generated at 10 1 to 10 7 copies of DNA using Luna® Universal qPCR Master Mix (NEB) on the CFX96 TOUCHTM Real-Time PCR Detection System (BIO-RAD, USA). For each standard curve, the coefficient of determination (r 2 ), y-intercept (y-int), and the efficiency of amplification (E) were determined as follows: amoA gene for AOB: r 2 = 0.998, y-int = 36.036, E = 86.3%; and nrxB gene for NOB: r 2 = 0.991, y-int = 39.359, E = 88.3%. Results were analysed using Bio-Rad CFX Maestro 1.1 software.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 484,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00026",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00026",
+          "start": 0,
+          "end": 646
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00027",
+          "start": 0,
+          "end": 458
+        }
+      ],
+      "section_path": [
+        "2.4 Analytical methods and statistical analysis"
+      ],
+      "type": "text",
+      "text": "2.4 Analytical methods and statistical analysis\n\nWater samples were collected and filtered through a 1.2 µm pore size GF/C filter (Whatman, USA) prior to analysis of TAN, nitrite, and nitrate using a microplate spectrophotometer (BioTek PowerWave XS2, USA) following spectrophotometric methods [10]. The DO, pH, and temperature were measured using portable probes (HI-98193; HI-98190, HANNA, USA). Total alkalinity, calcium, and magnesium concentrations were determined using a test-kit (AQUA VBC, Thailand). Shrimp samples were randomly collected every two weeks to measure weight, length, specific growth rate (SGR), density, and survival rate.\n\n2.4 Analytical methods and statistical analysis\n\nData are expressed as the mean ± standard deviation (SD). Statistical analyses were performed using a paired-sample t-test to assess differences between groups and one-way analysis of variance (ANOVA) followed by Duncan's multiple range test to compare differences among groups. All analyses were conducted using SPSS Statistics (version 28; IBM, New York, USA), with statistical significance set at p ≤ 0.05.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 248,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00028",
+          "start": 0,
+          "end": 556
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00028",
+          "start": 556,
+          "end": 1302
+        }
+      ],
+      "section_path": [
+        "3.1 Nitrogen variations during chitosan acclimation"
+      ],
+      "type": "text",
+      "text": "3.1 Nitrogen variations during chitosan acclimation\n\nAddition of NH4Cl into the system resulted in initial TAN level of 1.3 ± 0.0 mg-N/L (figure 1(a)). Providing 5% water from a mature aquaculture system assisted in introducing bacteria, which led to the rapid removal of TAN within 10 days of acclimation. Despite the continuous supplement of NH4Cl, the chitosan effectively maintained low TAN levels (<0.5 mg-N/L), demonstrating active TAN oxidation. Subsequently, nitrite accumulation was observed, peaking at 57.0 ± 0.6 mg-N/L on day 25 (figure 1(b)). This increase was attributed to the oxidation of ammonia to nitrite, while the conversion of nitrite to nitrate remained incomplete as a common occurrence in marine aquaculture systems. A previous study also reported nitrite accumulation during fibrous biofilter immobilization in brackish RAS (salinity of 5-25 PSU) [2]. To mitigate the toxic effects of elevated nitrite levels, water exchanges were carried out on days 28-30, 42, and 51-53. A decrease in nitrite levels was observed after 70 days, along with a corresponding increase in nitrate levels from 2.7 ± 0.8 mg-N/L on day 60 to over 20 mg-N/L by the final day of acclimation (figure 1(c)), indicating that complete nitrification activity was achieved in the acclimated chitosan system.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 330,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0012"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00029",
+          "start": 0,
+          "end": 309
+        }
+      ],
+      "section_path": [
+        "3.1 Nitrogen variations during chitosan acclimation"
+      ],
+      "type": "caption",
+      "text": "3.1 Nitrogen variations during chitosan acclimation\n\nFigure 1. Variables of (a, d) TAN, (b, e) nitrite, and (c, f) nitrate concentrations during the 98-day chitosan acclimation and the 60-day Penaeus vannamei cultivation, comparing control (nonacclimated chitosan) and treatment (acclimated chitosan) systems.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 92,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0011",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0013"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00030",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00030",
+          "start": 0,
+          "end": 530
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00030",
+          "start": 530,
+          "end": 1003
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00030",
+          "start": 1003,
+          "end": 1344
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00031",
+          "start": 0,
+          "end": 544
+        }
+      ],
+      "section_path": [
+        "3.2 Application of acclimated chitosan in shrimp culivation"
+      ],
+      "type": "text",
+      "text": "3.2 Application of acclimated chitosan in shrimp culivation\n\nThe efficiency of non-acclimated chitosan (control) and acclimated chitosan (treatment) in water quality control for Penaeus vannamei cultivation was compared. In control, the elevated TAN levels (0.9 ± 0.3 mg-N/L) were observed during the first week (figure 1(d)), followed by longterm nitrite accumulation (4.4 ± 0.8 mg-N/L) from days 6-32 (figure 1(e)). These high levels, particularly nitrite, negatively impacted shrimp growth, survival, and immune function [11]. After day 34, however, the nitrification process in the non-acclimated chitosan system became complete, reducing nitrite levels to below 0.2 mg-N/L. On the other hand, the acclimated chitosan effectively maintained low TAN (0.2 ± 0.1 mg-N/L) and nitrite levels (0.2 ± 0.2 mg-N/L) throughout the 60-day cultivation period, demonstrating the superior nitrification efficiency of acclimated chitosan. These concentrations were well within the optimal range for RAS operation. For nitrate, both the control and treatment tanks exhibited an increase, reaching final levels of 44.3-48.2 mg-N/L (figure 1(f )). The nitrate increase represented the final product of nitrification. Importantly, these nitrate levels were below the allowable threshold of 60 mg-N/L for RAS, ensuring no adverse effects on shrimp health [12].\n\n3.2 Application of acclimated chitosan in shrimp culivation\n\nFurthermore, other parameters were maintained within suitable ranges for shrimp cultivation (table 1). The DO exceeded 6 mg/L, pH ranged from 7.5-8.5, and alkalinity was maintained at 100-150 mg/L as CaCO3 [2]. As alkalinity is consumed for nitrification, a significantly lower alkalinity level (137.0 ± 17.5 mg/L as CaCO3) was reported in the treatment tanks with acclimated chitosan, reflecting higher nitrification activity compared to the control tanks (non-acclimated chitosan).",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "token_count": 482,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0012",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0014"
+      ],
+      "table_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0014"
+      ],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0012"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00032",
+          "start": 0,
+          "end": 1339
+        }
+      ],
+      "section_path": [
+        "3.2 Application of acclimated chitosan in shrimp culivation"
+      ],
+      "type": "table",
+      "text": "3.2 Application of acclimated chitosan in shrimp culivation\n\nTable 1. Water quality parameters during chitosan acclimation and shrimp cultivation, comparing control (non-acclimated chitosan) and treatment (acclimated chitosan) systems.\n\n| Variables                    | Chitosan acclimation   | Shrimp cultivation - Control   | Shrimp cultivation - Treatment   |\n|------------------------------|------------------------|--------------------------------|----------------------------------|\n| DO (mg/L)                    | 7.2 ± 0.6              | 6.5 ± 0.5                      | 6.7 ± 0.5                        |\n| pH                           | 8.0 ±0.6               | 8.1 ± 0.2                      | 8.2 ± 0.2                        |\n| Temperature (°C)             | 29.1 ± 0.7             | 28.7 ± 0.8                     | 28.6 ± 0.6                       |\n| Alkalinity (mg/L as CaCO3) * | 136.5 ± 22.0           | 141.3 ± 13.4                   | 137.0 ± 17.5                     |\n| Calcium (mg/L) *             | -                      | 247.0 ± 96.7                   | 288.9 ± 93.3                     |\n| Magnesium (mg/L)             | -                      | 555.2 ± 109.3                  | 635.2 ± 127.1                    |\n\n*Significant difference (p ≤ 0.05, paired-sample t-test) between control and treatment tanks.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 350,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0013",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00033",
+          "start": 0,
+          "end": 154
+        }
+      ],
+      "section_path": [
+        "3.2 Application of acclimated chitosan in shrimp culivation"
+      ],
+      "type": "text",
+      "text": "3.2 Application of acclimated chitosan in shrimp culivation\n\n*Significant difference (p ≤ 0.05, paired-sample t-test) between control and treatment tanks.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 39,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0014"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00034",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00034",
+          "start": 0,
+          "end": 491
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00034",
+          "start": 491,
+          "end": 1432
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00035",
+          "start": 0,
+          "end": 881
+        }
+      ],
+      "section_path": [
+        "3.3 Nitrification rate indices of chitosan"
+      ],
+      "type": "text",
+      "text": "3.3 Nitrification rate indices of chitosan\n\nThe TAN and nitrite removal activities of chitosan improved progressively during the acclimation period. A significant increase in the TAN removal rate was observed on day 14 (0.08 ± 0.02 mgN/g-chitosan/day) and again on day 56 (0.11 ± 0.00 mg-N/g-chitosan/day) (figure 2(a)). In contrast, nitrite removal activity was absent on day 7 but developed steadily thereafter, reaching its peak on day 70 (0.06 ± 0.01 mg-N/g-chitosan/day) (figure 2(b)). These variations in removal rates corresponded to the observed inorganic nitrogen profiles (Section 3.1), where TAN was rapidly removed within the first 10 days, while complete nitrite removal occurred after 70 days of acclimation (figures 1(a) and 1(b)). In comparison to a previous study, the nitrite removal rates observed in this study were similar to those achieved using chitosan flakes for NOB transfer from immobilized plastic media. With an initial nitrite concentration of 2 mg-N/L, nonpretreated chitosan exhibited a removal rate of 0.04 mg-N/g-chitosan/day [7]. This simplified method effectively acclimated chitosan, eliminating the need for additional transfer step from immobilized media while achieving comparable results. However, pretreatment steps might need consideration to enhance NOB attachment efficiency as previous study reported a higher rate of 0.60 mg-N/g-chitosan/day when chitosan was pretreated at pH 6.5 [7].\n\n3.3 Nitrification rate indices of chitosan\n\nDuring the initial period (days 7-14) of shrimp cultivation, TAN and nitrite removal rates were undetectable in non-acclimated chitosan (control), indicating an absence of nitrification activity in this phase (figures 2(c) and 2(d)). On the other hand, acclimated chitosan (treatment) demonstrated nitrogen waste treatment capability from the beginning of shrimp cultivation, with initial removal rates comparable to those observed at the end of the acclimation period (0.12 ± 0.05 mg-N/g-chitosan/day for TAN removal and 0.05 ± 0.01 mg-N/g-chitosan/day for nitrite removal). Similar to the acclimation phase, nitrogen waste generated during shrimp cultivation promoted the proliferation of nitrifying bacteria, leading to increased nitrogen removal activity over the extended cultivation period. Significant differences in removal rates",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 550,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0018"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00036",
+          "start": 0,
+          "end": 536
+        }
+      ],
+      "section_path": [
+        "3.3 Nitrification rate indices of chitosan"
+      ],
+      "type": "text",
+      "text": "3.3 Nitrification rate indices of chitosan\n\nbetween the control and treatment tanks were evident during the first month, eventually leveling off to comparable rates of 0.26-0.27 mg-N/g-chitosan/day for TAN removal and 0.67-0.77 mgN/g-chitosan/day for nitrite removal. This trend aligned with the observed inorganic nitrogen profiles (Section 3.2), where differences in TAN and nitrite levels were noticeable during the first month but were effectively controlled in both tanks after day 34 of shrimp cultivation (figures 1(d) and 1(e)).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 130,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00037",
+          "start": 0,
+          "end": 400
+        }
+      ],
+      "section_path": [
+        "3.3 Nitrification rate indices of chitosan"
+      ],
+      "type": "caption",
+      "text": "3.3 Nitrification rate indices of chitosan\n\nFigure 2. Indices of (a, c) TAN and (b, d) nitrite removal rates of chitosan during the 98-day chitosan acclimation and the 60-day Penaeus vannamei cultivation, comparing control (nonacclimated chitosan) and treatment (acclimated chitosan) systems. ND stands for non-detectable. Different letters indicate significant difference in means (p ≤ 0.05, ANOVA).",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 114,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0016",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00038",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00039",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00038",
+          "start": 0,
+          "end": 674
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00038",
+          "start": 674,
+          "end": 1294
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00039",
+          "start": 0,
+          "end": 507
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00040",
+          "start": 0,
+          "end": 408
+        }
+      ],
+      "section_path": [
+        "3.4 Abundances of ammonia and nitrite oxidizing bacteria"
+      ],
+      "type": "text",
+      "text": "3.4 Abundances of ammonia and nitrite oxidizing bacteria\n\nAs autotrophic microorganisms, AOB and NOB required sufficient nitrogen and inorganic carbon sources (maintained alkalinity of 100-150 mg/L as CaCO3) under aerobic condition (DO > 6 mg/L) to ensure favourable conditions for their abundance. Furthermore, the introduction of 5% water from a mature aquaculture system at the start of chitosan acclimation facilitated the establishment of AOB (11.66 ± 6.75 copies/g-chitosan; figure 3(a)) and NOB (64.20 ± 35.20 copies/g-chitosan; figure 3(b)). AOB abundance remained relatively constant, ranging from 8.41 to 15.14 copies/g-chitosan throughout the acclimation period. However, a notable increase (40.10 ± 8.31 copies/g-chitosan) was observed on day 28, coinciding with a water exchange. Since elevated nitrite levels are detrimental to microbial activity, the water exchange likely mitigated nitrite toxicity, thereby supporting AOB proliferation. NOB abundance showed a continuously increase during the acclimation phase, with significant peaks at 1.45 × 10 3 copies/g-chitosan on day 28 and 1.61 × 10 4 copies/g-chitosan on day 56. These trends corresponded to the progressive enhancement of nitrite oxidation activity, highlighting the role of acclimation in promoting NOB development.\n\n3.4 Abundances of ammonia and nitrite oxidizing bacteria\n\nDuring shrimp cultivation, the abundances of AOB were comparable between both tanks, ranging from 3.92-11.23 copies/g-chitosan (control) and 2.86-12.84 copies/g-chitosan (treatment) (figure 3(c)). In contrast, NOB abundance tended to increase over the cultivation period (figure 3(d)). The initial abundance was quantified at 1.23 × 10 2 copies/g-chitosan (control) and significantly higher at 3.15 × 10 4 copies/g-chitosan (treatment). Elevated NOB\n\n3.4 Abundances of ammonia and nitrite oxidizing bacteria\n\nabundance in the acclimated chitosan was observed during the first month of shrimp cultivation, while the abundance in the non-acclimated chitosan became comparable from day 42 onward. The higher NOB abundance in the acclimated chitosan effectively prevented nitrite accumulation during the initial phase of shrimp cultivation in the treatment tanks.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 547,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0020"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00041",
+          "start": 0,
+          "end": 369
+        }
+      ],
+      "section_path": [
+        "3.4 Abundances of ammonia and nitrite oxidizing bacteria"
+      ],
+      "type": "caption",
+      "text": "3.4 Abundances of ammonia and nitrite oxidizing bacteria\n\nFigure 3. Abundance of (a, c) AOB and (b, d) NOB on chitosan during the 98-day chitosan acclimation and the 60-day Penaeus vannamei cultivation, comparing control (non-acclimated chitosan) and treatment (acclimated chitosan) systems. Different letters indicate significant difference in means (p ≤ 0.05, ANOVA).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 107,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00042",
+          "start": 0,
+          "end": 588
+        }
+      ],
+      "section_path": [
+        "3.5 Shrimp growth performance"
+      ],
+      "type": "text",
+      "text": "3.5 Shrimp growth performance\n\nShrimp productions are summarized in table 2. The improved water quality achieved with acclimated chitosan significantly enhanced growth performance in the treatment tanks. Over the 60-day cultivation period, shrimp weight increased from 5.2 ± 0.2 g to 8.1 ± 0.6 g (control) and to 10.1 ± 0.8 g (treatment). This corresponded to specific growth rates (SGR) of 0.71 ± 0.12 %/day (control) and 1.22 ± 0.17 %/day (treatment). Additionally, the final shrimp densities were 0.90 ± 0.07 kg/m 3 (control) and significantly higher at 1.14 ± 0.11 kg/m 3 (treatment).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 179,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0023"
+      ],
+      "table_refs": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0023"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00043",
+          "start": 0,
+          "end": 973
+        }
+      ],
+      "section_path": [
+        "4. Conclusion"
+      ],
+      "type": "text",
+      "text": "4. Conclusion\n\nThe study demonstrated the potential of acclimated chitosan as an effective and biodegradable alternative to plastic media for the attachment of nitrifying microorganisms in aquaculture systems. Acclimated chitosan successfully maintained low TAN and nitrite levels (<0.2 mg-N/L) throughout the 60-day Penaeus vannamei cultivation, accommodating waste loads from a final stocking density of 1.14 ± 0.11 kg/m 3 . This improvement in water quality translated into significantly higher shrimp production compared to non-acclimated chitosan, which was associated with elevated ammonia (0.9 ± 0.3 mg-N/L) and nitrite (4.4 ± 0.8 mg-N/L) concentrations. Therefore, by promoting the adoption of RAS and minimizing wastewater discharge, this method supports sustainable aquaculture practices. However, the prolonged acclimation period remained a limitation, underscoring the need for future research for provide some pretreat step for expedite the activation process.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 215,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00044",
+          "start": 0,
+          "end": 939
+        }
+      ],
+      "section_path": [
+        "4. Conclusion"
+      ],
+      "type": "table",
+      "text": "4. Conclusion\n\nTable 2. Shrimp growth performance during the 60-day period, comparing control (non-acclimated chitosan) and treatment (acclimated chitosan) systems.\n\n| Variables                | Shrimp cultivation - Control   | Shrimp cultivation - Treatment   |\n|--------------------------|--------------------------------|----------------------------------|\n| Final weight (g)*        | 8.1 ± 0.6                      | 10.1 ± 0.8                       |\n| Final length (cm)        | 11.2 ± 0.4                     | 11.7 ± 0.3                       |\n| SGR (%/day)*             | 0.71 ± 0.12                    | 1.22 ± 0.17                      |\n| Final density (kg/m 3 )* | 0.90 ± 0.07                    | 1.14 ± 0.11                      |\n| Survival (%)             | 74.4 ± 1.9                     | 75.6 ± 1.9                       |\n\n*Significant difference (p ≤ 0.05, paired-sample t-test) between control and treatment tanks.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 242,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0021",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00045",
+          "start": 0,
+          "end": 108
+        }
+      ],
+      "section_path": [
+        "4. Conclusion"
+      ],
+      "type": "text",
+      "text": "4. Conclusion\n\n*Significant difference (p ≤ 0.05, paired-sample t-test) between control and treatment tanks.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 27,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0023"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00046",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00047",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00048",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00049",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00050",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00051",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00046",
+          "start": 0,
+          "end": 180
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00047",
+          "start": 0,
+          "end": 272
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00048",
+          "start": 0,
+          "end": 231
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00049",
+          "start": 0,
+          "end": 150
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00050",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00051",
+          "start": 0,
+          "end": 214
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00052",
+          "start": 0,
+          "end": 184
+        }
+      ],
+      "section_path": [
+        "5. References"
+      ],
+      "type": "text",
+      "text": "5. References\n\nGutierrez-Wing M T and Malone R F 2006 Biological filters in aquaculture: Trends and research directions for freshwater and marine applications Aquac. Eng. 34 163-71\n\n5. References\n\nSatanwat P, Pungrasmi W and Powtongsook S 2019 Effects of salinity and immobilization period on the nitrification and denitrification co-processes during biofilter acclimation in a marine recirculating aquaculture system J. Water. Environ. Technol. 17 89-99\n\n5. References\n\nSupajaruwong S, Satanwat P, Pungrasmi W and Powtongsook S 2020 Design and function of a nitrogen and sediment removal system in a recirculating aquaculture system optimized for aquaponics Environ. Eng. Res. 26 190494\n\n5. References\n\nChung Y C 2006 Improvement of Aquaculture Wastewater using Chitosan of Different Degrees Of Deacetylation Environ. Technol. 27 1199-208\n\n5. References\n\nRenault F, Sancey B, Badot P M and Crini G 2009 Chitosan for coagulation/flocculation processes - An ecofriendly approach Eur. Polym. J. 45 1337-48\n\n5. References\n\nLiu C, Honda H, Ohshima A, Shinkai M and Kobayashi T 2000 Development of chitosan-magnetite aggregates containing Nitrosomonas europaea cells for nitrification enhancement J. Biosci. Bioeng. 89 420-5\n\n5. References\n\nLertsutthiwong P, Boonpuak D, Pungrasmi W and Powtongsook S 2013 Immobilization of nitrite oxidizing bacteria using biopolymeric chitosan media J. Environ. Sci. 25 262-7",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 418,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00053",
+          "start": 0,
+          "end": 238
+        }
+      ],
+      "section_path": [
+        "5. References"
+      ],
+      "type": "text",
+      "text": "5. References\n\nRotthauwe J H, Witzel K P and Liesack W 1997 The ammonia monooxygenase structural gene amoA as a functional marker: molecular fine-scale analysis of natural ammonia-oxidizing populations Appl. Environ. Microbiol. 63 4704-12",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 65,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00054",
+          "start": 0,
+          "end": 301
+        }
+      ],
+      "section_path": [
+        "5. References"
+      ],
+      "type": "text",
+      "text": "5. References\n\nPester M, Maixner F, Berry D, Rattei T, Koch H, Lu cker S, Nowka B, Richter A, Spieck E, Lebedeva E, Loy A, Wagner M and Daims H 2014 encoding the beta subunit of nitrite oxidoreductase as functional and phylogenetic marker for nitrite-oxidizing itrospira Environ. Microbiol. 16 3055-71",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 102,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00055",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00056",
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00057"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00055",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00056",
+          "start": 0,
+          "end": 199
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00057",
+          "start": 0,
+          "end": 176
+        }
+      ],
+      "section_path": [
+        "5. References"
+      ],
+      "type": "text",
+      "text": "5. References\n\nAPHA/AWWA/WEF 2017 Standard methods for the examination of water and wastewater ed R B Baird, A D Eaton and E W Rice (Washington DC: American Public Health Association)\n\n5. References\n\nGross A, Abutbul S and Zilberg D 2004 Acute and Chronic Effects of Nitrite on White Shrimp, Litopenaeus vannamei, Cultured in Low-Salinity Brackish Water J. World Aquac. Soc. 35 315-21\n\n5. References\n\nAlves Neto I, Branda o H, Furtado P S and Wasielesky Jr W 2019 Acute toxicity of nitrate in Litopenaeus vannamei juveniles at low salinity levels Ciênc. Rural 49",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 171,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00058"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715:00058",
+          "start": 0,
+          "end": 286
+        }
+      ],
+      "section_path": [
+        "Acknowledgements"
+      ],
+      "type": "text",
+      "text": "Acknowledgements\n\nThis research project was supported by Faculty of Engineering, Thammasat School of Engineering, Thammasat University, Thailand, and Mahidol University (Fundamental Fund: fiscal year 2023 by National Science Research and Innovation Fund (NSRF)) (Grant no. FF-056/2566).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 66,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

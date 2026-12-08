@@ -1,0 +1,1088 @@
+[
+  {
+    "name": "Eastern oyster (Crassostrea virginica) in study 10.1007/s11270-021-05075-6",
+    "description_type": "toxicity",
+    "key_string": "toxicity of Eastern oyster (Crassostrea virginica) in study 10.1007/s11270-021-05075-6",
+    "description": "R. A. Brain & J. C. Anderson & M. L. Hanson"
+  },
+  {
+    "name": "Mysid shrimp (Americamysis bahia) in study 10.1007/s11270-021-05075-6",
+    "description_type": "toxicity",
+    "key_string": "toxicity of Mysid shrimp (Americamysis bahia) in study 10.1007/s11270-021-05075-6",
+    "description": "R. A. Brain & J. C. Anderson & M. L. Hanson"
+  },
+  {
+    "name": "Toxicity of Atrazine to Marine Invertebrates Under Flow-Through Conditions-Eastern Oyster (Crassostrea virginica) and Mysid Shrimp (Americamysis bahia) in study 10.1007/s11270-021-05075-6",
+    "description_type": "toxicity",
+    "key_string": "toxicity of Toxicity of Atrazine to Marine Invertebrates Under Flow-Through Conditions-Eastern Oyster (Crassostrea virginica) and Mysid Shrimp (Americamysis bahia) in study 10.1007/s11270-021-05075-6",
+    "description": "R. A. Brain (*) Syngenta Crop Protection, LLC, Greensboro, NC 27409, USA e-mail: richard.brain@syngenta.com"
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "is used for",
+    "key_string": "is used for of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "Atrazine is a triazine herbicide used primarily for selective control of broadleaf weeds in corn and sorghum crops (Moore et al., 2017)."
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "is detected in North American surface waters",
+    "key_string": "is detected in North American surface waters of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "As a result of its wide adoption (USGS, 2020) and potential to enter waterways via runoff (Moore et al., 2017), it is routinely detected in North American surface waters (e.g., ECCC, 2011; Government of Canada, 2016; US EPA, 2019a)."
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "accumulates in major watersheds",
+    "key_string": "accumulates in major watersheds of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "While much of its use occurs in the Midwestern US, major watersheds (e.g., Mississippi River) can accumulate atrazine and other herbicides and transport them to coastal waters (Clark et al., 1999; DeLorenzo et al., 2006)."
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "is used intensively in corn in several states",
+    "key_string": "is used intensively in corn in several states of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "In addition, there are pockets of relatively intensive atrazine use (typically in corn) in several states (e.g., North Carolina, South Carolina, Texas; USGS, 2020) that could result in movement of atrazine more directly into estuarine and/or marine environments."
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "has peak concentrations in estuarine samples from mid-Texas coast; has concentrations in Chesapeake Bay",
+    "key_string": "has peak concentrations in estuarine samples from mid-Texas coast; has concentrations in Chesapeake Bay of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "For example, atrazine has been measured in estuarine samples collected from the mid-Texas coast at peak concentrations from 0.01 to 62.5 μg/L (Pennington et al., 2001) and in Chesapeake Bay from 0.006 to 300 μg/L (DeLorenzo et al., 2006)."
+  },
+  {
+    "name": "Atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "is detected in coastal and estuarine waters in Europe and US",
+    "key_string": "is detected in coastal and estuarine waters in Europe and US of Atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "Detections of atrazine in other coastal and estuarine waters in Europe (Nödler et al., 2013, 2014) and the US (Clark et al., 1999; DeLorenzo et al., 2006 and references therein) have also been reported, generally in the range of 0.001 to <10 μg/L."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "can reach marine environments",
+    "key_string": "can reach marine environments of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "Given that atrazine can reach marine environments under some use patterns, knowledge of potential effects in marine organisms is desirable to inform risk assessments."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "has limited toxicity data for marine invertebrates",
+    "key_string": "has limited toxicity data for marine invertebrates of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "In the 2016 Refined Ecological Risk Assessment for Atrazine (US EPA, 2016), it was noted that although studies were available for marine invertebrates, typically only acute LC50/EC50 values were reported."
+  },
+  {
+    "name": "bivalve species in study 10.1007/s11270-021-05075-6",
+    "description_type": "are sentinel species for monitoring anthropogenic chemicals; have been studied for atrazine effects",
+    "key_string": "are sentinel species for monitoring anthropogenic chemicals; have been studied for atrazine effects of bivalve species in study 10.1007/s11270-021-05075-6",
+    "description": "Bivalve species have long been recognized as sentinel species for monitoring of anthropogenic chemicals (including pesticides) in estuarine/marine environments (Alvarez et al., 2014; Bouilly et al., 2004; Kim et al., 2008), and effects of atrazine have been studied previously in bivalve species such as Pacific oysters (Crassostrea gigas), Eastern oyster (Crassostrea virginica), and hard clam (Mercenaria mercenaria) (Britt et al., 2020; Gagnaire et al., 2003)."
+  },
+  {
+    "name": "technical atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "has limited toxicity data for bivalve species",
+    "key_string": "has limited toxicity data for bivalve species of technical atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "However, toxicity data for tests using technical atrazine are relatively limited for this group of organisms."
+  },
+  {
+    "name": "US EPA in study 10.1007/s11270-021-05075-6",
+    "description_type": "deemed atrazine poses potential risk for estuarine or marine species",
+    "key_string": "deemed atrazine poses potential risk for estuarine or marine species of US EPA in study 10.1007/s11270-021-05075-6",
+    "description": "Based on this endpoint, US EPA deemed that atrazine posed a potential risk for estuarine or marine species under some use scenarios (US EPA, 2016, 2019b)."
+  },
+  {
+    "name": "opossum shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "has 96-h LC50 for atrazine; is the most sensitive organism for atrazine",
+    "key_string": "has 96-h LC50 for atrazine; is the most sensitive organism for atrazine of opossum shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "Acute toxicity endpoints considered by the US EPA for risk assessment ranged from 0.048 to 13.3 mg/L, with the most sensitive organism being the 96-h LC50 for the juvenile stage of the opossum shrimp Neomysis integer (Noppe et al., 2007; US EPA, 2016)."
+  },
+  {
+    "name": "shrimp and crustacean species in study 10.1007/s11270-021-05075-6",
+    "description_type": "are important components of estuarine/marine ecosystems",
+    "key_string": "are important components of estuarine/marine ecosystems of shrimp and crustacean species in study 10.1007/s11270-021-05075-6",
+    "description": "Shrimp and other crustaceous species represent important components of estuarine/marine ecosystems, as well as being economically valuable fisheries species (Kruse, 2020), but the data relatively are limited."
+  },
+  {
+    "name": "grass shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "has 96-h survival for atrazine",
+    "key_string": "has 96-h survival for atrazine of grass shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "In addition to the opossum shrimp, acute studies with atrazine have been conducted on grass shrimp (Palaemonetes pugio 96-h survival; Key et al., 2007) and prawn (Penaeus monodon 24-h metamorphosis; Mercurio et al., 2018)."
+  },
+  {
+    "name": "prawn in study 10.1007/s11270-021-05075-6",
+    "description_type": "has 24-h metamorphosis for atrazine",
+    "key_string": "has 24-h metamorphosis for atrazine of prawn in study 10.1007/s11270-021-05075-6",
+    "description": "In addition to the opossum shrimp, acute studies with atrazine have been conducted on grass shrimp (Palaemonetes pugio 96-h survival; Key et al., 2007) and prawn (Penaeus monodon 24-h metamorphosis; Mercurio et al., 2018)."
+  },
+  {
+    "name": "three individual studies in study 10.1007/s11270-021-05075-6",
+    "description_type": "were conducted",
+    "key_string": "were conducted of three individual studies in study 10.1007/s11270-021-05075-6",
+    "description": "A total of three individual studies were conducted to investigate potential effects of atrazine in marine invertebrates. A summary of the study methods is presented in the sections below, with additional details provided in the supplementary information."
+  },
+  {
+    "name": "atrazine technical in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of atrazine technical in study 10.1007/s11270-021-05075-6",
+    "description": "The test material (atrazine technical, 97.1%) for the acute Mysid test was received from CIBA-GEIGY Corporation (now Syngenta Crop Protection, Inc.), Greensboro, NC, on 11 March 1994."
+  },
+  {
+    "name": "atrazine technical in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of atrazine technical in study 10.1007/s11270-021-05075-6",
+    "description": "The test material, atrazine technical (97.1%), and reference substance, atrazine (96.2%), used for the Eastern oyster acute test and mysid lifecycle test were received on 18 November 2004 from Syngenta Crop Protection, Inc., Greensboro, NC."
+  },
+  {
+    "name": "atrazine (96.2%) in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of atrazine (96.2%) in study 10.1007/s11270-021-05075-6",
+    "description": "The test material, atrazine technical (97.1%), and reference substance, atrazine (96.2%), used for the Eastern oyster acute test and mysid lifecycle test were received on 18 November 2004 from Syngenta Crop Protection, Inc., Greensboro, NC."
+  },
+  {
+    "name": "dimethylformamide (DMF) in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of dimethylformamide (DMF) in study 10.1007/s11270-021-05075-6",
+    "description": "Dimethylformamide (DMF; CAS #68-12-2) was used in preparation of the stock solution and was included in the acute mysid test as a solvent control."
+  },
+  {
+    "name": "room temperature (approximately 20 °C) in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of room temperature (approximately 20 °C) in study 10.1007/s11270-021-05075-6",
+    "description": "Upon receipt at the testing laboratory, the test and reference substances were stored at room temperature (approximately 20 °C) in a dark ventilated cabinet and were used to prepare test solutions and quality control samples, and calibration standards, respectively."
+  },
+  {
+    "name": "milligrams of active ingredient per liter of solution in study 10.1007/s11270-021-05075-6",
+    "description_type": "is",
+    "key_string": "is of milligrams of active ingredient per liter of solution in study 10.1007/s11270-021-05075-6",
+    "description": "Concentrations were adjusted for the purity of the test substance and are reported as milligrams of active ingredient per liter of solution (mg a.i./L)."
+  },
+  {
+    "name": "nominal atrazine concentrations in study 10.1007/s11270-021-05075-6",
+    "description_type": "used for",
+    "key_string": "used for of nominal atrazine concentrations in study 10.1007/s11270-021-05075-6",
+    "description": "Selection of nominal atrazine concentrations was based on preliminary tests conducted by the testing laboratory (results presented in the SI)."
+  },
+  {
+    "name": "dilution water in study 10.1007/s11270-021-05075-6",
+    "description_type": "used for",
+    "key_string": "used for of dilution water in study 10.1007/s11270-021-05075-6",
+    "description": "Natural seawater from the Cape Cod Canal, Bourne, MA, was used as dilution and control water during both the Eastern oyster and acute mysid studies."
+  },
+  {
+    "name": "artificial seawater in study 10.1007/s11270-021-05075-6",
+    "description_type": "used for",
+    "key_string": "used for of artificial seawater in study 10.1007/s11270-021-05075-6",
+    "description": "dilution water for the life-cycle study"
+  },
+  {
+    "name": "artificial seawater in study 10.1007/s11270-021-05075-6",
+    "description_type": "has alkalinity; has salinity",
+    "key_string": "has alkalinity; has salinity of artificial seawater in study 10.1007/s11270-021-05075-6",
+    "description": "The seawater had a salinity of 32 to 33‰ and a pH of 7.8 to 8.1. Artificial seawater, prepared by addition of hwMARINEMIX® to freshwater, was used as dilution water for the life-cycle study."
+  },
+  {
+    "name": "dilution water in study 10.1007/s11270-021-05075-6",
+    "description_type": "analyzed for",
+    "key_string": "analyzed for of dilution water in study 10.1007/s11270-021-05075-6",
+    "description": "pesticides, PCBs, and metals (Tables S1, S2)"
+  },
+  {
+    "name": "dilution water in study 10.1007/s11270-021-05075-6",
+    "description_type": "has no detectable toxic concentrations",
+    "key_string": "has no detectable toxic concentrations of dilution water in study 10.1007/s11270-021-05075-6",
+    "description": "Representative samples of natural and artificial dilution waters were analyzed for pesticides, PCBs, and metals (Tables S1, S2)."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "obtained from",
+    "key_string": "obtained from of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "Eastern oysters (Crassostrea virginica) were obtained from Circle C Oysters, Ridge, MD."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "examined for reproductive immaturity and general health",
+    "key_string": "examined for reproductive immaturity and general health of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "Upon arrival, the oysters were carefully examined to confirm reproductive immaturity, and general health."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "had a mean valve height of 34 ± 3.2 mm",
+    "key_string": "had a mean valve height of 34 ± 3.2 mm of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "The oysters were of similar age and had a mean valve height of 34 ± 3.2 mm (n = 30)."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "held under flow-through seawater conditions for a 14-d acclimation period",
+    "key_string": "held under flow-through seawater conditions for a 14-d acclimation period of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "Oysters were held under flow-through seawater conditions for a 14-d acclimation period and were fed Tetraselmus maculata prepared in seawater."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "exhibited mortality of < 1% during the seven days before test initiation",
+    "key_string": "exhibited mortality of < 1% during the seven days before test initiation of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "Mortality of < 1% was observed during the seven days before test initiation."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "had peripheral shell growth (3 to 5 mm) removed by grinding the shell to a blunt edge",
+    "key_string": "had peripheral shell growth (3 to 5 mm) removed by grinding the shell to a blunt edge of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "Prior to testing, 3 to 5 mm of the new peripheral shell growth of each oyster was removed by grinding the shell to a blunt edge, and any oysters which appeared less than optimal were discarded."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "received supplemental feedings of algal suspension (T. maculata, ~10^7 cells/mL) three times daily",
+    "key_string": "received supplemental feedings of algal suspension (T. maculata, ~10^7 cells/mL) three times daily of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "During the exposure, the oysters received supplemental feedings of algal suspension (T. maculata, ~10 7 cells/ mL) three times daily."
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "obtained from",
+    "key_string": "obtained from of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "laboratory cultures maintained at Smithers"
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "fed",
+    "key_string": "fed of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "live brine shrimp (Artemia salina) nauplii twice daily"
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "exposed to",
+    "key_string": "exposed to of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "none of these compounds were present at concentrations toxic to the test species (ASTM, 1985)"
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "cultured in",
+    "key_string": "cultured in of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "For the acute test, the culture seawater had a salinity of 31 to 32 ‰, a pH of 7.5 to 7.7, temperature of 25 to 26°C, and dissolved oxygen (DO) concentration range of 87 to 103% of saturation."
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "cultured in",
+    "key_string": "cultured in of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "For the life-cycle test, mysids were cultured in several 76-L glass aquaria with a salinity of 20 to 22‰, and a pH range of 8.2 to 8.3. Test organisms were maintained under these respective conditions for a minimum of 14 days prior to testing."
+  },
+  {
+    "name": "Eastern Oyster in study 10.1007/s11270-021-05075-6",
+    "description_type": "exposure system",
+    "key_string": "exposure system of Eastern Oyster in study 10.1007/s11270-021-05075-6",
+    "description": "The acute oyster exposure system consisted of a constant-flow serial diluter, a temperature-controlled water bath, and 12 glass exposure aquaria."
+  },
+  {
+    "name": "Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description_type": "acute test",
+    "key_string": "acute test of Mysid shrimp in study 10.1007/s11270-021-05075-6",
+    "description": "The acute Mysid shrimp test was conducted in an exposure system consisting of a continuous-flow serial diluter, a temperature-controlled water bath, and 14 aquaria."
+  },
+  {
+    "name": "Mysid Shrimp Life-Cycle Test in study 10.1007/s11270-021-05075-6",
+    "description_type": "system",
+    "key_string": "system of Mysid Shrimp Life-Cycle Test in study 10.1007/s11270-021-05075-6",
+    "description": "The life-cycle exposure system consisted of an intermittent-flow proportional diluter, temperaturecontrolled water bath, and 12 exposure aquaria."
+  },
+  {
+    "name": "Eastern Oyster in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of Eastern Oyster in study 10.1007/s11270-021-05075-6",
+    "description": "Biological observations (e.g., excessive mucous production or lack of fecal and pseudofecal production) were made at test initiation and every 24-h until termination."
+  },
+  {
+    "name": "Mortality in study 10.1007/s11270-021-05075-6",
+    "description_type": "defined as",
+    "key_string": "defined as of Mortality in study 10.1007/s11270-021-05075-6",
+    "description": "Effects were based on mortality, defined as the absence of movement and reaction to gentle prodding. Conditions: absence of movement and reaction to gentle prodding."
+  },
+  {
+    "name": "Mortalities in study 10.1007/s11270-021-05075-6",
+    "description_type": "recorded and removed",
+    "key_string": "recorded and removed of Mortalities in study 10.1007/s11270-021-05075-6",
+    "description": "Mortalities were recorded and removed from each aquarium every 24 h during the exposure period."
+  },
+  {
+    "name": "Mortality, biological observations, and observations of the test solutions in study 10.1007/s11270-021-05075-6",
+    "description_type": "made at",
+    "key_string": "made at of Mortality, biological observations, and observations of the test solutions in study 10.1007/s11270-021-05075-6",
+    "description": "Mortality, biological observations, and observations of the test solutions (e.g., precipitate, film on the solution's surface) were made at test initiation and at each subsequent 24-h interval until test termination. Conditions: test initiation and at each subsequent 24-h interval until test termination."
+  },
+  {
+    "name": "Each retention chamber was gently lifted from the aquaria daily, placed in a dish on a light table, and dead organisms were counted. in study 10.1007/s11270-021-05075-6",
+    "description_type": "dead_organisms_counted",
+    "key_string": "dead_organisms_counted of Each retention chamber was gently lifted from the aquaria daily, placed in a dish on a light table, and dead organisms were counted. in study 10.1007/s11270-021-05075-6",
+    "description": "Each retention chamber was gently lifted from the aquaria daily, placed in a dish on a light table, and dead organisms were counted."
+  },
+  {
+    "name": "After pairing (Day 14), the number of dead males and females, the number of offspring, and any abnormal appearances or behaviors were recorded. in study 10.1007/s11270-021-05075-6",
+    "description_type": "recorded_after_pairing",
+    "key_string": "recorded_after_pairing of After pairing (Day 14), the number of dead males and females, the number of offspring, and any abnormal appearances or behaviors were recorded. in study 10.1007/s11270-021-05075-6",
+    "description": "After pairing (Day 14), the number of dead males and females, the number of offspring, and any abnormal appearances or behaviors were recorded."
+  },
+  {
+    "name": "Mortalities of F0 and F1 mysids were recorded and discarded when observed during the test. in study 10.1007/s11270-021-05075-6",
+    "description_type": "mortalities_recorded",
+    "key_string": "mortalities_recorded of Mortalities of F0 and F1 mysids were recorded and discarded when observed during the test. in study 10.1007/s11270-021-05075-6",
+    "description": "Mortalities of F0 and F1 mysids were recorded and discarded when observed during the test."
+  },
+  {
+    "name": "At test termination, all mysids were sacrificed by immersion in cold, deionized water. in study 10.1007/s11270-021-05075-6",
+    "description_type": "sacrificed_at_termination",
+    "key_string": "sacrificed_at_termination of At test termination, all mysids were sacrificed by immersion in cold, deionized water. in study 10.1007/s11270-021-05075-6",
+    "description": "At test termination, all mysids were sacrificed by immersion in cold, deionized water."
+  },
+  {
+    "name": "The mysids were carefully removed, blotted dry, and separated into male and female groups for each replicate exposure level. in study 10.1007/s11270-021-05075-6",
+    "description_type": "separated_by_sex",
+    "key_string": "separated_by_sex of The mysids were carefully removed, blotted dry, and separated into male and female groups for each replicate exposure level. in study 10.1007/s11270-021-05075-6",
+    "description": "The mysids were carefully removed, blotted dry, and separated into male and female groups for each replicate exposure level."
+  },
+  {
+    "name": "Individual body length was determined using a dissecting microscope (Olympus Optical). in study 10.1007/s11270-021-05075-6",
+    "description_type": "body_length_measured",
+    "key_string": "body_length_measured of Individual body length was determined using a dissecting microscope (Olympus Optical). in study 10.1007/s11270-021-05075-6",
+    "description": "Individual body length was determined using a dissecting microscope (Olympus Optical)."
+  },
+  {
+    "name": "Following measurement, mysids were transferred to aluminum pans, dried at 60 ± 5 °C for 94 h, then placed in a desiccator. in study 10.1007/s11270-021-05075-6",
+    "description_type": "dried_for_weight",
+    "key_string": "dried_for_weight of Following measurement, mysids were transferred to aluminum pans, dried at 60 ± 5 °C for 94 h, then placed in a desiccator. in study 10.1007/s11270-021-05075-6",
+    "description": "Following measurement, mysids were transferred to aluminum pans, dried at 60 ± 5 °C for 94 h, then placed in a desiccator."
+  },
+  {
+    "name": "Individual total dry body weight was determined using an analytical balance (American Scientific Products Model SP182). in study 10.1007/s11270-021-05075-6",
+    "description_type": "dry_body_weight_measured",
+    "key_string": "dry_body_weight_measured of Individual total dry body weight was determined using an analytical balance (American Scientific Products Model SP182). in study 10.1007/s11270-021-05075-6",
+    "description": "Individual total dry body weight was determined using an analytical balance (American Scientific Products Model SP182)."
+  },
+  {
+    "name": "Reproductive success was calculated for each replicate aquarium as the ratio of the total number of offspring produced to the total number of females within each chamber per reproductive day. in study 10.1007/s11270-021-05075-6",
+    "description_type": "reproductive_success_calculated",
+    "key_string": "reproductive_success_calculated of Reproductive success was calculated for each replicate aquarium as the ratio of the total number of offspring produced to the total number of females within each chamber per reproductive day. in study 10.1007/s11270-021-05075-6",
+    "description": "Reproductive success was calculated for each replicate aquarium as the ratio of the total number of offspring produced to the total number of females within each chamber per reproductive day."
+  },
+  {
+    "name": "The number of female reproductive days was the number of days that an individual female was alive, counting from the day that offspring were first observed in any control pairing jar (i.e., Day 14 represented reproductive Day 1). in study 10.1007/s11270-021-05075-6",
+    "description_type": "reproductive_days_defined",
+    "key_string": "reproductive_days_defined of The number of female reproductive days was the number of days that an individual female was alive, counting from the day that offspring were first observed in any control pairing jar (i.e., Day 14 represented reproductive Day 1). in study 10.1007/s11270-021-05075-6",
+    "description": "The number of female reproductive days was the number of days that an individual female was alive, counting from the day that offspring were first observed in any control pairing jar (i.e., Day 14 represented reproductive Day 1)."
+  },
+  {
+    "name": "pH in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of pH in study 10.1007/s11270-021-05075-6",
+    "description": "During each of the three studies, pH, temperature, salinity, and DO concentration were measured daily in each replicate (details in SI)."
+  },
+  {
+    "name": "temperature in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of temperature in study 10.1007/s11270-021-05075-6",
+    "description": "During each of the three studies, pH, temperature, salinity, and DO concentration were measured daily in each replicate (details in SI)."
+  },
+  {
+    "name": "salinity in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of salinity in study 10.1007/s11270-021-05075-6",
+    "description": "During each of the three studies, pH, temperature, salinity, and DO concentration were measured daily in each replicate (details in SI)."
+  },
+  {
+    "name": "DO concentration in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of DO concentration in study 10.1007/s11270-021-05075-6",
+    "description": "During each of the three studies, pH, temperature, salinity, and DO concentration were measured daily in each replicate (details in SI)."
+  },
+  {
+    "name": "atrazine concentration in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of atrazine concentration in study 10.1007/s11270-021-05075-6",
+    "description": "In addition, in each study, the dilution water control and the high, middle, and low test concentrations were sampled and analyzed for atrazine concentration prior to the start of the exposure."
+  },
+  {
+    "name": "analytical limits of quantitation (LOQ) in study 10.1007/s11270-021-05075-6",
+    "description_type": "varied",
+    "key_string": "varied of analytical limits of quantitation (LOQ) in study 10.1007/s11270-021-05075-6",
+    "description": "The analytical limits of quantitation (LOQ) varied between studies, with a value of 0.179 μg/L for the acute mysid test and a value of 0.38 μg/L for both the Eastern oyster acute test and the mysid life-cycle test."
+  },
+  {
+    "name": "QC samples in study 10.1007/s11270-021-05075-6",
+    "description_type": "prepared",
+    "key_string": "prepared of QC samples in study 10.1007/s11270-021-05075-6",
+    "description": "In each study, three QC samples were prepared at each sampling interval. A method validation study was conducted prior to the definitive exposures and established an average recovery of atrazine of 102 ± 8.0% from filtered seawater. Conditions: three QC samples."
+  },
+  {
+    "name": "QC samples in study 10.1007/s11270-021-05075-6",
+    "description_type": "prepared",
+    "key_string": "prepared of QC samples in study 10.1007/s11270-021-05075-6",
+    "description": "In each study, three QC samples were prepared at each sampling interval. A method validation study was conducted prior to the definitive exposures and established an average recovery of atrazine of 102 ± 8.0% from filtered seawater."
+  },
+  {
+    "name": "method validation study in study 10.1007/s11270-021-05075-6",
+    "description_type": "conducted",
+    "key_string": "conducted of method validation study in study 10.1007/s11270-021-05075-6",
+    "description": "In each study, three QC samples were prepared at each sampling interval. A method validation study was conducted prior to the definitive exposures and established an average recovery of atrazine of 102 ± 8.0% from filtered seawater. Conditions: prior to the definitive exposures."
+  },
+  {
+    "name": "method validation study in study 10.1007/s11270-021-05075-6",
+    "description_type": "established",
+    "key_string": "established of method validation study in study 10.1007/s11270-021-05075-6",
+    "description": "In each study, three QC samples were prepared at each sampling interval. A method validation study was conducted prior to the definitive exposures and established an average recovery of atrazine of 102 ± 8.0% from filtered seawater. Conditions: an average recovery of atrazine of 102 ± 8.0% from filtered seawater."
+  },
+  {
+    "name": "Defined limits for acceptance of QC sample performance in study 10.1007/s11270-021-05075-6",
+    "description_type": "set",
+    "key_string": "set of Defined limits for acceptance of QC sample performance in study 10.1007/s11270-021-05075-6",
+    "description": "Defined limits for acceptance of QC sample performance were set at 85.0 to 115%. Conditions: 85.0 to 115%."
+  },
+  {
+    "name": "homogeneity of variance in study 10.1007/s11270-021-05075-6",
+    "description_type": "assessed using Bartlett's Test",
+    "key_string": "assessed using Bartlett's Test of homogeneity of variance in study 10.1007/s11270-021-05075-6",
+    "description": "Survival and growth data were assessed for homogeneity of variance using Bartlett's Test (Horning & Weber, 1985) and normality using Shapiro-Wilk's Test (Weber et al., 1989)."
+  },
+  {
+    "name": "normality in study 10.1007/s11270-021-05075-6",
+    "description_type": "assessed using Shapiro-Wilk's Test",
+    "key_string": "assessed using Shapiro-Wilk's Test of normality in study 10.1007/s11270-021-05075-6",
+    "description": "Survival and growth data were assessed for homogeneity of variance using Bartlett's Test (Horning & Weber, 1985) and normality using Shapiro-Wilk's Test (Weber et al., 1989)."
+  },
+  {
+    "name": "solvent control in study 10.1007/s11270-021-05075-6",
+    "description_type": "if significant differences between negative control and solvent control, treatment groups compared to solvent control",
+    "key_string": "if significant differences between negative control and solvent control, treatment groups compared to solvent control of solvent control in study 10.1007/s11270-021-05075-6",
+    "description": "When a solvent control was used, if significant differences were determined between negative control and solvent control results, treatment groups were compared to the solvent control."
+  },
+  {
+    "name": "controls not significantly different in study 10.1007/s11270-021-05075-6",
+    "description_type": "control data pooled",
+    "key_string": "control data pooled of controls not significantly different in study 10.1007/s11270-021-05075-6",
+    "description": "If controls were not significantly different, control data were pooled."
+  },
+  {
+    "name": "statistical analyses in study 10.1007/s11270-021-05075-6",
+    "description_type": "performed using measured concentrations",
+    "key_string": "performed using measured concentrations of statistical analyses in study 10.1007/s11270-021-05075-6",
+    "description": "Statistical analyses were performed using measured concentrations."
+  },
+  {
+    "name": "statistical tests in study 10.1007/s11270-021-05075-6",
+    "description_type": "used 95% level of certainty except Bartlett's Test and Shapiro-Wilk's Test (99% level of certainty)",
+    "key_string": "used 95% level of certainty except Bartlett's Test and Shapiro-Wilk's Test (99% level of certainty) of statistical tests in study 10.1007/s11270-021-05075-6",
+    "description": "All statistical tests used a 95% level of certainty except in the cases of Bartlett's Test and Shapiro-Wilk's Test, in which the 99% level of certainty was applied."
+  },
+  {
+    "name": "median effect concentration (EC50) in study 10.1007/s11270-021-05075-6",
+    "description_type": "estimated concentration reducing shell deposition (growth) by 50% compared to controls",
+    "key_string": "estimated concentration reducing shell deposition (growth) by 50% compared to controls of median effect concentration (EC50) in study 10.1007/s11270-021-05075-6",
+    "description": "The median effect concentration (EC50) for Eastern oyster was the estimated concentration of test substance which reduced shell deposition (growth) of the exposed oysters by 50%, as compared to controls."
+  },
+  {
+    "name": "LC50 and 95% CIs in study 10.1007/s11270-021-05075-6",
+    "description_type": "calculated by probit analysis if at least one test concentration reduced growth by ≥50% of control",
+    "key_string": "calculated by probit analysis if at least one test concentration reduced growth by ≥50% of control of LC50 and 95% CIs in study 10.1007/s11270-021-05075-6",
+    "description": "If at least one test concentration caused a reduction in growth of greater than or equal to 50% of control, the LC50 and 95% confidence intervals (CIs) were calculated by probit analysis."
+  },
+  {
+    "name": "mean measured concentrations in study 10.1007/s11270-021-05075-6",
+    "description_type": "used to estimate median lethal concentrations (LC50) and 95% CI at each 24-h interval",
+    "key_string": "used to estimate median lethal concentrations (LC50) and 95% CI at each 24-h interval of mean measured concentrations in study 10.1007/s11270-021-05075-6",
+    "description": "The mean measured concentrations tested (0-and 96-h) were used to estimate the median lethal concentrations (LC50) and 95% CI at each 24-h interval of the exposure period."
+  },
+  {
+    "name": "LC50 calculation in study 10.1007/s11270-021-05075-6",
+    "description_type": "using moving average angle analysis, probit analysis, or nonlinear interpolation with 95% CIs by binomial probability",
+    "key_string": "using moving average angle analysis, probit analysis, or nonlinear interpolation with 95% CIs by binomial probability of LC50 calculation in study 10.1007/s11270-021-05075-6",
+    "description": "The LC50 values were calculated using one of: moving average angle analysis, probit analysis, or nonlinear interpolation, with 95% CIs calculated by binomial probability."
+  },
+  {
+    "name": "LC50 selection in study 10.1007/s11270-021-05075-6",
+    "description_type": "method yielding smallest 95% CI selected if multiple methods acceptable",
+    "key_string": "method yielding smallest 95% CI selected if multiple methods acceptable of LC50 selection in study 10.1007/s11270-021-05075-6",
+    "description": "If two or more statistical methods produced acceptable results, the method yielding the smallest 95% CI was selected."
+  },
+  {
+    "name": "NOEC for 96-h exposure in study 10.1007/s11270-021-05075-6",
+    "description_type": "determined using Williams' Test",
+    "key_string": "determined using Williams' Test of NOEC for 96-h exposure in study 10.1007/s11270-021-05075-6",
+    "description": "The NoObserved-Effect Concentration (NOEC) for the 96-h exposure period was determined using Williams' Test (Williams, 1971, 1972)."
+  },
+  {
+    "name": "NOEC definition in study 10.1007/s11270-021-05075-6",
+    "description_type": "highest concentration with no statistically significant reduction in growth and no toxicant-related mortalities or abnormalities",
+    "key_string": "highest concentration with no statistically significant reduction in growth and no toxicant-related mortalities or abnormalities of NOEC definition in study 10.1007/s11270-021-05075-6",
+    "description": "The NOEC was defined as the highest concentration at, and below which, there was no statistically significant reduction in growth of oysters and no toxicant related mortalities or physical and behavioral abnormalities in mysids relative to control organisms."
+  },
+  {
+    "name": "chronic mysid test in study 10.1007/s11270-021-05075-6",
+    "description_type": "data from paired organisms analyzed for survival, growth, and reproduction",
+    "key_string": "data from paired organisms analyzed for survival, growth, and reproduction of chronic mysid test in study 10.1007/s11270-021-05075-6",
+    "description": "At the termination of the chronic mysid test, data from the paired (male/female) organisms were analyzed to establish treatment level effects on survival, growth (average dry body weight and average total body length), and reproduction."
+  },
+  {
+    "name": "Maximum-Acceptable-Toxicant Concentration (MATC) in study 10.1007/s11270-021-05075-6",
+    "description_type": "theoretical threshold concentration expected to produce no deleterious effects at 95% level of certainty",
+    "key_string": "theoretical threshold concentration expected to produce no deleterious effects at 95% level of certainty of Maximum-Acceptable-Toxicant Concentration (MATC) in study 10.1007/s11270-021-05075-6",
+    "description": "ToxStat® (Release 3.5, West, Inc. and Gulley, 1996) was used to estimate the theoretical threshold concentration expected to produce no deleterious effects at the 95% level of certainty (i.e., the Maximum-Acceptable-Toxicant Concentration - MATC)."
+  },
+  {
+    "name": "concentrations of atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "were generally consistent",
+    "key_string": "were generally consistent of concentrations of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "In all three studies, concentrations of atrazine in the exposure solutions were generally consistent and the delivery apparatus maintained the expected concentration-gradient (approximately 50% dilution factor) of the test substance."
+  },
+  {
+    "name": "delivery apparatus in study 10.1007/s11270-021-05075-6",
+    "description_type": "maintained the expected concentration-gradient",
+    "key_string": "maintained the expected concentration-gradient of delivery apparatus in study 10.1007/s11270-021-05075-6",
+    "description": "In all three studies, concentrations of atrazine in the exposure solutions were generally consistent and the delivery apparatus maintained the expected concentration-gradient (approximately 50% dilution factor) of the test substance."
+  },
+  {
+    "name": "water quality parameters in study 10.1007/s11270-021-05075-6",
+    "description_type": "not statistically different among treatment or control groups; remained within acceptable ranges for survival/growth/reproduction",
+    "key_string": "not statistically different among treatment or control groups; remained within acceptable ranges for survival/growth/reproduction of water quality parameters in study 10.1007/s11270-021-05075-6",
+    "description": "In each study, the water quality parameters measured were not statistically different among treatment or control groups, and remained within acceptable ranges for the survival/ growth/reproduction of Eastern oyster or mysids, as applicable (Tables S5, S6)."
+  },
+  {
+    "name": "measured concentrations in study 10.1007/s11270-021-05075-6",
+    "description_type": "tested as",
+    "key_string": "tested as of measured concentrations in study 10.1007/s11270-021-05075-6",
+    "description": "Results of this analysis established measured concentrations tested as 1.0, 2.0, 4.2, 9.2, and 17 mg a.i./L (Table 1). Conditions: 1.0, 2.0, 4.2, 9.2, and 17 mg a.i./L."
+  },
+  {
+    "name": "QC samples in study 10.1007/s11270-021-05075-6",
+    "description_type": "analysis resulted in",
+    "key_string": "analysis resulted in of QC samples in study 10.1007/s11270-021-05075-6",
+    "description": "Analysis of five of the six QC samples resulted in measured concentrations which were consistent with the predetermined recovery range and ranged from 92.0 to 106% of the nominal fortified levels (1.00, 8.00, and 30.0 mg a.i./L). Conditions: 92.0 to 106% of the nominal fortified levels (1.00, 8.00, and 30.0 mg a.i./L)."
+  },
+  {
+    "name": "Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description_type": "shell growth",
+    "key_string": "shell growth of Eastern oysters in study 10.1007/s11270-021-05075-6",
+    "description": "New shell growth among control oysters at test termination averaged 3.61 mm (Fig. 1, Table S7)."
+  },
+  {
+    "name": "Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of Control in study 10.1007/s11270-021-05075-6, PDF page 6: <0.16. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of Control in study 10.1007/s11270-021-05075-6, PDF page 6: <0.15. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of Control in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of Control in study 10.1007/s11270-021-05075-6, PDF page 6: NA c. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6: 1.2. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6: 0.86. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of 6.3 in study 10.1007/s11270-021-05075-6, PDF page 6: 1.0. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of 13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of 13 in study 10.1007/s11270-021-05075-6, PDF page 6: 2.3. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of 13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of 13 in study 10.1007/s11270-021-05075-6, PDF page 6: 1.8. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of 13 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of 13 in study 10.1007/s11270-021-05075-6, PDF page 6: 2.0. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of 25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of 25 in study 10.1007/s11270-021-05075-6, PDF page 6: 4.3. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of 25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of 25 in study 10.1007/s11270-021-05075-6, PDF page 6: 4.1. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of 25 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of 25 in study 10.1007/s11270-021-05075-6, PDF page 6: 4.2. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of 50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of 50 in study 10.1007/s11270-021-05075-6, PDF page 6: 8.4. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of 50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of 50 in study 10.1007/s11270-021-05075-6, PDF page 6: 10. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of 50 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of 50 in study 10.1007/s11270-021-05075-6, PDF page 6: 9.2. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 0 h",
+    "key_string": "Measured concentration (mg a.i./L) - 0 h of 100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 0 h of 100 in study 10.1007/s11270-021-05075-6, PDF page 6: 16. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - 96 h",
+    "key_string": "Measured concentration (mg a.i./L) - 96 h of 100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - 96 h of 100 in study 10.1007/s11270-021-05075-6, PDF page 6: 17. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description_type": "Measured concentration (mg a.i./L) - Mean b",
+    "key_string": "Measured concentration (mg a.i./L) - Mean b of 100 in study 10.1007/s11270-021-05075-6, PDF page 6",
+    "description": "Measured concentration (mg a.i./L) - Mean b of 100 in study 10.1007/s11270-021-05075-6, PDF page 6: 17. Source table: Table 1 Concentrations of atrazine measured in exposure solutions during the 96-h exposure of Eastern oysters (Crassostrea virginica)"
+  },
+  {
+    "name": "temperature in study 10.1007/s11270-021-05075-6",
+    "description_type": "range",
+    "key_string": "range of temperature in study 10.1007/s11270-021-05075-6",
+    "description": "Measured quality parameters (pH, DO, temperature, and salinity) evaluated during the acute mysid study are presented in Table 2 and Table S6. Daily and continuous (one control replicate) monitoring established a test solution temperature range of 25 to 26 °C. Reported values: 25 to 26 °C."
+  },
+  {
+    "name": "mean measured concentrations of atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "averaged; defined the test concentrations as",
+    "key_string": "averaged; defined the test concentrations as of mean measured concentrations of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "Mean measured concentrations of atrazine averaged 103% of the nominal fortified levels and defined the test concentrations as 1.2, 1.7, 2.4, 3.6, and 6.4 mg a.i./L (Table S9)."
+  },
+  {
+    "name": "analyses of QC samples in study 10.1007/s11270-021-05075-6",
+    "description_type": "resulted in measured concentrations; averaged",
+    "key_string": "resulted in measured concentrations; averaged of analyses of QC samples in study 10.1007/s11270-021-05075-6",
+    "description": "Analyses of the QC samples resulted in measured concentrations which were generally consistent with the predetermined recovery range and averaged 91% of the nominal fortified levels (1.00 to 10.0 mg a.i./L)."
+  },
+  {
+    "name": "Eastern oysters (Crassostrea virginica) in study 10.1007/s11270-021-05075-6",
+    "description_type": "shell deposition",
+    "key_string": "shell deposition of Eastern oysters (Crassostrea virginica) in study 10.1007/s11270-021-05075-6",
+    "description": "Fig. 1 Mean (±SD) shell deposition of Eastern oysters (Crassostrea virginica) after exposure to atrazine for 96 h (n=40 oysters per treatment)."
+  },
+  {
+    "name": "mortality in study 10.1007/s11270-021-05075-6",
+    "description_type": "observed",
+    "key_string": "observed of mortality in study 10.1007/s11270-021-05075-6",
+    "description": "70%"
+  },
+  {
+    "name": "mortality in study 10.1007/s11270-021-05075-6",
+    "description_type": "observed",
+    "key_string": "observed of mortality in study 10.1007/s11270-021-05075-6",
+    "description": "5%, 5%, and 10%"
+  },
+  {
+    "name": "sub-lethal effects in study 10.1007/s11270-021-05075-6",
+    "description_type": "observed",
+    "key_string": "observed of sub-lethal effects in study 10.1007/s11270-021-05075-6",
+    "description": "darkened pigmentation, lethargy, erratic swimming behavior"
+  },
+  {
+    "name": "LC50 in study 10.1007/s11270-021-05075-6",
+    "description_type": "calculated",
+    "key_string": "calculated of LC50 in study 10.1007/s11270-021-05075-6",
+    "description": "5.4 mg a.i./L (95% confidence interval of 4.5 to 7.4 mg a.i./L)"
+  },
+  {
+    "name": "NOEC in study 10.1007/s11270-021-05075-6",
+    "description_type": "established",
+    "key_string": "established of NOEC in study 10.1007/s11270-021-05075-6",
+    "description": "1.7 mg a.i./L"
+  },
+  {
+    "name": "performance in study 10.1007/s11270-021-05075-6",
+    "description_type": "consistent with acceptable standards",
+    "key_string": "consistent with acceptable standards of performance in study 10.1007/s11270-021-05075-6",
+    "description": "control organism performance (US EPA, 1996a, b)"
+  },
+  {
+    "name": "toxicity classification in study 10.1007/s11270-021-05075-6",
+    "description_type": "moderately toxic",
+    "key_string": "moderately toxic of toxicity classification in study 10.1007/s11270-021-05075-6",
+    "description": "A bahia"
+  },
+  {
+    "name": "DO concentration in study 10.1007/s11270-021-05075-6",
+    "description_type": "maintained between",
+    "key_string": "maintained between of DO concentration in study 10.1007/s11270-021-05075-6",
+    "description": "During the 28-d exposure period, the concentration of DO was maintained between 85 to 106% of saturation and the pH of all solutions ranged from 8.2 to 8.3 (Table 2)."
+  },
+  {
+    "name": "pH in study 10.1007/s11270-021-05075-6",
+    "description_type": "ranged from",
+    "key_string": "ranged from of pH in study 10.1007/s11270-021-05075-6",
+    "description": "During the 28-d exposure period, the concentration of DO was maintained between 85 to 106% of saturation and the pH of all solutions ranged from 8.2 to 8.3 (Table 2)."
+  },
+  {
+    "name": "temperature in study 10.1007/s11270-021-05075-6",
+    "description_type": "established a range of",
+    "key_string": "established a range of of temperature in study 10.1007/s11270-021-05075-6",
+    "description": "Continuous and daily temperature monitoring established a temperature range of 23 to 28 °C during the exposure period."
+  },
+  {
+    "name": "salinity in study 10.1007/s11270-021-05075-6",
+    "description_type": "ranged from",
+    "key_string": "ranged from of salinity in study 10.1007/s11270-021-05075-6",
+    "description": "Salinity ranged from 19 to 21‰."
+  },
+  {
+    "name": "atrazine concentrations in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of atrazine concentrations in study 10.1007/s11270-021-05075-6",
+    "description": "Analyses of atrazine concentrations were performed on Days 0, 7, 14, 21, and 28 at all treatment levels."
+  },
+  {
+    "name": "daily temperature in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of daily temperature in study 10.1007/s11270-021-05075-6",
+    "description": "a Values presented represent the daily temperature (Brooklyn alcohol thermometer) and salinity measured for all treatment levels and controls at the stated time interval"
+  },
+  {
+    "name": "salinity in study 10.1007/s11270-021-05075-6",
+    "description_type": "measured",
+    "key_string": "measured of salinity in study 10.1007/s11270-021-05075-6",
+    "description": "a Values presented represent the daily temperature (Brooklyn alcohol thermometer) and salinity measured for all treatment levels and controls at the stated time interval"
+  },
+  {
+    "name": "minimum dissolved oxygen concentration in study 10.1007/s11270-021-05075-6",
+    "description_type": "was",
+    "key_string": "was of minimum dissolved oxygen concentration in study 10.1007/s11270-021-05075-6",
+    "description": "b Minimum dissolved oxygen concentration was 85% of saturation."
+  },
+  {
+    "name": "maximum dissolved oxygen concentration in study 10.1007/s11270-021-05075-6",
+    "description_type": "was",
+    "key_string": "was of maximum dissolved oxygen concentration in study 10.1007/s11270-021-05075-6",
+    "description": "Maximum dissolved oxygen concentration was 106% of saturation"
+  },
+  {
+    "name": "temperature range in study 10.1007/s11270-021-05075-6",
+    "description_type": "was",
+    "key_string": "was of temperature range in study 10.1007/s11270-021-05075-6",
+    "description": "c Continuous temperature monitoring of the control replicate A (Fisher Scientific minimum/maximum thermometer) established a test solution temperature range of 25 to 26°C during the 96-h test."
+  },
+  {
+    "name": "temperature range in study 10.1007/s11270-021-05075-6",
+    "description_type": "was",
+    "key_string": "was of temperature range in study 10.1007/s11270-021-05075-6",
+    "description": "Continuous temperature monitoring (control replicate A) established a temperature range of 23 to 28°C throughout the 28-d test"
+  },
+  {
+    "name": "survival in study 10.1007/s11270-021-05075-6",
+    "description_type": "mean",
+    "key_string": "mean of survival in study 10.1007/s11270-021-05075-6",
+    "description": "After 28 days of exposure, 72% survival was observed among control organisms, and mean survival rates in atrazine treatments ranged from 45 to 77% (Table S12)."
+  },
+  {
+    "name": "reproductive success in study 10.1007/s11270-021-05075-6",
+    "description_type": "mean",
+    "key_string": "mean of reproductive success in study 10.1007/s11270-021-05075-6",
+    "description": "0.572, 0.738, 0.759, 0.697, and 0.431 offspring per female per reproductive day"
+  },
+  {
+    "name": "total body length in study 10.1007/s11270-021-05075-6",
+    "description_type": "mean",
+    "key_string": "mean of total body length in study 10.1007/s11270-021-05075-6",
+    "description": "Measurements of growth, as total body length and dry body weight, for all surviving adult mysids at test termination are presented in Table S13. The average total body length of male mysids exposed to up to 1.1 mg a.i./L atrazine was 5.9 to 6.8 mm (Fig. 2)."
+  },
+  {
+    "name": "sub-lethal effects in study 10.1007/s11270-021-05075-6",
+    "description_type": "observed",
+    "key_string": "observed of sub-lethal effects in study 10.1007/s11270-021-05075-6",
+    "description": "a Sub-lethal effects (i.e., darkened pigmentation, lethargy, abnormal swimming behavior) was observed in one or more of the surviving mysids (details provided in Table S9)"
+  },
+  {
+    "name": "LC50 value in study 10.1007/s11270-021-05075-6",
+    "description_type": "empirically estimated",
+    "key_string": "empirically estimated of LC50 value in study 10.1007/s11270-021-05075-6",
+    "description": "c LC50 value was empirically estimated to be greater than the highest mean measured concentration tested (i.e., 6.4 mg a.i./L); therefore, the corresponding 95% confidence interval could not be calculated"
+  },
+  {
+    "name": "average dry body weight of male mysids in study 10.1007/s11270-021-05075-6",
+    "description_type": "ranged from",
+    "key_string": "ranged from of average dry body weight of male mysids in study 10.1007/s11270-021-05075-6",
+    "description": "Average dry body weight of male mysids exposed to atrazine ranged from 0.78 to 0.89 mg (Fig. 3, Table S13)."
+  },
+  {
+    "name": "average dry body weight of male mysids in study 10.1007/s11270-021-05075-6",
+    "description_type": "significantly reduced",
+    "key_string": "significantly reduced of average dry body weight of male mysids in study 10.1007/s11270-021-05075-6",
+    "description": "There was a significant reduction in average dry body weight among organisms exposed to the 0.50 and 1.1 mg a.i./L treatment levels (0.80 and 0.78 mg, respectively) compared to the control (0.90 mg)."
+  },
+  {
+    "name": "male dry body weight in study 10.1007/s11270-021-05075-6",
+    "description_type": "unaffected",
+    "key_string": "unaffected of male dry body weight in study 10.1007/s11270-021-05075-6",
+    "description": "Male dry weight was unaffected by exposure to atrazine concentrations ≤ 0.26 mg a.i./L. Likewise, there was a statistically significant reduction in female dry body weight as a result of exposure to atrazine at 0.50 and 1.1 mg a.i./L levels, with mean weights of 1.18 and 1.08 mg, respectively, compared to 1.29 mg in the control (Fig. 3)."
+  },
+  {
+    "name": "female dry body weight in study 10.1007/s11270-021-05075-6",
+    "description_type": "significantly reduced",
+    "key_string": "significantly reduced of female dry body weight in study 10.1007/s11270-021-05075-6",
+    "description": "Male dry weight was unaffected by exposure to atrazine concentrations ≤ 0.26 mg a.i./L. Likewise, there was a statistically significant reduction in female dry body weight as a result of exposure to atrazine at 0.50 and 1.1 mg a.i./L levels, with mean weights of 1.18 and 1.08 mg, respectively, compared to 1.29 mg in the control (Fig. 3)."
+  },
+  {
+    "name": "body weight in study 10.1007/s11270-021-05075-6",
+    "description_type": "no significant effect",
+    "key_string": "no significant effect of body weight in study 10.1007/s11270-021-05075-6",
+    "description": "There was no significant effect at concentrations ≤ 0.26 mg a.i./L, with body weights ranging from 1.13 to 1.27 mg."
+  },
+  {
+    "name": "LOEC in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.50 mg a.i./L",
+    "key_string": "0.50 mg a.i./L of LOEC in study 10.1007/s11270-021-05075-6",
+    "description": "Male mysid body length and male and female dry body weight were determined to be the most sensitive performance criteria, so the Lowest-Observed-Effect Concentration (LOEC) was 0.50 mg a.i./L and the NOEC was 0.26 mg a.i./L. Therefore, the geometric mean MATC was calculated to be 0.36 mg a.i./L."
+  },
+  {
+    "name": "NOEC in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.26 mg a.i./L",
+    "key_string": "0.26 mg a.i./L of NOEC in study 10.1007/s11270-021-05075-6",
+    "description": "Male mysid body length and male and female dry body weight were determined to be the most sensitive performance criteria, so the Lowest-Observed-Effect Concentration (LOEC) was 0.50 mg a.i./L and the NOEC was 0.26 mg a.i./L. Therefore, the geometric mean MATC was calculated to be 0.36 mg a.i./L."
+  },
+  {
+    "name": "geometric mean MATC in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.36 mg a.i./L",
+    "key_string": "0.36 mg a.i./L of geometric mean MATC in study 10.1007/s11270-021-05075-6",
+    "description": "Male mysid body length and male and female dry body weight were determined to be the most sensitive performance criteria, so the Lowest-Observed-Effect Concentration (LOEC) was 0.50 mg a.i./L and the NOEC was 0.26 mg a.i./L. Therefore, the geometric mean MATC was calculated to be 0.36 mg a.i./L."
+  },
+  {
+    "name": "Eastern oyster in study 10.1007/s11270-021-05075-6",
+    "description_type": "NOEC; chronic exposure effect",
+    "key_string": "NOEC; chronic exposure effect of Eastern oyster in study 10.1007/s11270-021-05075-6",
+    "description": "In the current study, Eastern oyster was found to not be sensitive to atrazine at the tested concentrations, with a NOEC of 17 mg a.i./L. In the acute mysid test, reduced survival and sub-lethal effects were observed in A. bahia at concentrations ≥ 2.4 mg a.i./L, and the 96-h LC50 was 5.61 mg/L. Under chronic exposure conditions, concentrations ≥0.50 mg a.i./L caused significant changes to mysid morphometrics but no effects on reproduction."
+  },
+  {
+    "name": "A. bahia in study 10.1007/s11270-021-05075-6",
+    "description_type": "96-h LC50; chronic exposure effect",
+    "key_string": "96-h LC50; chronic exposure effect of A. bahia in study 10.1007/s11270-021-05075-6",
+    "description": "In the current study, Eastern oyster was found to not be sensitive to atrazine at the tested concentrations, with a NOEC of 17 mg a.i./L. In the acute mysid test, reduced survival and sub-lethal effects were observed in A. bahia at concentrations ≥ 2.4 mg a.i./L, and the 96-h LC50 was 5.61 mg/L. Under chronic exposure conditions, concentrations ≥0.50 mg a.i./L caused significant changes to mysid morphometrics but no effects on reproduction."
+  },
+  {
+    "name": "A. bahia in study 10.1007/s11270-021-05075-6",
+    "description_type": "MATC",
+    "key_string": "MATC of A. bahia in study 10.1007/s11270-021-05075-6",
+    "description": "As such, the resultant MATC value was 0.36 mg a.i./L. These results indicate that A. bahia is more sensitive to atrazine than Eastern oyster, and that the calculated MATC value for mysids would be protective of both species."
+  },
+  {
+    "name": "Eastern oyster in study 10.1007/s11270-021-05075-6",
+    "description_type": "MATC",
+    "key_string": "MATC of Eastern oyster in study 10.1007/s11270-021-05075-6",
+    "description": "As such, the resultant MATC value was 0.36 mg a.i./L. These results indicate that A. bahia is more sensitive to atrazine than Eastern oyster, and that the calculated MATC value for mysids would be protective of both species."
+  },
+  {
+    "name": "A. bahia in study 10.1007/s11270-021-05075-6",
+    "description_type": "reproductive success; survival; reproductive day",
+    "key_string": "reproductive success; survival; reproductive day of A. bahia in study 10.1007/s11270-021-05075-6",
+    "description": "Table 4 Summary of the first generation (F0) survival and reproductive success (offspring/female/reproductive day) at termination of the 28-d life-cycle exposure of mysids (Americamysis bahia) to"
+  },
+  {
+    "name": "a in study 10.1007/s11270-021-05075-6",
+    "description_type": "values presented have been rounded to two significant figures",
+    "key_string": "values presented have been rounded to two significant figures of a in study 10.1007/s11270-021-05075-6",
+    "description": "a Values presented have been rounded to two significant figures"
+  },
+  {
+    "name": "b in study 10.1007/s11270-021-05075-6",
+    "description_type": "Daily survival data are presented in Table S10",
+    "key_string": "Daily survival data are presented in Table S10 of b in study 10.1007/s11270-021-05075-6",
+    "description": "b Daily survival data are presented in Table S10"
+  },
+  {
+    "name": "reduced growth in study 10.1007/s11270-021-05075-6",
+    "description_type": "not significant",
+    "key_string": "not significant of reduced growth in study 10.1007/s11270-021-05075-6",
+    "description": "reduced growth following pulsed exposure to atrazine at 0.003 to 0.030 mg/L; however, the result was not dosedependent and statistical significance from the controls was not indicated."
+  },
+  {
+    "name": "exposure to atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.003 to 0.030 mg/L",
+    "key_string": "0.003 to 0.030 mg/L of exposure to atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "reduced growth following pulsed exposure to atrazine at 0.003 to 0.030 mg/L; however, the result was not dosedependent and statistical significance from the controls was not indicated."
+  },
+  {
+    "name": "Pacific oyster (Crassostrea gigas) in study 10.1007/s11270-021-05075-6",
+    "description_type": "exposed to atrazine",
+    "key_string": "exposed to atrazine of Pacific oyster (Crassostrea gigas) in study 10.1007/s11270-021-05075-6",
+    "description": "In another study, a related species, Pacific oyster (Crassostrea gigas), was exposed to atrazine at concentrations of 0.01 and 0.1 mg/L for 3 weeks."
+  },
+  {
+    "name": "exposure to atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.01 and 0.1 mg/L; 3 weeks",
+    "key_string": "0.01 and 0.1 mg/L; 3 weeks of exposure to atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "In another study, a related species, Pacific oyster (Crassostrea gigas), was exposed to atrazine at concentrations of 0.01 and 0.1 mg/L for 3 weeks."
+  },
+  {
+    "name": "haemocyte viability in study 10.1007/s11270-021-05075-6",
+    "description_type": "no significant effect",
+    "key_string": "no significant effect of haemocyte viability in study 10.1007/s11270-021-05075-6",
+    "description": "Exposure to atrazine did not result in significant effects on haemocyte viability or cellular processes (i.e., peroxidase activity, esterase activity, cellular division; Gagnaire et al., 2003)."
+  },
+  {
+    "name": "cellular processes in study 10.1007/s11270-021-05075-6",
+    "description_type": "no significant effect",
+    "key_string": "no significant effect of cellular processes in study 10.1007/s11270-021-05075-6",
+    "description": "Exposure to atrazine did not result in significant effects on haemocyte viability or cellular processes (i.e., peroxidase activity, esterase activity, cellular division; Gagnaire et al., 2003)."
+  },
+  {
+    "name": "Pacific oyster (Crassostrea gigas) in study 10.1007/s11270-021-05075-6",
+    "description_type": "relatively insensitive to atrazine",
+    "key_string": "relatively insensitive to atrazine of Pacific oyster (Crassostrea gigas) in study 10.1007/s11270-021-05075-6",
+    "description": "Based on the available data for oyster species, this taxonomic group appear to be relatively insensitive to atrazine at environmentally relevant concentrations (i.e., 0.1 mg/L or less; Van Der Kraak et al., 2014; Clark et al., 1999; DeLorenzo et al., 2006 and references therein)."
+  },
+  {
+    "name": "at environmentally relevant concentrations in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.1 mg/L or less",
+    "key_string": "0.1 mg/L or less of at environmentally relevant concentrations in study 10.1007/s11270-021-05075-6",
+    "description": "Based on the available data for oyster species, this taxonomic group appear to be relatively insensitive to atrazine at environmentally relevant concentrations (i.e., 0.1 mg/L or less; Van Der Kraak et al., 2014; Clark et al., 1999; DeLorenzo et al., 2006 and references therein)."
+  },
+  {
+    "name": "hard clam (Mercenaria mercenaria) in study 10.1007/s11270-021-05075-6",
+    "description_type": "studies conducted",
+    "key_string": "studies conducted of hard clam (Mercenaria mercenaria) in study 10.1007/s11270-021-05075-6",
+    "description": "Studies have also been conducted with another bivalve species, the hard clam (Mercenaria mercenaria)."
+  },
+  {
+    "name": "juvenile hard clam in study 10.1007/s11270-021-05075-6",
+    "description_type": "exposed to atrazine",
+    "key_string": "exposed to atrazine of juvenile hard clam in study 10.1007/s11270-021-05075-6",
+    "description": "Juveniles were used by Lawton et al. (2006) in both acute and chronic aqueous bioassays with atrazine."
+  },
+  {
+    "name": "acute aqueous bioassays in study 10.1007/s11270-021-05075-6",
+    "description_type": "with atrazine",
+    "key_string": "with atrazine of acute aqueous bioassays in study 10.1007/s11270-021-05075-6",
+    "description": "Juveniles were used by Lawton et al. (2006) in both acute and chronic aqueous bioassays with atrazine."
+  },
+  {
+    "name": "96-h LC50 in study 10.1007/s11270-021-05075-6",
+    "description_type": "5.61 mg/L",
+    "key_string": "5.61 mg/L of 96-h LC50 in study 10.1007/s11270-021-05075-6",
+    "description": "The reported 96-h LC50 was 5.61 mg/L for acute aqueous exposure, and the estimated MATC was 0.63 mg/L (based on survival)."
+  },
+  {
+    "name": "estimated MATC in study 10.1007/s11270-021-05075-6",
+    "description_type": "0.63 mg/L",
+    "key_string": "0.63 mg/L of estimated MATC in study 10.1007/s11270-021-05075-6",
+    "description": "The reported 96-h LC50 was 5.61 mg/L for acute aqueous exposure, and the estimated MATC was 0.63 mg/L (based on survival)."
+  },
+  {
+    "name": "dry weight in study 10.1007/s11270-021-05075-6",
+    "description_type": "significant reductions at 10 mg/L and 20 mg/L",
+    "key_string": "significant reductions at 10 mg/L and 20 mg/L of dry weight in study 10.1007/s11270-021-05075-6",
+    "description": "Significant reductions in dry weight were observed at concentrations of 10 mg/L and 20 mg/ L. For the chronic assay, the 10-d NOEC was 0.5 mg/L, the LOEC was 1.0 mg/L, and the MATC was 0.71 mg/L (based on survival and reduced length; Lawton et al., 2006)."
+  },
+  {
+    "name": "chronic assay in study 10.1007/s11270-021-05075-6",
+    "description_type": "10-d NOEC: 0.5 mg/L, LOEC: 1.0 mg/L, MATC: 0.71 mg/L",
+    "key_string": "10-d NOEC: 0.5 mg/L, LOEC: 1.0 mg/L, MATC: 0.71 mg/L of chronic assay in study 10.1007/s11270-021-05075-6",
+    "description": "Significant reductions in dry weight were observed at concentrations of 10 mg/L and 20 mg/ L. For the chronic assay, the 10-d NOEC was 0.5 mg/L, the LOEC was 1.0 mg/L, and the MATC was 0.71 mg/L (based on survival and reduced length; Lawton et al., 2006)."
+  },
+  {
+    "name": "hard clam in study 10.1007/s11270-021-05075-6",
+    "description_type": "slightly greater sensitivity than Eastern oyster",
+    "key_string": "slightly greater sensitivity than Eastern oyster of hard clam in study 10.1007/s11270-021-05075-6",
+    "description": "These results suggest slightly greater sensitivity in the clam species than the Eastern oyster, but a relatively consistent result across marine bivalves that effects on survival and growth would not be expected under conditions previously measured in fresh (USEPA, 2019a, b; ECCC, 2011; Government of Canada, 2016; Van Der Kraak et al., 2014) or marine (Clark et al., 1999; DeLorenzo et al., 2006 and references therein) waters."
+  },
+  {
+    "name": "marine bivalves in study 10.1007/s11270-021-05075-6",
+    "description_type": "effects on survival and growth not expected",
+    "key_string": "effects on survival and growth not expected of marine bivalves in study 10.1007/s11270-021-05075-6",
+    "description": "These results suggest slightly greater sensitivity in the clam species than the Eastern oyster, but a relatively consistent result across marine bivalves that effects on survival and growth would not be expected under conditions previously measured in fresh (USEPA, 2019a, b; ECCC, 2011; Government of Canada, 2016; Van Der Kraak et al., 2014) or marine (Clark et al., 1999; DeLorenzo et al., 2006 and references therein) waters."
+  },
+  {
+    "name": "mysids in study 10.1007/s11270-021-05075-6",
+    "description_type": "LC50 value of 5.4 mg/L",
+    "key_string": "LC50 value of 5.4 mg/L of mysids in study 10.1007/s11270-021-05075-6",
+    "description": "The hard clam endpoints were also consistent with those observed in mysids in the current study (i.e., LC50 value of 5.4 mg/L)."
+  },
+  {
+    "name": "A. bahia in study 10.1007/s11270-021-05075-6",
+    "description_type": "intermediate sensitivity",
+    "key_string": "intermediate sensitivity of A. bahia in study 10.1007/s11270-021-05075-6",
+    "description": "Previous studies in shrimp and shrimp-like species suggest that A. bahia had intermediate sensitivity to atrazine relative to other related species."
+  },
+  {
+    "name": "N. integer in study 10.1007/s11270-021-05075-6",
+    "description_type": "greater sensitivity",
+    "key_string": "greater sensitivity of N. integer in study 10.1007/s11270-021-05075-6",
+    "description": "For example, in a previous study, Noppe et al. (2007) reported that exposure to atrazine at up to 0.001 mg/L for 3 weeks did not affect moulting of mysid shrimp (N. integer), but the 96-h LC50 was 0.048 mg/L (versus 5.4 mg/L for A. bahia in the current study)."
+  },
+  {
+    "name": "Penaeus monodon in study 10.1007/s11270-021-05075-6",
+    "description_type": "inhibited metamorphosis",
+    "key_string": "inhibited metamorphosis of Penaeus monodon in study 10.1007/s11270-021-05075-6",
+    "description": "In another study, metamorphosis of larval prawn (Penaeus monodon) was inhibited following 24 h exposure to atrazine at a concentration of 0.9 mg/L (24-h LOEC; Mercurio et al., 2018), indicating that this endpoint is more sensitive than the survival or sub-lethal effects in the current study for which the 24-h LC50 was >6.4 mg a.i./L and 96-h NOEC was 1.7 mg a.i./L. Another species, the grass shrimp (Palaemonetes pugio), larvae and adults were quite tolerant of exposure to atrazine, with reported 96-h LC50 values of >10 mg/L and 9 mg/L, respectively (Key et al., 2007)."
+  },
+  {
+    "name": "Palaemonetes pugio in study 10.1007/s11270-021-05075-6",
+    "description_type": "tolerant",
+    "key_string": "tolerant of Palaemonetes pugio in study 10.1007/s11270-021-05075-6",
+    "description": "In another study, metamorphosis of larval prawn (Penaeus monodon) was inhibited following 24 h exposure to atrazine at a concentration of 0.9 mg/L (24-h LOEC; Mercurio et al., 2018), indicating that this endpoint is more sensitive than the survival or sub-lethal effects in the current study for which the 24-h LC50 was >6.4 mg a.i./L and 96-h NOEC was 1.7 mg a.i./L. Another species, the grass shrimp (Palaemonetes pugio), larvae and adults were quite tolerant of exposure to atrazine, with reported 96-h LC50 values of >10 mg/L and 9 mg/L, respectively (Key et al., 2007)."
+  },
+  {
+    "name": "A. bahia in study 10.1007/s11270-021-05075-6",
+    "description_type": "no deleterious effects",
+    "key_string": "no deleterious effects of A. bahia in study 10.1007/s11270-021-05075-6",
+    "description": "With concentrations of atrazine being unlikely to exceed 0.1 mg/L in freshwater or marine environments (USEPA, 2019a; ECCC, 2011;"
+  },
+  {
+    "name": "P. pugio in study 10.1007/s11270-021-05075-6",
+    "description_type": "no deleterious effects",
+    "key_string": "no deleterious effects of P. pugio in study 10.1007/s11270-021-05075-6",
+    "description": "With concentrations of atrazine being unlikely to exceed 0.1 mg/L in freshwater or marine environments (USEPA, 2019a; ECCC, 2011;"
+  },
+  {
+    "name": "N. integer in study 10.1007/s11270-021-05075-6",
+    "description_type": "could be affected",
+    "key_string": "could be affected of N. integer in study 10.1007/s11270-021-05075-6",
+    "description": "However, the more sensitive N. integer species could be affected under relevant conditions, and its use as a representative species for risk assessment would be protective of the bivalve and shrimp-like species tested to date."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "toxicity",
+    "key_string": "toxicity of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "Overall, the toxicity responses observed in the current study were consistent with results from previous investigations, and indicate that atrazine is slightly toxic towards Eastern oyster and moderately toxic to A. bahia under acute exposure conditions (based on toxicity categories from US EPA, 2017). Conditions: slightly toxic towards Eastern oyster and moderately toxic to A. bahia under acute exposure conditions (based on toxicity categories from US EPA, 2017)."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "peak concentration in Chesapeake Bay",
+    "key_string": "peak concentration in Chesapeake Bay of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "The peak concentration measured historically in Chesapeake Bay was 0.3 mg/L, which approaches the most sensitive threshold determined by this study (i.e., MATC of 0.36 mg a.i./L for Mysid shrimp). Conditions: 0.3 mg/L."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "risk for Eastern oyster; risk for Mysid shrimp",
+    "key_string": "risk for Eastern oyster; risk for Mysid shrimp of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "However, the results from the current study and coastal monitoring data suggest atrazine is unlikely to pose risks for Eastern oyster or Mysid shrimp under typical conditions (i.e., measured mean/median concentrations < 0.01 mg/L; DeLorenzo et al., 2006)."
+  },
+  {
+    "name": "atrazine in study 10.1007/s11270-021-05075-6",
+    "description_type": "continued monitoring",
+    "key_string": "continued monitoring of atrazine in study 10.1007/s11270-021-05075-6",
+    "description": "However, continued monitoring of estuarine/marine waters would be advised. Conditions: continued monitoring of estuarine/marine waters would be advised."
+  }
+]

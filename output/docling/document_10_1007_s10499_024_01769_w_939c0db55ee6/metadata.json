@@ -1,0 +1,56 @@
+{
+  "source_pdf": "10.1007_s10499-024-01769-w.pdf",
+  "journal": "Aquaculture International",
+  "doi": "10.1007/s10499-024-01769-w",
+  "title": "Broad acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research",
+  "keywords": "shrimp by-products",
+  "authors": "Annalena Barth; Björn Stelbrink; Patrick Klüber; Patrick Schubert; Slim Bendag; Thomas Wilke",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 61,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+  "pdf_sha256": "a6684876bd6295edef641bf6c6c36eea99f977b2c619139b3d1583824bedcca8",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [
+    5,
+    6
+  ],
+  "chunks_sha256": "0b2684602b48b40a9a30789b0ee79c5854c68ec0158a92ef42413d358857e729"
+}

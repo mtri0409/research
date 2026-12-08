@@ -1,0 +1,1905 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "c39614308e4353bcf11bfceb30529d44cd49052e8327a449fafa978d77833e43",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00001",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00002",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00003"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00001",
+          "start": 0,
+          "end": 167
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00002",
+          "start": 0,
+          "end": 91
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00003",
+          "start": 0,
+          "end": 503
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00003",
+          "start": 503,
+          "end": 1013
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00003",
+          "start": 1013,
+          "end": 1983
+        }
+      ],
+      "section_path": [
+        "OPEN"
+      ],
+      "type": "text",
+      "text": "OPEN\n\nHost-pathogen interaction unveiled by immune, oxidative stress, and cytokine expression analysis to experimental Saprolegnia parasitica infection in Nile tilapia\n\nOPEN\n\nSamar A. El Gamal 1,2,3 , Rawia Saad Adawy 2 , Viola Hassan Zaki 1 & Eman Zahran 1,3*\n\nOPEN\n\nThe present study evaluated the pathogenicity, immunological, and oxidant/antioxidant responses against Saprolegnia parasitica (S. parasitica) infection in Nile tilapia (Oreochromis niloticus). Three groups of Nile tilapia were assigned as the control group (no zoospores exposure). The other two groups were challenged by Saprolegnia zoospores; one was used for sampling, and the other for mortality monitoring. The study lasted 3 weeks and was sampled at three point times at 1, 2, and 3 weeks. Results showed that S. parasitica zoospores were pathogenic to Nile tilapia, causing a cumulative mortality rate of 86.6%. Immunoglobulin M and C- reactive protein (IgM and CRP) levels showed a similar trend being significantly (P < 0.05, P < 0.001) higher in the infected group at weeks 1, 2, and 3, respectively, compared to the control group. Oxidant and antioxidant parameters in gills revealed that Malondialdehyde (MDA) level was significantly higher in the infected group compared to the control group. While catalase, glutathione peroxidase, and superoxide dismutase (CAT, GSH, and SOD) levels were significantly decreased in the infected group compared to the control group. Compared to the control, the tumor necrosis factor-α (TNF-α) gene was firmly upregulated in gill tissue at all-time points, particularly at day 14 post-infection. Meanwhile, Interleukin 1-β (IL-1 β) gene was significantly upregulated only at days 7 and 14 post-infection compared to control. Histopathological examination revealed destructive and degenerative changes in both skin and gills of experimentally infected Nile tilapia. Our findings suggest that Nile tilapia-S. parasitica infection model was successful in better understanding of pathogenicity and host (fish)-pathogen (oomycete) interactions, where the induced oxidative stress and upregulation of particular immune biomarkers in response to S. parasitica infection may play a crucial role in fish defense against oomycetes in fish.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 544,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00004",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00005",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00006",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00007",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00008",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00004",
+          "start": 0,
+          "end": 648
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00005",
+          "start": 0,
+          "end": 442
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00006",
+          "start": 0,
+          "end": 364
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00007",
+          "start": 0,
+          "end": 23
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00008",
+          "start": 0,
+          "end": 402
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00009",
+          "start": 0,
+          "end": 369
+        }
+      ],
+      "section_path": [
+        "OPEN"
+      ],
+      "type": "text",
+      "text": "OPEN\n\nSaprolegniaisis due to Saprolegnia oomycetes infection is one of the most important mycotic diseases affecting tilapia aquaculture leading to massive mortalities with severe economic ­losses 1-3 . Tilapias are Egypt's most important freshwater cultured species due to their faster growth rate, resistance to adverse conditions, and suitability for biological ­studies 4,5 . However, to meet the population demands, intensification of aquaculture has been adopted. Besides farm management, stocking densities are critical for fish farm productivity; thus, sub-optimal levels adversely affect fish, rendering them susceptible to ­diseases 6,7 .\n\nOPEN\n\nSaprolegnia spp. are ubiquitous inhabitant of the aquatic environment and are considered secondary invaders associated with stressors, which lower fish immunity and resistance to ­pathogens 8-10 . Saprolegnia infections are more common in cultured fish when certain environmental conditions are met, such as a sudden drop in temperature below 8 °C for an extended period and an increased water pH (> 9) 2,11 . Saprolegnia parasitica and\n\nOPEN\n\n1 Department of Aquatic Animal Medicine, Faculty of Veterinary Medicine, Mansoura University, Mansoura 35516, Egypt. 2 Department of Fish Diseases, Animal Health Research Institute (AHRI), Mansoura branch, Agriculture Research Center (ARC), Giza , Egypt. 3 These authors contributed equally: Samar A. El Gamal and Eman Zahran. * email: emanzahran@mans.edu.eg\n\nOPEN\n\nVol.:(0123456789)\n\nOPEN\n\ndiclina are the most pathogenic species characterized by mycelial patches attached mainly to the skin and fins. Additionally, the disease spreads through the motile secondary zoospores, which is the infective ­stage 12,13 . Infection with Saprolegnia is characterized histopathologically by degeneration of epidermal cells, localized dermal edema, and eventual sloughing of the ­epidermis 14,15 .\n\nOPEN\n\nThe immune system involves biological mechanisms that protect living organisms from invading pathogens. Fish immune responses are mediated by diverse cells and secreted soluble mediators, which act together for complete ­protection 16-18 . Lysozymes, Immunoglobulin M (IgM) are usually the innate immune parameters in fish associated with disease ­resistance 19 .",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 508,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00010",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00010",
+          "start": 0,
+          "end": 759
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00011",
+          "start": 0,
+          "end": 742
+        }
+      ],
+      "section_path": [
+        "OPEN"
+      ],
+      "type": "text",
+      "text": "OPEN\n\nOxidative stress biomarkers are becoming increasingly important in the field of ecotoxicology. The occurrences of pathogens in various animals, including humans, generate reactive oxygen species (ROS), which initiate oxidative damage. The antioxidants protect fish against the released ROS, which is linked not only with the initiation of infection but also with the induction of severe inflammation through the induction of pro-inflammatory cytokines, particularly TNF-α and IL-1, IL-4, IL-6, and interferon-gamma (INF-γ) 20 . Such cytokine genes are considered immune response ­biomarkers 21 . They are also involved in different levels of the fish immune system, such as regulation and strengthening of the growth and function of immune ­cells 3,22 .\n\nOPEN\n\nMany studies have been concerned with treatment trials to control saprolegniasis; others have focused on the host-immune response during Saprolegnia infections; however, the latter mainly targeted salmonids, trouts, and fish cell ­lines 23 . The host-immune response in Nile tilapia infected with Saprolegnia spp. contributing to its pathogenicity has not been much focused as it should be. Consecutive changes in the innate immune and oxidative stress responses are linked to the pathogenicity and are evident in the host-pathogen interactions. Therefore, this study was designed to investigate comprehensive arrays of selected biomarkers involved in the host immune response of Nile tilapia experimentally infected with S. parasitica.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 308,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00012",
+          "start": 0,
+          "end": 548
+        }
+      ],
+      "section_path": [
+        "Materials and methods"
+      ],
+      "type": "text",
+      "text": "Materials and methods\n\nInduction of S. parasitica zoospore. Saprolegnia. parasitica was one of the isolates sexually and molecularly characterized in our recent ­study 24 . A stock culture of S. parasitica was kept on glucose yeast extract agar (GYE) at 19 °C. Zoospores of S. parasitica were induced as described ­elsewhere 25,26 . After zoospores induction, about 120 mL of zoospore suspension was collected from about six Petri dishes containing sterile MSM/group and placed into six plastic aquarium bags for challenge into each aquarium/group.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 131,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00013",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00014",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00013",
+          "start": 0,
+          "end": 638
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00014",
+          "start": 0,
+          "end": 612
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00014",
+          "start": 612,
+          "end": 1266
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00015",
+          "start": 0,
+          "end": 516
+        }
+      ],
+      "section_path": [
+        "Materials and methods"
+      ],
+      "type": "text",
+      "text": "Materials and methods\n\nExperimental fish. A total of ninety healthy Nile tilapia 50 g on average was transferred alive from a private fish farm in Kafr El-sheikh province to Animal Research Institute (ARI), Mansoura branch. Fish were randomly distributed in fully prepared glass aquaria (80 × 35 × 40 cm) filled with approximately 70L of dechlorinated tap water kept at 20 °C and supplied with electrical aerators, an underwater filter, and a submersible Heater. Fish were fed twice daily at 3% of their body weight on a commercial diet (Uccma feed, Egypt; crude protein 32%) during acclimation for 2 weeks before starting the experiment.\n\nMaterials and methods\n\nExperimental design. Fish were randomly assigned into three groups in triplicate (10 fish/aquarium tank, Static system). Groups were as follows; control (no zoospores exposure) and two challenged group; one group was used for sampling and the other one for mortality monitoring. Fish in both challenged groups were subjected to ami-momi ­treatment 27 , through shaking in a net for 1.5 min, and then placed back into the tanks. The challenged groups were exposed to 60 mL of S. parasitica zoospore suspension per group (one plastic bag/ aquarium containing 20 mL of zoospores suspension). At the start of the experiment, the heaters were unplugged. When the water temperature reached room temperature at 15 °C, the plastic bags containing the zoospores suspension were allowed to acclimate with each aquarium temperature and then mixed with the water gradually, as described in Zahran et al. 26 . The experiments terminated after 3 weeks. Fish were fed a commercial diet twice daily, excluding the day before sampling. Fish status was monitored daily for clinical signs of infection; gills and skin biopsies were examined from dead fish to confirm water mold infection by identifying broad, aseptate hyphae and sporangia with light microscopy.\n\nMaterials and methods\n\nSample collection. Six fish were sampled (2 fish /tank) from each group at weeks 1, 2, and 3 post-infection and anesthetized with buffer tricaine (MS-222, FINQUEL®, ARGENT). Blood samples were collected via venipuncture by using a 3-cc syringe and (23gauge) needle and emptied into a plain centrifuge tube to clot at room temperature (24-25 °C) and then kept at 4 °C for 4 h before centrifugation at 1198 × g for 10 min to collect serum and stored in Eppendorf tubes at - 20 °C till analysis. ",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 561,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00015",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00016",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00017",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00018",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00015",
+          "start": 516,
+          "end": 1219
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00016",
+          "start": 0,
+          "end": 391
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00017",
+          "start": 0,
+          "end": 40
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00018",
+          "start": 0,
+          "end": 24
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00019",
+          "start": 0,
+          "end": 889
+        }
+      ],
+      "section_path": [
+        "Materials and methods"
+      ],
+      "type": "text",
+      "text": "Serum samples were analyzed for C-reactive protein (CRP) and IgM. Gill homogenate was prepared by adding 0.5 g of gills to 4.5 mL of ice-cold phosphate buffer saline (Oxoid) at pH 7.4; and homogenized by homogenizer (Sigma, UK). The homogenate was then centrifuged at 1198 × g for 15 min at 4 °C (Centrikon H-401 centrifuge), and the resultant supernatant was aliquoted and stored at - 80 °C for later oxidative stress and antioxidant enzyme assays. Gill tissues were collected in RNAlater® solution and kept at - 80 °C until gene expression analysis. Samples of skin and gills were excised from experimentally infected fish and placed in 10% neutral buffered formalin for histopathological examination.\n\nMaterials and methods\n\nInnate immune parameters. Serum C-reactive protein (CRP) was determined using the Rapid latex agglutination test (Biomed-Egypt), according to Sarikaputi et al. 28 . Serum IgM (Biotecnica-Italy) was estimated spectrophotometrically (BM Co. Germany, 5010) based on turbidimetric measurement according to Dati et al. 29 , following the instructions given by the supplier.\n\nMaterials and methods\n\nVol:.(1234567890)\n\nMaterials and methods\n\n2\n\nMaterials and methods\n\nOxidant/antioxidant parameters. Oxidant/antioxidant enzymes were measured according to manufacturer instructions (Biodiagnostics, Egypt). Malondialdehyde (MDA) level in gill homogenate was measured spectrophotometrically (Photometer 5010, Photometer, BM Co. Germany) and represented as nmol/g tissue, according to ­Satoh 30 . Catalase (CAT) activity was assayed by measuring the reduction of hydrogen peroxide concentration at 240 nm, according to ­Aebi 31 . Reduced glutathione (GSH) level was measured using diagnostic kits, according to ­Beutler 32 , using Elmann's reagent (DTNB). Superoxide dismutase (SOD) activity was expressed as U/g tissue and measured by the enzymatic colorimetric method; according to Nishikimi et al. 33 , the reaction relies on the enzyme's ability to inhibit the phenazine methosulphate mediated reduction of nitroblue tetrazolium dye.",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 528,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00020",
+          "start": 0,
+          "end": 1144
+        }
+      ],
+      "section_path": [
+        "Materials and methods"
+      ],
+      "type": "text",
+      "text": "Materials and methods\n\nTotal RNA Extraction, cDNA synthesis, and cytokines gene expression analyses. Gene expression analyses were performed by RT-qPCR. Total RNA was extracted from gills samples (50 mg); using RNeasy Mini Kit (Qiagen) according to the manufacturer's instructions. The purity and quantity of the resulting RNA were confirmed spectrophotometrically by measuring the optical density at 260/280 nm. One µg was reverse transcribed from total RNA using iSCRIPT® (Bio-Rad) cDNA synthesis kit per user's manual; and stored at - 20 °C before qualitative and quantitative PCR analysis. All qPCR reactions were duplicated using a CFX96 Touch Real-Time PCR detection system (BIO-RAD) with SsoAdvanced Universal SYBR Green Supermix Kit to quantify gene expression levels in the tissue samples. The primer used for real-time PCR was described previously by Zahran et al. 34 . The expression of pro-inflammatory cytokines was first normalized to that of β-actin and presented as a fold change by calculating the average expression level of the infected fish gills exposed samples divided by that of the controls as described ­previously 35 .",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 242,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00021",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00022",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00021",
+          "start": 0,
+          "end": 532
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00022",
+          "start": 0,
+          "end": 930
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00023",
+          "start": 0,
+          "end": 361
+        }
+      ],
+      "section_path": [
+        "Materials and methods"
+      ],
+      "type": "text",
+      "text": "Materials and methods\n\nHistopathological examination. Tissue specimens of skin and gills were excised from experimentally infected fish, placed in 10% neutral buffered formalin fixative, and processed for dehydration with ascending grades of ethanol (Al-Gomhoureia Company., Egypt), cleared in xylol, and samples were then embedded in paraffin wax. Sections 5.0 microns thick were cut by microtome, mounted from a water bath into a clean glass slide, and stained with Haematoxylin and Eosin (H&E) and Periodic acid Schiff (PAS) 36 .\n\nMaterials and methods\n\nStatistical analysis. All data and variances were checked for homogeneity and normality using the Levene test and Shapiro-Wilk. Data were expressed as Mean ± S.E. Statistical analysis was performed using the software SPSS (version 22, windows 7). Expression fold units were calculated by dividing the normalized expression values of the S. parasitica challenged group by that of the respective control group at each timepoint. Normalized individual fold change values were anchored to the lowest value recorded in each data set and then Log2 transformed, as described ­previously 37 . The significance of the average fold change between uninfected and infected groups was analyzed by one-way analysis of variance (ANOVA) followed by Duncan's multiple comparisons of group means. Differences were considered statistically significant when p < 0.05. Data were graphically presented using Microsoft Excel 2016.\n\nMaterials and methods\n\nEthics approval and consent to participate. All fish in the experimental protocols were reared and handled following the local Administrative Panel on Laboratory Animal Care and Committee of Mansoura University guidelines, which specifically approved this study. All experiments were performed following ARRIVE guidelines and regulations.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 370,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00024",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00025",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00026",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00027",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00024",
+          "start": 0,
+          "end": 371
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00025",
+          "start": 0,
+          "end": 338
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00026",
+          "start": 0,
+          "end": 518
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00026",
+          "start": 518,
+          "end": 1185
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00027",
+          "start": 0,
+          "end": 10
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00028",
+          "start": 0,
+          "end": 26
+        }
+      ],
+      "section_path": [
+        "Results"
+      ],
+      "type": "text",
+      "text": "Results\n\nFish experimental infection with Saprolegnia. The infected group with S. parasitica zoospores exhibited the characteristics signs of saprolegniasis, including cotton wool-like growths on the skin, fins, and lateral body surface (Fig. 1). Cumulative mortalities were higher in the infected group by up to 86.6% compared with the control non-infected one (Fig. 2).\n\nResults\n\nInnate immune parameters. IgM and CRP levels showed the same trend, since they exhibited a significant increase in the infected group at week 1 (P < 0.05), 2, and 3 (P < 0.0001) compared to the control group. Interestingly, both levels increased significantly over weeks 2 and 3 compared to week 1 in the infected group (Fig. 3).\n\nResults\n\nOxidant and antioxidant parameters (MDA, CAT, SOD, GSH). MDA level was significantly elevated in the infected group at week 1 (P < 0.001), 2 (P < 0.05), and 3 (P < 0.0001) compared to the control group. MDA level increased significantly over time, showing a significant increase at week 3 (P < 0.0001) compared to weeks 1 and 2 in the infected group, with no statistical changes between the latter. CAT level significantly decreased at week 3 (P < 0.0001) in the infected group compared to the control group. Additionally, CAT level was reduced considerably in the infected group at week 3 (P < 0.001) compared to weeks 1 and 2 with no statistical changes between the latter. GSH level was in line with CAT level, significantly decreasing at week 3 (P < 0.001) in the infected group compared to the control. Meanwhile, the GSH level exhibited a significant decrease at week 3 (P < 0.001) compared to week 2. SOD level was significantly decreased in the infected group at week 2 (P < 0.0001) compared to the control. However, no other statistical changes in SOD level were observed neither between the infected and control group nor among the infected group over time (Fig. 4).\n\nResults\n\n3\n\nResults\n\nVol.:(0123456789)",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 497,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0010",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0011",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0014",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0010",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0011",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0014",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0015"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00029",
+          "start": 0,
+          "end": 492
+        }
+      ],
+      "section_path": [
+        "Results"
+      ],
+      "type": "caption",
+      "text": "Results\n\nFigure 1. Experimentally infected Nile tilapia with S. parasitica showing (A) In aquarium: cotton wool like masses on lateral body surface and fins. (B) Cotton wool like masses on lateral body surface with hemorrhagic ulcer on skin; (C) cotton wool like masses on lateral body surface and fins; (D) excessive growth of cotton wool like masses on lateral body surface and loss of caudal fin; (E) cotton wool like masses on fins (dorsal, caudal and anal fins) and lateral body surface.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 116,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0009"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00030",
+          "start": 0,
+          "end": 104
+        }
+      ],
+      "section_path": [
+        "Results"
+      ],
+      "type": "caption",
+      "text": "Results\n\nFigure 2. Cumulative mortality percentage among Nile tilapia post-challenge with S. parasitica.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 24,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0009",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00031",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00031",
+          "start": 0,
+          "end": 352
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00032",
+          "start": 0,
+          "end": 457
+        }
+      ],
+      "section_path": [
+        "Results"
+      ],
+      "type": "text",
+      "text": "Results\n\nImmune gene expression. TNF-α gene was significantly upregulated in branchial tissue at all-time points, particularly at day 14 (~ threefold, P < 0.0001) post-infection compared to the control. Meanwhile, the IL-1 β gene was significantly upregulated (P < 0.05) only at days 7 and 14 (2.5 fold) post-infection compared to the control (Fig. 5).\n\nResults\n\nHistopathological examination. Histopathological findings of the skin revealed desquamation of the superficial layer of skin with heterophilic and round cell infiltration and marked edema that extended to the muscle beneath. In addition, round cell recruitment and myocytolysis in the muscle underneath were noticed (Fig. 6A-C). The gills exhibited marked edema, round cell recruitment into primary lamellae, and goblet cell metaplasia (Fig. 7A,B).",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 199,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0011",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0017"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00033",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00033",
+          "start": 0,
+          "end": 463
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00034",
+          "start": 0,
+          "end": 29
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nIn the current study, S. parasitica was pathogenic to Nile tilapia, leading to an 86.6% mortality rate. The clinical signs were similar to those reported in previous ­studies 38-42 . Elevated fish mortality might be attributed to the failure in the osmotic balance (hemodilution) and respiratory failure following massive destruction of the epidermis and degeneration of secondary lamella by invasive hyphal growth, histopathologically evidenced. Fish\n\nDiscussion\n\nVol:.(1234567890)",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 112,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00035",
+          "start": 0,
+          "end": 328
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "caption",
+      "text": "Discussion\n\nFigure 3. CRP and IgM response in serum of Nile tilapia fish challenged with S. parasitica zoospores compared to control group. (n = 6 fish/group). Values are reported as mean ± SE. Values with a different letter and asterisk superscript are significantly different between and within groups respectively (p < 0.05).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 76,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0009"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00036",
+          "start": 0,
+          "end": 335
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "caption",
+      "text": "Discussion\n\nFigure 4. Branchial MDA, CAT, GSH, SOD levels in Nile tilapia challenged with S. parasitica zoospores compared to control group. N = 6 fish/sampling time. Values are reported as mean ± SE. Values with a different letter and asterisk superscript are significantly different between and within groups respectively (p < 0.05).",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 81,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0009",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0016"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00037",
+          "start": 0,
+          "end": 29
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nVol.:(0123456789)",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 10,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00038",
+          "start": 0,
+          "end": 384
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "caption",
+      "text": "Discussion\n\nFigure 5. Branchial TNF-α and IL-1 β mRNA levels in Nile tilapia challenged with S. parasitica. mRNA expression patterns of selected genes (TNF α and IL-1 β) were analyzed at 3, 7and 14-day post infection (dpi). Data are presented relative to that of un-challenged fish (control). Significant differences were defined at p < 0.05 and all data are represented as mean ± SE.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 100,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00039",
+          "start": 0,
+          "end": 355
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "caption",
+      "text": "Discussion\n\nFigure 6. Skin section of experimentally infected Nile tilapia with S. parasitica showing (A) marked edema, extended to the underlying musculature (arrow) (H&E, × 100); (B) marked edema, round cells recruitment (arrow) and myocytolysis in the underlying musculature (H&E, × 400); (C) Reddish-stained hyphae (arrow) of Saprolegnia (PAS, × 400).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 106,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00040",
+          "start": 0,
+          "end": 333
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "caption",
+      "text": "Discussion\n\nFigure 7. Gill section of experimentally infected Nile tilapia with S. parasitica showing, (A) marked edema and round cell recruitment into primary lamellae (arrow) with goblet cell metaplasia (H&E, × 400); (B) Gill section showing reddish stained hyphae (arrow) suspected to be fungal hyphae of Saprolegnia (PAS, × 400).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 92,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00041",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00042",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00043",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00041",
+          "start": 0,
+          "end": 688
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00042",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00043",
+          "start": 0,
+          "end": 301
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00044",
+          "start": 0,
+          "end": 879
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\noomycetes with different virulence factors that attack host tissue as extracellular effectors (proteases, gluconases, and hydrolases) are secreted by pathogens into the host extracellular space, altering the host-cell structure and function. Extracellular effectors can be subdivided into two major categories: effectors mediating protection against host defense and effectors mediating invasion. These hypotheses have been supported by other studies, which discovered that oomycetes secrete hydrolytic proteins (glycosyl hydrolases) into the extracellular space, which aid in the breakdown of cell wall components and thus allow entry into host ­tissues 43,44 . Additionally,\n\nDiscussion\n\nVol:.(1234567890)\n\nDiscussion\n\nintracellular effectors proteins (RxLR-effectors, host-targeting protein 1 (SpHtp1)) translocated by Oomycetes into the host cell, where it modulates molecular processes in their hosts to suppress immune responses and thereby help to establish an ­infection 45 with subsequent mortalities.\n\nDiscussion\n\nSimilar to our findings, Zaki et al. 46 noticed Nile tilapia experimentally infected with S. parasitica zoospore (4 × ­10 6 zoospores/L) exhibited typical water mold infection symptoms seven days after infection. In addition, Nile tilapia exposed to S. ferax zoospores (2 × ­10 4 spore/L) showed cumulative mortalities of up to 92.5% over 3 ­weeks 47 . Stueland et al. 38 revealed 89 and 31% cumulative mortalities when Atlantic salmons, Salmo salar L. S. declina zoospore (2.5 × ­10 6 spore/mL) experimental infection in scaled carp fingerling revealed 55% cumulative ­mortalities 48 , S. parasitica spores at a concentration of 1.0 × ­10 4 zoospores/L were able to induce 80% mortality ten days following ­challenges 42 , and Kumar et al. 49 recorded 100% mortality in Pangasianodon hypophthalmus experimentally infected with S. parasitica zoospores (2 × ­10 6 /L).",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 471,
+      "related_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00045",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00045",
+          "start": 0,
+          "end": 782
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00045",
+          "start": 782,
+          "end": 1258
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00046",
+          "start": 0,
+          "end": 776
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00046",
+          "start": 776,
+          "end": 1313
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nThe CRP is one of the several proteins often referred to as acute phase reactants that play vital roles in various defense-related activities, particularly with the immune and chemical detoxifying systems, including inflammatory response, prevention of the infection spread, and restoration of the healthy ­state 50,51 . In the current study, CRP level was significantly increased in the infected group at all-time points compared to the control and elevated (P < 0.05) in the infected group over time, which is confirmed histopathologically. Our results confirm the role of CRP in mediating the complex inflammatory response, limiting the dispersal of infectious agents, inactivating proteases, killing microbes, repair of tissue damage, and restoring the healthy one. All this suggest CRP as a bioindicator in the pathogenesis of fish infectious ­diseases 52 . Similar to our findings, the level of serum CRPs increased significantly in common carp (Cyprinus carpio) following infection with A. hydrophila 53 and in Nile tilapia experimentally infected with Streptococcus inia at 7, 14, and 21-day post-infection 52 and in Pacu, Piaractus mesopotamicus experimentally challenged with A. hydrophila (1 × ­10 8 ) at day seven post ­infection 54 .\n\nDiscussion\n\nIgM is an innate immune defense in fish. It acts synergistically with other soluble molecules, including anti-proteases, lysozyme, complement, transferrin, interferon, and C-reactive protein, to protect fish against ­infections 16-18,55 . However, the adaptive response initiated through a complex network of cells, genes, proteins, and cytokines stimulates the host response to the antibodies and ­antigens 18,56 . IgM level in the current study exhibited a similar trend as CRP, which might be attributed to the contribution of IgM in the defense mechanism against microbial ­infection 57,58 , through neutralizing specific antigens, activating the complement system, agglutination, binding of mannose-binding lectin and mediating cellular ­cytotoxicity 57-59 . Our results coincided with Li et al. 17 , who found that the highest level of IgM was recorded at day seven post-infection with A. hydrophila in grass carp. Additionally, Yin et al. 60 found that IgM concentration was significantly increased in serum and tissue supernatant after Streptococcusagalactiae (ZQ1901) infection in tilapia. Further, IgM gene expression increased significantly from day 6 to 14 in the head kidney, spleen, thymus gland, and blood cells of the orange-spotted grouper after infection of Vibrio alginolyticus 61 .",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 586,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00047",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00047",
+          "start": 0,
+          "end": 544
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00048",
+          "start": 0,
+          "end": 741
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00048",
+          "start": 741,
+          "end": 1521
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nIn general, oxidative stress is the consequence of either excessive production of free radicals (FRs) or a shortage in antioxidant enzymes such as SOD, CAT, and GSH. The presence of toxic chemicals, pollutants, or infections in fish environments could promote FRs ­production 62-66 . When the antioxidant system cannot cope with the oxidation rate of cell components, an irreversible process known as oxidative damage occurs, that is biomolecular damage caused by the attack of free radicals as reactive oxygen species (ROS) 67,68 .\n\nDiscussion\n\nHerein, the infected group's MDA level was significantly increased at all time points compared to the control. Besides, it was highly significant at week 3 compared to other time points in the infected group, which indicated an excessive production of free radicals and lipid peroxidation, both of which may have contributed to the necrosis and loss of epidermal and branchial epithelium that was observed in the histopathological examinations. This result could be explained by increased FRs production due to Saprolegnia infection. These FRs devastate polyunsaturated fatty acids of cell membrane lipids and cause lipid ­peroxidation 69 represented in MDA levels as a biomarker of oxidative stress and cellular ­damage 70-72 . Our findings aligned with Azimzadeh and ­Amniattalab 73 , who recorded higher levels of MDA in naturally infected rainbow trout with Saprolegnia compared to the noninfected (healthy) group. In the same context, brown trout naturally infected with ulcerative dermal mycosis revealed a significant increase in MDA level in the spawn homogenate compared to healthy ­trout 74 . Similarly, Nile tilapia, infected intraperitoneally with Enterococcus faecalis (3 × ­10 8 CFU/mL), demonstrated a significant increase in serum MDA level at days 7 and 14 post-infection 34 . Further, Nadirah et al. 75 found that plasma MDA level was significantly increased in red hybrid tilapia experimentally infected with S. agalactiae (2.3 × 109 CFU/ mL) under influences of heat stress at 33 ± 0.5 °C.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 462,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00049",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00050",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00051",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00049",
+          "start": 0,
+          "end": 659
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00049",
+          "start": 659,
+          "end": 1427
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00049",
+          "start": 1427,
+          "end": 1806
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00050",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00051",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00052",
+          "start": 0,
+          "end": 504
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nCAT and GSH levels were significantly decreased in the infected group compared to the control at week 3 and to other infected groups at the other time points. Additionally, the SOD level was significantly decreased in the infected group compared to the control group at week 2. The increased utilization of these antioxidants could explain our finding to counteract the degenerative effect of saprolegniasis. SOD acts on the superoxide anion transforming in ­H2O2, avoiding the accumulation of O2-, which is highly reactive and degenerative to the cell; the produced ­H2O2 act as a substrate for CAT enzyme to be converted into ­H2O 17,54,76,77 . Our results are consistent with those of Ali et al. 76 , who recorded that Nile tilapia fish infected by A. laevis and P. herbarum showed a pronounced drop in CAT activity in the muscle and gill tissues. However, the SOD level showed a significant elevation. In another study, CAT was considerably reduced with no SOD changes in naturally infected rainbow trout by Saprolegnia compared to healthy ­ones 73 . In Zebra fish experimentally infected with S. parasitica both SOD and CAT levels were ­lowered 78 . In the same context, a significant reduction of CAT, levels was reported in two species of shrimps after pathogen infections: Penaeus monodon infected with white spot syndrome virus (WSSV) 79 and Litopenaeus stylirostris infected with Vibrio nigripulchritudo. Baldissera et al. 68 and Zahran and ­Risha 47 recorded a significant inhibition of liver and serum SOD activity in grass carp and Nile tilapia naturally infected with S. parasitica and S. ferax found; respectively indicating lower protection against oxidative damage induced by ­superoxides 70 . Several studies reported drop in GSH activity in muscles gills, serum, head, kidney\n\nDiscussion\n\n7\n\nDiscussion\n\nVol.:(0123456789)\n\nDiscussion\n\nand liver of Nile tilapia naturally or experimentally infected with various pathogens such as A. laevis and P. herbarum 76 , E. faecali 34 and Falvobacterium colmnare 80 . However, Zahran and ­Risha 47 found that GSH activities were significantly higher after the challenge of Nile tilapia with S. ferax zoospores. This result could be attributed to higher excretion of GSH in response to the produced ROS in the early stage as a compensatory mechanism due to the damage induced by infection.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 549,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00053",
+          "start": 0,
+          "end": 856
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nThe expression of cytokine genes is an effective tool for evaluating the immune ­response 21 . These cytokines trigger the immune system and induce inflammatory responses; they are also involved in different functions of the fish immune system, such as regulation, increasing the growth and function of immune ­cells 22,81 . Pro-inflammatory cytokines play a crucial role in the defense against microbial pathogens, including Saprolegnia. IL-1β, in particular, seems to play an essential role in S. parasitica infection; it stimulates the innate immune system and affects T and B cell ­activation 82,83 . TNF-α is a critical component in early inflammatory events synthesized by either different types of cells through stimulation by endotoxins, inflammatory mediators, and cytokines such as IL-1 or following stimulation by TNF ­itself 84,85 .",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 179,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00054",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00054",
+          "start": 0,
+          "end": 646
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00054",
+          "start": 646,
+          "end": 1238
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00054",
+          "start": 1238,
+          "end": 1847
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00055",
+          "start": 0,
+          "end": 736
+        }
+      ],
+      "section_path": [
+        "Discussion"
+      ],
+      "type": "text",
+      "text": "Discussion\n\nIn our study, TNF- α gene was significantly upregulated in gills at all-time points, particularly at day 14 postinfection, compared to the control. Meanwhile, the IL-1β gene was upregulated significantly only at days 7 and 14 post-infection. This finding could be explained due to the roles of both TNF- α, and IL-1β in the host responses to bacterial attack, tissue damage, and immune response involved in autoimmune ­diseases 84,86 . The induction and activation of various oxidant-generating enzymes in inflammatory cells are regulated by pro-inflammatory cytokines, such as TNF- α, IL-1, IL-4, IL-6, and interferon-gamma (INF-γ). Thus, CRP and the oxidative stress results confirmed cytokine production, which subsequently activates enzymes producing different free radicals and ­oxidants 20 . Our results coincided with previous ones obtained in different species of ­fish 82,83 , where a strong up-regulation of IL-1β was evident in RTS11, RTL, and RTS11 cells in response to Saprolegnia infection. Moreover, Shin et al. 78 recorded an upregulated expression pattern of pro-inflammatory cytokine and chemokines (IL-1β and TNF-α) at three and 12-h post-infection in Zebra fish experimentally infected with S. parasitica. Also, Beckmann et al. 87 found that a significant stimulation of (IL-1β and TNFα1) genes was demonstrated within 6 h for vaccinated Atlantic salmon. Stimulating inflammatory gene expression is a typical response in fish to vaccination with bacterial antigens and infection with bacteria, viruses, and ­parasites 87,88 . Moreover, Belmonte et al. 23 concluded that Saprolegnia triggers a robust inflammatory response in Atlantic salmon (i.e., induction of IL-1β, IL-6, and TNF- α) and in Nile tilapia experimentally infected with S. agalactiae (Group B streptococci; GBS) between 6 and 96 h post-infection 89 .\n\nDiscussion\n\nIn general, histopathological changes can be caused by the indirect or direct activity of pathogens on tissues. Molecular, biochemical, and physiological changes are associated with indirect ­action 90 . As previously mentioned, the histopathological lesions in the studied organs indicate other findings, such as the release of reactive oxygen species (ROS) or the diminished antioxidant defense and the elevation of pro-inflammatory cytokines. Similar to previously published results on Saprolegnia experimentally infecting fishes, the present investigation revealed extensive loss of the epidermis, degenerative alterations in the dermis and muscle fibers, and secondary lamellar degeneration in infected ­fish 49,91,92 .",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00056"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00056",
+          "start": 0,
+          "end": 865
+        }
+      ],
+      "section_path": [
+        "Conclusion"
+      ],
+      "type": "text",
+      "text": "Conclusion\n\nTo conclude, we have investigated particular arrays of biomarkers following infection with S. parasitica. Our findings suggest that the upregulation of such biomarkers potentially plays a vital role in the defense of Nile tilapia against S. parasitica. The present work therefore provides insights into the immune responses of Nile tilapia infected with S. parasitica, that are mostly in line with those already published in other fish species infected by various pathogens. Our study is therefore helpful in the identification of possible biomarkers associated with disease status in Nile tilapia, possibly in early stages of the infection. The lack of treatments to protect fish from saprolegniasis in aquaculture, however, and the high mortality observed after these infections makes it urgent to clarify additional anti-Saprolegnia defenses in fish.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 166,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00057",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00058"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00057",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00058",
+          "start": 0,
+          "end": 69
+        }
+      ],
+      "section_path": [
+        "Data availability"
+      ],
+      "type": "text",
+      "text": "Data availability\n\nThe data supporting this study's findings are available from the corresponding author upon reasonable request.\n\nData availability\n\nReceived: 10 February 2023; Accepted: 12 June 2023",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 40,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00059",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00060",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00061",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00062",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00063",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00064",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00065",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00066",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00067",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00068",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00069",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00070"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00059",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00060",
+          "start": 0,
+          "end": 154
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00061",
+          "start": 0,
+          "end": 175
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00062",
+          "start": 0,
+          "end": 164
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00063",
+          "start": 0,
+          "end": 214
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00064",
+          "start": 0,
+          "end": 181
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00065",
+          "start": 0,
+          "end": 130
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00066",
+          "start": 0,
+          "end": 151
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00067",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00068",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00069",
+          "start": 0,
+          "end": 151
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00070",
+          "start": 0,
+          "end": 190
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSaad, T., Atallah, S. & El-Bana, S. Fish diseases and its economic effect on Egyptian fish farms. J. Agric. Food Technol. 4, 1-6 (2014).\n\nReferences\n\nChauhan, R. Fungal attack on Tilapia mossambicus in culture pond, leading to mass mortality of fishes. Int. J. Phram. Sci. Rev. Res. 7 (2014).\n\nReferences\n\nEllison, A. R. et al. Transcriptomic response to parasite infection in Nile tilapia (Oreochromis niloticus) depends on rearing density. BMC Genom. 19, 1-12 (2018).\n\nReferences\n\nMacfadyen, G. et al. Value-chain analysis: An assessment methodology to estimate Egyptian aquaculture sector performance. Aquaculture 362, 18-27 (2012).\n\nReferences\n\nShaalan, M., El-Mahdy, M., Saleh, M. & El-Matbouli, M. Aquaculture in Egypt: Insights on the current trends and future perspectives for sustainable development. Rev. Fish. Sci. Aquac. 26, 99-110 (2018).\n\nReferences\n\nEngle, C. R. et al. Economics of sustainable intensification of aquaculture: Evidence from shrimp farms in Vietnam and Thailand. J. World Aquac. Soc. 48, 227-239 (2017).\n\nReferences\n\nBondad-Reantaso, M. G. et al. Disease and health management in Asian aquaculture. Vet. Parasitol. 132, 249-272 (2005).\n\nReferences\n\nLone, S. & Manohar, S. Saprolegnia parasitica, a lethal oomycete pathogen: demands to be controlled. J. Infect. Mol. Biol. 6, 36-44 (2018).\n\nReferences\n\nRoberts, R. J. Fish Pathology (Wiley, 2012).\n\nReferences\n\nVol:.(1234567890)\n\nReferences\n\nGozlan, R. E. et al. Current ecological understanding of fungal-like pathogens of fish: What lies beneath?. Front. Microbiol. 5, 62 (2014).\n\nReferences\n\nDas, S. et al. Studies on the identification and control of pathogen Saprolegnia in selected Indian major carp fingerlings at mid hill altitude. J. Environ. Biol. 33, 545 (2012).",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 527,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00071",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00072",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00073",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00074",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00075",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00076",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00077",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00078",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00071",
+          "start": 0,
+          "end": 287
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00072",
+          "start": 0,
+          "end": 191
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00073",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00074",
+          "start": 0,
+          "end": 219
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00075",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00076",
+          "start": 0,
+          "end": 231
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00077",
+          "start": 0,
+          "end": 140
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00078",
+          "start": 0,
+          "end": 280
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00079",
+          "start": 0,
+          "end": 214
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAbd El-Hakim, E.-G.S., Eman, Z., Rawia, S. & Viola, Z. Incidence of Saprolegniasis in Oreochromis niloticus in El-Manzala fish farm with special reference to molecular diagnosis and histopathological alteration. Ann. Vet. Anim. Sci. https://doi.org/10.26609/ avas.712 (2020).\n\nReferences\n\nTouhali, I. S. Isolation and identification of Saprolegnia parasitica and other fungi from farms fishes in the province of Wasit/Iraq. J. Glob. Pharma Technol. 10, 135-142 (2018).\n\nReferences\n\nMahboub, H. H. & Shaheen, A. A. Mycological and histopathological identification of potential fish pathogens in Nile tilapia. Aquaculture 530, 735849. https://doi.org/10.1016/j.aquaculture.2020.735849 (2021).\n\nReferences\n\nSalih, S. T. & Mustafa, S. A. Efficiency of dietary synbiotic on hematological, histopathological changes and resistance against Saprolegnia spp. in common carp, Cyprinus carpio L.. JEZS 5, 2092-2098 (2017).\n\nReferences\n\nAwad, E. & Awaad, A. Role of medicinal plants on growth performance and immune status in fish. Fish Shellfish Immunol. 67, 40-54 (2017).\n\nReferences\n\nLi, L. et al. Hematological and immunological plasma assays for grass carp (Ctenopharyngodon idella) infected with Aeromonas hydrophila as an immune model in carp aquaculture. Fish Shellfish Immunol. 55, 647-653 (2016).\n\nReferences\n\nUribe, C., Folch, H., Enríquez, R. & Moran, G. Innate and adaptive immunity in teleost fish: A review. Vet. Med. 56, 486 (2011).\n\nReferences\n\nSahoo, P. K. et al. Characterization of the ceruloplasmin gene and its potential role as an indirect marker for selection to Aeromonas hydrophila resistance in rohu, Labeo rohita. Fish Shellfish Immunol. 34, 1325-1334. https://doi.org/10.1016/j.fsi.2013.02.020 (2013).\n\nReferences\n\nBaldissera, M. D. et al. Relationship between DNA damage in liver, heart, spleen and total blood cells and disease pathogenesis of infected rats by Trypanosoma evansi. Exp. Parasitol. 161, 12-19 (2016).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 595,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00080",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00081",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00082",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00083",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00084",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00085",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00086",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00087",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00088"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00080",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00081",
+          "start": 0,
+          "end": 180
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00082",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00083",
+          "start": 0,
+          "end": 274
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00084",
+          "start": 0,
+          "end": 180
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00085",
+          "start": 0,
+          "end": 251
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00086",
+          "start": 0,
+          "end": 104
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00087",
+          "start": 0,
+          "end": 167
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00088",
+          "start": 0,
+          "end": 306
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAwad, E., Mitchell, W. J. & Austin, B. Effect of dietary supplements on cytokine gene expression in rainbow trout, Oncorhynchus mykiss (Walbaum). J. Fish Dis. 34, 629-634 (2011).\n\nReferences\n\nHuang, C.-F., Lin, S.-S., Liao, P.-H., Young, S.-C. & Yang, C.-C. The immunopharmaceutical effects and mechanisms of herb medicine. Cell. Mol. Immunol. 5, 23-31 (2008).\n\nReferences\n\nBelmonte, R. et al. Role of pathogen-derived cell wall carbohydrates and prostaglandin E2 in immune response and suppression of fish immunity by the oomycete Saprolegnia parasitica. Infect. Immun. 82, 4518-4529 (2014).\n\nReferences\n\nEl Gamal, S. A., Adawy, R. S., Zaki, V. H., Abdelkhalek, A. & Zahran, E. Prevalence and genetic analyses of Saprolegnia strains isolated from Nile tilapia farms at northern Egypt. Aquaculture 563, 738946. https://doi.org/10.1016/j.aquaculture.2022.738946 (2023).\n\nReferences\n\nUdomkusonsri, P. & Noga, E. J. The acute ulceration response (AUR): A potentially widespread and serious cause of skin infection in fish. Aquaculture 246, 63-77 (2005).\n\nReferences\n\nZahran, E., Manning, B., Seo, J.-K. & Noga, E. J. The effect of Ochratoxin A on antimicrobial polypeptide expression and resistance to water mold infection in channel catfish (Ictalurus punctatus). Fish Shellfish Immunol. 57, 60-67 (2016).\n\nReferences\n\nHatai, K. Pathogenicity of Saprolegnia parasitica coker. Salmon saprolegniasis 87-98 (1994).\n\nReferences\n\nSarikaputi, M. et al. Latex agglutination test: A simple, rapid and practical method for bovine serum CRP determination. Jpn. J. Vet. Res. 40, 1-12 (1992).\n\nReferences\n\nDati, F. et al. Consensus of a group of professional societies and diagnostic companies on guidelines for interim reference ranges for 14 proteins in serum based on the standardization against the IFCC/BCR/CAP reference material (CRM 470). Eur. J. Clin. Chem. Clin. Biochem. 34, 517-520 (1996).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 582,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00089",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00090",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00091",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00092",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00093",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00094",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00095",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00096",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00097",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00098"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00089",
+          "start": 0,
+          "end": 145
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00090",
+          "start": 0,
+          "end": 97
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00091",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00092",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00093",
+          "start": 0,
+          "end": 242
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00094",
+          "start": 0,
+          "end": 329
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00095",
+          "start": 0,
+          "end": 132
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00096",
+          "start": 0,
+          "end": 171
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00097",
+          "start": 0,
+          "end": 203
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00098",
+          "start": 0,
+          "end": 249
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSatoh, K. Serum lipid peroxide in cerebrovascular disorders determined by a new colorimetric method. Clin. Chim. Acta. 90, 37 (1978).\n\nReferences\n\nAebi, H. In Methods in Enzymology Vol. 105 (ed. Packer, L.) 121-126 (Elsevier, 1984).\n\nReferences\n\nBeutler, E. Improved method for the determination of blood glutathione. J. Lab. Clin. Med. 61, 882-888 (1963).\n\nReferences\n\nNishikimi, M., Rao, N. A. & Yagi, K. The occurrence of superoxide anion in the reaction of reduced phenazine methosulfate and molecular oxygen. Biochem. Biophys. Res. Commun. 46, 849-854 (1972).\n\nReferences\n\nZahran, E., Mahgoub, H. A., Abdelhamid, F., Sadeyen, J.-R. & Risha, E. Experimental pathogenesis and host immune responses of enterococcus faecalis infection in Nile tilapia (Oreochromis niloticus). Aquaculture 512, 734319 (2019).\n\nReferences\n\nWangkahart, E., Scott, C., Secombes, C. J. & Wang, T. Re-examination of the rainbow trout (Oncorhynchus mykiss) immune response to flagellin: Yersinia ruckeri flagellin is a potent activator of acute phase proteins, anti-microbial peptides and proinflammatory cytokines in vitro. Dev. Comp. Immunol. 57, 75-87 (2016).\n\nReferences\n\nBancroft, J. D. & Gamble, M. Theory and Practice of Histology Techniques. Churchill Livingstone 83-134 (Elsevier, 2008).\n\nReferences\n\nWang, T, et al. Fish suppressors of cytokine signaling (SOCS): gene discovery, modulation of expression and function. J. Signal Transduct. 2011, 905813 (2011).\n\nReferences\n\nStueland, S., Hatai, K. & Skaar, I. Morphological and physiological characteristics of Saprolegnia spp. strains pathogenic to Atlantic salmon, Salmo salar L.. J. Fish Dis. 28, 445-453 (2005).\n\nReferences\n\nVan Den Berg, A. H., McLaggan, D., Diéguez-Uribeondo, J. & Van West, P. The impact of the water moulds Saprolegnia diclina and Saprolegnia parasitica on natural ecosystems and the aquaculture industry. Fungal Biol. Rev. 27, 33-42 (2013).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00099",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00100",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00101",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00102",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00103",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00104",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00105",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00099",
+          "start": 0,
+          "end": 106
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00100",
+          "start": 0,
+          "end": 326
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00101",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00102",
+          "start": 0,
+          "end": 182
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00103",
+          "start": 0,
+          "end": 135
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00104",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00105",
+          "start": 0,
+          "end": 228
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00106",
+          "start": 0,
+          "end": 222
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nWoo, P. T., Leatherland, J. F. & Bruno, D. W. Fish Diseases and Disorders Vol. 3 (CABI, 2011).\n\nReferences\n\nZahran, E., Hafez, E. E., Mohd Altaf Hossain, F., Elhadidy, M. & Shaheen, A. A. Saprolegniosis in Nile Tilapia: Identification, molecular characterization, and phylogenetic analysis of two novel pathogenic saprolegnia strains. J. Aquat. Anim. Health 29, 43-49. https://doi.org/10.1080/08997659.2016.1259691 (2017).\n\nReferences\n\nElgendy, M. Y. et al. Onion (Allium cepa) improves Nile tilapia (Oreochromis niloticus) resistance to saprolegniasis (Saprolegnia parasitica) and reduces immunosuppressive effects of cadmium. Aquac. Int. 31, 1457-1481. https://doi.org/10.1007/s10499-022-01035-x (2023).\n\nReferences\n\nJiang, R. H. et al. Distinctive expansion of potential virulence genes in the genome of the oomycete fish pathogen Saprolegnia parasitica. PLoS Genet. 9, e1003272 (2013).\n\nReferences\n\nWawra, S. et al. Secretion, delivery and function of oomycete effector proteins. Curr. Opin. Microbiol. 15, 685-691 (2012).\n\nReferences\n\nWawra, S. et al. Host-targeting protein 1 (SpHtp1) from the oomycete Saprolegnia parasitica translocates specifically into fish cells in a tyrosine-O-sulphate-dependent manner. Proc. Natl. Acad. Sci. 109, 2096-2101 (2012).\n\nReferences\n\nZaki, M. S., Fawzi, O. M. & Jackey, J. Pathological and biochemical studies in Tilapia nilotica infected with Saprolegnia parasitica and treated with potassium permanganate. J. Agric. Environ. Sci. 3, 677-680 (2008).\n\nReferences\n\nZahran, E. & Risha, E. Protective role of adjuvant and potassium permanganate on oxidative stress response of Nile tilapia (Oreochromis niloticus) challenged with Saprolegnia ferax. SpringerPlus 2, 1-10 (2013).",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00107",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00108",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00109",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00110",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00111",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00112",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00113",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00114",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00115",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00116"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00107",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00108",
+          "start": 0,
+          "end": 185
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00109",
+          "start": 0,
+          "end": 198
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00110",
+          "start": 0,
+          "end": 29
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00111",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00112",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00113",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00114",
+          "start": 0,
+          "end": 185
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00115",
+          "start": 0,
+          "end": 187
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00116",
+          "start": 0,
+          "end": 112
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nMagray, A. R., Lone, S. A., Ganai, B. A., Ahmad, F. & Hafeez, S. The first detection and in vivo pathogenicity characterization of Saprolegnia delica from Kashmir Himalayas. Aquaculture 542, 736876 (2021).\n\nReferences\n\nKumar, R. et al. Mortalities in cultured Pangasianodon hypophthalmus due to oomycete Saprolegnia parasitica infection in Uttar Pradesh, India. Aquac. Rep. 23, 101047 (2022).\n\nReferences\n\nRauta, P. R., Nayak, B. & Das, S. Immune system and immune responses in fish and their role in comparative immunity study: A model for higher organisms. Immunol. Lett. 148, 23-33 (2012).\n\nReferences\n\nVol.:(0123456789)\n\nReferences\n\nYildirim, N. C., Danabas, D., Yildirim, N., Tanyol, M. & Danabas, S. C-Reactive protein and adrenomedullin levels in Capoeta umbla (Heckel, 1843) as novel bioindicators for biomonitoring the microbial contamination in inland water of Tunceli, Turkey. ADM 12, 13 (2017).\n\nReferences\n\nGüleç, A. K. & Cengizler, I. Determination of acute phase proteins after experimental Streptococcus iniae infection in tilapia (Oreochromis niloticus L.). Turk. J. Vet. Anim. Sci. 36, 380-387 (2012).\n\nReferences\n\nMacCarthy, E. M. et al. Serum CRP-like protein profile in common carp Cyprinus carpio challenged with Aeromonas hydrophila and Escherichia coli lipopolysaccharide. Dev. Comp. Immunol. 32, 1281-1289 (2008).\n\nReferences\n\nBiller, J. D. & Takahashi, L. S. Oxidative stress and fish immune system: Phagocytosis and leukocyte respiratory burst activity. An. Acad. Bras. Ciênc. 90, 3403-3414 (2018).\n\nReferences\n\nYadav, M. K. et al. Innate immune response of Indian major carp, Labeo rohita infected with oomycete pathogen Aphanomyces invadans. Fish Shellfish Immunol. 39, 524-531 (2014).\n\nReferences\n\nSecombes, C. & Wang, T. In Infectious Disease in Aquaculture (ed. Austin, B.) 3-68 (Elsevier, 2012).",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 587,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00117",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00118",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00119",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00120",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00121",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00122",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00123",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00124",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00125",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00126"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00117",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00118",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00119",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00120",
+          "start": 0,
+          "end": 200
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00121",
+          "start": 0,
+          "end": 220
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00122",
+          "start": 0,
+          "end": 143
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00123",
+          "start": 0,
+          "end": 205
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00124",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00125",
+          "start": 0,
+          "end": 164
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00126",
+          "start": 0,
+          "end": 145
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nLobo, P. I. et al. Natural IgM anti-leukocyte autoantibodies attenuate excess inflammation mediated by innate and adaptive immune mechanisms involving Th-17. J. Immunol. 188, 1675-1685 (2012).\n\nReferences\n\nPlatt, J. L. & Cascalho, M. IgM in the kidney: A multiple personality disorder. Kidney Int. 88, 439-441 (2015).\n\nReferences\n\nArnold, J. N. et al. Human serum IgM glycosylation: identification of glycoforms that can bind to mannan-binding lectin. J. Biol. Chem. 280, 29080-29087 (2005).\n\nReferences\n\nYin, X. et al. Expression and characterization of Nile tilapia (Oreochromis niloticus) secretory and membrane-bound IgM in response to bacterial infection. Aquaculture 508, 214-222 (2019).\n\nReferences\n\nCui, M. et al. Immunoglobulin M gene expression analysis of orange-spotted grouper, Epinephelus coioides, following heat shock and Vibrio alginolyticus challenge. Fish Shellfish Immunol. 29, 1060-1065 (2010).\n\nReferences\n\nAbdelmajeed, N. A. Oxidative tissue damage induced by citalopram in rat different organs. Res. J. Med. Med. Sci. 4, 580-586 (2009).\n\nReferences\n\nDimri, U., Sharma, M., Yamdagni, A., Ranjan, R. & Zama, M. Psoroptic mange infestation increases oxidative stress and decreases antioxidant status in sheep. Vet. Parasitol. 168, 318-322 (2010).\n\nReferences\n\nValavanidis, A., Vlahogianni, T., Dassenakis, M. & Scoullos, M. Molecular biomarkers of oxidative stress in aquatic organisms in relation to toxic environmental pollutants. Ecotoxicol. Environ. Saf. 64, 178-189 (2006).\n\nReferences\n\nMartínez-Álvarez, R. M., Morales, A. E. & Sanz, A. Antioxidant defenses in fish: Biotic and abiotic factors. Rev. Fish Biol. Fisheries 15, 75-88 (2005).\n\nReferences\n\nSies, H. On the history of oxidative stress: Concept and some aspects of current development. Curr. Opin. Toxicol. 7, 122-126 (2018).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 546,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00127",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00128",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00129",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00130",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00131",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00132",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00133",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00134",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00135"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00127",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00128",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00129",
+          "start": 0,
+          "end": 144
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00130",
+          "start": 0,
+          "end": 232
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00131",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00132",
+          "start": 0,
+          "end": 260
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00133",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00134",
+          "start": 0,
+          "end": 237
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00135",
+          "start": 0,
+          "end": 208
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nViña, J., Olaso-Gonzalez, G., Arc-Chagnaud, C., De la Rosa, A. & Gomez-Cabrera, M. C. Modulating oxidant levels to promote healthy aging. Antioxid. Redox Signal. 33, 570-579 (2020).\n\nReferences\n\nBaldissera, M. D. et al. Oxidative stress in liver of grass carp Ctenopharyngodon idella naturally infected with Saprolegnia parasitica and its influence on disease pathogenesis. Comp. Clin. Pathol. 29, 581-586 (2020).\n\nReferences\n\nPrisacaru, A. E. Effect of antioxidants on polyunsaturated fatty acids: Review. Acta Sci. Pol. Technol. Aliment. 15, 121-129 (2016).\n\nReferences\n\nCastex, M., Lemaire, P., Wabete, N. & Chim, L. Effect of dietary probiotic Pediococcus acidilactici on antioxidant defences and oxidative stress status of shrimp Litopenaeus stylirostris. Aquaculture 294, 306-313 (2009).\n\nReferences\n\nCrnogaj, M. et al. Malondialdehyde levels in serum of dogs infected with Babesia canis. Vet. Med. 55, 163-171 (2010).\n\nReferences\n\nDeger, S., Deger, Y., Bicek, K., Ozdal, N. & Gul, A. Status of lipid peroxidation, antioxidants, and oxidation products of nitric oxide in equine babesiosis: Status of antioxidant and oxidant in equine babesiosis. J. Equine Vet. 29, 743-747 (2009).\n\nReferences\n\nAzimzadeh, K. & Amniattalab, A. Total sialic acid, oxidative stress and histopathological changes in rainbow trout saprolegniasis (Oncorhynchus mykiss). Young 1, 2 (2017).\n\nReferences\n\nKurhalyuk, N., Tkachenko, H. & Pałczyńska, K. Lipid peroxidation and antioxidant defense system in spawn of brown trout (Salmo trutta m. trutta L.) affected by ulcerative dermal necrosis. Fish. Aquat. Life 18, 115-122 (2010).\n\nReferences\n\nNadirah, A. et al. The effect of heat stress on the oxidative status of red hybrid tilapia (Oreochromis sp.) infected with Streptococcus agalactiae. Int. J. Pharm. Res. Allied Sci. 5, 1-14 (2016).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 578,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00136",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00137",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00138",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00139",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00140",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00141",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00142",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00143"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00136",
+          "start": 0,
+          "end": 214
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00137",
+          "start": 0,
+          "end": 178
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00138",
+          "start": 0,
+          "end": 222
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00139",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00140",
+          "start": 0,
+          "end": 232
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00141",
+          "start": 0,
+          "end": 284
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00142",
+          "start": 0,
+          "end": 161
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00143",
+          "start": 0,
+          "end": 264
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAli, E. H., Hashem, M. & Al-Salahy, M. B. Pathogenicity and oxidative stress in Nile tilapia caused by Aphanomyces laevis and Phoma herbarum isolated from farmed fish. Dis. Aquat. Org. 94, 17-28 (2011).\n\nReferences\n\nBagnyukova, T., Storey, K. B. & Lushchak, V. Induction of oxidative stress in Rana ridibunda during recovery from winter hibernation. J. Therm. Biol 28, 21-28 (2003).\n\nReferences\n\nShin, S. et al. Saprolegnia parasitica isolated from rainbow trout in Korea: Characterization, anti-Saprolegnia activity and host pathogen interaction in zebrafish disease model. Mycobiology 45, 297-311 (2017).\n\nReferences\n\nMathew, S., Kumar, K. A., Anandan, R., Nair, P. V. & Devadasan, K. Changes in tissue defence system in white spot syndrome virus (WSSV) infected Penaeus monodon. Comp. Biochem. Physiol. C Toxicol. Pharmacol. 145, 315-320 (2007).\n\nReferences\n\nZahran, E. & Risha, E. Modulatory role of dietary Chlorella vulgaris powder against arsenic-induced immunotoxicity and oxidative stress in Nile tilapia (Oreochromis niloticus). Fish Shellfish Immunol. 41, 654-662 (2014).\n\nReferences\n\nMehrabi, Z., Firouzbakhsh, F., Rahimi-Mianji, G. & Paknejad, H. Immunity and growth improvement of rainbow trout (Oncorhynchus mykiss) fed dietary nettle (Urtica dioica) against experimental challenge with Saprolegnia parasitica. Fish Shellfish Immunol. 104, 74-82 (2020).\n\nReferences\n\nHong, S. et al. The production and bioactivity of rainbow trout (Oncorhynchus mykiss) recombinant IL-1β. Vet. Immunol. Immunopathol. 81, 1-14 (2001).\n\nReferences\n\nMartin, S. A., Zou, J., Houlihan, D. F. & Secombes, C. J. Directional responses following recombinant cytokine stimulation of rainbow trout (Oncorhynchus mykiss) RTS-11 macrophage cells as revealed by transcriptome profiling. BMC Genom. 8, 1-18 (2007).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 568,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00144",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00145",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00146",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00147",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00148",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00149",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00150",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00151"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00144",
+          "start": 0,
+          "end": 317
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00145",
+          "start": 0,
+          "end": 271
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00146",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00147",
+          "start": 0,
+          "end": 276
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00148",
+          "start": 0,
+          "end": 189
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00149",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00150",
+          "start": 0,
+          "end": 247
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00151",
+          "start": 0,
+          "end": 29
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nMehrabi, Z., Firouzbakhsh, F., Rahimi-Mianji, G. & Paknejad, H. Immunostimulatory effect of Aloe vera (Aloe barbadensis) on non-specific immune response, immune gene expression, and experimental challenge with Saprolegnia parasitica in rainbow trout (Oncorhynchus mykiss). Aquaculture 503, 330-338 (2019).\n\nReferences\n\nYuan, C. et al. Effects of Astragalus polysaccharides (APS) on the expression of immune response genes in head kidney, gill and spleen of the common carp, Cyprinus carpio L.. Int. Immunopharmacol. 8, 51-58. https://doi.org/10.1016/j.intimp.2007.10.009 (2008).\n\nReferences\n\nCorripio-Miyar, Y., Bird, S., Tsamopoulos, K. & Secombes, C. J. Cloning and expression analysis of two pro-inflammatory cytokines, IL-1β and IL-8, in haddock (Melanogrammus aeglefinus). Mol. Immunol. 44, 1361-1373 (2007).\n\nReferences\n\nBeckmann, M. J., Saraiva, M., McLaggan, D., Pottinger, T. G. & van West, P. Saprolegnia infection after vaccination in Atlantic salmon is associated with differential expression of stress and immune genes in the host. Fish Shellfish Immunol. 106, 1095-1105 (2020).\n\nReferences\n\nTafalla, C., Bøgwald, J. & Dalmo, R. A. Adjuvants and immunostimulants in fish vaccines: Current knowledge and future perspectives. Fish Shellfish Immunol. 35, 1740-1750 (2013).\n\nReferences\n\nKayansamruaj, P., Pirarat, N., Hirono, I. & Rodkhum, C. Increasing of temperature induces pathogenicity of Streptococcus agalactiae and the up-regulation of inflammatory related genes in infected Nile tilapia (Oreochromis niloticus). Vet. Microbiol. 172, 265-271 (2014).\n\nReferences\n\nMyers, M. S. & Fournie, J. W. Histopathological biomarkers as integrators of anthropogenic and environmental stressors. In Biological Indicators of Aquatic Ecosystem Stress (ed. Adams, S. M.) 221-287 (American Fisheries Society, 2002).\n\nReferences\n\nVol:.(1234567890)",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 568,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00152",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00153"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00152",
+          "start": 0,
+          "end": 259
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00153",
+          "start": 0,
+          "end": 221
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nGieseker, C., Serfling, S. & Reimschuessel, R. Formalin treatment to reduce mortality associated with Saprolegnia parasitica in rainbow trout, Oncorhynchus mykiss. Aquaculture 253, 120-129. https://doi.org/10.1016/j.aquaculture.2005.07.039 (2006).\n\nReferences\n\nAshour, A. A., Mustafa, S. A. & Yassein, S. N. Histopathological studies on common carp (Cyprinus carpio L.) infected with Saprolegnia sp. and treated with Virkon®. Mirror Res. Vet. Sci. Anim. 6, 19-30 (2017).",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 162,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00154"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00154",
+          "start": 0,
+          "end": 211
+        }
+      ],
+      "section_path": [
+        "Acknowledgements"
+      ],
+      "type": "text",
+      "text": "Acknowledgements\n\nThis research was kindly supported by the Animal Health Research Institute El-Mansoura branch and the Department of Aquatic Animal Medicine, Faculty of Veterinary Medicine, Mansoura University.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 39,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00155"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00155",
+          "start": 0,
+          "end": 269
+        }
+      ],
+      "section_path": [
+        "Author contributions"
+      ],
+      "type": "text",
+      "text": "Author contributions\n\nS.A.E.: investigation, methodology and writing- original draft. R.S.: Resources. V.Z.: conceptualization, visualization, supervision. E.Z.: conceptualization, visualization, validation, supervision, Writing- Reviewing, Editing, and Correspondence.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 54,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00156"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00156",
+          "start": 0,
+          "end": 276
+        }
+      ],
+      "section_path": [
+        "Funding"
+      ],
+      "type": "text",
+      "text": "Funding\n\nOpen access funding provided by The Science, Technology & Innovation Funding Authority (STDF) in cooperation with The Egyptian Knowledge Bank (EKB). This research received no specific grant from any funding agency in the public, commercial, or not-for-profit sectors.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 53,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00157"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00157",
+          "start": 0,
+          "end": 64
+        }
+      ],
+      "section_path": [
+        "Competing interests"
+      ],
+      "type": "text",
+      "text": "Competing interests\n\nThe authors declare no competing interests.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 11,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00158",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00159",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00160",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00161",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00162",
+        "document_10_1038_s41598_023_36892_w_5f925108dcc6:00163"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00158",
+          "start": 0,
+          "end": 93
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00159",
+          "start": 0,
+          "end": 101
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00160",
+          "start": 0,
+          "end": 159
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00161",
+          "start": 0,
+          "end": 874
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00162",
+          "start": 0,
+          "end": 44
+        },
+        {
+          "source_chunk_id": "document_10_1038_s41598_023_36892_w_5f925108dcc6:00163",
+          "start": 0,
+          "end": 41
+        }
+      ],
+      "section_path": [
+        "Additional information"
+      ],
+      "type": "text",
+      "text": "Additional information\n\nCorrespondence and requests for materials should be addressed to E.Z.\n\nAdditional information\n\nReprints and permissions information is available at www.nature.com/reprints.\n\nAdditional information\n\nPublisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.\n\nAdditional information\n\nOpen Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.\n\nAdditional information\n\n© The Author(s) 2023\n\nAdditional information\n\nVol.:(0123456789)",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 244,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.22271_fish.2021.v9.i1e.2426.pdf",
+  "journal": "International Journal of Fisheries and Aquatic Studies",
+  "doi": "10.22271/fish.2021.v9.i1e.2426",
+  "title": "Effects of Kigelia africana, Beta vulgaris and Ricinodendron heudelotti as feed additive on growth performance, survival and whole-body composition of Nile tilapia (Oreochromis niloticus) Linnaeus, 1758) fry",
+  "keywords": "feed additives",
+  "authors": "Paul Mamadou Ndour; Jean Fall; Abdoulaye Loum; Mariama Sagne; Ndèye Fatou Diagne; Seydy Moustapha Samb; Diégane Ndong; Malick Diouf",
+  "year": 2021,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 22,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_22271_fish_2021_v9_i1e_2426_4110b2bcff5c",
+  "pdf_sha256": "4604e3cf5a4e88710da21347c6ee7bc78580ca3944cc1e500651e285a02a2af6",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "8c4cfa098ddc8ce84b8755783c53b19428817aef79d4e5c3bc68872a771ef6a8"
+}

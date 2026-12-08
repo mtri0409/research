@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3389_fgene.2020.567969.pdf",
+  "journal": "Frontiers in genetics",
+  "doi": "10.3389/fgene.2020.567969",
+  "title": "Comparing Genomic Signatures of Selection Between the Abbassa Strain and Eight Wild Populations of Nile Tilapia (Oreochromis niloticus) in Egypt.",
+  "keywords": "\"Salmo salar\" AND (aquaculture OR \"fish welfare\" OR \"water quality\")",
+  "authors": "Nayfa MG; Jones DB; Benzie JAH; Jerry DR; Zenger KR",
+  "year": 2020,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 30,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3389_fgene_2020_567969_8ef44fcbc6cc",
+  "pdf_sha256": "fb771747bebe25e704354dc6440cbfee3d4f020e0d05bc6fefd9914a5c8c67c3",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "7999195574188d49445ce217238804a4feacd093e6eeb7b85f5cac763d8a1151"
+}

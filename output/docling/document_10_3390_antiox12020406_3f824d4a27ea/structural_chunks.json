@@ -1,0 +1,1760 @@
+[
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00001",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [],
+    "content_type": "text",
+    "text": "Article",
+    "source_pages": [
+      1
+    ],
+    "token_count": 1
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00002",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\nAna Cristina De Aguiar Saldanha Pinheiro 1 , Francisco J. Martí-Quijal 2 , Francisco J. Barba 2, * , Ana M. Benítez-González 3 , Antonio J. Meléndez-Martínez 3, * , Juan Manuel Castagnini 2 , Silvia Tappi 1,4 and Pietro Rocculi 1,4",
+    "source_pages": [
+      1
+    ],
+    "token_count": 158
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00003",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\n1 Department of Agricultural and Food Science, Campus of Food Science, Alma Mater Studiorum, University of Bologna, 47521 Cesena, Italy",
+    "source_pages": [
+      1
+    ],
+    "token_count": 98
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00004",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\n2 Department of Preventive Medicine and Public Health, Food Science, Toxicology and Forensic Medicine, Faculty of Pharmacy, Universitat de València, Avda. Vicent Andrés Estellés, s/n, Burjassot, 46100 València, Spain",
+    "source_pages": [
+      1
+    ],
+    "token_count": 125
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00005",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\n3 Food Colour and Quality Laboratory, Facultad de Farmacia, Universidad de Sevilla, 41012 Sevilla, Spain",
+    "source_pages": [
+      1
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00006",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\n4 Interdepartmental Centre for Agri-Food Industrial Research, Alma Mater Studiorum, University of Bologna, Via Quinto Bucci, 336, 47521 Cesena, Italy",
+    "source_pages": [
+      1
+    ],
+    "token_count": 107
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00007",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\nCorrespondence: francisco.barba@uv.es (F.J.B.); ajmelendez@us.es (A.J.M.-M.)",
+    "source_pages": [
+      1
+    ],
+    "token_count": 97
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00008",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\nAbstract: Shrimp side streams represent an important natural source of astaxanthin. Optimization of the astaxanthin extraction process from shrimp side streams is of great importance for the valorization of crustacean side streams and the development of astaxanthin-related products. The combined and independent effects of two innovative extraction technologies (pulsed electric fields (PEFs) and accelerated solvent extraction (ASE)) alone and/or combined in a sequential step, using two different solvents on astaxanthin extraction from two shrimp species, were evaluated. Astaxanthin content in the extracts of shrimp side streams was determined by both spectrophotometric and HPLC assays, being the determination of the carotenoid profiles performed by HPLC analysis. Compared to a solvent extraction control procedure, the astaxanthin content was increased after ASE and PEF treatments, for both shrimp species, independently of the solvent used. The highest recovery (585.90 µg/g) was obtained for the species A. antennatus, with the solvent DMSO when PEF and ASE were combined, while the increase in antioxidant capacity varied depending on the solvent used. HPLC analysis of the samples revealed the presence of unesterified (all-E) astaxanthin, four unesterified Z isomers of astaxanthin and many unresolved astaxanthin esters. Both technologies are useful tools to recover antioxidant valuable carotenoids such as astaxanthin from shrimp side streams.",
+    "source_pages": [
+      1
+    ],
+    "token_count": 369
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00009",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery"
+    ],
+    "content_type": "text",
+    "text": "Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery\n\nKeywords: crustacean side streams; valorization; bioactive compounds; extraction; emerging technologies",
+    "source_pages": [
+      1
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00010",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nCrustacean wastes are important side streams obtained from seafood processing. Each year, ~6-8 million tons of crustacean waste is generated worldwide [1]. Shrimp and crab are one of the most important internationally traded seafood products, being one of the few which can be considered as a \"commodity\", valued at USD 10 billion (or 16% of global fisheries exports) [2].",
+    "source_pages": [
+      1
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00011",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nShrimp side streams currents provide an important natural source of antioxidant carotenoids, of which astaxanthin (ASX) is the most important one. ASX is one of the most important carotenoids in terms of market, largely to their use as a feed additive [3,4]. The carotenoid content of crustaceans can vary significantly, with significant differences due",
+    "source_pages": [
+      1
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00012",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nCitation: De Aguiar Saldanha Pinheiro, A.C.; Martí-Quijal, F.J.; Barba, F.J.; Benítez-González, A.M.; Meléndez-Martínez, A.J.; Castagnini, J.M.; Tappi, S.; Rocculi, P. Pulsed Electric Fields (PEF) and Accelerated Solvent Extraction (ASE) for Valorization of Red (Aristeus antennatus) and Camarote (Melicertus kerathurus) Shrimp Side Streams: Antioxidant and HPLC Evaluation of the Carotenoid Astaxanthin Recovery. Antioxidants 2023, 12, 406. https:// doi.org/10.3390/antiox12020406",
+    "source_pages": [
+      1
+    ],
+    "token_count": 172
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00013",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nAcademic Editor: Alessandra Napolitano",
+    "source_pages": [
+      1
+    ],
+    "token_count": 14
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00014",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nReceived: 3 January 2023",
+    "source_pages": [
+      1
+    ],
+    "token_count": 12
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00015",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nRevised: 1 February 2023",
+    "source_pages": [
+      1
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00016",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nAccepted: 3 February 2023",
+    "source_pages": [
+      1
+    ],
+    "token_count": 12
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00017",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nPublished: 7 February 2023",
+    "source_pages": [
+      1
+    ],
+    "token_count": 12
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00018",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nCopyright: © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https:// creativecommons.org/licenses/by/ 4.0/).",
+    "source_pages": [
+      1
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00019",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nto the number of carotenoids found according to the feed, environmental conditions and animal species, as well as the extraction methods used [5].",
+    "source_pages": [
+      2
+    ],
+    "token_count": 33
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00020",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nSolvent extraction is the most popular method for ASX recovery, and while most of the studies focus on the screening of conventional solvents, the extraction yield remains low. There are several organic solvents commonly used to extract natural ASX from plant and animal tissues, including ethanol, chloroform, acetone, methanol and dimethyl sulfoxide (DMSO) [6]. The solvent DMSO has good permeability in many cell types, and many studies have already reported that it improves the recovery of carotenoids from microalgae and plants [7-11]. In addition, Wang and Meng et al. [8] reported that dimethyl sulfoxide (DMSO) used for the extraction of astaxanthin from H. pluvialis resulted in accurate spectrophotometric quantification of astaxanthin. Ethanol is a commonly used solvent for extraction that is also suitable for use in the food industry; however, the yield for the extraction of carotenoids from microalgae is low compared to DMSO [12]. Recently, different strategies to increase the carotenoid recovery efficiency in a sustainable way have been investigated, for example, oil-soluble methods, ultrasound, microwaves and enzyme-assisted extraction, the use of supercritical fluids and their combination [13-16]. The optimization of the extraction process of ASX from shrimp shells is of great importance for the valorization of crustacean side streams and the development of astaxanthin-related products [5].",
+    "source_pages": [
+      2
+    ],
+    "token_count": 315
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00021",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "1. Introduction"
+    ],
+    "content_type": "text",
+    "text": "1. Introduction\n\nCurrently, pulsed electric fields (PEFs) technology is extensively employed in the food industry as an innovative processing technology [17], being a promising strategy for the tailored recovery of several components from seafood side streams, such as protein (i.e., collagen), minerals (i.e., calcium), chondroitin sulphate, chitosan, etc. [18,19]. On the other hand, Accelerated Solvent Extraction (ASE), also known as Pressurized Liquid Extraction (PLE), is considered as a green technique, which can be efficiently used to recover high-added-value compounds from food matrices and side streams [20]. Recently, some studies have investigated the application of ASE to obtain aqueous protein extracts with in vitro antioxidant capacity from fish (rainbow trout, sole, sea bass, sea bream and salmon) side streams [21-23]. Despite several publications dealing with the recovery of compounds from crustacean side streams, the application of both technologies for this purpose is still scarce [5], and to our knowledge, there are no publications combining PEF and ASE in a sequential process, specifically for this purpose. The main aim of this work is to apply PEF and ASE, alone and/or combined using dimethyl sulfoxide (DMSO) and ethanol as an extraction solvent, to recover ASX from shrimp side streams and to evaluate the effects of these technologies, alone or combined on the ASX content and antioxidant activities of the extracts obtained.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 300
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00022",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.1. Sample Preparation"
+    ],
+    "content_type": "text",
+    "text": "2.1. Sample Preparation\n\nRed shrimp (Aristeus antennatus) and camarote prawn (Melicertus kerathurus) fresh samples were purchased from a local market (Valencia, Spain), during May 2021 and then transported refrigerated to the University of Valencia. Shrimps were processed by removing the head and body shell (carapace). The side streams (head and shells) were weighted and frozen at -40 ◦C for 48 h. Afterward, they were freeze-dried (2.5 FREEZONE, LABCONCO, Kansas City, MO, USA) for 72 h. Freeze-dried samples were ground and frozen at -25 ◦C until the extraction process. A portion of fresh shrimp side streams was refrigerated for some hours at 4 ◦C until PEF treatment, being frozen and freeze-dried after PEF treatment as described above for the other samples.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 192
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00023",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.2. Chemicals and Reagents"
+    ],
+    "content_type": "text",
+    "text": "2.2. Chemicals and Reagents\n\nPotassium persulfate (K2S2O8), AAPH (2,2′ -azobis-2-methyl-propanimidamide), fluorescein sodium salt, Trolox (6-hydroxy-2,5,7,8-tetramethylchroman-2-carboxylic acid), ABTS (2,2′ -azinobis (3-ethylbenzothiazoline 6-sulfonic acid), diatomaceous earth (Hyflo ® Super Cel ® ), and astaxanthin standard were bought from Sigma-Aldrich (Steinheim, Baden-Württemberg, Germany). Dimethyl sulfoxide (DMSO) and absolute ethanol were provided by VWR International Eurolab S.L. (Barcelona, Spain).",
+    "source_pages": [
+      2,
+      3
+    ],
+    "token_count": 177
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00024",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.3. Process Description"
+    ],
+    "content_type": "text",
+    "text": "2.3. Process Description\n\nDimethyl sulfoxide (100% DMSO) and absolute ethanol were used as organic solvents, and four different extraction processes for each type of solvent were evaluated for ASX extraction from the side streams of each shrimp species:",
+    "source_pages": [
+      3
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00025",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.3. Process Description"
+    ],
+    "content_type": "text",
+    "text": "2.3. Process Description\n\nASE with DMSO and ASE with ethanol;",
+    "source_pages": [
+      3
+    ],
+    "token_count": 17
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00026",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.3. Process Description"
+    ],
+    "content_type": "text",
+    "text": "2.3. Process Description\n\nASE using samples pretreated with PEF (PEF + ASE);",
+    "source_pages": [
+      3
+    ],
+    "token_count": 21
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00027",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.3. Process Description"
+    ],
+    "content_type": "text",
+    "text": "2.3. Process Description\n\nPEF-assisted extraction with DMSO and PEF-assisted extraction with ethanol;",
+    "source_pages": [
+      3
+    ],
+    "token_count": 25
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00028",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.3. Process Description"
+    ],
+    "content_type": "text",
+    "text": "2.3. Process Description\n\nSolvent extraction with DMSO (control) and solvent extraction with ethanol (control)/",
+    "source_pages": [
+      3
+    ],
+    "token_count": 25
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00029",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.4.1. Solvent Extraction"
+    ],
+    "content_type": "text",
+    "text": "2.4.1. Solvent Extraction\n\nAfter PEF treatment, ASX was extracted from shrimp side streams by solvent extraction. In this study, we chose ethanol and DMSO to compare the efficiency of these two different solvents for the extraction of ASX from shrimp side streams. Solvent extraction was performed according to the method proposed by Kokkali et al. [24]. In the solvent extraction, the samples were added to the solvent (1:10, w/v) and stirred at 400 rpm for 30 min at room temperature. Samples were then centrifuged at 4000 rpm for 10 min using a 5810R centrifuge (Eppendorf AG, Hamburg, Germany). The supernatant was collected and frozen at -25 ◦C. In parallel, a control sample (without PEF pretreatment) was also extracted using the same solvent extraction method and its yield was compared with that of the innovative extraction methods (ASE, PEF-assisted extraction and PEF + ASE). Both solvent extraction processes were performed in triplicate.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 220
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00030",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.4.2. Pulsed Electric Fields (PEFs) Treatment"
+    ],
+    "content_type": "text",
+    "text": "2.4.2. Pulsed Electric Fields (PEFs) Treatment\n\nPEF treatment conditions were previously decided in preliminary experiments (data not shown). The PEF machine used was PEF-Cell crack III (German Institute of Food Technologies (DIL) equipment (ELEA, Quakenbrück, Osnabrück, Germany)), located at the Faculty of Pharmacy of the University of Valencia (València, Spain). PEF treatment was carried out between two plate electrodes at a distance of 10 cm, and the corresponding electric field strength E was 3 kV/cm. The specific energy was 100 kJ/kg, and the number of pulses was 74. Fresh side streams (30 g) were placed into the processing chamber, and 300 mL of tap water was added. Before and after treatment, the temperature and conductivity in the sample were measured using a portable conductivity meter ProfiLine Cond 3310 (WTW, Xylem Analytics, Weilheim in Oberbayern, Germany). After PEF treatment, samples were frozen and freeze-dried as previously described. Samples pretreated with PEF were extracted by solvent extraction (PEF + Solvent) and ASE (PEF + ASE).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 252
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00031",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.4.3. Accelerated Solvent Extraction (ASE) Process"
+    ],
+    "content_type": "text",
+    "text": "2.4.3. Accelerated Solvent Extraction (ASE) Process\n\nSimilarly, ASE optimal extraction conditions were also previously selected in preliminary experiments (Table S1). The accelerated solvent extractor ASE 200 Dionex (Sunnyvale, CA, USA) was used for the extraction of ASX from shrimp side streams. Thus, 1 MPa of nitrogen was used to purge the cells and assist the pneumatic system. DMSO and ethanol were the extracting solvents. The standard operating conditions were 1 min of preheating period, 5 min of heating period, 60% of flush volume, 10 MPa of extraction pressure (for 15 min) and 60 s of nitrogen purge. The temperature used was 50 ◦C. The dried samples were mixed with diatomaceous earth (DE) at a ratio of 1:2 (sample: DE, w/w)) before extraction. A glass fiber filter was placed in the end part of 22 mL pressure-resistant stainless-steel cells, in which the extractions were performed. The obtained extracts were distributed into several replicates and were kept at -25 ◦C for further analysis.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 239
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00032",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.5.1. Spectrophotometric Analysis"
+    ],
+    "content_type": "text",
+    "text": "2.5.1. Spectrophotometric Analysis\n\nThe determination of carotenoids in the extracts, reported as astaxanthin, was evaluated by measuring the absorbance of the appropriately diluted extracts at 470 nm using a spectrophotometer Perkin-Elmer UV/Vis Lambda 2 (Perkin-Elmer, Rodgau-Jügesheim, Germany). The content of carotenoids was calculated as astaxanthin [25] using Equation (1):",
+    "source_pages": [
+      4
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00033",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.5.1. Spectrophotometric Analysis"
+    ],
+    "content_type": "formula",
+    "text": "2.5.1. Spectrophotometric Analysis\n\n$$\nC \\left ( \\mu g / g \\text { samples} \\right ) = \\frac { A _ { 4 7 0 \\, n m } \\cdot V _ { \\text {extract} } \\cdot d i l u t i o n \\ f a c t o r } { W _ { \\text {sample} } }\n$$",
+    "source_pages": [
+      4
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00034",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.5.1. Spectrophotometric Analysis"
+    ],
+    "content_type": "text",
+    "text": "2.5.1. Spectrophotometric Analysis\n\nwhere A470 nm is the maximum absorbance, Vextract is the volume of the extract and Wsample is the weight of the sample. A standard curve of astaxanthin was prepared following the method described by [26] with slight modifications. Each extraction was performed in duplicate and analyzed twice.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00035",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.5.2. HPLC Analysis"
+    ],
+    "content_type": "text",
+    "text": "2.5.2. HPLC Analysis\n\nFor this purpose, 2 mL of the samples (that is, the different extracts obtained) was taken, and 2 mL of dichloromethane and 10% sodium chloride were added to 8 mL, vortexed for 5 min and centrifuged (18,000× g) at 20 ◦C for 5 min. The lipophilic phase at the bottom was recovered. Two additional washes with sodium chloride were performed according to the same protocol, and the pooled extracts were concentrated to dryness in a rotary concentrator under vacuum (Eppendorf Concentrator Plus, Hamburg, Germany). The dry extracts were dissolved in ethyl acetate and an HPLC analysis was carried out using a previously validated method development by Stinco et al. [27] on an Agilent 1260 System (Agilent, Palo Alto, CA, USA) equipped with a DAD. The carotenoids were separated on a YMC C30 column (5 µm, 250 × 4.6 mm) (YMC, Wilmington, NC, USA), which was kept at 20 ◦C. A mobile phase consisting of methanol, methyl tert-butyl ether and water pumped at 1 mL/min was used with a linear gradient elution described elsewhere [27]. Astaxanthin was identified by comparing the chromatographic and UV/vis spectroscopic characteristics with those of a commercial standard (Sigma-Aldrich, Steinheim, Baden-Württemberg, Germany). This was stereomutated by heating based on a common methodology [28] to obtain a mixture of geometrical isomers of astaxanthin that allowed for the identification of the different isomers in the samples. The chromatographic and UV/Vis spectroscopic characteristics of the isomers are summarized in Table 1.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 389
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00036",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.5.2. HPLC Analysis"
+    ],
+    "content_type": "table",
+    "text": "2.5.2. HPLC Analysis\n\nTable 1. Chromatographic and UV/Vis spectroscopic characteristics of geometrical isomers of astaxanthin.\n\n|   Number | Name                |   Retention Time (Minutes) |   Maximum Wavelength (nm) |\n|----------|---------------------|----------------------------|---------------------------|\n|        1 | Z-isomer            |                       7.50 |                       465 |\n|        2 | Z-isomer            |                       7.51 |                       458 |\n|        3 | Z-isomer            |                       7.91 |                       368 |\n|        4 | Z- isomer           |                       9.18 |                       370 |\n|        5 | (all-E)-astaxanthin |                      10.18 |                       477 |\n|        6 | Z-isomer            |                      11.06 |                       470 |\n|        7 | Z-isomer            |                      13.07 |                       470 |",
+    "source_pages": [
+      4
+    ],
+    "token_count": 215
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00037",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.6. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "2.6. Antioxidant Capacity\n\nThe Trolox Equivalent Antioxidant Capacity (TEAC) assay was carried out according to the method previously described by Re et al. [29]. An ABTS+ radical stock solution containing 7.4 mM ABTS (2,2′ -azino-bis (3-ethylbenzohiazoline-6-sulfonic acid) and 2.6 mM potassium persulfate dissolved in water was prepared and kept under darkness for 12-16 h before use. The working solution was prepared by mixing the ABTS+ stock solution with ethanol to obtain an absorbance of 0.70 ± 0.01 at 734 nm. The assay was performed by mixing 3 mL of the ABTS+ working solution with 30 µL of appropriately diluted extracts (1:2, v/v) and determining the absorbance after 6 min. The analyses were performed in triplicate and the antioxidant activity was calculated using a Trolox standard curve and expressed in µM Trolox equivalents. In addition, the Oxygen Radical Absorbance Capacity (ORAC) method was performed as previously described by Barba et al. [30]. An automated ORAC assay was performed using a VICTOR3 1420 multilabel plate counter (PerkinElmer, Turku, Finland) with fluorescence filters for an excitation wavelength of 485 nm and an emission wavelength of 535 nm. Sodium fluorescein and AAPH solutions were used at a final concentration of 0.015 and 120 mg/mL, respectively. Trolox (100 µM) was used as antioxidant standard, and samples were properly diluted with phosphate buffer (75 mM, pH 7). The assays were performed in a white 96-well flat-bottom plate. To each well, we added 50 µL of the diluted sample, Trolox standard or phosphate buffer (blank), 50 µL of fluorescein and 25 µL of AAPH. Fluorescence was recorded every 5 min for a period of 60 min (until fluorescence in the assay was less than 5% of the initial value). Each extract was analyzed in five replicates. Results were calculated considering the differences of areas under the fluorescence decay curve (AUC) between the blank and the sample over time and were expressed as µM Trolox Equivalents.",
+    "source_pages": [
+      4,
+      5
+    ],
+    "token_count": 487
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00038",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "2.7. Statistical Analysis"
+    ],
+    "content_type": "text",
+    "text": "2.7. Statistical Analysis\n\nOne-way analysis of variance (ANOVA) test was used to determine significant differences among samples. Moreover, a Tukey's post test was applied with a significance level of p < 0.05.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00039",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nThe ASX content in the extracts from shrimp side streams was determined by both spectrophotometric and HPLC assays. The results were correlated, observing no significant differences between the results obtained by both assays. In Figures 1a and 1b are shown the astaxanthin values obtained by the HPLC assay for M. Kerathurus and A. antennatus, respectively. No significant differences were observed between the values of total ASX determined by both assays, ranging the values of shrimp side streams from 47.3 ± 1.2 µg/g on a dry weight basis (dw) to 213.1 ± 3.4 µg/g dw and from 169.6 ± 2.6 µg/g dw to 585.90 ± 6.9 µg/g for content of ASX for M. kerathurus and for A. antennatus, respectively. As was previously discussed by other authors, the ASX content in crustaceans can differ substantially, due to modifications in carotenoid amounts available in the feed, species, environmental conditions and body parts as well as extraction methods and solvent used [31,32]. In another study, Owaga et al. [33] found total carotenoid levels of 47.1 µg/g waste dw from heads of Brazilian shrimp (Litopenaeus vannamei). Moreover, Dave et al. [34] found values of astaxanthin of 284.48 µg/g in Atlantic shrimp (Pandalus borealis) side streams after using a mixture of hexane/isopropanol (3:2, v:v) for the extraction. In addition, Takeungwongtrakul et al. [35] observed the highest carotenoid content (378.95 mg/kg) recovery from the hepatopancreas of Litopenaeus vannamei by using isopropanol:hexane (50:50 (v/v)).",
+    "source_pages": [
+      5
+    ],
+    "token_count": 413
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00040",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nASX contents among the two shrimp species were significantly different (p < 0.05), regardless of the extraction procedure. A. antennatus had the highest astaxanthin content (from 169.6 ± 2.6 µg/g dw to 585.9 ± 6.9 µg/g dw), regardless of the extraction method used, while the maximum value for M. kerathurus was 213.1 ± 3.4 µg/g dw. However, considering the values from the literature, the content found in both species can be considered high, highlighting the potential of valorizing shrimp processing side streams into high-added-value ASX products. Moreover, the results obtained showed that both extraction pretreatment methods used had significant effects on the recovery of ASX content. Regardless of shrimp species, PEF and ASE technologies independently or in combination significantly improved ASX extraction compared to the control.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 195
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00041",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\ndw from heads of Brazilian shrimp (Litopenaeus vannamei). Moreover, Dave et al. [34]",
+    "source_pages": [
+      6
+    ],
+    "token_count": 34
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00042",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nfound values of astaxanthin of 284.48 μg/g in Atlantic shrimp (Pandalus borealis) side",
+    "source_pages": [
+      6
+    ],
+    "token_count": 36
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00043",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nstreams after using a mixture of hexane/isopropanol (3:2, v:v) for the extraction. In addi-",
+    "source_pages": [
+      6
+    ],
+    "token_count": 38
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00044",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\ntion, Takeungwongtrakul et al. [35] observed the highest carotenoid content (378.95",
+    "source_pages": [
+      6
+    ],
+    "token_count": 35
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00045",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nmg/kg) recovery from the hepatopancreas of Litopenaeus vannamei by using isopropa-",
+    "source_pages": [
+      6
+    ],
+    "token_count": 35
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00046",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nnol:hexane (50:50 (v/v)).",
+    "source_pages": [
+      6
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00047",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "caption",
+    "text": "3.1. Astaxanthin Content\n\nFigure 1. Astaxanthin content determined by HPLC for M. kerathurus (a) and A. antennatus (b) side streams. Pulsed electric fields (PEFs). ASE (Accelerated Solvent Extraction). Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05). Figure 1. Astaxanthin content determined by HPLC for M. kerathurus (a) and A. antennatus (b) side streams. Pulsed electric fields (PEFs). ASE (Accelerated Solvent Extraction). Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05).",
+    "source_pages": [
+      6
+    ],
+    "token_count": 152
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00048",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nIn particular, PEF treatment followed by solvent extraction increased recovered astaxanthin in M. kerathurus and A. antennatus by 46% and 48%, respectively, compared In particular, PEF treatment followed by solvent extraction increased recovered astaxanthin in M. kerathurus and A. antennatus by 46% and 48%, respectively, compared to the respective control.",
+    "source_pages": [
+      6
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00049",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nto the respective control. In both shrimp species, ASE allowed us to extract significantly higher carotenoid amounts than PEF in combination with solvent extraction (p < 0.05). The application of ASE resulted in an approximately 3-fold increase in the amount of astaxanthin extracted compared to the control, while in the shrimp species with the lowest carotenoid content (M. kerathurus), the application of ASE resulted in an approximately 2-fold increase in the amount of astaxanthin extracted compared to the control. Finally, the extraction with DMSO recovered a higher amount of astaxanthin than ethanolic extraction, independently of the extraction method used. In the food industry, various organic solvents, such as hexane, isopropanol, acetone, methanol and ethanol, have been widely used for the extraction of astaxanthin [6]. It has been previously reported that DMSO facilitates the extraction of carotenoids from microalgae [7,9]. Then, both techniques allowed us to increase the recovery of bioactive compounds such as astaxanthin compared to conventional extraction. Therefore, both solvent and time are put to better use, contributing to a more efficient use of resources and reducing the total volume of solvent required, which is related to sustainable development strategies [36].",
+    "source_pages": [
+      6,
+      7
+    ],
+    "token_count": 280
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00050",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nIn some previous studies, Gulzar and Benjakul [37] used PEF pretreatment in combination with an ultrasound-assisted process (UAE) to extract lipids and carotenoids from the cephalothorax of shrimp (Litopenaeus vannamei) (electric field strength: 4-16 kV/cm, 120-240 pulses). The results obtained by these authors showed that the treatments maximized the lipid yield (30.34 g/100 g) and caused an increase in the content of PUFAs and carotenoids. Recently, a response surface design was applied to study the effects of temperature (46-114 ◦C), pressure (43-77 bar) and extraction time (7-24 min) on the recovered ASX from shrimp side streams. The results showed that the maximum ASX yield of 24 mg/kg of shrimp side streams was obtained at 87 ◦C (extraction temperature), 49 bar (pressure) and 14 min of extraction time [38].",
+    "source_pages": [
+      7
+    ],
+    "token_count": 221
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00051",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nIn the present study, ASE combined with PEF pretreatment showed to be the best process for extracting ASX from shrimp side streams, maximizing the carotenoid content of the extracts. This improvement can be attributed to the generation of pores in the matrix after PEF treatment, which facilitate deep solvent penetration and increase pigment extraction, especially when ASE was applied. In the ASE process, the strong interaction force between the solute and the matrix can be significantly reduced at high temperatures and high pressure. The use of these particular pressure and temperature conditions leads to a change in the physicochemical properties of the solvent, including mass transfer, while at the same time decreasing the surface tension and viscosity of the solvent and increasing the solubility of the analyte. This allows the solvent to penetrate more easily and deeply into the solid matrix to be extracted, which significantly increases the extraction yield compared to conventional extractions [39]. The highest carotenoid content observed in M. kerathurus (213.1 ± 3.4 µg/g dw) and A. antennatus (585.9 ± 6.9 µg/g dw) was achieved using PEF pretreatment combined with the ASE process and DMSO as the solvent.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 258
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00052",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nAlthough there were no significant differences between the values measured by the two assays for total ASX content, the HPLC method provided relevant information because most studies assessed total ASX content using only the spectrophotometric assay. Moreover, there is a lack of information on the ASX geometrical isomers, which are really important because they may have different physicochemical properties, which, in turn, lead to differences in aspects, such as functionality or bioavailability [40]. In addition, some geometric isomers may also be markers of technological processes since carotenoids are predominantly found in their all-trans configuration [41]. However, extraction processes could lead to the formation of Z isomers that have different biological properties, which would alter their bioavailability and antioxidant capacity. In this line, the HPLC analysis of the samples was carried out, revealing the presence of unesterified (all-E)-astaxanthin, four unesterified Z isomers of astaxanthin and many unresolved astaxanthin esters (Figure 2).",
+    "source_pages": [
+      7
+    ],
+    "token_count": 222
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00053",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nThe conclusive identification of Z isomers of carotenoids is difficult in most cases due to the lack of commercially available standards and the need to use techniques such as NMR. The tentative identification of geometrical isomers of ASX is especially challenging as its UV/Vis spectra lack a fine structure. Therefore, the common approach is the identification based on spectroscopic features (e.g., hypsochromic shift relative to the all-E isomer, the height of the cis peak, the loss of fine structure) [28] Considering the hypsochromic shift (to shorter wavelengths) of the absorption maxima of Z isomers relative to the all-E isomer (which is ~2-6 nm for mono-Z isomer and higher for di-Z or poli-Z isomers) [42], it may be hypothesized that peaks 3, 5 and 6 correspond to mono-Z isomers of astaxanthin and peak 4 to a di-Z isomer. In any case, the free all-E isomer predominated over the free Z isomers.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 228
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00054",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nOn the other hand, xanthophylls (oxygenated carotenoids) such as astaxanthin can be free or associated in different ways, including the esterification with fatty acids, which can markedly properties, such as solubility or susceptibility to oxidation, among others. This, in turn, can result in changes in aspects, such as stability or bioavailability [43]. Being more lipophilic, carotenoid esters elute later than the carotenoid-free forms. As can be inferred from Figure 3, where many late-eluting unresolved peaks were observed, astaxanthin was Antioxidants 2023, 12, x FOR PEER REVIEW",
+    "source_pages": [
+      7,
+      8
+    ],
+    "token_count": 152
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00055",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\npredominantly esterified in the samples. The esterification of astaxanthin has been studied in the microalgae Haematococcus pluvialis, krill and shrimp [44,45]. 8 of 14",
+    "source_pages": [
+      8
+    ],
+    "token_count": 59
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00056",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nAntioxidants 2023, 12, x FOR PEER REVIEW",
+    "source_pages": [
+      8
+    ],
+    "token_count": 25
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00057",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\n9 of 14",
+    "source_pages": [
+      8
+    ],
+    "token_count": 14
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00058",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "caption",
+    "text": "3.1. Astaxanthin Content\n\nFigure 2. Profile chromatograms at 470 nm for Red (Aristeus antennatus) and Camarote shrimp (Melicertus kerathurus) extracts. Chromatographic and UV/Vis spectroscopic data can be found in Table 1. Figure 2. Profile chromatograms at 470 nm for Red (Aristeus antennatus) and Camarote shrimp (Melicertus kerathurus) extracts. Chromatographic and UV/Vis spectroscopic data can be found in Table 1. has been studied in the microalgae Haematococcus pluvialis, krill and shrimp [44,45].",
+    "source_pages": [
+      8
+    ],
+    "token_count": 143
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00059",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nThe conclusive identification of Z isomers of carotenoids is difficult in most cases due",
+    "source_pages": [
+      8
+    ],
+    "token_count": 27
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00060",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nmore lipophilic, carotenoid esters elute later than the carotenoid-free forms. As can be",
+    "source_pages": [
+      8
+    ],
+    "token_count": 34
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00061",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\ninferred from Figure 3, where many late-eluting unresolved peaks were observed, Figure 3. Cont.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 33
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00062",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "text",
+    "text": "3.1. Astaxanthin Content\n\nastaxanthin was predominantly esterified in the samples. The esterification of astaxanthin",
+    "source_pages": [
+      8
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00063",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.1. Astaxanthin Content"
+    ],
+    "content_type": "caption",
+    "text": "3.1. Astaxanthin Content\n\nFigure 3. Trolox equivalent antioxidant capacity (TEAC) of the extracts from M. kerathurus (a) and A. antennatus (b) side streams. Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05). Figure 3. Trolox equivalent antioxidant capacity (TEAC) of the extracts from M. kerathurus (a) and A. antennatus (b) side streams. Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05).",
+    "source_pages": [
+      9
+    ],
+    "token_count": 122
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00064",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\n3.2. Antioxidant Capacity Trolox equivalent antioxidant capacity assay (TEAC) and oxygen radical absorbance capacity (ORAC) of shrimp side stream extracts were used to evaluate the antioxidant Trolox equivalent antioxidant capacity assay (TEAC) and oxygen radical absorbance capacity (ORAC) of shrimp side stream extracts were used to evaluate the antioxidant capacity of the extracts rich in astaxanthin, and the results are shown in Figures 3 and 4, respectively.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00065",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\ncapacity of the extracts rich in astaxanthin, and the results are shown in Figures 3 and 4, respectively. All extracts from shrimp side streams exhibited notable ABTS+ radical scavenging All extracts from shrimp side streams exhibited notable ABTS+ radical scavenging activity in TEAC assay. However, significant differences (p < 0.05) were observed among results obtained using different extraction processes and solvent for each species.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 98
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00066",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\nactivity in TEAC assay. However, significant differences (p < 0.05) were observed among results obtained using different extraction processes and solvent for each species. For M. kerathurus, the TEAC values were in a range of 437.9 ± 27.1 to 915.4 ± 31.8 μmol TE/g dw (Figure 3a), while for A. antennatus, TEAC values ranged from 375.8 ± 12.4 up to 693.7 ± 25.5 μmol TE/g dw (Figure 3b). In both species, the maximum values were found for samples pretreated with PEF and extracted by ASE (PEF + ASE) but, for A. antennatus, higher TEAC values were achieved when ethanol was used, while the best results for M. kerathurus were obtained with DMSO extraction. Considering the individual treatments, For M. kerathurus, the TEAC values were in a range of 437.9 ± 27.1 to 915.4 ± 31.8 µmol TE/g dw (Figure 3a), while for A. antennatus, TEAC values ranged from 375.8 ± 12.4 up to 693.7 ± 25.5 µmol TE/g dw (Figure 3b). In both species, the maximum values were found for samples pretreated with PEF and extracted by ASE (PEF + ASE) but, for A. antennatus, higher TEAC values were achieved when ethanol was used, while the best results for M. kerathurus were obtained with DMSO extraction. Considering the individual treatments, both ASE and PEF processes significantly increased the TEAC values (p < 0.05) for M. kerathurus, while for A. antennatus, PEF processes had no significant effect (p > 0.05) compared with control.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 409
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00067",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\nOn the other hand, the ORAC assay is one of the most common methods for assessing peroxyl radical ROO▪ scavenging capacity [46]. The ORAC values varied from 5567 ± 424 µmol TE/g dw to 22,600 ± 306 µmol TE/g dw for A. antennatus (Figure 4).",
+    "source_pages": [
+      9
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00068",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\nThe highest ORAC values were observed in the extracts of M. keranthurus extracted by ASE (22,600 ± 306 µmol TE/g) and of A. antennatus extracted by ASE + PEF (10,944 ± 768 µmol TE/g) using, in both cases, ethanol as the solvent. The higher ORAC value of the A. antennatus extracts found in samples extracted by ASE + PEF was in accordance with the highest ABTS+ scavenging activity.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 111
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00069",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\nIn general, it was observed that M. kerathurus extracts showed a higher ORAC value than A. antennatus extracts, although this species showed significantly lower (p < 0.05) astaxanthin values than A. antennatus. Shrimp side streams contain astaxanthin and its esters as the major pigments [47], and their antioxidant activity is well documented. However, shrimp by-product extract contains other antioxidants, such as phenolics, in addition to carotenoids [48]. Moreover, crustaceans are rich in several other lipophilic antioxidants, such as tocopherol and ubiquinol [49]. The simultaneous presence of other antioxidants also affects the antioxidant potential of the extracts, since antioxidants are known to have a synergistic effect [50,51]. As shown by the results of the present study, the ethanolic extracts have higher antioxidant capacity, as measured by TEAC and ORAC, especially for Antioxidants 2023, 12, x FOR PEER REVIEW",
+    "source_pages": [
+      9,
+      10
+    ],
+    "token_count": 216
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00070",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "text",
+    "text": "3.2. Antioxidant Capacity\n\nthe extracts of A. antennatus. However, the yield of ASX extraction was higher when DMSO was used as the solvent. For this reason, it can be hypothesized that, on the one hand, ethanol was able to extract antioxidant compounds other than ASX and at a higher concentration than DMSO. In addition, components other than carotenoids may have affected the free radical scavenging activity of the extracts. Moreover, TEAC and ORAC are based on different antioxidant activity mechanisms. Despite both assays using Trolox as a reference antioxidant and expressing results based on Trolox equivalents, results obtained for TEAC and ORAC may lead to different conclusions, in agreement with the data reported in the literature [52]. Therefore, to better understand the results obtained, a more comprehensive characterization of the extract should be performed. 10 of 14 both ASE and PEF processes significantly increased the TEAC values (p < 0.05) for M. kerathurus, while for A. antennatus, PEF processes had no significant effect (p > 0.05) compared with control. On the other hand, the ORAC assay is one of the most common methods for assessing peroxyl radical ROO▪ scavenging capacity [46]. The ORAC values varied from 5567 ± 424 μmol TE/g dw to 22600 ± 306 μmol TE/g dw for A. antennatus (Figure 4).",
+    "source_pages": [
+      10
+    ],
+    "token_count": 307
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00071",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "3.2. Antioxidant Capacity"
+    ],
+    "content_type": "caption",
+    "text": "3.2. Antioxidant Capacity\n\nFigure 4. Oxygen Radical Absorbance Capacity Assay (ORAC) of the extracts from M. kerathurus (a) and A. antennatus (b) side streams. Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05). Figure 4. Oxygen Radical Absorbance Capacity Assay (ORAC) of the extracts from M. kerathurus (a) and A. antennatus (b) side streams. Different letters above the bars indicate statistically significant differences between treatment averages (p < 0.05).",
+    "source_pages": [
+      10
+    ],
+    "token_count": 127
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00072",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "4. Conclusions"
+    ],
+    "content_type": "text",
+    "text": "4. Conclusions\n\nThe highest ORAC values were observed in the extracts of M. keranthurus extracted by ASE (22,600 ± 306 μmol TE/g) and of A. antennatus extracted by ASE + PEF (10,944 ± 768 μmol TE/g) using, in both cases, ethanol as the solvent. The higher ORAC value of the A. antennatus extracts found in samples extracted by ASE + PEF was in accordance with the highest ABTS+ scavenging activity. In general, it was observed that M. kerathurus extracts showed a higher ORAC value For the first time, the effect of applying the innovative technologies ASE and PEF alone or in combination to recover ASX from shrimp side streams was investigated. This study shows that the application of the proposed technologies increased the ASX content in the extracts for both shrimp species and their effect was maximized when they were used in combination. Both techniques are environmentally friendly and safe and appear to be an",
+    "source_pages": [
+      10
+    ],
+    "token_count": 204
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00073",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "4. Conclusions"
+    ],
+    "content_type": "text",
+    "text": "4. Conclusions\n\nthan A. antennatus extracts, although this species showed significantly lower (p < 0.05)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 26
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00074",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "4. Conclusions"
+    ],
+    "content_type": "text",
+    "text": "4. Conclusions\n\nastaxanthin values than A. antennatus. Shrimp side streams contain astaxanthin and its",
+    "source_pages": [
+      10
+    ],
+    "token_count": 27
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00075",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVicente, F.A.; Ventura, S.P.M.; Passos, H.; Dias, A.C.R.V.; Torres-Acosta, M.A.; Novak, U.; Likozar, B. Crustacean Waste Biorefinery as a Sustainable Cost-Effective Business Model. Chem. Eng. J. 2022, 442. [CrossRef]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00076",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFAO. World Fisheries and Aquaculture; FAO: Rome, Italy, 2022; ISBN 9789251072257.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 31
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00077",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMeléndez-Martínez, A.J.; Bodiehm, V.; Borge, G.I.A.; Cano, M.P.; Fikselovaacute, M.; Gruskiene, R.; Lavelli, V.; Loizzo, M.R.; Mandicacute, A.I.; Brahm, P.M.; et al. Carotenoids: Considerations for Their Use in Functional Foods, Nutraceuticals, Nutricosmetics, Supplements, Botanicals, and Novel Foods in the Context of Sustainability, Circular Economy, and Climate Change. Annu. Rev. Food Sci. Technol. 2021, 12, 433-460. [CrossRef] [PubMed]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 149
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00078",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMeléndez-Martínez, A.J.; Mandi´c, A.I.; Bantis, F.; Böhm, V.; Borge, G.I.A.; Brnˇci´c, M.; Bysted, A.; Cano, M.P.; Dias, M.G.; Elgersma, A.; et al. A Comprehensive Review on Carotenoids in Foods and Feeds: Status Quo, Applications, Patents, and Research Needs. Crit. Rev. Food Sci. Nutr. 2022, 62, 1999-2049. [CrossRef] [PubMed]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 132
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00079",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPinheiro, A.C.D.A.S.; Martí-Quijal, F.J.; Barba, F.J.; Tappi, S.; Rocculi, P. Innovative Non-Thermal Technologies for Recovery and Valorization of Value-Added Products from Crustacean Processing By-Products-An Opportunity for a Circular Economy Approach. Foods 2021, 10, 2030. [CrossRef] [PubMed]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00080",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPrameela, K.; Venkatesh, K.; Immandi, S.B.; Kasturi, A.P.K.; Rama Krishna, C.; Murali Mohan, C. Next Generation Nutraceutical from Shrimp Waste: The Convergence of Applications with Extraction Methods. Food Chem. 2017, 237, 121-132. [CrossRef]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00081",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoussiba, S.; Vonshak, A. Astaxanthin Accumulation in the Green Alga Haematococcus Pluvialis. Plant Cell Physiol. 1991, 32, 1077-1082. [CrossRef]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 57
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00082",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWang, S.; Meng, Y.; Liu, J.; Cao, X.; Xue, S. Accurate Quantification of Astaxanthin from Haematococcus Pluvialis Using DMSO Extraction and Lipase-Catalyzed Hydrolysis Pretreatment. Algal Res. 2018, 35, 427-431. [CrossRef]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00083",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSeely, G.R.; Duncan, M.J.; Vidaver, W.E. Preparative and Analytical Extraction of Pigments from Brown Algae with Dimethyl Sulfoxide. Mar. Biol. 1972, 12, 184-188. [CrossRef]",
+    "source_pages": [
+      11
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00084",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\neffective means to obtain astaxanthin-rich extracts with strong antioxidant activity from shrimp side streams. However, these techniques are still poorly developed and adapted to the application of shrimp side streams due to a lack of standardization on an industrial scale. These promising results should be confirmed by extending the investigation to other valuable compounds from crustacean side streams.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00085",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSupplementary Materials: The following supporting information can be downloaded at: https:// www.mdpi.com/xxx/s1, Table S1: Astaxanthin recovery from shrimp side streams after accelerated solvent extraction (ASE) using different temperatures and solvents.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 53
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00086",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAuthor Contributions: Conceptualization, F.J.B., S.T. and P.R.; methodology, A.C.D.A.S.P., F.J.M.-Q. and A.M.B.-G.; formal analysis, A.C.D.A.S.P., F.J.M.-Q., J.M.C. and A.M.B.-G.; resources, A.J.M.-M. and F.J.B.; writing-original draft preparation, A.C.D.A.S.P., F.J.M.-Q., J.M.C. and A.M.B.-G.; writingreview and editing, S.T., P.R., A.J.M.-M. and F.J.B.; funding acquisition, F.J.B., A.J.M.-M., S.T. and P.R. All authors have read and agreed to the published version of the manuscript.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 167
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00087",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFunding: This research was funded by the University of Valencia through the project OTR202-22808INVES \"Desarrollo de procesos innovadores y sostenibles para la valorizacion de subproductos de gambas\", supported by the University of Vigo. Moreover, it was partially funded by the EUCommission and BBI-JU Horizon H2020, through the AQUABIOPRO-FIT project (Aquaculture and agriculture biomass side stream proteins and bioactives for feed, fitness and health promoting nutritional supplements) grant number 790956. Juan Manuel Castagnini is the beneficiary of the grant (ZA21-028) for the requalification of the Spanish university system from the Ministry of Universities of the Government of Spain, modality \"Maria Zambrano\", financed by the European Union, NextGeneration EU through the project \"Extraction of bioactive compounds from food matrices using innovative and sustainable technologies (EXTRABIO)\". Moreover, Francisco J. Martí-Quijal would like to acknowledge the pre-Ph.D. scholarship program of the University of Valencia \"Atracció de Talent\". The authors would also like to acknowledge Generalitat Valenciana for financial support (IDIFEDER/2018/046-Procesos innovadores de extracción y conservación: pulsos eléctricos y fluidos supercríticos) through the European Union ERDF funds (European Regional Development Fund).",
+    "source_pages": [
+      11
+    ],
+    "token_count": 294
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00088",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nInstitutional Review Board Statement: Not applicable.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 12
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00089",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nInformed Consent Statement: Not applicable.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 10
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00090",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nData Availability Statement: Data will be available under request.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00091",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nConflicts of Interest: The authors declare no conflict of interest.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 15
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00092",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDevesa, R.; Moldes, A.; Díaz-Fierros, F.; Barral, M.T. Extraction Study of Algal Pigments in River Bed Sediments by Applying Factorial Designs. Talanta 2007, 72, 1546-1551. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00093",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nParniakov, O.; Barba, F.J.; Grimi, N.; Marchal, L.; Jubeau, S.; Lebovka, N.; Vorobiev, E. Pulsed Electric Field Assisted Extraction of Nutritionally Valuable Compounds from Microalgae Nannochloropsis Spp. Using the Binary Mixture of Organic Solvents and Water. Innov. Food Sci. Emerg. Technol. 2015, 27, 79-85. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 110
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00094",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGan, S.; Liang, S.; Zou, Q.; Shang, C. Optimization of Carotenoid Extraction of a Halophilic Microalgae. PLoS ONE 2022, 17, e0270650. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 57
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00095",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMezzomo, N.; Maestri, B.; Dos Santos, R.L.; Maraschin, M.; Ferreira, S.R.S. Pink Shrimp (P. brasiliensis and P. paulensis) Residue: Influence of Extraction Method on Carotenoid Concentration. Talanta 2011, 85, 1383-1391. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00096",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMezzomo, N.; Martínez, J.; Maraschin, M.; Ferreira, S.R.S. Pink Shrimp (P. brasiliensis and P. paulensis) Residue: Supercritical Fluid Extraction of Carotenoid Fraction. J. Supercrit. Fluids 2013, 74, 22-33. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00097",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNunes, A.N.; Roda, A.; Gouveia, L.F.; Fernández, N.; Bronze, M.R.; Matias, A.A. Astaxanthin Extraction from Marine Crustacean Waste Streams: An Integrate Approach between Microwaves and Supercritical Fluids. ACS Sustain. Chem. Eng. 2021, 9, 3050-3059. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00098",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRazi Parjikolaei, B.; Errico, M.; Bahij El-Houri, R.; Mantell, C.; Fretté, X.C.; Christensen, K.V. Process Design and Economic Evaluation of Green Extraction Methods for Recovery of Astaxanthin from Shrimp Waste. Chem. Eng. Res. Des. 2017, 117, 73-82. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00099",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNowosad, K.; Sujka, M.; Pankiewicz, U.; Kowalski, R. The Application of PEF Technology in Food Processing and Human Nutrition. J. Food Sci. Technol. 2021, 58, 397-411. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00100",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBruno, S.F.; Ekorong, F.J.A.A.; Karkal, S.S.; Cathrine, M.S.B.; Kudre, T.G. Green and Innovative Techniques for Recovery of Valuable Compounds from Seafood By-Products and Discards: A Review. Trends Food Sci. Technol. 2019, 85, 10-22. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00101",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoussetta, A.; Benhamou, A.A.; Ihammi, A.; Ablouh, E.-H.; Barba, F.J.; Boussetta, N.; Grimi, N.; Moubarik, A. Shrimp Waste Protein for Bio-Composite Manufacturing: Formulation of Protein-Cornstarch-Mimosa-Tannin Wood Adhesives. Ind. Crops Prod. 2022, 187, 115323. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00102",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSun, H.; Ge, X.; Lv, Y.; Wang, A. Application of Accelerated Solvent Extraction in the Analysis of Organic Contaminants, Bioactive and Nutritional Compounds in Food and Feed. J. Chromatogr. A 2012, 1237, 1-23. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 70
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00103",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nde la Fuente, B.; Pallarés, N.; Barba, F.J.; Berrada, H. An Integrated Approach for the Valorization of Sea Bass (Dicentrarchus Labrax) Side Streams: Evaluation of Contaminants and Development of Antioxidant Protein Extracts by Pressurized Liquid Extraction. Foods 2021, 10, 546. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 84
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00104",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nde la Fuente, B.; Pallarés, N.; Berrada, H.; Barba, F.J. Development of Antioxidant Protein Extracts from Gilthead Sea Bream (Sparus Aurata) Side Streams Assisted by Pressurized Liquid Extraction (PLE). Mar. Drugs 2021, 19, 199. [CrossRef] [PubMed]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00105",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWang, M.; Zhou, J.; Collado, M.C.; Barba, F.J. Accelerated Solvent Extraction and Pulsed Electric Fields for Valorization of Rainbow Trout (Oncorhynchus mykiss) and Sole (Dover sole) By-Products: Protein Content, Molecular Weight Distribution and Antioxidant Potential of the Extracts. Mar. Drugs 2021, 19, 207. [CrossRef] [PubMed]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 98
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00106",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKokkali, M.; Martí-Quijal, F.J.; Taroncher, M.; Ruiz, M.-J.; Kousoulaki, K.; Barba, F.J. Improved Extraction Efficiency of Antioxidant Bioactive Compounds from Tetraselmis Chuii and Phaedoactylum Tricornutum Using Pulsed Electric Fields. Molecules 2020, 25, 3921. [CrossRef] [PubMed]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 99
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00107",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKelley, C.E.; Harmon, A.W. Method of Determining carotenoid contents of Alaska pink shrimp and representative values for several shrimp products. Fish. Bull. 1971, 70, 111.",
+    "source_pages": [
+      12
+    ],
+    "token_count": 47
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00108",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nTolasa, S.; Cakli, S.; Ostermeyer, U. Determination of Astaxanthin and Canthaxanthin in Salmonid. Eur. Food Res. Technol. 2005, 221, 787-791. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 62
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00109",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nStinco, C.M.C.M.; Benítez-González, A.M.A.M.; Meléndez-Martínez, A.J.A.J.; Hernanz, D.; Vicario, I.M.I.M. Simultaneous Determination of Dietary Isoprenoids (Carotenoids, Chlorophylls and Tocopherols) in Human Faeces by Rapid Resolution Liquid Chromatography. J. Chromatogr. A 2019, 1583, 63-72. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 113
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00110",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMeléndez-Martínez, A.; Stinco, C.M.; Liu, C.; Wang, X.-D. A Simple HPLC Method for the Comprehensive Analysis of Cis/Trans (Z/E) Geometrical Isomers of Carotenoids for Nutritional Studies. Food Chem. 2013, 138, 1341-1350. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 83
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00111",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRe, R.; Pellegrini, N.; Proteggente, A.; Pannala, A.; Yang, M.; Rice-Evans, C. Antioxidant Activity Applying an Improved ABTS Radical Cation Decolorization Assay. Free Radic. Biol. Med. 1999, 26, 1231-1237. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00112",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBarba, F.J.; Esteve, M.J.; Tedeschi, P.; Brandolini, V.; Frígola, A. A Comparative Study of the Analysis of Antioxidant Activities of Liquid Foods Employing Spectrophotometric, Fluorometric, and Chemiluminescent Methods. Food Anal. Methods 2013, 6, 317-327. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 84
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00113",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSachindra, N.M.; Bhaskar, N.; Mahendrakar, N.S. Carotenoids in Different Body Components of Indian Shrimps. J. Sci. Food Agric. 2005, 85, 167-172. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 62
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00114",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSu, F.; Huang, B.; Liu, J. The Carotenoids of Shrimps (Decapoda: Caridea and Dendrobranchiata) Cultured in China. J. Crustac. Biol. 2018, 38, 523-530. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00115",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nOgawa, M.; Maia, E.L.; Fernandes, A.C.; Nunes, M.L.; De Oliveira, M.E.B.; Freitas, S.T. Waste from the Processing of Farmed Shrimp: A Source of Carotenoid Pigments [Resíduos Do Beneficiamento Do Camarão Cultivado: Obtenção de Pigmentos Carotenóides]. Cienc. Tecnol. Aliment. 2007, 27. [CrossRef]",
+    "source_pages": [
+      12
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00116",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDave, D.; Liu, Y.; Pohling, J.; Trenholm, S.; Murphy, W. Astaxanthin Recovery from Atlantic Shrimp (Pandalus Borealis) Processing Materials. Bioresour. Technol. Rep. 2020, 11, 100535. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 70
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00117",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nTakeungwongtrakul, S.; Benjakul, S.; Santoso, J.; Trilaksani, W.; Nurilmala, M. Extraction and Stability of Carotenoid-Containing Lipids from Hepatopancreas of Pacific White Shrimp (Litopenaeusvannamei). J. Food Process. Preserv. 2015, 39, 10-18. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00118",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPicot-Allain, C.; Mahomoodally, M.F.; Ak, G.; Zengin, G. Conventional versus Green Extraction Techniques-A Comparative Perspective. Curr. Opin. Food Sci. 2021, 40, 144-156. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00119",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGulzar, S.; Benjakul, S. Impact of Pulsed Electric Field Pretreatment on Yield and Quality of Lipid Extracted from Cephalothorax of Pacific White Shrimp (Litopenaeus vannamei) by Ultrasound-Assisted Process. Int. J. Food Sci. Technol. 2020. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00120",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nQuan, C.; Turner, C. Extraction of Astaxanthin from Shrimp Waste Using Pressurized Hot Ethanol. Chromatographia 2009, 70, 247-251. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 49
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00121",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAlvarez-Rivera, G.; Bueno, M.; Ballesteros-Vivas, D.; Mendiola, J.A.; Ibañez, E. Pressurized Liquid Extraction. Liq. Extr. 2019, 375-398. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00122",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRodriguez-Concepcion, M.; Avalos, J.; Bonet, M.L.; Boronat, A.; Gomez-Gomez, L.; Hornero-Mendez, D.; Limon, M.C.; Meléndez-Martínez, A.J.; Olmedilla-Alonso, B.; Palou, A.; et al. A Global Perspective on Carotenoids: Metabolism, Biotechnology, and Benefits for Nutrition and Health. Prog. Lipid Res. 2018, 70, 62-93. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 119
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00123",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSchieber, A.; Carle, R. Occurrence of Carotenoid Cis-Isomers in Food: Technological, Analytical, and Nutritional Implications. Trends Food Sci. Technol. 2005, 16, 416-422. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 62
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00124",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMeléndez-Martínez, A.J. Analysis of Geometrical Isomers of Dietary Carotenoids. In Methods in Enzymology; Wurtzel, E.T., Ed.; Academic Press Inc.: Cambridge, MA, USA, 2021.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00125",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMeléndez-Martínez, A.J.; Mapelli-Brahm, P.; Hornero-Méndez, D.; Vicario, I.M. Structures, Nomenclature and General Chemistry of Carotenoids and Their Esters. In Carotenoid Esters in Foods: Physical, Chemical and Biological Properties; Mercadante, A.Z., Ed.; Royal Society of Chemistry: London, UK, 2019; pp. 1-50. ISBN 9781782628309.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 106
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00126",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHoltin, K.; Kuehnle, M.; Rehbein, J.; Schuler, P.; Nicholson, G.; Albert, K. Determination of Astaxanthin and Astaxanthin Esters in the Microalgae Haematococcus Pluvialis by LC-(APCI)MS and Characterization of Predominant Carotenoid Isomers by NMR Spectroscopy. Anal. Bioanal. Chem. 2009, 395, 1613-1622. [CrossRef] [PubMed]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 115
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00127",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBreithaupt, D.E. Identification and Quantification of Astaxanthin Esters in Shrimp (Pandalus, Borealis) and in a Microalga (Haematococcus Pluvialis) by Liquid Chromatography-Mass Spectrometry Using Negative Ion Atmospheric Pressure Chemical Ionization. J. Agric. Food Chem. 2004, 52, 3870-3875. [CrossRef] [PubMed]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00128",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMagalhães, L.M.; Segundo, M.A.; Reis, S.; Lima, J.L.F.C. Methodological Aspects about in Vitro Evaluation of Antioxidant Properties. Anal. Chim. Acta 2008, 613, 1-19. [CrossRef] [PubMed]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00129",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSachindra, N.M.; Bhaskar, N.; Mahendrakar, N.S. Recovery of Carotenoids from Shrimp Waste in Organic Solvents. Waste Manag. 2006, 26, 1092-1098. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00130",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSeymour, T.A.; Li, S.J.; Morrissey, M.T. Characterization of a Natural Antioxidant from Shrimp Shell Waste. J. Agric. Food Chem. 1996, 44, 682-685. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00131",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPassi, S.; Cataudella, S.; Di Marco, P.; De Simone, F.; Rastrelli, L. Fatty Acid Composition and Antioxidant Levels in Muscle Tissue of Different Mediterranean Marine Species of Fish and Shellfish. J. Agric. Food Chem. 2002, 50, 7314-7322. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00132",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMilde, J.; Elstner, E.F.; Graßmann, J. Synergistic Effects of Phenolics and Carotenoids on Human Low-density Lipoprotein Oxidation. Mol. Nutr. Food Res. 2007, 51, 956-961. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00133",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nShixian, Q.; Dai, Y.; Kakuda, Y.; Shi, J.; Mittal, G.; Yeung, D.; Jiang, Y. Synergistic Anti-Oxidative Effects of Lycopene with Other Bioactive Compounds. Food Rev. Int. 2005, 21, 295-311. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 76
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00134",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZuluaga, M.; Barzegari, A.; Letourneur, D.; Gueguen, V.; Pavon-Djavid, G. Oxidative Stress Regulation on Endothelial Cells by Hydrophilic Astaxanthin Complex: Chemical, Biological, and Molecular Antioxidant Activity Evaluation. Oxid. Med. Cell. Longev. 2017, 2017, 8073798. [CrossRef]",
+    "source_pages": [
+      13
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_3390_antiox12020406_3f824d4a27ea:00135",
+    "document_id": "document_10_3390_antiox12020406_3f824d4a27ea",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDisclaimer/Publisher's Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 76
+  }
+]

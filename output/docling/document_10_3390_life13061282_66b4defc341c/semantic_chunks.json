@@ -1,0 +1,2046 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_3390_life13061282_66b4defc341c",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "00f7c0975f2fcb1c1aea0cbc968f7a7bdd81d505957611900dd69297efa4daee",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00001"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00001",
+          "start": 0,
+          "end": 7
+        }
+      ],
+      "section_path": [],
+      "type": "text",
+      "text": "Article",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 1,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00002",
+        "document_10_3390_life13061282_66b4defc341c:00003",
+        "document_10_3390_life13061282_66b4defc341c:00004",
+        "document_10_3390_life13061282_66b4defc341c:00005",
+        "document_10_3390_life13061282_66b4defc341c:00006"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00002",
+          "start": 0,
+          "end": 411
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00003",
+          "start": 0,
+          "end": 423
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00004",
+          "start": 0,
+          "end": 403
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00005",
+          "start": 0,
+          "end": 398
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00006",
+          "start": 0,
+          "end": 287
+        }
+      ],
+      "section_path": [
+        "Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System"
+      ],
+      "type": "text",
+      "text": "Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\nCristian-Alin Barbacariu 1 , Cristina Mihaela Rimbu 2, * , Marian Burducea 1, * , Lenuta Dirvariu 1 , Liviu-Dan Miron 2 , Razvan Stefan Boiangiu 3 , Gabriela Dumitru 3 and Elena Todirascu-Ciornea 3\n\nComparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\n1 Research and Development Station for Aquaculture and Aquatic Ecology, \"Alexandru Ioan Cuza\" University, Carol I, 20A, 700505 Iasi, Romania; alin.barbacariu@uaic.ro (C.-A.B.); dirvariu.lenuta@gmail.com (L.D.)\n\nComparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\n2 Department of Public Health, Faculty of Veterinary Medicine, University of Life Sciences \"Ion Ionescu de la Brad\" Ia¸si, Mihail Sadoveanu Alley 6-8, 700490 Iasi, Romania; lmiron@uaiasi.ro\n\nComparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\n3 Faculty of Biology, \"Alexandru Ioan Cuza\" University, Carol I, 20A, 700505 Iasi, Romania; razvan.boiangiu@uaic.ro (R.S.B.); gabriela.dumitru@uaic.ro (G.D.); ciornea@uaic.ro (E.T.-C.)\n\nComparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\nCorrespondence: crimbu@uaiasi.ro (C.M.R.); marian.burducea@uaic.ro (M.B.)",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 573,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00007",
+        "document_10_3390_life13061282_66b4defc341c:00008"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00007",
+          "start": 0,
+          "end": 916
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00007",
+          "start": 916,
+          "end": 1538
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00008",
+          "start": 0,
+          "end": 374
+        }
+      ],
+      "section_path": [
+        "Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System"
+      ],
+      "type": "text",
+      "text": "Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\nAbstract: With the increasing demand for European catfish, traditional extensive growth methods in polyculture are no longer sufficient to meet market needs. Therefore, this study aimed to identify indicators for improving recirculating aquaculture system (RAS) technology by determining and comparing growth performance, flesh quality, blood profile, oxidative status, and intestinal microbiota parameters between fish cultivated in a RAS and an earthen pond. Results revealed that RAS-grown fish had a higher fat content compared to pond-grown fish, while no significant differences were found for growth parameters. Sensory analysis showed no significant difference in taste between the two groups. Blood composition analysis showed small differences. Oxidative status analyses showed higher catalase and glutathione peroxidase activities in RAS-grown fish and slightly higher superoxide dismutase activity in pond-grown fish. Microbial analysis showed differences in the intestinal microflora, with a higher total number of aerobic germs and anaerobic germs and a lower total number of sulfite-reducing clostridia in RAS-grown fish. This study provides valuable insights into the comparative performance of a RAS and a pond rearing system in European catfish production, potentially informing future growth technologies.\n\nComparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System\n\nKeywords: Silurus glanis; recirculating aquaculture system; earthen pond; growth performance; blood profile; proximate composition; oxidative status; microbiota",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 393,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00009",
+        "document_10_3390_life13061282_66b4defc341c:00010",
+        "document_10_3390_life13061282_66b4defc341c:00011",
+        "document_10_3390_life13061282_66b4defc341c:00012",
+        "document_10_3390_life13061282_66b4defc341c:00013",
+        "document_10_3390_life13061282_66b4defc341c:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00009",
+          "start": 0,
+          "end": 600
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00009",
+          "start": 600,
+          "end": 1190
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00010",
+          "start": 0,
+          "end": 424
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00011",
+          "start": 0,
+          "end": 44
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00012",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00013",
+          "start": 0,
+          "end": 106
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00014",
+          "start": 0,
+          "end": 269
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nEuropean catfish (Silurus glanis) production is specific to countries such as Romania, Bulgaria, Croatia, the Czech Republic, France, Hungary, Poland, and Belgium. However, catfish production has declined in recent years in Romania (85.47 t in 2015, 48.025 t in 2016, 46.01 t in 2017, and 27.73 t in 2018), one of the countries where catfish are extensively raised in polyculture with common carp [1]. To optimize catfish production, numerous studies have been undertaken on various aspects of catfish aquaculture, such as artificial reproduction, larval rearing, and feeding [2-9]. To promote optimal growth in European catfish, it is recommended to maintain a controlled temperature of above 22 ◦C, provide fish feed with a protein value of 40-50% and a fat value of 10-12%, and maintain a feed conversion ratio of 0.8-1.5 kg of feed per kg of body weight [2,10,11]. However, European catfish are susceptible to various diseases caused by parasites such as Ichthyophthirius multifiliis, bacteria including Flexibacter and Flavobacterium, and viruses such as Iridovirus [12]. To prevent Ichthyophthirius multifiliis infections, prophylactic administration of dimetridazole\n\n1. Introduction\n\nCitation: Barbacariu, C.-A.; Rimbu, C.M.; Burducea, M.; Dirvariu, L.; Miron, L.-D.; Boiangiu, R.S.; Dumitru, G.; Todirascu-Ciornea, E. Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (Silurus glanis) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System. Life 2023, 13, 1282. https://doi.org/10.3390/ life13061282\n\n1. Introduction\n\nAcademic Editor: Alessandro\n\n1. Introduction\n\nDi Cerbo\n\n1. Introduction\n\nReceived: 26 April 2023 Revised: 26 May 2023 Accepted: 29 May 2023 Published: 30 May 2023\n\n1. Introduction\n\nCopyright: © 2023 by the authors. Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https:// creativecommons.org/licenses/by/ 4.0/).",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 560,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00015",
+          "start": 0,
+          "end": 592
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00015",
+          "start": 592,
+          "end": 1198
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00015",
+          "start": 1198,
+          "end": 1966
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00015",
+          "start": 1966,
+          "end": 2770
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nis recommended in the early days of feeding [2]. Furthermore, the biochemical composition of European catfish meat is influenced by rearing technology, water temperature, and feed, resulting in meat with approximately 77.9% water, 17.3% protein, 3.7% lipids, and 0.1% carbohydrates [13-17]. Nonetheless, there is currently limited knowledge regarding the effects of various cultivation technologies, particularly a recirculating aquaculture system (RAS), on catfish growth performance, blood profile, flesh proximate composition, oxidative status, and intestinal microbiota. As the demand for catfish consumption continues to rise, it is imperative to gain a deeper understanding of how different cultivation methods impact catfish physiology and meat quality. A RAS has become increasingly popular in recent years, particularly for the production of high-value fish species. According to a 2020 EUMOFA document [18], the top five species cultivated in a RAS in 2018 accounted for 95% of total production, with rainbow trout being the most farmed species at 56%. North African catfish, European eel, Atlantic salmon, and Senegalese sole were the next most commonly farmed species. Notably, European catfish were not among the top five species, indicating a need for further research and development of RAS technology to make it economically feasible for this species. A RAS offers several advantages over traditional pond systems, including improved water quality control, reduced water usage, and higher fish density [19]. However, one challenge associated with a RAS is the potential for high levels of oxidative stress due to the increased fish density and limited water exchange. Oxidative stress can have negative effects on fish growth, immune function, and overall health [20]. Therefore, it is important to investigate the impact of a RAS on the oxidative status of European catfish and identify strategies to mitigate any negative effects. Another important aspect to consider in European catfish aquaculture is the role of intestinal microbiota. The gut microbiota plays a vital role in nutrient digestion and absorption, immune system development, and the overall health of the fish. Recent studies have demonstrated the potential for manipulating the gut microbiota to improve fish growth, disease resistance, and overall performance [21]. Therefore, understanding the effects of a RAS and pond production systems on the gut microbiota of European catfish could provide valuable insights into optimizing production and improving fish health. This study aims to compare the effects of a RAS and a pond rearing system on the growth, flesh quality, blood profile, oxidative status, and intestinal microbiota of European catfish, Silurus glanis.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 550,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00016",
+        "document_10_3390_life13061282_66b4defc341c:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00016",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00017",
+          "start": 0,
+          "end": 569
+        }
+      ],
+      "section_path": [
+        "2.1. Experimental Protocol"
+      ],
+      "type": "text",
+      "text": "2.1. Experimental Protocol\n\nThe experiment was conducted over a three-year period (2019-2022) at the Research and Development Station for Aquaculture and Aquatic Ecology, \"Alexandru Ioan Cuza\" University in Iasi, Romania.\n\n2.1. Experimental Protocol\n\nIn 2019, a family of European catfish broodstock was selected for natural propagation in a metal tank with a water volume of 75 m 3 . The resulting offspring were introduced into the earthen pond and reared in a semi-intensive production system in polyculture with common carp (Cyprinus carpio) that served as sanitary fish. After one year, the offspring were split into two groups: one was introduced into the RAS (n = 10; 4 replicates), and the other was reintroduced into the earthen pond and monitored for a period of two years (n = 40).",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 189,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00018",
+        "document_10_3390_life13061282_66b4defc341c:00019",
+        "document_10_3390_life13061282_66b4defc341c:00020",
+        "document_10_3390_life13061282_66b4defc341c:00021",
+        "document_10_3390_life13061282_66b4defc341c:00022",
+        "document_10_3390_life13061282_66b4defc341c:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00018",
+          "start": 0,
+          "end": 146
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00019",
+          "start": 0,
+          "end": 333
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00020",
+          "start": 0,
+          "end": 75
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00021",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00022",
+          "start": 0,
+          "end": 170
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00023",
+          "start": 0,
+          "end": 102
+        }
+      ],
+      "section_path": [
+        "2.2. Productivity Indices"
+      ],
+      "type": "text",
+      "text": "2.2. Productivity Indices\n\nThe fish were weighed at the beginning and at the end of the experiment. The following parameters were calculated [22]:\n\n2.2. Productivity Indices\n\nIBW-initial body weight (g); FBW-final body weight (g); WG-weight gain (%) = ((FBW - IBW)/IBW) × 100; FCR-feed conversion ratio (g/g) = feed intake (g)/WG; RGR-relative growth rate (g/g day-1 ) = WG/days of experiment/IBW; SGR-specific growth rate (% day-1 ) = ((ln FBW - ln IBW)/days of experiment) × 100;\n\n2.2. Productivity Indices\n\nPER-protein efficiency ratio = WG/total protein;\n\n2.2. Productivity Indices\n\nFulton's condition factor (CF) = [FBW (g)/(SL (cm) 3 )] × 100, where SL = standard body length;\n\n2.2. Productivity Indices\n\nHepatosomatic index (HSI) = [liver weight (g)/body weight (g)] × 100; Viscerosomatic index (VSI) = [visceral weight (g)/body weight (g)] × 100;\n\n2.2. Productivity Indices\n\nSurvival Rate (%) = (number of surviving fish/number of initial fish) × 100",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 290,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00024",
+          "start": 0,
+          "end": 897
+        }
+      ],
+      "section_path": [
+        "2.3. Physico-Chemical Parameters of Water"
+      ],
+      "type": "text",
+      "text": "2.3. Physico-Chemical Parameters of Water\n\nDuring the entire experimental period, the physico-chemical parameters of the fish water were monitored daily to ensure that they remained within the optimal range for catfish growth. The water quality in both the recirculating system and earthen pond was carefully maintained to prevent stress on the fish. The European catfish is known to be a hardy species, tolerant of varying environmental conditions. Optimal temperatures for growing European catfish range between 20 and 24 ◦C [23]. To monitor water quality, dissolved oxygen content, temperature, and pH were measured daily using a HQ30d flexiparameter and a Hach model HQ11d digital pH meter, respectively. The levels of nitrates, nitrites, ammonia, ammonium, and phosphorus were determined using a Hanna Vis Iris HI-801 spectrophotometer. The results of these measurements are shown in Table 1.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 194,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0009"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0009"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00025",
+          "start": 0,
+          "end": 2826
+        }
+      ],
+      "section_path": [
+        "2.3. Physico-Chemical Parameters of Water"
+      ],
+      "type": "table",
+      "text": "2.3. Physico-Chemical Parameters of Water\n\nTable 1. Physico-chemical parameters of water.\n\n| Year        | Parameters       |   RAS - Min. |   RAS - Max. |   RAS - Mean |   Earthen Pond - Min. |   Earthen Pond - Max. |   Earthen Pond - Mean |\n|-------------|------------------|--------------|--------------|--------------|-----------------------|-----------------------|-----------------------|\n| First year  | Temperature (◦C) |         16.9 |        25.50 |        20.70 |                 16.40 |                 28.10 |                 22.50 |\n| First year  | pH               |         8.10 |         8.30 |         8.20 |                  8.20 |                  8.50 |                  8.35 |\n| First year  | O2 (mg/L)        |         7.11 |         8.90 |         8.00 |                  4.63 |                  8.08 |                  6.35 |\n|             | NO3 - (mg/L)     |         7.20 |        26.40 |         16.8 |                  0.50 |                  1.30 |                  0.90 |\n|             | NO2 - (mg/L)     |         0.00 |        0.040 |         0.02 |                  0.10 |                  0.30 |                  0.20 |\n|             | NH3 + (mg/L)     |         0.00 |         0.06 |         0.03 |                  0.01 |                  0.17 |                  0.09 |\n|             | NH4 + (mg/L)     |         0.00 |         0.80 |         0.40 |                  0.02 |                  0.19 |                  0.10 |\n|             | P total (mg/L)   |         0.70 |         1.26 |         0.98 |                  0.20 |                  0.43 |                  0.31 |\n|             | Temperature (◦C) |         15.2 |         25.8 |         20.5 |                 15.60 |                 27.80 |                 21.70 |\n|             | pH               |         8.10 |         8.20 |         8.15 |                  8.30 |                  8.40 |                  8.35 |\n|             | O2 (mg/L)        |         6.92 |         9.42 |         8.17 |                  4.19 |                  8.33 |                  6.26 |\n| Second year | NO3 - (mg/L)     |         2.60 |        11.60 |         7.10 |                  0.00 |                  6.60 |                  3.30 |\n| Second year | NO2 - (mg/L)     |         0.01 |         0.07 |         0.04 |                  0.05 |                  0.15 |                  0.10 |\n| Second year | NH3 + (mg/L)     |         0.04 |         0.15 |         0.09 |                  0.01 |                  0.09 |                  0.05 |\n| Second year | NH4 + (mg/L)     |         0.05 |         0.17 |         0.11 |                  0.00 |                  0.11 |                  0.05 |\n| Second year | P total (mg/L)   |         0.10 |         0.06 |         0.08 |                  0.10 |                  0.40 |                  0.25 |",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 855,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0008"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00026",
+          "start": 0,
+          "end": 629
+        }
+      ],
+      "section_path": [
+        "2.4. The Proximate Flesh Composition"
+      ],
+      "type": "text",
+      "text": "2.4. The Proximate Flesh Composition\n\nThe proximate flesh composition of fresh and cooked flesh was analyzed with the DA 7250 NIR, Perten Instruments, Hagersten, Sweden. This device uses near-infrared light to quickly and accurately measure the moisture, fat, protein, ash, collagen, salt, and collagen-free protein of the fish flesh without special preparation. Briefly, the meat samples were homogenized with a meat grinder, placed in a tray, and analyzed. The analysis report is obtained automatically in 6 s. The results are expressed in percent as they are based on pre-existing calibrations included in the device software.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 134,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00027",
+        "document_10_3390_life13061282_66b4defc341c:00028",
+        "document_10_3390_life13061282_66b4defc341c:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00027",
+          "start": 0,
+          "end": 506
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00028",
+          "start": 0,
+          "end": 184
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00029",
+          "start": 0,
+          "end": 839
+        }
+      ],
+      "section_path": [
+        "2.5. Blood Parameters"
+      ],
+      "type": "text",
+      "text": "2.5. Blood Parameters\n\nTo obtain blood samples, the fish were anesthetized using 0.03 mL/l clove oil [24]. The blood was then collected through a heart puncture. The blood samples were analyzed using the MNCHIP Pointcare V2 Analyzer to determine the biochemical and hematological profiles. The following biochemical indices were measured: ALB-albumin; TP-total proteins; GLO-globulins; A/G-ratio between albumin and globulins; Ca-calcium; GLU-glucose; BUN-urea; P-phosphorus; AMY-amylase; CHOL-cholesterol;\n\n2.5. Blood Parameters\n\nALT-ala-nine aminotransferase; TBIL-total bilirubin; ALP-alkaline phosphatase; CRE-creatinine; BUN/CRE-ratio between urea and creatinine; and CK-creatine kinase.\n\n2.5. Blood Parameters\n\nHematological indices were also determined, including: WBC-white blood cell count; LYM-lymphocyte count; MON-monocyte count; NEU-neutrophil count; EOS-eosinophil count; BAS-basophil count; LYM-lymphocyte percentage; MON-monocyte percentage; NEU-neutrophil percentage; EOS-eosinophil percentage; BAS-basophil percentage; RBC-red blood cell count; HGB-hemoglobin concentration; HCT-hematocrit percentage; MCV-mean corpuscular volume; MCH-mean corpuscular hemoglobin; MCHC-mean corpuscular hemoglobin concentration; RDWc-red cell distribution width coefficient of variation; RDWs-red cell distribution width standard deviation; PLT-platelet count; MPV-mean platelet volume; PCT-plateletcrit percentage; PDWc-platelet distribution width coefficient of variation; and PDWs- platelet distribution width standard variation.",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 402,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00030",
+          "start": 0,
+          "end": 562
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00030",
+          "start": 562,
+          "end": 950
+        }
+      ],
+      "section_path": [
+        "2.6. Oxidative Status Assessment"
+      ],
+      "type": "text",
+      "text": "2.6. Oxidative Status Assessment\n\nThe fish were euthanized with a 2% clove oil solution, and muscle, liver, and intestine tissue samples were precisely dissected and collected for oxidative status assessment. The tissue samples were homogenized in an ice-cold potassium phosphate buffer solution of 0.1 M, KCl 1.15%, pH 7.4, in a ratio of 1:10 (w/v). The homogenates were centrifuged for 20 min at 3000 rpm at 4 ◦C, and the supernatants were further used to measure the activities of superoxide dismutase (SOD), catalase (CAT), and glutathione peroxidase (GPX). Additionally, they were used to determine the content of reduced glutathione (GSH), malondialdehyde (MDA), and carbonylated proteins according to the methods described in Boiangiu et al. (2023) [25]. The SOD, CAT, and GPX activities and the levels of GSH, MDA, and carbonylated proteins were normalized to the total content of soluble proteins measured by the Bradford method (1976) [26].",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 252,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00031",
+          "start": 0,
+          "end": 1047
+        }
+      ],
+      "section_path": [
+        "2.7. Sensory Analysis by Triangle Test"
+      ],
+      "type": "text",
+      "text": "2.7. Sensory Analysis by Triangle Test\n\nThe main objective of the triangle test is to determine if there are differences in terms of taste between the European catfish grown in the RAS and the one from the earthen pond. For this, two batches of catfish meat were cooked, one from the RAS and the other from the pond. Thirteen assessors received three coded samples, two identical and one different, and were asked to identify the different sample. The samples were prepared according to the scheme: 2 samples of ABB, 2 samples of AAB, 2 samples of ABA, 2 samples of BAA, 2 samples of BBA, and 2 samples of BAB. A represents catfish meat from the pond, and B is from the RAS. The samples were randomly distributed to the assessors. A statistical analysis of the results was performed by comparing the number of correct identifications with the number expected to be obtained by chance alone. To be statistically significant, the number of correct identifications corresponding to 13 assessors must be 8 for the 5% level and 9 for the 1% level [27].",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 240,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00032",
+          "start": 0,
+          "end": 930
+        }
+      ],
+      "section_path": [
+        "2.8. Intestinal Microbiota"
+      ],
+      "type": "text",
+      "text": "2.8. Intestinal Microbiota\n\nTo analyze the effect of the cultivation system on the intestinal microbiota in Silurus glanis, gut content samples were collected from 9 fish from each batch. The entire gastrointestinal mass was collected by dissection, and the intestinal contents were harvested, distributed, and weighed under sterile conditions to obtain samples weighing 1 g. Four microbiological indicators, representative of the intestinal microbiota, were studied: the total number of aerobic germs (TNA/g intestinal content), the total number of anaerobic germs (TNAN/g intestinal content), the total number of sulfite-reducing clostridia (TNSRC/g intestinal content), and the total number of enterobacteria (TNE/g intestinal content). The working stages and culture media used were specific for each microbiological indicator [28,29]. The results were expressed in colony-forming units per gram of intestinal content (cfu/g).",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 193,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00033",
+        "document_10_3390_life13061282_66b4defc341c:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00033",
+          "start": 0,
+          "end": 479
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00034",
+          "start": 0,
+          "end": 297
+        }
+      ],
+      "section_path": [
+        "2.9. Statistical Analysis"
+      ],
+      "type": "text",
+      "text": "2.9. Statistical Analysis\n\nTo assess the normality of the growth parameters, flesh proximate composition, blood profile, and logarithmically transformed microbiota data, the Shapiro-Wilk test was conducted. The normally distributed data were then analyzed using the Independent t-test, while the non-normal data were analyzed using the Mann-Whitney U test using SPSS software version 21 (IBM Corp., Armonk, NY, USA). The results were reported as means ± standard errors (S.E.M.).\n\n2.9. Statistical Analysis\n\nThe oxidative status results were analyzed by two-way ANOVA followed by Šídák's multiple comparisons tests using GraphPad Prism software v9.3.1 (La Jolla, CA, USA). The significant differences were considered when p < 0.05 and the values were expressed as means ± S.E.M.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 177,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00035",
+          "start": 0,
+          "end": 662
+        }
+      ],
+      "section_path": [
+        "3.1. Growth Performance Parameters"
+      ],
+      "type": "text",
+      "text": "3.1. Growth Performance Parameters\n\nTable 2 displays the growth performance parameters of European catfish, which include initial weight, final weight, weight gain, condition factor, visceral somatic index (VSI), and hepatosomatic index (HSI). Although there were minor variations in these parameters between the fish grown in the recirculating aquaculture system (RAS) and those grown in the earthen pond, no statistically significant differences were observed, except for VSI and HSI. However, it is worth noting that RAS-grown fish showed a better weight gain (1232%) compared to pond-grown fish (1150%), which could result in higher yields in the RAS system.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 144,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0017"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0017"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00036",
+          "start": 0,
+          "end": 995
+        }
+      ],
+      "section_path": [
+        "3.1. Growth Performance Parameters"
+      ],
+      "type": "table",
+      "text": "3.1. Growth Performance Parameters\n\nTable 2. Growth parameters of European catfish from the recirculating aquaculture system and earthen pond.\n\n| Aquaculture System   | IBW (g)        | FBW (g)         | WG (g)          | CF          | VSI         | HSI         | Survival Rate (%)   |\n|----------------------|----------------|-----------------|-----------------|-------------|-------------|-------------|---------------------|\n| RAS                  | 174.38 ± 16.34 | 2233.5 ± 101.61 | 1232.09 ± 73.31 | 0.72 ± 0.03 | 6.49 ± 0.57 | 2.69 ± 0.19 | 100                 |\n| Earthen Pond         | 212.05 ± 10.42 | 2598.1 ± 141.89 | 1150.95 ± 86.99 | 0.76 ± 0.03 | 4.55 ± 0.35 | 2.04 ± 0.12 | 100                 |\n| Independent t test   | 0.68           | 0.51            | 0.485           | -           | 0.009       | 0.011       | 1                   |\n| Mann-Whitney U       | -              | -               | -               | 0.143       | -           | -           | -                   |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 315,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0016",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00037",
+        "document_10_3390_life13061282_66b4defc341c:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00037",
+          "start": 0,
+          "end": 185
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00038",
+          "start": 0,
+          "end": 282
+        }
+      ],
+      "section_path": [
+        "3.1. Growth Performance Parameters"
+      ],
+      "type": "text",
+      "text": "3.1. Growth Performance Parameters\n\nIBW-initial body weight; FBW-final body weight; WG-weight gain; CF-condition factor; VSI-viscero somatic index; and HSI-hepato somatic index. n = 20.\n\n3.1. Growth Performance Parameters\n\nFeed use efficiency parameters of European catfish cultivated in the RAS during the two years of the experiment are shown in Table 3. It can be observed that SGR and RGR decreased in the second year of the experiment, while FCR and PER increased.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 113,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0017",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0019"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0019"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00039",
+          "start": 0,
+          "end": 451
+        }
+      ],
+      "section_path": [
+        "3.1. Growth Performance Parameters"
+      ],
+      "type": "table",
+      "text": "3.1. Growth Performance Parameters\n\nTable 3. Feed efficiency parameters of European catfish cultivated in the RAS.\n\n| Year        | SGR (% Day-1 )   | RGR (g/g Day-1 )   | FCR (g/g)   | PER (g/g)   |\n|-------------|------------------|--------------------|-------------|-------------|\n| First year  | 9.57 ± 1.03      | 87.94 ± 12.29      | 1.58 ± 0.16 | 1.66 ± 0.28 |\n| Second year | 5.13 ± 1.53      | 73.37 ± 16.38      | 1.66 ± 0.29 | 1.85 ± 0.39 |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 169,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0018",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00040",
+          "start": 0,
+          "end": 148
+        }
+      ],
+      "section_path": [
+        "3.1. Growth Performance Parameters"
+      ],
+      "type": "text",
+      "text": "3.1. Growth Performance Parameters\n\nSGR-specific growth rate; RGR-relative growth rate; FCR-feed conversion ratio; and PER-protein efficiency ratio.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 33,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00041",
+          "start": 0,
+          "end": 524
+        }
+      ],
+      "section_path": [
+        "3.2. Proximate Composition of Flesh"
+      ],
+      "type": "text",
+      "text": "3.2. Proximate Composition of Flesh\n\nTable 4 presents the proximate composition of fresh and cooked European catfish flesh. In terms of fresh flesh composition, fish grown in the RAS had a significantly higher fat content and a significantly lower moisture and ash content compared to those grown in the earthen pond. However, there were no significant differences observed in the protein, collagen, or salt parameters. It is worth noting that there were no significant differences observed in any parameter for cooked meat.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 101,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0022"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0022"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00042",
+          "start": 0,
+          "end": 1966
+        }
+      ],
+      "section_path": [
+        "3.2. Proximate Composition of Flesh"
+      ],
+      "type": "table",
+      "text": "3.2. Proximate Composition of Flesh\n\nTable 4. Proximate composition of European catfish flesh from the recirculating aquaculture system and earthen pond.\n\n| Fresh - Rearing System                             | Fresh - Fat (%)                  | Fresh - Moisture (%)              | Fresh - Protein (%)               | Fresh - Collagen (%)            | Fresh - Salt (%)                | Fresh - Ash (%)                 | Fresh - Collagen Free Protein (%)   |\n|----------------------------------------------------|----------------------------------|-----------------------------------|-----------------------------------|---------------------------------|---------------------------------|---------------------------------|-------------------------------------|\n| RAS Earthen Pond Independent t test Mann-Whitney U | 14.08 ± 1.64 7.11 ± 0.90 0.001 - | 68.63 ± 1.15 71.86 ± 0.64 0.020 - | 16.86 ± 0.21 16.63 ± 0.20 0.436 - | 0.38 ± 0.08 0.34 ± 0.07 - 0.979 | 0.26 ± 0.10 0.54 ± 0.14 - 0.232 | 1.99 ± 0.14 2.58 ± 0.10 0.001 - | - - - -                             |\n| Cooked                                             | Cooked                           | Cooked                            | Cooked                            | Cooked                          | Cooked                          | Cooked                          | Cooked                              |\n| Rearing system                                     | Fat (%)                          | Moisture (%)                      | Protein (%)                       | Collagen (%)                    | Salt (%)                        | Ash (%)                         | Collagen free protein (%)           |\n| RAS Earthen Pond Independent t test Mann-Whitney U | 10.61 ± 0.05 10.48 ± 1.87 - 0.7  | 66.69 ± 0.10 66.02 ± 1.21 - 0.7   | 19.94 ± 0.16 20.92 ± 0.53 0.153 - | 1.4 ± 0.02 1.24 ± 0.09 0.160 -  | 0.75 ± 0.06 0.91 ± 0.15 0.379 - | 1.50 ± 0.06 2.00 ± 0.23 0.104 - | 19.55 ± 0.43 22.42 ± 0.98 0.055 -   |",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 544,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0021",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0023"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00043",
+          "start": 0,
+          "end": 43
+        }
+      ],
+      "section_path": [
+        "3.2. Proximate Composition of Flesh"
+      ],
+      "type": "text",
+      "text": "3.2. Proximate Composition of Flesh\n\nn = 6.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 16,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0022"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00044",
+          "start": 0,
+          "end": 379
+        }
+      ],
+      "section_path": [
+        "3.3. Sensory Analysis"
+      ],
+      "type": "text",
+      "text": "3.3. Sensory Analysis\n\nTable 5 shows the results of the sensory analysis of European catfish meat. Only 6 of the 13 assessors correctly identified the different sample. Since, for the result to be significant at the 5% level, 8 correct answers were necessary, the sensory analysis shows that there are no differences in the taste of the meat regardless of the cultivation method.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 82,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0025"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0025"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00045",
+          "start": 0,
+          "end": 681
+        }
+      ],
+      "section_path": [
+        "3.3. Sensory Analysis"
+      ],
+      "type": "table",
+      "text": "3.3. Sensory Analysis\n\nTable 5. Sensory evaluation of the taste of European catfish meat by the triangle test.\n\n|   Evaluator | Sample   |   Result |\n|-------------|----------|----------|\n|           1 | AAB      |        0 |\n|           2 | AAB      |        0 |\n|           3 | ABA      |        0 |\n|           4 | BAA      |        0 |\n|           5 | BBA      |        1 |\n|           6 | BBA      |        0 |\n|           7 | BAB      |        0 |\n|           8 | ABB      |        1 |\n|           9 | ABB      |        0 |\n|          10 | ABA      |        1 |\n|          11 | BAB      |        1 |\n|          12 | ABB      |        1 |\n|          13 | ABB      |        1 |",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 213,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0024",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0026"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00046",
+          "start": 0,
+          "end": 162
+        }
+      ],
+      "section_path": [
+        "3.3. Sensory Analysis"
+      ],
+      "type": "text",
+      "text": "3.3. Sensory Analysis\n\nA represents catfish meat from the earthen pond, and B is from the RAS. 1 represents correct identification, and 0 is wrong identification.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 40,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0025"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00047",
+          "start": 0,
+          "end": 550
+        }
+      ],
+      "section_path": [
+        "3.4. Blood Biochemical and Hematological Parameters"
+      ],
+      "type": "text",
+      "text": "3.4. Blood Biochemical and Hematological Parameters\n\nTable 6 presents the biochemical composition of the blood of European catfish. Small and insignificant variations were observed for ALB, TP, GLO, A/G, Ca, GLU, BUN, P, AMY, CRE, and BUN/CRE parameters between fish grown in the RAS and the pond. Although the cholesterol content was higher in RAS-grown fish, the difference was not statistically significant. However, ALT was significantly higher in RAS-grown fish. In contrast, TBIL and CK parameters were significantly higher in pond-reared fish.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 128,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0028"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0028"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00048",
+          "start": 0,
+          "end": 1863
+        }
+      ],
+      "section_path": [
+        "3.4. Blood Biochemical and Hematological Parameters"
+      ],
+      "type": "table",
+      "text": "3.4. Blood Biochemical and Hematological Parameters\n\nTable 6. Biochemical parameters of European catfish blood from the recirculating aquaculture system and earthen pond.\n\n| Parameter    | RAS             | Earthen Pond   | Independent t test   | Mann-Whitney U   |\n|--------------|-----------------|----------------|----------------------|------------------|\n| ALB (g/dL)   | 1.57 ± 0.03     | 1.53 ± 0.09    | 0.742                | -                |\n| TP (g/dL)    | 3.67 ± 0.24     | 3.40 ± 0.15    | 0.402                | -                |\n| GLO (g/dL)   | 2.10 ± 0.21     | 1.87 ± 0.09    | 0.360                | -                |\n| A/G          | 0.77 ± 0.07     | 0.83 ± 0.03    | -                    | 0.4              |\n| Ca (mg/dL)   | 9.60 ± 0.55     | 10.30 ± 0.26   | 0.316                | -                |\n| GLU (mg/dL)  | 62.33 ± 7.22    | 65.33 ± 9.94   | 0.819                | -                |\n| BUN (mg/dL)  | 1.09 ± 0.00     | 1.09 ± 0.00    | 1.00                 | -                |\n| P (mg/dL)    | 7.47 ± 0.73     | 9.53 ± 0.52    | 0.084                | -                |\n| AMY (U/L)    | 13.00 ± 4.04    | 13.33 ± 3.38   | 0.953                | -                |\n| CHOL (mg/dL) | 392.00 ± 51.00  | 274.67 ± 31.32 | -                    | 0.1              |\n| ALT (U/L)    | 124.00 ± 23.86  | 52.00 ± 7.00   | 0.044                | -                |\n| TBIL (mg/dL) | 0.43 ± 0.15     | 1.86 ± 0.25    | 0.008                | -                |\n| ALP (U/L)    | 279.33 ± 3.33   | 347.00 ± 16.56 | -                    | 0.1              |\n| CRE (mg/dL)  | 0.69 ± 0.09     | 0.83 ± 0.07    | 0.288                | -                |\n| BUN/CRE      | 1.65 ± 0.25     | 1.33 ± 0.10    | 0.294                | -                |\n| CK (U/L)     | 584.33 ± 150.67 | 1850.00 ± 0.00 | 0.001                | -                |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 712,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0027",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00049",
+        "document_10_3390_life13061282_66b4defc341c:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00049",
+          "start": 0,
+          "end": 388
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00050",
+          "start": 0,
+          "end": 334
+        }
+      ],
+      "section_path": [
+        "3.4. Blood Biochemical and Hematological Parameters"
+      ],
+      "type": "text",
+      "text": "3.4. Blood Biochemical and Hematological Parameters\n\nALB-albumin; TP-total proteins; GLO-globulins; A/G-ratio between albumin and globulins; Ca-calcium; GLU-glucose; BUN-urea; P-phosphorus; AMY-amylase; CHOL-cholesterol; ALT-alanine aminotransferase; TBIL-total bilirubin; ALP-alkaline phosphatase; CRE-creatinine; BUN/CRE-ratio between urea and creatinine; and CK-creatine kinase. n = 3.\n\n3.4. Blood Biochemical and Hematological Parameters\n\nTable 7 presents the hematological parameters of the blood in European catfish. WBC and NEU were significantly higher in RAS-grown fish, whereas HGB and MCH were significantly higher in pond-reared fish. There were no significant differences observed in the rest of the parameters.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 207,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0028",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0030"
+      ],
+      "table_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0030"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00051"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00051",
+          "start": 0,
+          "end": 2563
+        }
+      ],
+      "section_path": [
+        "3.4. Blood Biochemical and Hematological Parameters"
+      ],
+      "type": "table",
+      "text": "3.4. Blood Biochemical and Hematological Parameters\n\nTable 7. Hematological parameters of European catfish blood from a recirculating aquaculture system and earthen pond.\n\n| Parameter    | RAS           | Earthen Pond   | Independent t test   | Mann-Whitney U   |\n|--------------|---------------|----------------|----------------------|------------------|\n| WBC 10 9 /L  | 47.20 ± 4.91  | 10.83 ± 2.23   | 0.021                | -                |\n| LYM 10 9 /L  | 7.76 ± 1.87   | 2.53 ± 0.42    | 0.112                | -                |\n| MON 10 9 /L  | 2.47 ± 0.82   | 0.06 ± 0.01    | 0.099                | -                |\n| NEU 10 9 /L  | 36.88 ± 5.98  | 8.03 ± 1.87    | 0.044                | -                |\n| EOS 10 9 /L  | 0.09 ± 0.04   | 0.22 ± 0.05    | 0.184                | -                |\n| BAS 10 9 /L  | 0.00 ± 0.00   | 0.01 ± 0.01    | -                    | 1                |\n| LYM %        | 17.05 ± 5.75  | 23.50 ± 1.00   | -                    | 1                |\n| MON %        | 5.10 ± 1.20   | 0.50 ± 0.10    | 0.062                | -                |\n| NEU %        | 77.65 ± 4.65  | 73.75 ± 2.05   | 0.523                | -                |\n| EOS %        | 0.20 ± 0.10   | 2.15 ± 0.95    | 0.178                | -                |\n| BAS %        | 0.00 ± 0.00   | 0.05 ± 0.05    | -                    | 1                |\n| RBC 10 12 /L | 1.01 ± 0.03   | 1.05 ± 0.01    | -                    | 0.33             |\n| HGB g/dL     | 8.40 ± 0.10   | 9.55 ± 0.05    | 0.009                | -                |\n| HCT %        | 13.73 ± 0.50  | 13.70 ± 1.11   | 0.985                | -                |\n| MCV fl       | 136.00 ± 1.00 | 131.50 ± 11.50 | 0.734                | -                |\n| MCH pg       | 83.20 ± 1.50  | 91.50 ± 0.50   | 0.034                | -                |\n| MCHC g/dL    | 61.35 ± 1.45  | 70.20 ± 5.80   | 0.277                | -                |\n| RDWc %       | 11.55 ± 0.25  | 10.00 ± 0.60   | 0.140                | -                |\n| RDWs fl      | 64.05 ± 1.55  | 56.65 ± 7.45   | 0.433                | -                |\n| PLT 10 9 /L  | 24.50 ± 3.50  | 26.50 ± 6.50   | 0.812                | -                |\n| MPV fl       | 8.20 ± 0.00   | 7.80 ± 0.50    | -                    | 1                |\n| PCT %        | 0.02 ± 0.00   | 0.02 ± 0.01    | 1.000                | -                |\n| PDWc %       | 27.25 ± 4.15  | 27.85 ± 0.55   | 0.899                | -                |\n| PDWs fl      | 7.60 ± 2.20   | 7.60 ± 0.30    | 1.000                | -                |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 997,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0029",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00052",
+          "start": 0,
+          "end": 820
+        }
+      ],
+      "section_path": [
+        "3.4. Blood Biochemical and Hematological Parameters"
+      ],
+      "type": "text",
+      "text": "3.4. Blood Biochemical and Hematological Parameters\n\nWBC-white blood cell count; LYM-lymphocyte count; MON-monocyte count; NEU-neutrophil count; EOS-eosinophil count; BAS-basophil count; LYM-lymphocyte percentage; MON-monocyte percentage; NEU-neutrophil percentage; EOS-eosinophil percentage; BAS-basophil percentage; RBC-red blood cell count; HGB-hemoglobin concentration; HCT-hematocrit percentage; MCV-mean corpuscular volume; MCH-mean corpuscular hemoglobin; MCHC-mean corpuscular hemoglobin concentration; RDWc-red cell distribution width coefficient of variation; RDWs-red cell distribution width standard deviation; PLT-platelet count; MPV-mean platelet volume; PCT-plateletcrit percentage; PDWc-platelet distribution width coefficient of variation; and PDWs-platelet distribution width standard variation. n = 2.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 205,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00053",
+        "document_10_3390_life13061282_66b4defc341c:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00053",
+          "start": 0,
+          "end": 55
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00054",
+          "start": 0,
+          "end": 847
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00054",
+          "start": 847,
+          "end": 1531
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00054",
+          "start": 1531,
+          "end": 2007
+        }
+      ],
+      "section_path": [
+        "3.5. Oxidative Status"
+      ],
+      "type": "text",
+      "text": "3.5. Oxidative Status\n\nLife 2023, 13, x FOR PEER REVIEW\n\n3.5. Oxidative Status\n\nThe analysis of biochemical indices in muscle, liver, and intestinal tissue samples revealed that the growth conditions definitely influence the oxidative status (Figure 1). Thus, with regard to the SOD activity (Figure 1A), slightly increased values are noted in the case of the sample grown in the conditions of the external environment (pond) in all types of tissues sampled, with maximum values in the liver tissue, the central seat of the metabolism of substances and energy, and a significant increase in muscle according to Šídák's multiple comparisons (p < 0.01). In CAT and GPX, a different influence of growth conditions is observed in the sense that higher activity values were recorded for all types of tissue in the sample grown indoors in the RAS compared to the batch originating from the pond (Figure 1B,C). According to Šídák's multiple comparisons, the highest increase in CAT activity was obtained in muscle (p < 0.0001), followed by liver (p < 0.01) and intestine (p < 0.05). Once more, in the case of GPX, we can notice the net difference in activity between liver tissue and intestinal tissue, respectively, with the only significant increase in the case of liver tissue (p < 0.0001). GSH is distinguished by slightly higher concentrations in the samples from the pond; the difference between the batch grown in natural conditions and the one in the RAS is, however, slightly significant according to Šídák's multiple comparisons test (p < 0.01) in the liver and intestine (Figure 1D). With regard to the concentration of MDA and carbonylated proteins (Figure 1E,F), we can emphasize, on the one hand, the net difference between the muscle and liver tissue samples in comparison with the intestinal tissue samples, and on the other hand, the strongly significant difference, according to Šídák's multiple comparisons test (p < 0.0001), which manifests itself in the case of intestinal tissue as a result of the influence exerted by environmental factors. 9 of 16",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 465,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0033"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0033"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00055",
+          "start": 0,
+          "end": 1715
+        }
+      ],
+      "section_path": [
+        "3.5. Oxidative Status"
+      ],
+      "type": "caption",
+      "text": "3.5. Oxidative Status\n\nFigure 1. The influence of the growth environment (inside-RAS, outside-pond) on oxidative status determined in muscle, liver, and intestine tissues of Silurus glanis. The enzymatic parameters consisted of measuring (A) SOD-, (B) CAT-, and (C) GPX-specific activities, while the non-enzymatic parameters consisted of estimating the levels of (D) GSH, (E) MDA, and (F) carbonylated proteins. The values are expressed as means ± S.E.M. (n = 10). A two-way ANOVA analysis revealed overall significant differences between the experimental groups in (A) F(2,54) = 447.7, p < 0.01; (B) F(2,54) = 156.2, p < 0.0001; (C) F(2,54) = 1199, p < 0.0001; (D) F(2,54) = 89.47, p < 0.01; (E) F(2,54) = 117.1, p < 0.0001; and (F) F(2,54) = 28.41, p < 0.0001. For Šídák's multiple comparisons analysis: **** p < 0.0001; ** p < 0.01; * p < 0.05. n = 3. 3.6. Intestinal Microbiota Figure 1. The influence of the growth environment (inside-RAS, outside-pond) on oxidative status determined in muscle, liver, and intestine tissues of Silurus glanis. The enzymatic parameters consisted of measuring (A) SOD-, (B) CAT-, and (C) GPX-specific activities, while the non-enzymatic parameters consisted of estimating the levels of (D) GSH, (E) MDA, and (F) carbonylated proteins. The values are expressed as means ± S.E.M. (n = 10). A two-way ANOVA analysis revealed overall significant differences between the experimental groups in (A) F(2,54) = 447.7, p < 0.01; (B) F(2,54) = 156.2, p < 0.0001; (C) F(2,54) = 1199, p < 0.0001; (D) F(2,54) = 89.47, p < 0.01; (E) F(2,54) = 117.1, p < 0.0001; and (F) F(2,54) = 28.41, p < 0.0001. For Šídák's multiple comparisons analysis: **** p < 0.0001; ** p < 0.01; * p < 0.05. n = 3.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 637,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0032",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00056",
+        "document_10_3390_life13061282_66b4defc341c:00057",
+        "document_10_3390_life13061282_66b4defc341c:00058",
+        "document_10_3390_life13061282_66b4defc341c:00059"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00056",
+          "start": 0,
+          "end": 109
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00057",
+          "start": 0,
+          "end": 112
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00058",
+          "start": 0,
+          "end": 109
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00059",
+          "start": 0,
+          "end": 142
+        }
+      ],
+      "section_path": [
+        "3.5. Oxidative Status"
+      ],
+      "type": "text",
+      "text": "3.5. Oxidative Status\n\nFigure 2 presents the four microbiological indicators representative of the intestinal\n\n3.5. Oxidative Status\n\nmicrobiota of Silurus glanis: total number of aerobic germs (TNA), total number of anaer-\n\n3.5. Oxidative Status\n\nobic germs (TNAN), total number of sulfite-reducing clostridia (TNSRC), and total num-\n\n3.5. Oxidative Status\n\nber of enterobacteria (TNE). The analysis of the logarithmic transformed values showed Life 2023, 13, x FOR PEER REVIEW",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 134,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0033",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0036"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00060"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00060",
+          "start": 0,
+          "end": 586
+        }
+      ],
+      "section_path": [
+        "3.6. Intestinal Microbiota"
+      ],
+      "type": "text",
+      "text": "3.6. Intestinal Microbiota\n\nFigure 2 presents the four microbiological indicators representative of the intestinal microbiota of Silurus glanis: total number of aerobic germs (TNA), total number of anaerobic germs (TNAN), total number of sulfite-reducing clostridia (TNSRC), and total number of enterobacteria (TNE). The analysis of the logarithmic transformed values showed significant differences between the two rearing systems for TNA, TNSRC, and TNE, while no significant differences were recorded for TNAN. Higher TNA and NTE and lower TNSRC in RAS-grown fish were found. 10 of 16",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 145,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0036"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00061"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00061",
+          "start": 0,
+          "end": 1201
+        }
+      ],
+      "section_path": [
+        "3.6. Intestinal Microbiota"
+      ],
+      "type": "caption",
+      "text": "3.6. Intestinal Microbiota\n\nFigure 2. Logarithmic abundance of intestinal microbiota in European catfish from the recirculating aquaculture system (RAS) and earthen pond. Total number of aerobic germs (TNA), total number of anaerobic germs (TNAN), total number of sulfite-reducing clostridia (TNSRC), and total number of enterobacteria (TNE). * Significant differences for p ˂ 0.05; ns-no significant differences (p > 0.05). According to the Independent t test, p-values for TNA, TNAN, and TNSRC were 0.004, 0.207, and 0.002, respectively. The p-value for TNE was 0.001 according to the Mann-Whitney U test. n = 9. Figure 2. Logarithmic abundance of intestinal microbiota in European catfish from the recirculating aquaculture system (RAS) and earthen pond. Total number of aerobic germs (TNA), total number of anaerobic germs (TNAN), total number of sulfite-reducing clostridia (TNSRC), and total number of enterobacteria (TNE). * Significant differences for p < 0.05; ns-no significant differences (p > 0.05). According to the Independent t test, p-values for TNA, TNAN, and TNSRC were 0.004, 0.207, and 0.002, respectively. The p-value for TNE was 0.001 according to the Mann-Whitney U test. n = 9.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 356,
+      "related_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:SEM_0034",
+        "document_10_3390_life13061282_66b4defc341c:SEM_0035"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00062"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00062",
+          "start": 0,
+          "end": 793
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00062",
+          "start": 793,
+          "end": 1500
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00062",
+          "start": 1500,
+          "end": 2148
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion 4. Discussion\n\nThe development of a recirculating aquaculture system (RAS) has provided many benefits to the aquaculture industry, such as the ability to control cultivation conditions and predict production yields, more efficient use of water and space resources, and reduced environmental impact. However, RAS technology is inherently complex and requires large initial investment costs and specialized personnel to operate the system, which can be a drawback for some operators [19]. The aim of this study was to compare the effects of two cultivation systems, RAS versus pond, on the growth, flesh quality, biochemical and hematological profiles of the blood, oxidative status, and intestinal microbiota of Silurus glanis in the climatic conditions of north-eastern Romania. Regarding production parameters, although no statistically significant differences were observed, weight gain was greater in the RAS group (1232%) compared to the pond group (1150%), which could indicate higher final production and economic value in the RAS. In fact, Silurus glanis, a freshwater species commonly known as the European catfish or Wels catfish, can achieve high production rates in intensive aquaculture systems. For instance, Mongirdas and Kusta (2006) [30] reported production rates of up to 30 kg/m 3 in a RAS. Furthermore, other parameters such as VSI, processing fillet yield, and fat were higher in a RAS when compared to a flow-through system, according to Zdenek et al. (2015) [31]. The growth performance of Silurus glanis can be influenced by various factors, including the rearing system, water temperature, stocking density, and feeding regime. In recent The development of a recirculating aquaculture system (RAS) has provided many benefits to the aquaculture industry, such as the ability to control cultivation conditions and predict production yields, more efficient use of water and space resources, and reduced environmental impact. However, RAS technology is inherently complex and requires large initial investment costs and specialized personnel to operate the system, which can be a drawback for some operators [19]. ",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 438,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00062",
+        "document_10_3390_life13061282_66b4defc341c:00063",
+        "document_10_3390_life13061282_66b4defc341c:00064",
+        "document_10_3390_life13061282_66b4defc341c:00065",
+        "document_10_3390_life13061282_66b4defc341c:00066"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00062",
+          "start": 2148,
+          "end": 2869
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00062",
+          "start": 2869,
+          "end": 3348
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00063",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00064",
+          "start": 0,
+          "end": 116
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00065",
+          "start": 0,
+          "end": 114
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00066",
+          "start": 0,
+          "end": 114
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "The aim of this study was to compare the effects of two cultivation systems, RAS versus pond, on the growth, flesh quality, biochemical and hematological profiles of the blood, oxidative status, and intestinal microbiota of Silurus glanis in the climatic conditions of north-eastern Romania. Regarding production parameters, although no statistically significant differences were observed, weight gain was greater in the RAS group (1232%) compared to the pond group (1150%), which could indicate higher final production and economic value in the RAS. In fact, Silurus glanis, a freshwater species commonly known as the European catfish or Wels catfish, can achieve high production rates in intensive aquaculture systems. For instance, Mongirdas and Kusta (2006) [30] reported production rates of up to 30 kg/m 3 in a RAS. Furthermore, other parameters such as VSI, processing fillet yield, and fat were higher in a RAS when compared to a flow-through system, according to Zdenek et al. (2015) [31]. The growth performance of Silurus glanis can be influenced by various factors, including the rearing system, water temperature, stocking density, and feeding regime. In recent years, the cultivation of\n\n4. Discussion 4. Discussion\n\nyears, the cultivation of Silurus glanis in a RAS has gained popularity due to its potential\n\n4. Discussion 4. Discussion\n\nfor high production rates and reduced environmental impact. A RAS facilitates the effi-\n\n4. Discussion 4. Discussion\n\ncient use of water and the control of water quality parameters, resulting in improved\n\n4. Discussion 4. Discussion\n\ngrowth rates and reduced mortality. However, the cultivation of European catfish in a",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 366,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00067"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00067",
+          "start": 0,
+          "end": 698
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00067",
+          "start": 698,
+          "end": 1259
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion 4. Discussion\n\nRAS also has challenges, such as cannibalism and susceptibility to infestation with Ichthy- Silurus glanis in a RAS has gained popularity due to its potential for high production rates and reduced environmental impact. A RAS facilitates the efficient use of water and the control of water quality parameters, resulting in improved growth rates and reduced mortality. However, the cultivation of European catfish in a RAS also has challenges, such as cannibalism and susceptibility to infestation with Ichthyophthirius multifiliis during the fry-to-fingerling stage, requiring a prophylactic dimetridazole treatment of 56 mg/kg for 10 days after feeding initiation [2]. Silurus glanis is a highly sought-after species in the European market, prized for its delicate flavor and texture. Its demand remains consistently strong, with the species commanding higher prices than other freshwater fish in several markets. However, in an earthen pond, the production rate of this fish is relatively low. For instance, at a density of 30 fish/ha, the first-year culture yields up to 18.4 kg/ha, while in the second year, a density of 130 fish/ha produces 61.3 kg/ha, and in the third year, a density of 70 fish/ha produces 36.3 kg/ha [32]. ",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 288,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00067"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00067",
+          "start": 1259,
+          "end": 2059
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "The quality of the meat is directly influenced by the cultivation conditions, and in this study, the proximate composition analyses showed that RAS-grown fish had a significantly higher fat content. This could be attributed to the feed composition being high in proteins and fat (45% and 12%, respectively) and a reduced swimming space for the fish. Jankowska et al. (2007) [33] also reported a high fat content in European catfish cultured in a RAS. However, the proximate composition of the cooked meat did not show significant differences between the two rearing systems in this study. Although the fat content was higher in the RAS group, sensory analysis of meat taste using the triangle test did not show significant differences between the two rearing systems, favoring cultivation in the RAS.",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "token_count": 165,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00068"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00068",
+          "start": 0,
+          "end": 791
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00068",
+          "start": 791,
+          "end": 1396
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00068",
+          "start": 1396,
+          "end": 2069
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00068",
+          "start": 2069,
+          "end": 2715
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion 4. Discussion\n\nThe blood's biochemical composition and hematological profile provide valuable information about the fish's health status and the presence of disturbing factors in the living environment [34]. This study found slight variations in both blood biochemical and hematological profiles, indicating that the growth system, particularly the RAS, causes a reduced level of stress. For example, the concentration of alanine aminotransferase, which is involved in amino acid metabolism, was significantly higher in RAS-reared fish, with values twice as high as those observed in pond-reared fish. This finding suggests a hepatic cell injury or increased synthesis of the enzyme by the liver, given that it is predominantly found in the liver, plasma, and various tissues. Conversely, total bilirubin (TBIL), alkaline phosphatase (ALP), and creatine kinase (CK) levels were significantly higher in pondreared fish, indicating a stress response to the growing conditions. According to Hastuti et al. (2019) [35], elevated levels of bilirubin, which is the final product of hemolysis, can indicate an increase in haem breakdown and a decrease in total bilirubin intake by the liver, leading to yellow pigmentation and a condition known as jaundice. In the case of Clarias gariepinus, TBIL values were recorded as 7.9 in those affected by jaundice and 0.8 mg dL-1 in healthy fish. However, considering the fact that the values of European catfish grown in the earthen pond in this study were 1.86, which is close to the values of healthy fish from the study by Hastuti et al. (2019) [35], we can conclude that although there are significant differences compared to the RAS, there is no cause for concern. In contrast, the CK values, which are involved in adenosine triphosphate homeostasis and considered a biomarker for the presence of environmental stressors, such as drugs or pesticides that affect the muscles [36], were approximately three times higher in the pond-reared fish, suggesting the possible presence of some toxic compounds in the water. Regarding blood hematological parameters, significant variations were observed in the case of blood cells with immunological functions, such as white blood cells and neutrophils, which were four times higher in RAS-reared fish, while hemoglobin and mean hemoglobin volume were slightly higher in pond-reared fish. It is important to note that several factors can influence the blood biochemistry and hematology of Silurus glanis, including age, sex, reproductive status, diet, water quality, and disease status [37]. In this study, water quality and feed in the two rearing systems were the factors that influenced the parameters mentioned above.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 578,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00069"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00069",
+          "start": 0,
+          "end": 738
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00069",
+          "start": 738,
+          "end": 1413
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00069",
+          "start": 1413,
+          "end": 2390
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion 4. Discussion\n\nWater recirculation systems are a reliable technological source being used in aquaculture to intensify fish production. Depending on the species, it is known that one of the limiting factors in such systems is the oxygen concentration [30,38,39]. At the same time, the fish's defensive antioxidant system can be influenced by the oxygen concentration and toxins in the water and the fish's temperature, age, feeding behavior, stress, etc. Many studies carried out in fish have focused on toxicological aspects and less on the relationship that exists between the oxidative cycle and seasonal variations or between the oxidative cycle and environmental conditions (recirculating system and earthen pond) [40]. Fish are frequently exposed to episodes of environmental and physiological hypoxia and are likely to produce high levels of reactive oxygen species (ROS), such as superoxide radical (O2-), hydrogen peroxide (H2O2), and hydroxyl radical (OH-), as a result of oxidative metabolism during physiological stress or the post-stress recovery period [41,42]. The excessive accumulation of these derivatives of harmful oxygen causes oxidative stress, whose direct effect is the peroxidation of important macromolecules. Thus, to reduce the negative effects of ROS, fish and other vertebrates possess an antioxidant defense system that includes enzymatic and non-enzymatic mechanisms. In addition, antioxidant enzymes respond differently to the action of stressors; thus, in this sense, to indicate the total oxyradical scavenging capacity, an overview of all these biochemical markers is necessary [43,44]. Regarding our results, the detected values differ, on the one hand, depending on the growth conditions and, on the other hand, depending on the type of analyzed tissue. Higher values were recorded, in general, in the liver tissue, which is likely due to the close connection with the intense metabolism that occurs at the level of this organ. In this aspect, our data is correlated with data from the literature in this field [45,46]. In addition, other studies [47-49] show the involvement of the lipid level and some vitamins in the daily diet in the defense of the antioxidant system and oxidative status in fish, with the soluble starch being involved in reducing the susceptibility of the fish to oxidation and potentially enhancing the growth rate.",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "token_count": 472,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00070"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00070",
+          "start": 0,
+          "end": 563
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00070",
+          "start": 563,
+          "end": 1294
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00070",
+          "start": 1294,
+          "end": 1964
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00070",
+          "start": 1964,
+          "end": 2662
+        }
+      ],
+      "section_path": [
+        "4. Discussion 4. Discussion"
+      ],
+      "type": "text",
+      "text": "4. Discussion 4. Discussion\n\nFrom a microbiological point of view, higher logarithmic values were obtained in Silurus glanis RAS-grown than in pond-grown, except for the total number of sulfate-reducing clostridia, where the logarithmic value was lower (log10 1.9) than that in pond-grown (log10 2.3). Clostridia are commonly found in soil, aquatic environments, and the intestines of animals [50]. These microorganisms form endospores that allow bacteria to survive in almost any habitat, terrestrial or aquatic, by waiting for favorable growth conditions [51]. There is little bibliographic information on the density of sulfite-reducing Clostridia in the gut microbiome of freshwater fish, although these anaerobic microorganisms (including Clostridium perfringens), together with aerobic microorganisms from the Enterobacteriaceae family (including Escherichia coli), are considered fecal indicators for assessing the microbiological quality of water in the EU and UK [52-54]. Some authors hypothesized that the presence and high density of Clostridium perfringens (a sulfite-reducing species) in the gastrointestinal mass of fish could be a consequence of adaptation to the specific gut conditions of poikilotherms, giving fish the quality of a primary source of water contamination [55]. Since the effect of diet on the gut microbiota is known in humans and other species, we can infer that the population of sulfite-reducing clostridia in the gut of Silurus glanis fish from the RAS group was affected by the diet. Different dietary fats have different effects on the composition of the gut microbiota due to their different fatty acid profiles [56]. The results of our study are in agreement with other studies that have shown that members of the phylum Firmicutes (mainly unclassified Clostridiales and Clostridium sensu stricto) and Proteobacteria (Gammaproteobacteria) are the dominant taxa in the intestinal contents of different fish species [29,57]. It is well known that the gut microbiota plays an important role in host health by interacting with various physiological processes [58]. As long as the diet is balanced and provides nutritional benefits, the overall health of the fish does not suffer, and there are no economic losses. The cultivation technology of Silurus glanis can be improved by adjusting the environmental and feeding conditions to meet the species' needs. Such an improvement could encourage farmers to increase production, especially given the high demand for this species. Silurus glanis is valued not only for its taste but also for its nutritional qualities, including a favorable fatty acid profile and better sanogenic",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 564,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00071",
+        "document_10_3390_life13061282_66b4defc341c:00072",
+        "document_10_3390_life13061282_66b4defc341c:00073",
+        "document_10_3390_life13061282_66b4defc341c:00074",
+        "document_10_3390_life13061282_66b4defc341c:00075",
+        "document_10_3390_life13061282_66b4defc341c:00076",
+        "document_10_3390_life13061282_66b4defc341c:00077",
+        "document_10_3390_life13061282_66b4defc341c:00078",
+        "document_10_3390_life13061282_66b4defc341c:00079"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00071",
+          "start": 0,
+          "end": 134
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00072",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00073",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00074",
+          "start": 0,
+          "end": 210
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00075",
+          "start": 0,
+          "end": 221
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00076",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00077",
+          "start": 0,
+          "end": 195
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00078",
+          "start": 0,
+          "end": 179
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00079",
+          "start": 0,
+          "end": 238
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nEurostat Database. Available online: https://ec.europa.eu/eurostat/web/fisheries/data/database (accessed on 3 March 2023).\n\nReferences\n\nLinhart, O. The culture of the European catfish, Silurus glanis, in the Czech Republic and in France. Aquat. Living Resour. 2002, 15, 139-144. [CrossRef]\n\nReferences\n\nLinhart, O.; Billard, R.; Kouˇril, J.; Hamáˇcková, J. Artificial insemination and gamete management in European catfish (Silurus glanis L.). Pol. Arch. Hydrobiol. 1997, 44, 9-23.\n\nReferences\n\nBrzuska, E.; Adamek, J. Artificial spawning of European catfish, Silurus glanis L.: Stimulation of ovulation using LHRH-a, Ovaprim and carp pituitary extract. Aquac. Res. 1999, 30, 59-64. [CrossRef]\n\nReferences\n\nLinhart, O.; Billard, R. Spermiation and sperm quality of European catfish (Silurus glanis L.) after GnRH implantation and injection of carp pituitary extracts. J. Appl. Ichthyol. 1994, 10, 182-188. [CrossRef]\n\nReferences\n\nLinhart, O.; Billard, R. Survival of ovulated oocytes and ova in the European catfish (Silurus glanis) after in vivo and in vitro storage or exposure to various solutions. Aquat. Living Resour. 1995, 8, 317-322. [CrossRef]\n\nReferences\n\nGalina, I.; Pronina, A.; Petrushin, B. Techniques for in vivo extraction of gonads of male European catfish (Silurus glanis) for the artificial reproduction. AACL Bioflux 2019, 12, 4.\n\nReferences\n\nBokor, Z.; UrbÃ¡nyi, B.; Horvath, L.; Horvath, Ã. Commercial-scale cryopreservation of wels catfish (Silurus glanis) semen. Aquac. Res. 2009, 41, 1549-1551. [CrossRef]\n\nReferences\n\nProkes, M.; Barus, V.; Penaz, M.; Hamackova, J.; Kouril, J. Larval development and growth of the European Wels (Silurus glanis) under experimental conditions fed natural and pelleted diets. Czech J. Anim. Sci. 1999, 44, 29-37.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00080",
+        "document_10_3390_life13061282_66b4defc341c:00081"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00080",
+          "start": 0,
+          "end": 267
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00081",
+          "start": 0,
+          "end": 638
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSzabó, T.; Radics, F.; Borsos, A.; Urbányi, B. Comparison of the Results from Induced Breeding of European Catfish (Silurus glanis L.) Broodstock Reared in an Intensive System or in Pond Conditions. Turk. J. Fish. Aquat. Sci. 2015, 15, 379-384. [CrossRef]\n\nReferences\n\nindices [59]. Compared to other commonly consumed freshwater fish species, catfish has a significant proportion of polyunsaturated fatty acids (PUFA) and superior sanogenic indices, which suggests that it is of better quality [59]. Based on the results of our study, we recommend the adoption of RAS technology in European catfish aquaculture. The use of a RAS can lead to higher production levels without compromising the nutritional quality or welfare of the fish. Additionally, a RAS can offer a sustainable alternative to a traditional pond rearing system, as it consumes less water and can minimize environmental impacts.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 212,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00082",
+        "document_10_3390_life13061282_66b4defc341c:00083",
+        "document_10_3390_life13061282_66b4defc341c:00084",
+        "document_10_3390_life13061282_66b4defc341c:00085",
+        "document_10_3390_life13061282_66b4defc341c:00086",
+        "document_10_3390_life13061282_66b4defc341c:00087",
+        "document_10_3390_life13061282_66b4defc341c:00088",
+        "document_10_3390_life13061282_66b4defc341c:00089",
+        "document_10_3390_life13061282_66b4defc341c:00090"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00082",
+          "start": 0,
+          "end": 823
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00083",
+          "start": 0,
+          "end": 464
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00084",
+          "start": 0,
+          "end": 68
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00085",
+          "start": 0,
+          "end": 202
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00086",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00087",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00088",
+          "start": 0,
+          "end": 142
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00089",
+          "start": 0,
+          "end": 83
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00090",
+          "start": 0,
+          "end": 219
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nOverall, the results of this study suggest that RAS technology has the potential to increase the yield of Silurus glanis in aquaculture as a sustainable alternative to cultivation in an earthen pond. Additionally, the small and insignificant differences in cooked meat composition and sensory analyses suggest that the fish raised in either system are comparable in terms of nutritional value and taste. Furthermore, the study found no adverse impact on the intestinal microbiota of the fish in either system. However, it is important to note that RAS cultivation is not without challenges, including maintaining water quality parameters within optimal ranges. Overall, this study provides valuable insights into the potential benefits and challenges of RAS technology for the cultivation of Silurus glanis.\n\n5. Conclusions\n\nAuthor Contributions: Conceptualization, C.-A.B. and L.D.; methodology, C.-A.B., L.D., L.-D.M., R.S.B., G.D., E.T.-C., C.M.R. and M.B.; software, R.S.B. and M.B.; resources, C.-A.B., L.D., L.-D.M., R.S.B., G.D., E.T.-C., C.M.R. and M.B.; writing-original draft preparation, C.-A.B., L.D., L.-D.M., R.S.B., G.D., E.T.-C., C.M.R. and M.B.; writing-review and editing, M.B.; All authors have read and agreed to the published version of the manuscript.\n\n5. Conclusions\n\nFunding: This research received no external funding.\n\n5. Conclusions\n\nInstitutional Review Board Statement: The animal study protocol was approved by the Ethics Committee of Alexandru Ioan Cuza University of Iasi Decision C3/04.06.2021 (No. 60, 1.03.2023).\n\n5. Conclusions\n\nInformed Consent Statement: Not applicable.\n\n5. Conclusions\n\nData Availability Statement: All the data that resulted from this study can be found in this paper.\n\n5. Conclusions\n\nAcknowledgments: This study was supported by the Research and Development Station for Aquaculture and Aquatic Ecology in Iasi.\n\n5. Conclusions\n\nConflicts of Interest: The authors declare no conflict of interest.\n\n5. Conclusions\n\nBogut, I.; Bukvic, Z.; Steiner, Z.; Milakovic, Z.; Stevic, I. Influence of linolenic fatty acid additive on Europan sheatfish (Siluris glanis) growth bred in cages. Czech J. Anim. Sci. 1998, 43, 133-137.",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "token_count": 546,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00091",
+        "document_10_3390_life13061282_66b4defc341c:00092",
+        "document_10_3390_life13061282_66b4defc341c:00093",
+        "document_10_3390_life13061282_66b4defc341c:00094",
+        "document_10_3390_life13061282_66b4defc341c:00095",
+        "document_10_3390_life13061282_66b4defc341c:00096",
+        "document_10_3390_life13061282_66b4defc341c:00097",
+        "document_10_3390_life13061282_66b4defc341c:00098"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00091",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00092",
+          "start": 0,
+          "end": 216
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00093",
+          "start": 0,
+          "end": 161
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00094",
+          "start": 0,
+          "end": 249
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00095",
+          "start": 0,
+          "end": 176
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00096",
+          "start": 0,
+          "end": 217
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00097",
+          "start": 0,
+          "end": 245
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00098",
+          "start": 0,
+          "end": 181
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nSiwicki, A.K.; Pozet, F.; Morand, M.; Volatier, C.; Terech-Majewska, E. Effects of iridovirus-like agent on the cell-mediated immunity in sheatfish (Silurus glanis)-An in vitro study. Virus Res. 1999, 63, 115-119. [CrossRef]\n\n5. Conclusions\n\nHallier, A.; Serot, T.; Prost, C. Influence of rearing conditions and feed on the biochemical composition of fillets of the European catfish (Silurus glanis). Food Chem. 2007, 103, 808-815. [CrossRef]\n\n5. Conclusions\n\nFauconneau, B.; Laroche, M. Characteristics of the flesh and quality of products of catfishes. Aquat. Living Resour. 1996, 9, 165-179. [CrossRef]\n\n5. Conclusions\n\nGeri, G.; Poli, B.M.; Gualtieri, M.; Lupi, P.; Parisi, G. Body traits and chemical composition of muscle in the common carp (Cyprinus carpio L.) as influenced by age and rearing environment. Aquaculture 1995, 129, 329-333. [CrossRef]\n\n5. Conclusions\n\nMartin, J.F.; Poli, J.M. Etude des composantes de la qualite' de la chair du silure glane (Silurus glanis L.) 2. Examen sensoriel. Piscic. Fr. 1995, 121, 46-50.\n\n5. Conclusions\n\nSerot, T.; Regost, C.; Prost, C.; Robin, J.; Arzel, J. Effect of dietary lipid sources on odour-active compounds in muscle of turbot (Psetta maxima). J. Sci. Food Agric. 2001, 81, 1339-1346. [CrossRef]\n\n5. Conclusions\n\nEUMOFA-European Market Observatory for Fisheries and Aquaculture Products, Recirculating Aquaculture Systems. Available online: https://www.eumofa.eu/new-eumofa-study-recirculating-aquaculture-systems (accessed on 20 March 2023).\n\n5. Conclusions\n\nEbeling, J.M.; Timmons, M.B. Recirculating Aquaculture Systems. In Aquaculture Production Systems; Tidwell, J., Ed.; John Wiley & Sons, Inc.: Hoboken, NJ, USA, 2012.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 555,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00099",
+        "document_10_3390_life13061282_66b4defc341c:00100",
+        "document_10_3390_life13061282_66b4defc341c:00101",
+        "document_10_3390_life13061282_66b4defc341c:00102",
+        "document_10_3390_life13061282_66b4defc341c:00103",
+        "document_10_3390_life13061282_66b4defc341c:00104",
+        "document_10_3390_life13061282_66b4defc341c:00105",
+        "document_10_3390_life13061282_66b4defc341c:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00099",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00100",
+          "start": 0,
+          "end": 290
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00101",
+          "start": 0,
+          "end": 267
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00102",
+          "start": 0,
+          "end": 188
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00103",
+          "start": 0,
+          "end": 171
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00104",
+          "start": 0,
+          "end": 284
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00105",
+          "start": 0,
+          "end": 201
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00106",
+          "start": 0,
+          "end": 107
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nBi, B.; Yuan, Y.; Zhao, Y.; He, M.; Song, H.; Kong, L.; Gao, Y. Effect of crowding stress on growth performance, the antioxidant system and humoral immunity in hybrid sturgeon. Aquac. Rep. 2023, 28, 101468. [CrossRef]\n\n5. Conclusions\n\nPiazzon, M.C.; Naya-Català, F.; Perera, E.; Palenzuela, O.; Sitjà-Bobadilla, A.; Pérez-Sánchez, J. Genetic selection for growth drives differences in intestinal microbiota composition and parasite disease resistance in gilthead sea bream. Microbiome 2020, 8, 168. [CrossRef]\n\n5. Conclusions\n\nBurducea, M.; Dincheva, I.; Dirvariu, L.; Oprea, E.; Zheljazkov, V.D.; Barbacariu, C.-A. Wheat and Barley Grass Juice Addition to a Plant-Based Feed Improved Growth and Flesh Quality of Common Carp (Cyprinus carpio). Animals 2022, 12, 1046. [CrossRef]\n\n5. Conclusions\n\nPruszyñski, T.; Pistelok, F. Biological and economical evaluation of african and european catfish rearing in water recirculation systems. Arch. Pol. Fish. 1999, 7, 343-352.\n\n5. Conclusions\n\nHamackova, J.; Kouril, P.; Kozak, Z.; Stupka, J. Clove oil as an anaesthetic for different freshwater fish species. Bulg. J. Agric. Sci. 2006, 12, 185-194.\n\n5. Conclusions\n\nBoiangiu, R.S.; Bagci, E.; Dumitru, G.; Hrit,cu, L.; Todiras, cu-Ciornea, E. Promnesic, anxiolytic and antioxidant effects of Glaucosciadium cordifolium (Boiss.) Burtt & Davis essential oil in a zebrafish model of cognitive impairment. Plants 2023, 12, 784. [CrossRef]\n\n5. Conclusions\n\nBradford, M.M. A rapid and sensitive for the quantitation of microgram quantities of protein utilizing the principle of protein-dye binding. Anal. Biochem. 1976, 72, 248-254. [CrossRef]\n\n5. Conclusions\n\nAvailable online: https://www.fao.org/3/v7180e/V7180E0j.htm (accessed on 28 February 2023).",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 562,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00107",
+        "document_10_3390_life13061282_66b4defc341c:00108",
+        "document_10_3390_life13061282_66b4defc341c:00109",
+        "document_10_3390_life13061282_66b4defc341c:00110",
+        "document_10_3390_life13061282_66b4defc341c:00111",
+        "document_10_3390_life13061282_66b4defc341c:00112"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00107",
+          "start": 0,
+          "end": 279
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00108",
+          "start": 0,
+          "end": 288
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00109",
+          "start": 0,
+          "end": 171
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00110",
+          "start": 0,
+          "end": 264
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00111",
+          "start": 0,
+          "end": 313
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00112",
+          "start": 0,
+          "end": 287
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nLazar, M.; Miron, L.; Gostin, I.; Rîmbu, C.; Lazar, R.; Guguianu, E. Investigations in associated protozoa-bacterial infections of cyprinids from a fish farm situated on the Jijia river in N-E of Romania. Arq. Bras. Med. Vet. Zootec. 2014, 66, 688-696. [CrossRef]\n\n5. Conclusions\n\nBarbacariu, C.-A.; Rimbu, C.M.; Dirvariu, L.; Burducea, M.; Boiangiu, R.S.; Todirascu-Ciornea, E.; Dumitru, G. Evaluation of DDGS as a Low-Cost Feed Ingredient for Common Carp (Cyprinus carpio Linneus) Cultivated in a Semi-Intensive System. Life 2022, 12, 1609. [CrossRef]\n\n5. Conclusions\n\nMongirdas, V.; Kusta, A. Oxygen mass balance in a recirculation aquaculture system for raising European Wels (Silurus glanis L.). Ekologija 2006, 4, 58-64.\n\n5. Conclusions\n\nZdenek, A.; Grecu, I.; Metaxa, I.; Sabarich, L.; Blancheton, J.P. Processing traits of European catfish (Silurus glanis Linnaeus, 1758) from outdoor flow-through and indoor recycling aquaculture units. J. Appl. Ichthyol. 2015, 31, 38-44. [CrossRef]\n\n5. Conclusions\n\nDokuchaeva, S.I. Technology of European catfish (Silurus glanis L.) cultivation in pond fish farms of the Republic of Belarus. Vestsi Natsyyanal'naj akadehmii navuk Belarusi. Seryya agrarnykh navuk (Belarus). Proceedings of the National Academy of Sciences of Belarus. Agrar. Ser. 2006, 2, 99-105.\n\n5. Conclusions\n\nJankowska, B.; Zakes', Z.; Zmijewski, T.; Ulikowski, D.; Kowalska, A. Slaughter value and flesh characteristics of European catfish (Silurus glanis) fed natural and formulated feed under different rearing conditions. Eur. Food Res. Technol. 2007, 224, 453-459. [CrossRef]",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 536,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00113",
+        "document_10_3390_life13061282_66b4defc341c:00114",
+        "document_10_3390_life13061282_66b4defc341c:00115",
+        "document_10_3390_life13061282_66b4defc341c:00116",
+        "document_10_3390_life13061282_66b4defc341c:00117",
+        "document_10_3390_life13061282_66b4defc341c:00118",
+        "document_10_3390_life13061282_66b4defc341c:00119"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00113",
+          "start": 0,
+          "end": 269
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00114",
+          "start": 0,
+          "end": 148
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00115",
+          "start": 0,
+          "end": 331
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00116",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00117",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00118",
+          "start": 0,
+          "end": 233
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00119",
+          "start": 0,
+          "end": 295
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nRastiannasab, A.; Afsharmanesh, S.; Rahimi, R.; Sharifian, I. Alternations in the liver enzymatic activity of Common carp, Cyprinus carpio in response to parasites, Dactylogyrus spp. and Gyrodactylus spp. J. Parasit. Dis. 2016, 40, 1146-1149. [CrossRef]\n\n5. Conclusions\n\nHastuti, S.; Subandiyono, S.; Windarto, S. Blood performance of jaundice catfish Clarias gariepinus. AACL Bioflux 2019, 12, 480-489.\n\n5. Conclusions\n\nRojas, V.; Morales-Lange, B.; Avendaño-Herrera, R.; Poblete-Morales, M.; Tapia-Cammas, D.; Guzmán, F.; Marshall, S.H.; Mercado, L. Detection of muscle-specific creatine kinase expression as physiological indicator for Atlantic salmon (Salmo salar L.) skeletal muscle damage. Aquaculture 2018, 496, 66-72. [CrossRef]\n\n5. Conclusions\n\nDocan, A.; Cristea, V.; Grecu, I.; Dediu, L. Haematological response of the European catfish, Silurus glanis reared at different densities in \"flow-through\" production system. Arch. Zootech. 2010, 13, 63-70.\n\n5. Conclusions\n\nRen, Q.; Wang, X.; Li, W.; Wei, Y.; An, D. Research of dissolved oxygen prediction in recirculating aquaculture systems based on deep belief network. Aquac. Eng. 2020, 90, 102085. [CrossRef]\n\n5. Conclusions\n\nKhater, E.S.; Bahnasawy, A.; El-Ghobashy, H.; Shaban, Y.; Elsheikh, F.; El-Reheem, S.A.; Aboegela, M. Mathematical model for predicting oxygen concentration in tilapia fish farms. Sci. Rep. 2021, 11, 24130. [CrossRef]\n\n5. Conclusions\n\nBayir, A.; Necdet Sirkecioglu, A.; Bayir, M.; Haliloglu, H.I.; Aksakal, E.; Günes, M.; Aras, N.M. Influence of season on antioxidant defense systems of Silurus glanis Linnaeus (Siluridae) and Barbus capito capito Güldenstädt (Cyprinidae). Fresenius Environ. Bull. 2011, 20, 3-11.",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 583,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00120",
+        "document_10_3390_life13061282_66b4defc341c:00121",
+        "document_10_3390_life13061282_66b4defc341c:00122",
+        "document_10_3390_life13061282_66b4defc341c:00123",
+        "document_10_3390_life13061282_66b4defc341c:00124",
+        "document_10_3390_life13061282_66b4defc341c:00125",
+        "document_10_3390_life13061282_66b4defc341c:00126"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00120",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00121",
+          "start": 0,
+          "end": 274
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00122",
+          "start": 0,
+          "end": 262
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00123",
+          "start": 0,
+          "end": 122
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00124",
+          "start": 0,
+          "end": 239
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00125",
+          "start": 0,
+          "end": 198
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00126",
+          "start": 0,
+          "end": 305
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nArtenie, M.A.; Olteanu, Z.; Oprică, L.; Bălan, M. Researches on the activity of oxidoreductases from tissues sampled in different stages of development at Silurus glanis. Lucr. ¸Stiin¸t. Ser. Zooteh. 2010, 54, 228-232.\n\n5. Conclusions\n\nObirikorang, K.A.; Acheampong, J.N.; Duodu, C.P.; Skov, P.V. Growth, metabolism and respiration in Nile tilapia (Oreochromis niloticus) exposed to chronic or periodic hypoxia. Comp. Biochem. Physiol. Part A Mol. Integr. Physiol. 2020, 248, 110768. [CrossRef]\n\n5. Conclusions\n\nRegoli, F.; Gorbi, S.; Frenzilli, G.; Nigro, M.; Corsi, I.; Focardi, S.; Winston, G.W. Oxidative stress in ecotoxicology: From the analysis of individual antioxidants to a more integrated approach. Mar. Environ. Res. 2002, 54, 419-423. [CrossRef]\n\n5. Conclusions\n\nChowdhury, S.; Saikia, S.K. Oxidative Stress in Fish: A Review. J. Sci. Res. 2020, 12, 145-160. [CrossRef]\n\n5. Conclusions\n\nFatima, M.; Ahmad, Y.; Sazeed, Z.; Athar, M.; Raisuddin, S. Pollutant-induced over-activation of phagocytes is concomitantly associated with peroxidative damage in fish tissues. Aquat. Toxicol. 2000, 49, 243-250. [CrossRef]\n\n5. Conclusions\n\nBirnie-Gauvin, K.; Costantini, D.; Cooke, S.J.; Willmore, W.G. A comparative and evolutionary approach to oxidative stress in fish: A review. Fish Fish. 2017, 18, 928-942. [CrossRef]\n\n5. Conclusions\n\nRueda-Jasso, R.; Conceic, L.E.C.; Dias, J.; De Coen, W.; Gomes, E.; Rees, J.F.; Soares, F.; Dinis, M.T.; Sorgeloos, P. Effect of dietary nonprotein energy levels on condition and oxidative status of Senegalese sole (Solea senegalensis) juveniles. Aquaculture 2004, 231, 417-433. [CrossRef]",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 570,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00127",
+        "document_10_3390_life13061282_66b4defc341c:00128",
+        "document_10_3390_life13061282_66b4defc341c:00129",
+        "document_10_3390_life13061282_66b4defc341c:00130",
+        "document_10_3390_life13061282_66b4defc341c:00131",
+        "document_10_3390_life13061282_66b4defc341c:00132",
+        "document_10_3390_life13061282_66b4defc341c:00133"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00127",
+          "start": 0,
+          "end": 279
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00128",
+          "start": 0,
+          "end": 304
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00129",
+          "start": 0,
+          "end": 211
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00130",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00131",
+          "start": 0,
+          "end": 157
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00132",
+          "start": 0,
+          "end": 167
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00133",
+          "start": 0,
+          "end": 233
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nHoseinifar, S.H.; Yousefi, S.; Van Doan, H.; Ashouri, G.; Gioacchini, G.; Maradonna, F.; Carnevali, O. Oxidative Stress and Antioxidant Defense in Fish: The Implications of Probiotic, Prebiotic, and Synbiotics. Rev. Fish. Sci. Aquac. 2021, 29, 198-217. [CrossRef]\n\n5. Conclusions\n\nLi, M.; Kong, Y.; Wu, X.; Guo, G.; Sun, L.; Lai, Y.; Zhang, J.; Niu, X.; Wang, G. Effects of dietary curcumin on growth performance, lipopolysaccharide-induced immune responses, oxidative stress and cell apoptosis in snakehead fish (Channa argus). Aquac. Rep. 2022, 22, 100981. [CrossRef]\n\n5. Conclusions\n\nEFSA. \"Clostridium spp. in foodstuffs\"-Opinion of the Scientific Panel on Biological Hazards on the request from the Commission related to Clostridium spp. in foodstuffs. EFSA J. 2005, 199, 1-65.\n\n5. Conclusions\n\nRobles, S.; Rodrigues, J.; Granados, I.; Guerrero, M.C. Sulphite-reducing clostridia in the sediment of a high mountain lake (Laguna Grands, Gredos, Spain) as indicators of fecal pollution. Internat. Microbiol. 2000, 3, 187-191.\n\n5. Conclusions\n\nCouncil Directive 98/83/EC of 3 November 1998 on the Quality of Water Intended for Human Consumption; EU Directives: Brussels, Belgium, 1998.\n\n5. Conclusions\n\nISO 14189:2013; Water Quality-Enumeration of Clostridium perfringens-Method Using Membrane Filtration (ISO 14189:2013). ISO: Geneva, Switzerland, 2013.\n\n5. Conclusions\n\nISO 9308-1:2014; Water Quality-Enumeration of Escherichia coli and Coliform Bacteria-Part 1: Membrane filtration Method for Waters with Low Bacterial Background Flora (ISO 9308-1:2014). ISO: Geneva, Switzerland, 2014.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 514,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3390_life13061282_66b4defc341c:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_3390_life13061282_66b4defc341c:00134",
+        "document_10_3390_life13061282_66b4defc341c:00135",
+        "document_10_3390_life13061282_66b4defc341c:00136",
+        "document_10_3390_life13061282_66b4defc341c:00137",
+        "document_10_3390_life13061282_66b4defc341c:00138",
+        "document_10_3390_life13061282_66b4defc341c:00139"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00134",
+          "start": 0,
+          "end": 342
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00135",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00136",
+          "start": 0,
+          "end": 234
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00137",
+          "start": 0,
+          "end": 253
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00138",
+          "start": 0,
+          "end": 207
+        },
+        {
+          "source_chunk_id": "document_10_3390_life13061282_66b4defc341c:00139",
+          "start": 0,
+          "end": 385
+        }
+      ],
+      "section_path": [
+        "5. Conclusions"
+      ],
+      "type": "text",
+      "text": "5. Conclusions\n\nFrick, C.; Vierheilig, J.; Linke, R.; Savio, D.; Zornig, H.; Antensteiner, R.; Baumgartner, C.; Bucher, C.; Blaschke, A.P.; Derx, J.; et al. Poikilothermic animals as a previouslyunrecognized source of fecal indicator bacteriain a backwater ecosystem of a large river. Appl. Environ. Microbiol. 2018, 84, e00715-18. [CrossRef]\n\n5. Conclusions\n\nZhang, P. Influence of Foods and Nutrition on the Gut Microbiome and Implications for Intestinal Health. Int. J. Mol. Sci. 2002, 23, 9588. [CrossRef]\n\n5. Conclusions\n\nAbdul Razak, S.; Bauman, J.M.; Marsh, T.L.; Scribner, K.T. Changes in Lake Sturgeon Gut Microbiomes Relative to Founding Origin and in Response to Chemotherapeutant Treatments. Microorganisms 2022, 10, 1005. [CrossRef]\n\n5. Conclusions\n\nAcosta, M.; Quiroz, E.; Tovar-Ramírez, D.; Roberto, V.P.; Dias, J.; Gavaia, P.J.; Fernández, I. Fish Microbiome Modulation and Convenient Storage of Aquafeeds when Supplemented with Vitamin K1. Animals 2022, 12, 3248. [CrossRef] [PubMed]\n\n5. Conclusions\n\nSimeanu, C.; Măgdici, E.; Păsărin, B.; Avarvarei, B.-V.; Simeanu, D. Quantitative and Qualitative Assessment of European Catfish (Silurus glanis) Flesh. Agriculture 2022, 12, 2144. [CrossRef]\n\n5. Conclusions\n\nDisclaimer/Publisher's Note: The statements, opinions and data contained in all publications are solely those of the individual author(s) and contributor(s) and not of MDPI and/or the editor(s). MDPI and/or the editor(s) disclaim responsibility for any injury to people or property resulting from any ideas, methods, instructions or products referred to in the content.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 490,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

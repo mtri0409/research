@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1038_s41598-020-77580-3.pdf",
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-020-77580-3",
+  "title": "Genomic selection for white spot syndrome virus resistance in whiteleg shrimp boosts survival under an experimental challenge test.",
+  "keywords": "shrimp",
+  "authors": "Lillehammer M; Bangera R; Salazar M; Vela S; Erazo EC; Suarez A; Cock J; Rye M; Robinson NA",
+  "year": 2020,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 16,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1038_s41598_020_77580_3_bccc568ee904",
+  "pdf_sha256": "b225a5a3ed082b253078bdc7da35f257e3f44563285963ea0e1a7dc5446087a5",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "756cb5ad23ef935bd34b4569aa3ff92e7ea8f200f3ffa7d0dea3e2dbcddefff2"
+}

@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1088_1755-1315_1500_1_012074.pdf",
+  "journal": "IOP Conference Series Earth and Environmental Science",
+  "doi": "10.1088/1755-1315/1500/1/012074",
+  "title": "Acclimated chitosan for inorganic nitrogen removal in recirculating aquaculture system for Penaeus vannamei cultivation",
+  "keywords": "chitosan",
+  "authors": "Penpicha Satanwat; Tharin Boonprasertsakul; Patchari Yocawibun; Parichat Chumtong; Paveena Tapaneeyaworawong; Sorawit Powtongsook; Rapeepun Vanichviriyakit",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 26,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1088_1755_1315_1500_1_012074_ce7e7b22f715",
+  "pdf_sha256": "7cf1fe3a44d51b7e013a0347ed9e98d1bef49b13deb7762dea5c2b6bdafd21f8",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "ba2fc223de6c396223f270ef1b5a9d483363bb06657d6176250e2a89e1dbd602"
+}

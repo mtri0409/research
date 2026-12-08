@@ -1,0 +1,56 @@
+{
+  "source_pdf": "10.1007_s10499-023-01136-1.pdf",
+  "journal": "Aquaculture International",
+  "doi": "10.1007/s10499-023-01136-1",
+  "title": "The effects of Bacillus species probiotics (Bacillus subtilis and B. licheniformis) on the water quality, immune responses, and resistance of whiteleg shrimp (Litopenaeus vannamei) against Fusarium solani infection",
+  "keywords": "marine-derived lipids",
+  "authors": "Mohamed N. Monier; Hoda Kabary; Amal Elfeky; Saadea Saadony; Nadia N. B. Abd El-Hamed; Moaheda E. H. Eissa; El‐Sayed Hemdan Eissa",
+  "year": 2023,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 39,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+  "pdf_sha256": "91b172e0e8700612cb55aba99aa2b90226f00844a0925034389837c1e7923ece",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [
+    8,
+    10
+  ],
+  "chunks_sha256": "6ba3184c00235ca1f0bb37f187f3b7f28aa8a719ae6eb31d80a5c75e671936ae"
+}

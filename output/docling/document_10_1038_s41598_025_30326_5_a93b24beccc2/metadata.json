@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1038_s41598-025-30326-5.pdf",
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-025-30326-5",
+  "title": "An insight into comparative sex based proteomic profiling of Hilsa Tenualosa ilisha towards domestication and aquaculture.",
+  "keywords": "aquaculture",
+  "authors": "Chakraborty H; Chakraborty HJ; Das BK; Maity J",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 12,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1038_s41598_025_30326_5_a93b24beccc2",
+  "pdf_sha256": "648cf101a50c2c2606547d307790c71b81ebe610e5fbf17ebed476d8723ee188",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "730f3b1a79701881d958fe297a4d9de675ebc808af700480b42db52ec27c30a4"
+}

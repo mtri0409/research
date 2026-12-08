@@ -1,0 +1,2465 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_33263_briac116_1480914824_5489fe2fbd81",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "baf44aee1a2a5239de3d7690cc54fdd1b2655275e2093a06a3bc248aae309afd",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00001",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00002",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00003",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00004"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00001",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00002",
+          "start": 0,
+          "end": 297
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00003",
+          "start": 0,
+          "end": 154
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00004",
+          "start": 0,
+          "end": 141
+        }
+      ],
+      "section_path": [
+        "Optimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate"
+      ],
+      "type": "text",
+      "text": "Optimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate\n\nChee Kuan Ooi 1 , Nazaitulshila Rasit 1,* , Wan Rafizah Wan Abdullah 1\n\nOptimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate\n\n1 Faculty of Ocean Engineering Technology and Informatics, Universiti Malaysia Terengganu; 9w2ckq@gmail.com (C.K.O.); nazaitulshila@umt.edu.my (N.R.); wanrafizah@umt.edu.my (W.R.W.A.);\n\nOptimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate\n\nCorrespondence: nazaitulshila@umt.edu.my;\n\nOptimization of Protease from Aspergillus Niger under Solid-State Fermentation Utilizing Shrimp Shell Substrate\n\nScopus Author ID 56516956900",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 212,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00005"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00005",
+          "start": 0,
+          "end": 911
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00005",
+          "start": 911,
+          "end": 1398
+        }
+      ],
+      "section_path": [
+        "Received: 10.02.2021; Revised: 9.03.2021; Accepted: 14.03.2021; Published: 31.03.2021"
+      ],
+      "type": "text",
+      "text": "Received: 10.02.2021; Revised: 9.03.2021; Accepted: 14.03.2021; Published: 31.03.2021\n\nAbstract: Proteases, also known as proteinases or proteolytic enzymes, belong to a group of hydrolases. It can be applied in numerous fields and industries. Solid-state fermentation (SSF) is recognized as an effective method to produce protease. The ultimate aim of this study is to optimize the production of protease from Aspergillus niger under solid-state fermentation (SSF) by utilizing shrimp shell powder as a solid substrate. It was found that the produced protease from SSF was slightly alkaline. The correlation between factors operating parameters (incubation temperature, inoculum size, moisture content) for enzyme production is analyzed using statistical software, Minitab 16. A 2 3 full factorial experimental design was employed, and the enzyme produced was optimized by the method of desirability function. The optimal conditions for protease production of 3.7 U/mg were 35 °C of incubation temperature, 60% of initial moisture content, and 1.0 inoculum size. It is concluded that SSF protease was successfully produced from Aspergillus niger by utilizing shrimp waste as substrate. Through optimization study, moisture content, the interaction between incubation temperature and moisture content, interaction between moisture content and inoculum size significantly impact protease production.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 306,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00006"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00006",
+          "start": 0,
+          "end": 298
+        }
+      ],
+      "section_path": [
+        "Keywords: protease; Aspergillus niger; shrimp shell; solid-state fermentation; optimization."
+      ],
+      "type": "text",
+      "text": "Keywords: protease; Aspergillus niger; shrimp shell; solid-state fermentation; optimization.\n\n© 2021 by the authors. This article is an open-access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license (https://creativecommons.org/licenses/by/4.0/).",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 65,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00007",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00008"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00007",
+          "start": 0,
+          "end": 723
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00008",
+          "start": 0,
+          "end": 520
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nProteases, also known as proteinases or proteolytic enzymes, belong to a group of hydrolases. It acts as a catalyst in the hydrolysis of protein to polypeptides and oligopeptides to amino acids [1-3]. Proteases account for approximately 60% of the whole industrial enzyme market and have wide-ranging applications in numerous fields and industries, including leather, detergent, food processing, textile, analytical, pharmaceutical, diagnostic, commercial, and waste treatment. Proteases can perform hydrolyzation of insoluble protein in the waste stream, while solubilization of meat and fish remains. Besides, protease utilization in wastewater treatment systems also improves sludge dewatering [1, 4-7].\n\n1. Introduction\n\nProteases can be produced from different sources, such as fungi, plants, animals, and microorganisms, by submerged or solid-state fermentation. A microbe is commonly used to produce proteases due to its feasibility in genetic manipulation, rapid growth rate, and wide biochemical diversity. Fungal species like Aspergillus, Penicillium, and Rhizopus are also generally used for proteases production as they are considered safe. Aspergillus niger is one of the main sources of fungal proteases [2, 8-10].",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 272,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00009",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00010",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00009",
+          "start": 0,
+          "end": 715
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00010",
+          "start": 0,
+          "end": 675
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00011",
+          "start": 0,
+          "end": 919
+        }
+      ],
+      "section_path": [
+        "1.1. Research background."
+      ],
+      "type": "text",
+      "text": "1.1. Research background.\n\nSolid-state fermentation (SSF) is a fermentation process involving a solid matrix with a very low amount or without free water; however, there must be a sufficient amount of moisture in the substrate to support the metabolism and growth of microorganisms [11-13]. The solid matrix mentioned could be the source of nutrients or carbon utilized by the microorganisms to support the development, growth, and metabolic activities [14, 15]. Microorganisms excrete the required enzymes during SSF for the degradation of the substrate molecules [14]. The solid substrate and microorganisms' nature is the important parameter that influences the production yield and affects the SSF process [16].\n\n1.1. Research background.\n\nFilamentous fungi are regarded as the most appropriate microorganisms for SSF. Fungi such as Aspergillus niger, Fusarium culmorum, and Penicillium can excrete significant amounts of enzymes and metabolites through SSF as this technique can stimulate their natural habitat. There are approximately 60% of commercially available enzymes produced from fungi. Yeasts are also suitable for SSF. Filamentous fungi and yeasts are able to grow in an environment with low water activity. Some species of bacteria, such as Bacillus thuringiensis, Pseudomonas sp., and Bacillus subtilis, have also been employed to produce the enzyme through SSF [12, 13, 17].\n\n1.1. Research background.\n\nPractically all the fermentation processes were based on the concepts and theory of SSF as it played a very important role for humankind, mainly for food and beverages, both in western and eastern countries. In recent decades, SSF employing microorganisms for the production of biomolecules and has been applied in various industries and sectors, including textile, pharmaceutical, food, biochemical and bioenergy, and others [11, 13, 18]. SSF can be utilized and applied in a controlled way to produce value-added products, for example, enzymes [12]. Solid-state fermentation (SSF) has been claimed to have more significant advantages in enzyme production. It requires lower energy consumption and produces lesser wastewater. Furthermore, enzyme productions through SSF are less subjected to the effects of the pH of media and temperature and inhibition inhibition by the substrate [11, 18].",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 473,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00012",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00013",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00012",
+          "start": 0,
+          "end": 758
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00012",
+          "start": 758,
+          "end": 1267
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00013",
+          "start": 0,
+          "end": 201
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00014",
+          "start": 0,
+          "end": 892
+        }
+      ],
+      "section_path": [
+        "1.2. Problem statement."
+      ],
+      "type": "text",
+      "text": "1.2. Problem statement.\n\nIt is vital to select suitable substrates for the production of enzymes under SSF. An appropriate solid material should be able to supply all the essential nutrients for the growth of microorganisms. Solid substrates also act as anchorage and physical support for the microbial cells. Lignin, starch, fibers, pectin, cellulose, and hemicellulose are the fundamental structure of solid substrates. These structures define the substrates' properties and characteristics and play the carbon and energy source's role for microorganisms' growth [11, 17-19]. Agroindustrial residues and shrimp by-products have been introduced as solid substrates to produce microbial extracellular enzymes as they are cheap and have low commercial value. These waste are available abundantly and can cause environmental problems if they are disposed of to the environment without any treatment [18, 20]. Agro-industrial residues [21], soybean hull [22], and okara [23] have been utilized for protease production by previous researchers. Bioconversion of these residues into commercially valuable products provides a considerable economic bonus, reduces the quantity of solid waste, and encourages environmentally-friendly agro-industrial waste management [18, 19].\n\n1.2. Problem statement.\n\nShrimp belongs to the family of Crustacea. It is one of the most favored harvests among crustaceans. Shrimp catches marked a new record in 2017 and 2018 at over 336,000 tonnes.\n\n1.2. Problem statement.\n\nSince 2005, global shrimp catches increase annually and have been stable since 2012 at 3.5 million tonnes, with Asia marked the most significant volume in shrimp fishing. Shrimp shells are an important group of by-products. It was categorized as a slow natural degradation rate of shells produced in high volumes due to the increased processing and production [24, 25]. Nonedible parts of shrimp processing bio-wastes, including the shell, head and tail portions, occupy about 50-70% of the raw material's total volume. These bio-wastes are being generated tremendously due to the high demand for shrimp products. It has been reported that around 6-8 million tonnes of crustacean waste are generated annually. Severe environmental problems and impacts have arisen as a result of the continuous disposal of shrimp waste into the shore and coastal environment [26, 27].",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "token_count": 492,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00015"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00015",
+          "start": 0,
+          "end": 725
+        }
+      ],
+      "section_path": [
+        "1.2. Problem statement."
+      ],
+      "type": "text",
+      "text": "1.2. Problem statement.\n\nMost of the shrimp wastes are discarded at will. According to the current level of awareness of society on the negative impact of pollution, shrimp waste can be utilized as a fermentation media and the production of high value-added and economically useful products. In the meantime, shrimp bio-waste utilization also plays a vital role in conserving and preserving a clean environment [20, 26, 28]. In the present study, enzymes are produced using shrimp shell powder as solid substrate under SSF. SSF is believed to possess several advantages over submerged fermentation (SmF), such as higher enzyme production, higher product stability, lower demand on sterility, and lower protein breakdown [12].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 142,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00016",
+          "start": 0,
+          "end": 490
+        }
+      ],
+      "section_path": [
+        "2.1. Microorganism and inoculum preparation."
+      ],
+      "type": "text",
+      "text": "2.1. Microorganism and inoculum preparation.\n\nThe fungus Aspergillus niger used in this study was isolated from the effluent of a domestic wastewater treatment plant in Universiti Malaysia Terengganu (UMT) [29]. The inoculums were inoculated in potato dextrose agar (PDA) media in a Petri dish at 30 °C for 4 days. Then, it was diluted with 500 ml of distilled water. The spore suspension was stored in the chiller at 4 °C [30]. The inoculum size was calculated using Neubauer Chamber [31].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 129,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00017",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00017",
+          "start": 0,
+          "end": 652
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00018",
+          "start": 0,
+          "end": 382
+        }
+      ],
+      "section_path": [
+        "2.2. Preparation and characterization of shrimp shell substrate."
+      ],
+      "type": "text",
+      "text": "2.2. Preparation and characterization of shrimp shell substrate.\n\nUnwanted shrimp shells were collected from a local seafood restaurant named Ocean Restaurant. Shrimp shells were removed as only the shrimp's flesh is needed to prepare dishes for this restaurant. The shrimp shells were then sent to the laboratory in an icebox. The shells were washed to remove dirt, sand, and soil from them. The washed shells were then dried in the oven at 55 °C for 12 hours. The shells were then milled into powder form with a disk mill with a sieve size of 1.2 mm. The shrimp shell powder was applied as the substrate for this study without any pre-treatment [20].\n\n2.2. Preparation and characterization of shrimp shell substrate.\n\nFTIR was conducted using IRTracer-100 Fourier Transform Infrared Spectrophotometer to characterize the sample powder. KBr pellets were prepared by mixing the sample powder with potassium bromide (KBr) with the ratio of 1:10 and compressed into salt discs for scanning in the 400 - 4000 cm -1 spectral range [32, 33].",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 227,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00019",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00019",
+          "start": 0,
+          "end": 321
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00020",
+          "start": 0,
+          "end": 460
+        }
+      ],
+      "section_path": [
+        "2.3. Enzyme production under solid-state fermentation."
+      ],
+      "type": "text",
+      "text": "2.3. Enzyme production under solid-state fermentation.\n\nThe enzyme was produced using the SSF technique. 5 gram of substrate powder was moistened with 5.5 ml of water in a conical flask and was autoclaved for 30 minutes at 15 psi pressure. The substrate medium was inoculated with 2 ml of Aspergillus niger inoculum [20].\n\n2.3. Enzyme production under solid-state fermentation.\n\nIt was then incubated in an incubator at 30 °C for 120 hours [17]. After incubation, 50 ml of water was added, and the content was shaken at a rotary shaker at 150 rpm for 30 minutes at room temperature. The solution was then filtered through Whatman filter paper, and the supernatant was collected. It was centrifuged at 4,400 rpm at 4 °C for 20 minutes. The supernatant was used for enzyme assays [20].",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 202,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00021",
+          "start": 0,
+          "end": 171
+        }
+      ],
+      "section_path": [
+        "2.4. Characterization of the enzyme."
+      ],
+      "type": "text",
+      "text": "2.4. Characterization of the enzyme.\n\nThe protease activity of the enzyme produced was analyzed. In addition, the pH of the enzyme was also determined by using a pH meter.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 38,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00022",
+          "start": 0,
+          "end": 727
+        }
+      ],
+      "section_path": [
+        "2.4.1. Protease assay."
+      ],
+      "type": "text",
+      "text": "2.4.1. Protease assay.\n\nProtease activity was determined using the Casein Digestion Unit (CDU) Analytical Method [33], which is also named Spectrophotometric Stop Rate Determination. Casein was used as the substrate. Both test and blank conical flasks were added with 3 ml of Casein, and only the test conical flask was added with 0.5 ml of the enzyme. They were incubated for 10 minutes at 30 °C in the water bath. Both flasks were then added with 3.2 ml of TCA, and 0.5 ml of distilled water was added into a blank conical flask. Incubation was done for 20 minutes at 37 °C. The samples were centrifuged at 4 rpm for 15 minutes. The absorbance values of the prepared samples were measured using a spectrophotometer at 275 nm.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 194,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00023",
+          "start": 0,
+          "end": 262
+        }
+      ],
+      "section_path": [
+        "2.4.1. Protease assay."
+      ],
+      "type": "formula",
+      "text": "2.4.1. Protease assay.\n\n$$\nP r o t e a s e \\ a c t i v i t y = \\frac { ( \\ A b s { o r b a n c e \\ v a l u e \\ o f } ) \\left ( t e s t { - b l a n k } \\right ) ( 6 7 ) ( D i l u t i o n \\ f a c t o r ) } { 1 0 ( 1 . 3 4 ) ( v o l u m e \\ o f \\ e n z y m e ) }\n$$",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 133,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00024",
+          "start": 0,
+          "end": 758
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "text",
+      "text": "2.5. Optimization of enzyme production.\n\nIn this present study, a 2 3 full factorial experimental design (3 represents the number of factors, 2 represents the number of levels) was employed using the statistical software Minitab 16 to study the interactions between the factors and their effects on the response. These three factors are incubation temperature, moisture content, and inoculum size. Each factor was studied at two levels: low level and high level, coded as -1 and +1, respectively, as shown in Table 1. Solid-state fermentation was conducted at 25 °C and 35 °C. The moisture content of the solid substrate was adjusted to 40% and 60%. The inoculum size of Aspergillus niger was measured according to the Petri dish's number, which was 1 and 9.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 174,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00025"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00025",
+          "start": 0,
+          "end": 755
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "table",
+      "text": "2.5. Optimization of enzyme production.\n\nTable 1. Values and levels of the factors in the 2 3 factorial experimental design.\n\n| Factors                     | Coded Symbol   |   Values of Coded Levels - Low (-1) |   Values of Coded Levels - High (+1) |\n|-----------------------------|----------------|-------------------------------------|--------------------------------------|\n| Incubation Temperature (°C) | X1             |                                  25 |                                   35 |\n| Moisture Content (%)        | X2             |                                  40 |                                   60 |\n| Inoculum Size (Petri dish)  | X3             |                                   1 |                                    9 |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 139,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0014",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0016",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00026",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00026",
+          "start": 0,
+          "end": 222
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00027",
+          "start": 0,
+          "end": 162
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "text",
+      "text": "2.5. Optimization of enzyme production.\n\nThe software suggested a total of 24 experiment runs for data collection and analysis. Table 2 illustrates the factors and the levels for the experiments with real and coded values.\n\n2.5. Optimization of enzyme production.\n\nThe polynomial equation based on the first-order model for this experimental design with three factors is given as below:",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 73,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0019"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0019"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00028",
+          "start": 0,
+          "end": 274
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "formula",
+      "text": "2.5. Optimization of enzyme production.\n\n$$\nY = a _ { 0 } + a _ { 1 } X _ { 1 } + a _ { 2 } X _ { 2 } + a _ { 3 } X _ { 3 } + a _ { 1 2 } X _ { 1 } X _ { 2 } + a _ { 1 3 } X _ { 1 } X _ { 3 } + a _ { 2 3 } X _ { 2 } X _ { 3 } + a _ { 1 2 3 } X _ { 1 } X _ { 2 } X _ { 3 }\n$$",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 151,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00029",
+          "start": 0,
+          "end": 556
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "text",
+      "text": "2.5. Optimization of enzyme production.\n\nwhere Y is the experimental response, which represents the enzyme yield. X1, X2, and X3 are the coded variables shown in Table 1 corresponding to incubation temperature, moisture content, and inoculum size, respectively. X1X2, X1X3, X2X3, and X1X2X3 indicate the interactions between the factors. The coefficient a0 implies the average value of the enzyme yield from the total experiment runs, a1, a2, and a3 show the linear coefficients while a12, a13, a23, and a123 represent the interaction coefficient [34, 35].",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "token_count": 139,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0019"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0015"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00030",
+          "start": 0,
+          "end": 3812
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "table",
+      "text": "2.5. Optimization of enzyme production.\n\nTable 2. Design matrix of 2 3 full factorial designs in real and coded values.\n\n|   Experiment number |   Factors - Incubation Temperature (°C) |   Factors - Moisture Content (%) |   Factors - Inoculum Size (Petri dish) |\n|---------------------|-----------------------------------------|----------------------------------|----------------------------------------|\n|                   1 |                                      35 |                               60 |                                      9 |\n|                   2 |                                      35 |                               60 |                                      9 |\n|                   3 |                                      25 |                               40 |                                      1 |\n|                   4 |                                      25 |                               60 |                                      1 |\n|                   5 |                                      35 |                               40 |                                      1 |\n|                   6 |                                      35 |                               40 |                                      9 |\n|                   7 |                                      25 |                               60 |                                      1 |\n|                   8 |                                      35 |                               40 |                                      1 |\n|                   9 |                                      35 |                               40 |                                      9 |\n|                  10 |                                      35 |                               40 |                                      1 |\n|                  11 |                                      35 |                               60 |                                      1 |\n|                  12 |                                      35 |                               40 |                                      9 |\n|                  13 |                                      25 |                               60 |                                      1 |\n|                  14 |                                      35 |                               60 |                                      1 |\n|                  15 |                                      35 |                               60 |                                      9 |\n|                  16 |                                      25 |                               40 |                                      9 |\n|                  17 |                                      25 |                               60 |                                      9 |\n|                  18 |                                      25 |                               40 |                                      1 |\n|                  19 |                                      25 |                               60 |                                      9 |\n|                  20 |                                      35 |                               60 |                                      1 |\n|                  21 |                                      25 |                               40 |                                      9 |\n|                  22 |                                      25 |                               60 |                                      9 |\n|                  23 |                                      25 |                               40 |                                      1 |\n|                  24 |                                      25 |                               40 |                                      9 |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 488,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0016",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0018",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0020"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00031",
+          "start": 0,
+          "end": 141
+        }
+      ],
+      "section_path": [
+        "2.5. Optimization of enzyme production."
+      ],
+      "type": "text",
+      "text": "2.5. Optimization of enzyme production.\n\nThe method of desirability function was then applied to acquire maximum production of protease [36].",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 29,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00032",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00033"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00032",
+          "start": 0,
+          "end": 896
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00033",
+          "start": 0,
+          "end": 443
+        }
+      ],
+      "section_path": [
+        "3.1. Characteristics of shrimp shell substrate."
+      ],
+      "type": "text",
+      "text": "3.1. Characteristics of shrimp shell substrate.\n\nThe shrimp shell powder's structural and functional properties were determined by FTIR spectra shown in Figure 1. It is found that strong absorbance bands are seen at 3141.00 cm -1 , 2939.52 cm -1 , 2353.16 cm -1 , 1643.35 cm -1 , 1411.89 cm -1 and 1068.56 cm -1 . The FTIR spectrum of shrimp shell powder shows a band at 3141.00 cm-1 representing amino peak and N-H stretching vibration of amide group present in the protein [32, 37]. The peak observed at 2939.52 cm -1 indicating CH2 stretching and CH3 vibration, which also present in a protein molecule. It might also result from a long hydrocarbon chain of lipids and carotenoids that exist in dried shells [38, 39]. Shrimp shell powder also showed the characteristics at 2353.16 cm -1 , representing asymmetric and symmetric C-H stretching vibrations of amide-II linkage of protein [37, 40].\n\n3.1. Characteristics of shrimp shell substrate.\n\nIt is clearly noticed that a peak at 1643.35 cm -1 corresponded to the β-sheet structure of the protein [37]. Besides, weak peaks are observed at 1411.89 cm -1 and 1068.56 cm -1 . The peak at 1411.89 cm -1 implying C-N stretching and N-H bend of amide II linkage of the protein, while the peak at 1068.56 cm-1 represents C-O stretching vibration asymmetric bridge oxygen in the sample [37, 39].",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 355,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0022"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0022"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00034",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "section_path": [
+        "3.1. Characteristics of shrimp shell substrate."
+      ],
+      "type": "caption",
+      "text": "3.1. Characteristics of shrimp shell substrate.\n\nFigure 1. FTIR spectra of shrimp shell substrate.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 22,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00035",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00036",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00035",
+          "start": 0,
+          "end": 598
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00036",
+          "start": 0,
+          "end": 637
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00037",
+          "start": 0,
+          "end": 587
+        }
+      ],
+      "section_path": [
+        "3.2. Characteristic of the enzyme."
+      ],
+      "type": "text",
+      "text": "3.2. Characteristic of the enzyme.\n\nThe pH value of the enzyme produced from Aspergillus niger by using shrimp shells as a substrate is slightly alkaline, which is 8.74. The pH of dried shrimp by-products was 8.6 ± 0.2, according to the studies of [20]. It also contained protein, chitin, fat, and minerals. The shrimp by-product composition might differ from batch to batch due to various factors, including age, shrimp species, proportion of the shrimp body, and processing methods [20]. The inoculum size of the selected microorganism was calculated 1.59 x 10 6 pores/ml, using Neubauer Chamber.\n\n3.2. Characteristic of the enzyme.\n\nThe protease activity of the enzyme produced from SSF is 3.5 U/ml. Previous studies [27, 41] utilized shrimp by-products to produce protease and lipase under submerged fermentation (SmF). Various reports on enzyme production from Aspergillus niger are available, mostly applied agricultural or biomass waste as a solid substrate. The enzymes produced including protease [42], amylase [43], and lipase [44]. Nevertheless, to the best of our knowledge, there are no reports available regarding the production of protease from Aspergillus niger under SSF using shrimp shell powder as the solid substrate.\n\n3.2. Characteristic of the enzyme.\n\nShrimp shell is a suitable carbon/nitrogen (C/N) source for protease production through the fermentation process [28]. The exoskeleton of shrimp is rich in protein, minerals, chitin, and inorganic compound like calcium carbonate. Protein hydrolysate with well-balanced peptides and amino acid composition is allowed to be recovered from the microbial enzymatic digestion of this nutrient-rich waste [45, 46]. Thus, shrimp shell powder is suitable to act as an inducer for protease production by Aspergillus niger, a protease-producing strain [45, 47].",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 418,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00038",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00038",
+          "start": 0,
+          "end": 311
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00039",
+          "start": 0,
+          "end": 254
+        }
+      ],
+      "section_path": [
+        "3.3. Full factorial design analysis."
+      ],
+      "type": "text",
+      "text": "3.3. Full factorial design analysis.\n\nThe experimental design matrix with actual values is shown in Appendix B. The factors involved are incubation temperature (X1), moisture content (X2) and inoculum size (X3). Yield represents the response of the experiment, which is protease activity in the enzyme produced.\n\n3.3. Full factorial design analysis.\n\nTable 3 presents the model's coefficients, a standard deviation of each coefficient, and probability for the full 2 3 factorials designs. By substituting the coefficients in Eq. (2) by their numerical values, we get:",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "token_count": 122,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00040",
+          "start": 0,
+          "end": 282
+        }
+      ],
+      "section_path": [
+        "3.3. Full factorial design analysis."
+      ],
+      "type": "formula",
+      "text": "3.3. Full factorial design analysis.\n\n$$\nY & = 2 . 7 3 7 5 - 0 . 2 2 9 2 X _ { 1 } + 0 . 3 5 4 2 X _ { 2 } - 0 . 3 2 0 8 X _ { 3 } + 0 . 2 0 4 2 X _ { 1 } X _ { 2 } - 0 . 1 0 4 2 X _ { 1 } X _ { 3 } - 0 . 1 3 7 5 X _ { 2 } X _ { 3 } - \\\\ 0 . 0 7 0 8 X _ { 1 } X _ { 2 } X _ { 3 }\n$$",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 183,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00041",
+          "start": 0,
+          "end": 284
+        }
+      ],
+      "section_path": [
+        "3.3. Full factorial design analysis."
+      ],
+      "type": "text",
+      "text": "3.3. Full factorial design analysis.\n\nThe coefficient of determination (R-Sq) for a good fit model should be closed to 100% or 1 and should be at least 80% or 0.80 [48]. From Table 3, the R-Sq value is 88.45%. It suggests that the model was able to predict the response significantly.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 78,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00042",
+          "start": 0,
+          "end": 1211
+        }
+      ],
+      "section_path": [
+        "3.3. Full factorial design analysis."
+      ],
+      "type": "table",
+      "text": "3.3. Full factorial design analysis.\n\nTable 3. Estimated regression coefficients for protease production.\n\n| Terms                       | Coefficients   | SE Coef   | T-value   | p-value   |\n|-----------------------------|----------------|-----------|-----------|-----------|\n| Constant                    | 2.7375         | 0.05401   | 50.69     | 0.000     |\n| Incubation Temperature (X1) | -0.2292        | 0.05401   | -4.24     | 0.001     |\n| Moisture Content (X2)       | 0.3542         | 0.05401   | 6.56      | 0.000     |\n| Inoculum Size (X3)          | -0.3208        | 0.05401   | -5.94     | 0.000     |\n| X1.X2                       | 0.2042         | 0.05401   | 3.78      | 0.002     |\n| X1.X3                       | -0.1042        | 0.05401   | -1.93     | 0.072     |\n| X2.X3                       | -0.1375        | 0.05401   | -2.55     | 0.022     |\n| X1.X2.X3                    | -0.0708        | 0.05401   | -1.31     | 0.208     |\n| R-Sq                        | 88.45%         | 88.45%    | 88.45%    | 88.45%    |\n| R-Sq (prediction)           | 74.01%         | 74.01%    | 74.01%    | 74.01%    |\n| R-Sq (adjusted)             | 83.40%         | 83.40%    | 83.40%    | 83.40%    |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 436,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0024",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0026",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0030",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0031",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0037",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0038"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00043",
+          "start": 0,
+          "end": 310
+        }
+      ],
+      "section_path": [
+        "3.3.1. Main effects."
+      ],
+      "type": "text",
+      "text": "3.3.1. Main effects.\n\nFrom Eq (3), it was noted that the coefficient of X2 is positive. It can be verified that moisture content has a positive effect on the production of protease. It indicates that the production of protease increases as the moisture content increases. Main Effects Plot for Yield Data Means",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 66,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00044",
+          "start": 0,
+          "end": 74
+        }
+      ],
+      "section_path": [
+        "3.3.1. Main effects."
+      ],
+      "type": "caption",
+      "text": "3.3.1. Main effects.\n\nFigure 2. Main effects plot for protease production.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 21,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0028",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00045",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00045",
+          "start": 0,
+          "end": 555
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00046",
+          "start": 0,
+          "end": 339
+        }
+      ],
+      "section_path": [
+        "3.3.1. Main effects."
+      ],
+      "type": "text",
+      "text": "3.3.1. Main effects.\n\nOn the other hand, the regression coefficients of X1 and X3 are negative. It is acknowledged that incubation temperature and inoculum size have a negative effect on the production of protease. It implies that protease production increases when these two factors change from a greater extent to a lower extent. The p-values for both incubation temperature, moisture content, and inoculum size are lower than 0.05, as shown in Table 3. The parameter with a p-value < 0.05 has a significant effect on explaining the yield response [49].\n\n3.3.1. Main effects.\n\nAll respective factors affect the response differently. The main effect's magnitude is larger if the slope is further away from zero [50]. From Figure 2, the steep slope shows that moisture content and inoculum size appear to have more notable effects on the production of protease compared to incubation temperature.",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "token_count": 192,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0029",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0029"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00047",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00048",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00047",
+          "start": 0,
+          "end": 726
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00048",
+          "start": 0,
+          "end": 628
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00049",
+          "start": 0,
+          "end": 55
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nAs shown in Table 3, the p-values for X1.X3 and X1.X2.X3 are larger than 0.05. It reveals that the interaction between incubation temperature and inoculum size and the interaction between all three factors do not significantly impact the response. In contrast, the p-values for X1.X2 and X2.X3 are smaller than 0.05, which concludes that the interaction between incubation temperature and moisture content is important and the interaction between moisture content and inoculum size. According to the previous study [51], the production of manganese peroxidase from Schyzophyllum commune and Ganoderma lucidum was optimized by using corn stover and banana stalk as solid substrates.\n\n3.3.2. Interaction effects between factors.\n\nThe interactions between the factors can also be explained by an interaction plot shown in Figure 3. The factors' interactions are weak if the lines are closed to parallel and vice versa [50]. Figure 3 presents many interactions: incubation temperature-moisture content (X1.X2), incubation temperature-inoculum size (X1.X3), and moisture content-inoculum size (X2.X3). The interaction plot of X1.X3 represents the interaction is less important, while the lines of incubation X1.X2 and X2.X3 display the importance of the interactions on the protease yield. Interaction Plot for Yield\n\n3.3.2. Interaction effects between factors.\n\nData Means",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 317,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0032"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0032"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00050",
+          "start": 0,
+          "end": 104
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 3. Interaction effects plot for protease production.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0031",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0033"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00051",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00052",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00051",
+          "start": 0,
+          "end": 601
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00052",
+          "start": 0,
+          "end": 409
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00053",
+          "start": 0,
+          "end": 78
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nThe significance of the main effects and their interactions can also be present on the Pareto chart and normal plot generated by Minitab. Figure 4 display the Pareto chart of the standardized effects. The values are considered significant if they exceed the reference line or vice versa [52]. From Figure 4, it is clearly showed that only AC and ABC represent the interaction between incubation temperature and inoculum size, and the interactions between all three factors are not significant as their values fall before the reference line, which is 2.120.\n\n3.3.2. Interaction effects between factors.\n\nThe normal plot is demonstrated in Figure 5. The red color points, which are far away from the line fitted to the middle, imply that those are significant main and interactions of factors. On the other hand, points in black color, close to the line, represent factors that do not significantly affect the response [50, 53]. Pareto Chart of the Standardized Effects\n\n3.3.2. Interaction effects between factors.\n\n(response is Yield, Alpha = 0.05)",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "token_count": 230,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0032",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00054",
+          "start": 0,
+          "end": 170
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 4. Pareto chart of the standardized effects (response is yield, alpha = 0.05). Normal Plot of the Standardized Effects",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 41,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0033",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0035",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0038",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0044"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00055",
+          "start": 0,
+          "end": 78
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\n(response is Yield, Alpha = 0.05)",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 22,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00056"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00056",
+          "start": 0,
+          "end": 128
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 5. Normal plot of the standardized effects (response is yield, alpha = 0.05)",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 33,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0033",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0035",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0037",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0044"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00057",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00058"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00057",
+          "start": 0,
+          "end": 223
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00058",
+          "start": 0,
+          "end": 624
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nContour and surface plots of all three variables were generated through Minitab to study further the relationship between the optimization factors and the yield of protease [54].\n\n3.3.2. Interaction effects between factors.\n\nFigures 6(a) and (b) demonstrate the effect of incubation temperature and moisture content on protease production. From Figure 6, it is obviously showed that the interaction between incubation temperature and moisture content has a positive impact on protease yield. It is in accordance with the results shown in Table 3. The protease production increased as the incubation temperature increased together with the substrate's increment of moisture content. The interaction of these two factors is significant on the response variable, as explained in the normal plot in Figure 5.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 166,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0039",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0039",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00059",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00060",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00061",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00062",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00063",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00064",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00065",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00066",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00067",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00068",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00069",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00070",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00071",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00072",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00073"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00059",
+          "start": 0,
+          "end": 581
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00060",
+          "start": 0,
+          "end": 298
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00061",
+          "start": 0,
+          "end": 116
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00062",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00063",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00064",
+          "start": 0,
+          "end": 67
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00065",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00066",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00067",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00068",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00069",
+          "start": 0,
+          "end": 61
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00070",
+          "start": 0,
+          "end": 110
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00071",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00072",
+          "start": 0,
+          "end": 60
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00073",
+          "start": 0,
+          "end": 48
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nThe interaction between incubation temperature and inoculum size on protease production is presented in Figures 7(a) and (b). From the plots, the interaction between these two factors has a negative effect on the protease yield. The yield of protease increases with the decrement of incubation temperature and inoculum size. This is inclined to the negative coefficient of X1.X3, as shown in Table 3. However, the interaction between these two factors is not significant to protease production, as shown in the Pareto chart in Figure 4.\n\n3.3.2. Interaction effects between factors.\n\nFigure 8(a) and (b) present the effect of interaction between moisture content and inoculum size on protease yield. From Figure 8, it is inferred that the yield of protease increases when the moisture content increases while the inoculum size decreases.\n\n3.3.2. Interaction effects between factors.\n\nContour Plot of Yield vs Moisture Content, Incubation Temperature Yield\n\n3.3.2. Interaction effects between factors.\n\n25\n\n3.3.2. Interaction effects between factors.\n\n30\n\n3.3.2. Interaction effects between factors.\n\nIncubation Temperature\n\n3.3.2. Interaction effects between factors.\n\n35\n\n3.3.2. Interaction effects between factors.\n\n40\n\n3.3.2. Interaction effects between factors.\n\n50\n\n3.3.2. Interaction effects between factors.\n\n60\n\n3.3.2. Interaction effects between factors.\n\nMoisture Content\n\n3.3.2. Interaction effects between factors.\n\nSurface Plot of Yield vs Moisture Content, Incubation Temperature\n\n3.3.2. Interaction effects between factors.\n\nHold Values\n\n3.3.2. Interaction effects between factors.\n\nInoculum Size 1\n\n3.3.2. Interaction effects between factors.\n\n(b)",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 394,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0043",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0039"
+      ],
+      "table_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0027"
+      ],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0043"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00074"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00074",
+          "start": 0,
+          "end": 166
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 6. The effect of incubation temperature and moisture content on protease yield (a) contour plot; (b) surface plot.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 40,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0037",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0038",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0040"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00075"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00075",
+          "start": 0,
+          "end": 170
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nContour Plot of Yield vs Inoculum Size, Incubation Temperature Surface Plot of Yield vs Inoculum Size, Incubation Temperature",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 40,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0039",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0041"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00076"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00076",
+          "start": 0,
+          "end": 163
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 7. The effect of incubation temperature and inoculum size on protease yield (a) contour plot; (b) surface plot.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 41,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0040",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00077",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00078",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00079",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00080",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00081",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00082",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00083",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00084",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00085",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00086",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00087",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00088",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00089",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00090",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00091",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00092",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00093"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00077",
+          "start": 0,
+          "end": 107
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00078",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00079",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00080",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00081",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00082",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00083",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00084",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00085",
+          "start": 0,
+          "end": 61
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00086",
+          "start": 0,
+          "end": 47
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00087",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00088",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00089",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00090",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00091",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00092",
+          "start": 0,
+          "end": 58
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00093",
+          "start": 0,
+          "end": 48
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nContour Plot of Yield vs Inoculum Size, Moisture Content Yield\n\n3.3.2. Interaction effects between factors.\n\n3.4\n\n3.3.2. Interaction effects between factors.\n\n3.2\n\n3.3.2. Interaction effects between factors.\n\n3.0\n\n3.3.2. Interaction effects between factors.\n\n2.8\n\n3.3.2. Interaction effects between factors.\n\n40\n\n3.3.2. Interaction effects between factors.\n\n40\n\n3.3.2. Interaction effects between factors.\n\n50\n\n3.3.2. Interaction effects between factors.\n\nMoisture Content\n\n3.3.2. Interaction effects between factors.\n\n60\n\n3.3.2. Interaction effects between factors.\n\n0.0\n\n3.3.2. Interaction effects between factors.\n\n2.5\n\n3.3.2. Interaction effects between factors.\n\n5.0\n\n3.3.2. Interaction effects between factors.\n\n7.5\n\n3.3.2. Interaction effects between factors.\n\n7.5\n\n3.3.2. Interaction effects between factors.\n\nInoculum Size\n\n3.3.2. Interaction effects between factors.\n\n(b)",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 259,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0041",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0043"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00094"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00094",
+          "start": 0,
+          "end": 157
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "caption",
+      "text": "3.3.2. Interaction effects between factors.\n\nFigure 8. The effect of moisture content and inoculum size on protease yield (a) contour plot; (b) surface plot.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 40,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0038",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0042",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0044"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00095",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00096",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00097",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00098",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00099",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00100",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00101",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00102"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00095",
+          "start": 0,
+          "end": 238
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00096",
+          "start": 0,
+          "end": 101
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00097",
+          "start": 0,
+          "end": 56
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00098",
+          "start": 0,
+          "end": 70
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00099",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00100",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00101",
+          "start": 0,
+          "end": 48
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00102",
+          "start": 0,
+          "end": 48
+        }
+      ],
+      "section_path": [
+        "3.3.2. Interaction effects between factors."
+      ],
+      "type": "text",
+      "text": "3.3.2. Interaction effects between factors.\n\nThe interaction between moisture content and inoculum size significantly affects the response variable as interpreted in the Pareto chart and normal plot in Figure 4 and Figure 5, respectively.\n\n3.3.2. Interaction effects between factors.\n\nSurface Plot of Yield vs Inoculum Size, Moisture Content\n\n3.3.2. Interaction effects between factors.\n\nHold Values\n\n3.3.2. Interaction effects between factors.\n\nIncubation Temperature 25\n\n3.3.2. Interaction effects between factors.\n\n3.5\n\n3.3.2. Interaction effects between factors.\n\n3.0\n\n3.3.2. Interaction effects between factors.\n\n2.5\n\n3.3.2. Interaction effects between factors.\n\n2.0",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 162,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0043",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0034",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0036"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00103",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00104"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00103",
+          "start": 0,
+          "end": 468
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00104",
+          "start": 0,
+          "end": 47
+        }
+      ],
+      "section_path": [
+        "3.3.3. Normal probability."
+      ],
+      "type": "text",
+      "text": "3.3.3. Normal probability.\n\nA normal probability plot of residuals is constructed to determine the normality assumption of the data. An experiment's data are normally distributed if the data points are situated remarkably close to the plot's straight line [48, 49]. By referring to Figure 9, the data points are considerably close to the straight line. Thus, it is determined that the data were collected from a normally distributed population. Normal Probability Plot\n\n3.3.3. Normal probability.\n\n(response is Yield)",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 105,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0046"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00105"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00105",
+          "start": 0,
+          "end": 94
+        }
+      ],
+      "section_path": [
+        "3.3.3. Normal probability."
+      ],
+      "type": "caption",
+      "text": "3.3.3. Normal probability.\n\nTable 9. Normal probability plot of residuals (response is yield).",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0045"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00106"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00106",
+          "start": 0,
+          "end": 442
+        }
+      ],
+      "section_path": [
+        "3.3.4. Optimal design conditions."
+      ],
+      "type": "text",
+      "text": "3.3.4. Optimal design conditions.\n\nTo acquire the maximum protease yield, the method of desirability function was applied [36]. The optimum condition for the maximum production of protease was at 35 °C of incubation temperature, 60% of initial moisture content, and 1.0 inoculum size. This optimal combination of factor settings was introduced for the predicted response of 3.7 U/mg with a desirability value of 1.0000, as shown in Figure 10.",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 109,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0049"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0049"
+      ]
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00107",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00108",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00109"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00107",
+          "start": 0,
+          "end": 785
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00108",
+          "start": 0,
+          "end": 750
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00109",
+          "start": 0,
+          "end": 959
+        }
+      ],
+      "section_path": [
+        "3.3.4. Optimal design conditions."
+      ],
+      "type": "text",
+      "text": "3.3.4. Optimal design conditions.\n\nThe results obtained from this study are approximately matched to studies by previous researchers. Production of xylanase under SSF with the influence of incubation temperature found out that the ideal temperature was maintained in the range of 30-35 °C based on the research from [55]. On the other hand, the optimal incubation temperature for amylase production was 37 °C in the study from [56]. For this study, 35 °C is the optimum incubation temperature for protease production. At higher temperatures, the temperature of fermenting substrate rises due to a large amount of metabolic heat. It might inhibit microbial growth and slow down their metabolic activities due to the denaturation of proteins, leading to lesser enzyme formation [57, 58].\n\n3.3.4. Optimal design conditions.\n\nIn this present study, 60% of moisture content was obtained as the optimal condition for protease production. According to the study from [19], it is in accordance with the production of cellulases from Aspergillus niger NS-2 and learned that substrate-moisture ratio of 1:1.5 (60.0%) was most suitable for the production of cellulases under SSF. It would lead to poor solubility of the nutrient substrate at a lower moisture level, higher water tension, and lower degree of swelling, which would result in poor microbial growth. In contrast, higher moisture content would cause a decrease in substrate porosity. Thus, oxygen penetration is limited and eventually reduces fungi growth and enzyme formation [57, 59].\n\n3.3.4. Optimal design conditions.\n\nThe optimum inoculum size for this study is 1.0, which indicates that only 1 petri dish of inoculum is needed for the maximum production of protease. As mentioned in subsection 3.2, 1 petri dish contains 1.59 x 10 6 pores/ml of Aspergillus niger inoculum. This result is almost matched to the study from [60]; the inoculum size for optimum production of alphaamylase from Aspergillus oryzae was 10 6.87 by utilizing industrial waste residues. There are fewer conidial cells at a smaller inoculum size as a long time is required for the cell to duplicate. Conidial cells are insufficient for the initiation of microbial growth and production of the enzyme. In contrast, extremely large inoculum size results in decreased yield due to the high initial concentration of conidial cells. The cells' enormous growth causes depletion and imbalance of nutrients within a short period, resulting in lower metabolic activity [17, 19].",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "token_count": 553,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0049"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00110"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00110",
+          "start": 0,
+          "end": 106
+        }
+      ],
+      "section_path": [
+        "3.3.4. Optimal design conditions."
+      ],
+      "type": "caption",
+      "text": "3.3.4. Optimal design conditions.\n\nFigure 10. Desirability functions for the optimization of the response.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 26,
+      "related_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0047",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0048"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00111"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00111",
+          "start": 0,
+          "end": 714
+        }
+      ],
+      "section_path": [
+        "4. Conclusions"
+      ],
+      "type": "text",
+      "text": "4. Conclusions\n\nThis study found out that the enzyme solution produced from Aspergillus niger under SSF was slightly alkaline. The enzyme produced was also tested for enzyme activity. The results indicate that it possessed protease activity. The correlation between factors operating parameters was studied by using Minitab 16. Incubation temperature, initial moisture content, and inoculum size were the factors in the design matrix. According to the statistical analysis, moisture content has a positive effect on the production of protease. It is also deduced that the interaction between incubation temperature and moisture content is significant and the interaction between moisture content and inoculum size.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 133,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00112",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00113"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00112",
+          "start": 0,
+          "end": 574
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00113",
+          "start": 0,
+          "end": 493
+        }
+      ],
+      "section_path": [
+        "4. Conclusions"
+      ],
+      "type": "text",
+      "text": "4. Conclusions\n\nProduction of protease was optimized by employing a full factorial design. The maximum protease production was achieved at 35°C of incubation temperature, 60% of initial moisture content, and 1.0 inoculum size. Aquaculture sludge collected from Integrated Shrimp Aquaculture Park (iSHARP) Sdn Bhd was considered highly polluting wastewater. Due to the high content of organic material in the sludge, the COD value was extremely high. It was harmful to the environment, causing pollution and eutrophication. Besides, the sludge contained a high amount of TSS.\n\n4. Conclusions\n\nA batch test was conducted with SSF and commercial protease for the treatment of aquaculture sludge. The samples were left for digestion for 7 days. The results indicate that both proteases can be effectively used as an enzymatic treatment of aquaculture sludge. It was able to remove COD and TSS. The batch test showed a higher percentage of reduction of COD using commercial protease. The reduction percentage was 93.32%. However, SSF protease was more economically friendly.",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "token_count": 236,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00114"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00114",
+          "start": 0,
+          "end": 104
+        }
+      ],
+      "section_path": [
+        "Funding"
+      ],
+      "type": "text",
+      "text": "Funding\n\nThis research was funded by Fundamental Research Grant Scheme (FRGS) with project number 59347.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00115"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00115",
+          "start": 0,
+          "end": 131
+        }
+      ],
+      "section_path": [
+        "Acknowledgments"
+      ],
+      "type": "text",
+      "text": "Acknowledgments\n\nThe authors wish to thank and acknowledge Universiti Malaysia Terengganu for all its assistance during this study.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 25,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0054",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00116"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00116",
+          "start": 0,
+          "end": 247
+        }
+      ],
+      "section_path": [
+        "Conflicts of Interest"
+      ],
+      "type": "text",
+      "text": "Conflicts of Interest\n\nThe authors declare no conflict of interest. The funders had no role in the study's design, in the collection, analyses, or interpretation of data, in the writing of the manuscript, or in the decision to publish the results.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 52,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0055",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00117",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00118",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00119",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00120",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00121",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00122"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00117",
+          "start": 0,
+          "end": 226
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00118",
+          "start": 0,
+          "end": 365
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00119",
+          "start": 0,
+          "end": 215
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00120",
+          "start": 0,
+          "end": 254
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00121",
+          "start": 0,
+          "end": 424
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00122",
+          "start": 0,
+          "end": 273
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nKaram, J.; Nicell, J.A. Potential applications of enzymes in waste treatment. Journal of Chemical Technology & Biotechnology: International Research in Process, Environmental AND Clean Technology 1997, 69, 141-153.\n\nReferences\n\nde Castro, R.J.S.; Ohara, A.; Nishide, T.G.; Bagagli, M.P.; Gonçalves Dias, F.F.; Sato, H.H. A versatile system based on substrate formulation using agroindustrial wastes for protease production by Aspergillus niger under solid state fermentation. Biocatalysis and Agricultural Biotechnology 2015, 4, 678-684, https://doi.org/10.1016/j.bcab.2015.08.010.\n\nReferences\n\nBriki, S.; Hamdi, O.; Landoulsi, A. Enzymatic dehairing of goat skins using alkaline protease from Bacillus sp. SB12. Protein Expression Purif. 2016, 121, 9-16, https://doi.org/10.1016/j.pep.2015.12.021.\n\nReferences\n\nYazid, N.A.; Barrena, R.; Sánchez, A. Assessment of protease activity in hydrolysed extracts from SSF of hair waste by and indigenous consortium of microorganisms. Waste Manage. 2016, 49, 420-426, https://doi.org/10.1016/j.wasman.2016.01.045.\n\nReferences\n\nIqbal, A.; Hakim, A.; Hossain, M.S.; Rahman, M.R.; Islam, K.; Azim, M.F.; Ahmed, J.; Assaduzzaman, M.; Hoq, M.M.; Azad, A.K. Partial purification and characterization of serine protease produced through fermentation of organic municipal solid wastes by Serratia marcescens A3 and Pseudomonas putida A2. Journal of Genetic Engineering and Biotechnology 2018, 16, 29-37, https://doi.org/10.1016/j.jgeb.2017.10.011.\n\nReferences\n\nPandey, K.; Singh, B.; Pandey, A.K.; Badruddin, I.J.; Pandey, S.; Mishra, V.K.; Jain, P.A. Application of microbial enzymes in industrial waste water treatment. Int. J. Curr. Microbiol. Appl. Sci 2017, 6, 1243-1254, https://doi.org/10.20546/ijcmas.2017.608.151.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 552,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0056",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00123",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00124",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00125",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00126",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00127",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00128",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00129"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00123",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00124",
+          "start": 0,
+          "end": 248
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00125",
+          "start": 0,
+          "end": 266
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00126",
+          "start": 0,
+          "end": 339
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00127",
+          "start": 0,
+          "end": 129
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00128",
+          "start": 0,
+          "end": 188
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00129",
+          "start": 0,
+          "end": 277
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nGurumallesh, P.; Alagu, K.; Ramakrishnan, B.; Muthusamy, S. A systematic reconsideration on proteases. Int. J. Biol. Macromol. 2019, 128, 254-267, https://doi.org/10.1016/j.ijbiomac.2019.01.081.\n\nReferences\n\nHomaei, A.; Lavajoo, F.; Sariri, R. Development of marine biotechnology as a resource for novel proteases and their role in modern biotechnology. Int. J. Biol. Macromol. 2016, 88, 542-552, https://doi.org/10.1016/j.ijbiomac.2016.04.023.\n\nReferences\n\nAsgher, M.; Bashir, F.; Iqbal, H.M.N. Protease-based cross-linked enzyme aggregates with improved catalytic stability, silver removal, and dehairing potentials. Int. J. Biol. Macromol. 2018, 118, 1247-1256, https://doi.org/10.1016/j.ijbiomac.2018.06.107.\n\nReferences\n\nCosta, R.d.S.; de Almeida, S.S.; Cavalcanti, E.d.A.C.; Freire, D.M.G.; Moura-Nunes, N.; Monteiro, M.; Perrone, D. Enzymes produced by solid state fermentation of agro-industrial by-products release ferulic acid in bioprocessed whole-wheat breads. Food Res. Int. 2021, 140, 109843, https://doi.org/10.1016/j.foodres.2020.109843.\n\nReferences\n\nPandey, A. Solid-state fermentation. Biochem. Eng. J. 2003, 13, 81-84, https://doi.org/10.1016/S1369-703X(02)00121-3.\n\nReferences\n\nSinghania, R.R.; Patel, A.K.; Soccol, C.R.; Pandey, A. Recent advances in solid-state fermentation. Biochem. Eng. J. 2009, 44, 13-18, https://doi.org/10.1016/j.bej.2008.10.019.\n\nReferences\n\nSoccol, C.R.; Costa, E.S.F.d.; Letti, L.A.J.; Karp, S.G.; Woiciechowski, A.L.; Vandenberghe, L.P.d.S. Recent developments and innovations in solid state fermentation. Biotechnology Research and Innovation 2017, 1, 52-71, https://doi.org/10.1016/j.biori.2017.01.002.",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "token_count": 590,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0057",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00130",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00131",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00132",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00133",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00134",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00135",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00136"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00130",
+          "start": 0,
+          "end": 226
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00131",
+          "start": 0,
+          "end": 177
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00132",
+          "start": 0,
+          "end": 268
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00133",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00134",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00135",
+          "start": 0,
+          "end": 262
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00136",
+          "start": 0,
+          "end": 251
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nXiao, L.; Yang, L.; Zhang, Y.; Gu, Y.; Jiang, L.; Qin, B. Solid state fermentation of aquatic macrophytes for crude protein extraction. Ecol. Eng. 2009, 35, 1668-1676, https://doi.org/10.1016/j.ecoleng.2008.08.004.\n\nReferences\n\nThomas, L.; Larroche, C.; Pandey, A. Current developments in solid-state fermentation. Biochem. Eng. J. 2013, 81, 146-161, https://doi.org/10.1016/j.bej.2013.10.013.\n\nReferences\n\nSuresh, P.V.; Sachindra, N.M.; Bhaskar, N. Solid state fermentation production of chitin deacetylase by Colletotrichum lindemuthianum ATCC 56676 using different substrates. J. Food Sci. Technol. 2011, 48, 349-356, https://doi.org/10.1007/s13197-011-0252-0.\n\nReferences\n\nMeghavarnam, A.K.; Janakiraman, S. Solid state fermentation: An effective fermentation strategy for the production of L-asparaginase by Fusarium culmorum (ASP-87). Biocatalysis and Agricultural Biotechnology 2017, 11, 124-130, https://doi.org/10.1016/j.bcab.2017.06.001.\n\nReferences\n\nFarinas, C.S. Developments in solid-state fermentation for the production of biomass-degrading enzymes for the bioenergy sector. Renewable and Sustainable Energy Reviews 2015, 52, 179-188, https://doi.org/10.1016/j.rser.2015.07.092.\n\nReferences\n\nBansal, N.; Tewari, R.; Soni, R.; Soni, S.K. Production of cellulases from Aspergillus niger NS-2 in solid state fermentation on agricultural and kitchen waste residues. Waste Manage. 2012, 32, 1341-1346, https://doi.org/10.1016/j.wasman.2012.03.006.\n\nReferences\n\nNidheesh, T.; Pal, G.K.; Suresh, P.V. Chitooligomers preparation by chitosanase produced under solid state fermentation using shrimp by-products as substrate. Carbohydr. Polym. 2015, 121, 1-9, https://doi.org/10.1016/j.carbpol.2014.12.017.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 561,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0058",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00137",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00138",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00139"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00137",
+          "start": 0,
+          "end": 333
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00138",
+          "start": 0,
+          "end": 336
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00139",
+          "start": 0,
+          "end": 285
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nMatkawala, F.; Nighojkar, S.; Kumar, A.; Nighojkar, A. Enhanced production of alkaline protease by Neocosmospora sp. N1 using custard apple seed powder as inducer and its application for stain removal and dehairing. Biocatalysis and Agricultural Biotechnology 2019, 21, 101310, https://doi.org/10.1016/j.bcab.2019.101310.\n\nReferences\n\ndo Nascimento, F.V.; de Castro, A.M.; Secchi, A.R.; Coelho, M.A.Z. Insights into media supplementation in solid-state fermentation of soybean hulls by Yarrowia lipolytica: Impact on lipase production in tray and insulated packed-bed bioreactors. Biochem. Eng. J. 2021, 166, 107866, https://doi.org/10.1016/j.bej.2020.107866.\n\nReferences\n\nZheng, L.; Yu, X.; Wei, C.; Qiu, L.; Yu, C.; Xing, Q.; Fan, Y.; Deng, Z. Production and characterization of a novel alkaline protease from a newly isolated Neurospora crassa through solid-state fermentation. LWT 2020, 122, 108990, https://doi.org/10.1016/j.lwt.2019.108990.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 295,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0059",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00140",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00141",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00142",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00143",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00144",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00145",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00146"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00140",
+          "start": 0,
+          "end": 213
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00141",
+          "start": 0,
+          "end": 196
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00142",
+          "start": 0,
+          "end": 297
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00143",
+          "start": 0,
+          "end": 262
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00144",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00145",
+          "start": 0,
+          "end": 335
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00146",
+          "start": 0,
+          "end": 202
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAmbigaipalan, P.; Shahidi, F. Bioactive peptides from shrimp shell processing discards: Antioxidant and biological activities. J. Funct. Foods 2017, 34, 7-17, https://doi.org/10.1016/j.jff.2017.04.013.\n\nReferences\n\nFood and Agriculture Organization of the United Nations [FAO]. The State of World Fisheries and Aquaculture 2020. Sustainability in action. Rome 2020, https://doi.org/10.4060/ca9229en.\n\nReferences\n\nSuresh, P.V. Biodegradation of shrimp processing bio-waste and concomitant production of chitinase enzyme and N-acetyl-D-glucosamine by marine bacteria: production and process optimization. World J. Microbiol. Biotechnol. 2012, 28, 2945-2962, https://doi.org/10.1007/s11274-012-1106-2.\n\nReferences\n\nCheba, B.A.; Zaghloul, T.I.; El-Mahdy, A.R. Demineralized crab and shrimp shell powder: Cost effective medium for bacillus Sp. R2 growth and chitinase production. Procedia Manufacturing 2018, 22, 413-419, https://doi.org/10.1016/j.promfg.2018.03.065.\n\nReferences\n\nWang, S.-L.; Liang, T.-W.; Yen, Y.-H. Bioconversion of chitin-containing wastes for the production of enzymes and bioactive materials. Carbohydr. Polym. 2011, 84, 732-742, https://doi.org/10.1016/j.carbpol.2010.06.022.\n\nReferences\n\nNasir, N.M.; Bakar, N.S.A.; Lananan, F.; Abdul Hamid, S.H.; Lam, S.S.; Jusoh, A. Treatment of African catfish, Clarias gariepinus wastewater utilizing phytoremediation of microalgae, Chlorella sp. with Aspergillus niger bio-harvesting. Bioresour. Technol. 2015, 190, 492-498, https://doi.org/10.1016/j.biortech.2015.03.023.\n\nReferences\n\nSandri, I.G.; Silveira, M.M. Production and Application of Pectinases from Aspergillus niger Obtained in Solid State Cultivation. Beverages 2018, 4, https://doi.org/10.3390/beverages4030048.",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "token_count": 559,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0060",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00147",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00148",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00149",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00150",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00151",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00152"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00147",
+          "start": 0,
+          "end": 364
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00148",
+          "start": 0,
+          "end": 283
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00149",
+          "start": 0,
+          "end": 249
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00150",
+          "start": 0,
+          "end": 285
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00151",
+          "start": 0,
+          "end": 299
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00152",
+          "start": 0,
+          "end": 265
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSandoval-Contreras, T.; Marín, S.; Villarruel-López, A.; Gschaedler, A.; Garrido-Sánchez, L.; Ascencio, F. Growth Modeling of Aspergillus niger Strains Isolated from Citrus Fruit as a Function of Temperature on a Synthetic Medium from Lime (Citrus latifolia T.) Pericarp. J. Food Prot. 2017, 80, 1090-1098, https://doi.org/10.4315/0362-028X.JFP-16-408.\n\nReferences\n\nKumari, S.; Kumar Annamareddy, S.H.; Abanti, S.; Kumar Rath, P. Physicochemical properties and characterization of chitosan synthesized from fish scales, crab and shrimp shells. Int. J. Biol. Macromol. 2017, 104, 1697-1705, https://doi.org/10.1016/j.ijbiomac.2017.04.119.\n\nReferences\n\nMaruthiah, T.; Palavesam, A. Characterization of haloalkalophilic organic solvent tolerant protease for chitin extraction from shrimp shell waste. Int. J. Biol. Macromol. 2017, 97, 552-560, https://doi.org/10.1016/j.ijbiomac.2017.01.021.\n\nReferences\n\nKumar, L.; Sreenivasa Reddy, M.; Managuli, R.S.; Pai K, G. Full factorial design for optimization, development and validation of HPLC method to determine valsartan in nanoparticles. Saudi Pharmaceutical Journal 2015, 23, 549-555, https://doi.org/10.1016/j.jsps.2015.02.001.\n\nReferences\n\nLhanafi, S.; Anfar, Z.; Chebli, B.; Benafqir, M.; El Haouti, R.; Azougarh, Y.; Abbaz, M.; El Alem, N. Factorial experimental design to enhance methane production of dairy wastes co-digestion. Sustainable Environment Research 2018, 28, 389-395, https://doi.org/10.1016/j.serj.2018.05.001.\n\nReferences\n\nHank, D.; Azi, Z.; Ait Hocine, S.; Chaalal, O.; Hellal, A. Optimization of phenol adsorption onto bentonite by factorial design methodology. Journal of Industrial and Engineering Chemistry 2014, 20, 2256-2263, https://doi.org/10.1016/j.jiec.2013.09.058.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 574,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0061",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00153",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00154",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00155",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00156",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00157"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00153",
+          "start": 0,
+          "end": 352
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00154",
+          "start": 0,
+          "end": 286
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00155",
+          "start": 0,
+          "end": 279
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00156",
+          "start": 0,
+          "end": 318
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00157",
+          "start": 0,
+          "end": 314
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nAnjugam, M.; Vaseeharan, B.; Iswarya, A.; Amala, M.; Govindarajan, M.; Alharbi, N.S.; Kadaikunnan, S.; Khaled, J.M.; Benelli, G. A study on β-glucan binding protein (β-GBP) and its involvement in phenoloxidase cascade in Indian white shrimp Fenneropenaeus indicus. Mol. Immunol. 2017, 92, 1-11, https://doi.org/10.1016/j.molimm.2017.09.013.\n\nReferences\n\nDang, T.T.; Gringer, N.; Jessen, F.; Olsen, K.; Bøknæs, N.; Nielsen, P.L.; Orlien, V. Facilitating shrimp (Pandalus borealis) peeling by power ultrasound and proteolytic enzyme. Innov. Food Sci. Emerg. Technol. 2018, 47, 525-534, https://doi.org/10.1016/j.ifset.2018.04.019.\n\nReferences\n\nZheng, F.-Y.; Li, R.; Hu, J.; Zhang, J.; Han, X.; Wang, X.; Xu, W.-R.; Zhang, Y. Chitin and waste shrimp shells liquefaction and liquefied products/polyvinyl alcohol blend membranes. Carbohydr. Polym. 2019, 205, 550-558, https://doi.org/10.1016/j.carbpol.2018.10.079.\n\nReferences\n\nYuan, G.; Jia, Y.; Pan, Y.; Li, W.; Wang, C.; Xu, L.; Wang, C.; Chen, H. Preparation and characterization of shrimp shell waste protein-based films modified with oolong tea, corn silk and black soybean seed coat extracts. Polym. Test. 2020, 81, 106235, https://doi.org/10.1016/j.polymertesting.2019.106235.\n\nReferences\n\nWang, S.-L.; Chen, Y.-H.; wang, C.-L.; Yen, Y.-H.; chern, M.-K. Purification and characterization of a serine protease extracellularly produced by Aspergillus fumigatus in a shrimp and crab shell powder medium. Enzyme Microb. Technol. 2005, 36, 660-665, https://doi.org/10.1016/j.enzmictec.2004.10.006.",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 545,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0062",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00158",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00159",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00160",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00161",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00162",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00163"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00158",
+          "start": 0,
+          "end": 326
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00159",
+          "start": 0,
+          "end": 315
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00160",
+          "start": 0,
+          "end": 285
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00161",
+          "start": 0,
+          "end": 311
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00162",
+          "start": 0,
+          "end": 321
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00163",
+          "start": 0,
+          "end": 268
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nde Castro, R.J.S.; Nishide, T.G.; Sato, H.H. Production and biochemical properties of proteases secreted by Aspergillus niger under solid state fermentation in response to different agroindustrial substrates. Biocatalysis and Agricultural Biotechnology 2014, 3, 236-245, https://doi.org/10.1016/j.bcab.2014.06.001.\n\nReferences\n\nAliyah, A.; Alamsyah, G.; Ramadhani, R.; Hermansyah, H. Production of α-Amylase and β-Glucosidase from Aspergillus niger by solid state fermentation method on biomass waste substrates from rice husk, bagasse and corn cob. Energy Procedia 2017, 136, 418-423, https://doi.org/10.1016/j.egypro.2017.10.269.\n\nReferences\n\nUtami, T.S.; Hariyani, I.; Alamsyah, G.; Hermansyah, H. Production of dry extract extracellular lipase from Aspergillus niger by solid state fermentation method to catalyze biodiesel synthesis. Energy Procedia 2017, 136, 41-46, https://doi.org/10.1016/j.egypro.2017.10.275.\n\nReferences\n\nLiang, T.-W.; Lin, J.-J.; Yen, Y.-H.; Wang, C.-L.; Wang, S.-L. Purification and characterization of a protease extracellularly produced by Monascus purpureus CCRC31499 in a shrimp and crab shell powder medium. Enzyme Microb. Technol. 2006, 38, 74-80, https://doi.org/10.1016/j.enzmictec.2005.04.023.\n\nReferences\n\nMaruthiah, T.; Somanath, B.; Immanuel, G.; Palavesam, A. Deproteinization potential and antioxidant property of haloalkalophilic organic solvent tolerant protease from marine Bacillus sp. APCMST-RS3 using marine shell wastes. Biotechnology Reports 2015, 8, 124-132, https://doi.org/10.1016/j.btre.2015.10.009.\n\nReferences\n\nWang, S.-L.; Yeh, P.-Y. Production of a surfactant- and solvent-stable alkaliphilic protease by bioconversion of shrimp shell wastes fermented by Bacillus subtilis TKU007. Process Biochem. 2006, 41, 1545-1552, https://doi.org/10.1016/j.procbio.2006.02.018.",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 584,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0063",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00164",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00165",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00166",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00167",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00168",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00169"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00164",
+          "start": 0,
+          "end": 267
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00165",
+          "start": 0,
+          "end": 228
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00166",
+          "start": 0,
+          "end": 311
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00167",
+          "start": 0,
+          "end": 222
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00168",
+          "start": 0,
+          "end": 323
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00169",
+          "start": 0,
+          "end": 422
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSeyed Shahabadi, S.M.; Reyhani, A. Optimization of operating conditions in ultrafiltration process for produced water treatment via the full factorial design methodology. Sep. Purif. Technol. 2014, 132, 50-61, https://doi.org/10.1016/j.seppur.2014.04.051.\n\nReferences\n\nCamacho, L.M.; Fox, J.A.; Ajedegba, J.O. Optimization of electrodialysis metathesis (EDM) desalination using factorial design methodology. Desalination 2017, 403, 136-143, https://doi.org/10.1016/j.desal.2016.07.028.\n\nReferences\n\nRegti, A.; El Kassimi, A.; Laamari, M.R.; El Haddad, M. Competitive adsorption and optimization of binary mixture of textile dyes: A factorial design analysis. Journal of the Association of Arab Universities for Basic and Applied Sciences 2017, 24, 1-9, https://doi.org/10.1016/j.jaubas.2016.07.005.\n\nReferences\n\nYasmeen, Q.; Asgher, M.; Sheikh, M.A.; Nawaz, H. Optimization of ligninolytic enzymes production through response surface methodology. Bioresources 2013, 8, 944-968, https://doi.org/10.15376/biores.8.1.944-968.\n\nReferences\n\nOmar, M.A.; Ahmed, H.M.; Batakoushy, H.A.; Abdel Hamid, M.A. New spectrofluorimetric analysis of empagliflozin in its tablets and human plasma using two level full factorial design. Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy 2020, 235, 118307, https://doi.org/10.1016/j.saa.2020.118307.\n\nReferences\n\nEl-Shorbagy, H.I.; Elsebaei, F.; Hammad, S.F.; El-Brashy, A.M. Optimization and modeling of a green dual detected RP-HPLC method by UV and fluorescence detectors using two level full factorial design for simultaneous determination of sofosbuvir and ledipasvir: Application to average content and uniformity of dosage unit testing. Microchem. J. 2019, 147, 374-392, https://doi.org/10.1016/j.microc.2019.03.039.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 539,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0064",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00170",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00171",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00172",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00173",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00174",
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00175"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00170",
+          "start": 0,
+          "end": 313
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00171",
+          "start": 0,
+          "end": 260
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00172",
+          "start": 0,
+          "end": 348
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00173",
+          "start": 0,
+          "end": 236
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00174",
+          "start": 0,
+          "end": 281
+        },
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00175",
+          "start": 0,
+          "end": 331
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nMohammed, I.h.A.; Bankole, M.T.; Abdulkareem, A.S.; Ochigbo, S.S.; Afolabi, A.S.; Abubakre, O.K. Full factorial design approach to carbon nanotubes synthesis by CVD method in argon environment. South African Journal of Chemical Engineering 2017, 24, 17-42, https://doi.org/10.1016/j.sajce.2017.06.001.\n\nReferences\n\nLu, W.; Li, D.; Wu, Y. Influence of water activity and temperature on xylanase biosynthesis in pilot-scale solid-state fermentation by Aspergillus sulphureus. Enzyme Microb. Technol. 2003, 32, 305-311, https://doi.org/10.1016/S0141-0229(02)00292-2.\n\nReferences\n\nHasan, M.M.; Marzan, L.W.; Hosna, A.; Hakim, A.; Azad, A.K. Optimization of some fermentation conditions for the production of extracellular amylases by using Chryseobacterium and Bacillus isolates from organic kitchen wastes. Journal of Genetic Engineering and Biotechnology 2017, 15, 59-68, https://doi.org/10.1016/j.jgeb.2017.02.009.\n\nReferences\n\nBhatti, H.N.; Rashid, M.H.; Nawaz, R.; Asgher, M.; Perveen, R.; Jabbar, A. Optimization of media for enhanced glucoamylase production in solid-state fermentation by Fusarium solani. Food Technol. Biotechnol. 2007, 45, 51-56.\n\nReferences\n\nSahu, R.; Meghavarnam, A.K.; Janakiraman, S. Response surface methodology: An effective optimization strategy for enhanced production of nitrile hydratase (NHase) by Rhodococcus rhodochrous (RS-6). Heliyon 2020, 6, e05111, https://doi.org/10.1016/j.heliyon.2020.e05111.\n\nReferences\n\nRashid, J.I.; Samat, N.; Mohtar, W.; Yusoff, W. Optimization of temperature, moisture content and inoculum size in solid state fermentation to enhance mannanase production by Aspergillus terreus SUK-1 using RSM. Pakistan journal of biological sciences: PJBS 2011, 14, 533-539, https://doi.org/10.3923/pjbs.2011.533.539.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 560,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:SEM_0065",
+      "source_chunk_ids": [
+        "document_10_33263_briac116_1480914824_5489fe2fbd81:00176"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_33263_briac116_1480914824_5489fe2fbd81:00176",
+          "start": 0,
+          "end": 289
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nSahnoun, M.; Kriaa, M.; Elgharbi, F.; Ayadi, D.-Z.; Bejar, S.; Kammoun, R. Aspergillus oryzae S2 alphaamylase production under solid state fermentation: Optimization of culture conditions. Int. J. Biol. Macromol. 2015, 75, 73-80, https://doi.org/10.1016/j.ijbiomac.2015.01.026.",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 109,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

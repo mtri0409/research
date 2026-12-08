@@ -1,0 +1,1032 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "f1a64c2fb2769a768de8399c8c275482ecfae83425174f1fced89a9ddb6ab155",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00001",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00002"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00001",
+          "start": 0,
+          "end": 149
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00002",
+          "start": 0,
+          "end": 97
+        }
+      ],
+      "section_path": [
+        "Terasi as a Shrimp Paste in Southeast Asia"
+      ],
+      "type": "text",
+      "text": "Terasi as a Shrimp Paste in Southeast Asia\n\nTo cite this article: Clarissa Nathania Hosein et al 2025 IOP Conf. Ser.: Earth Environ. Sci. 1488 012109\n\nTerasi as a Shrimp Paste in Southeast Asia\n\nView the article online for updates and enhancements.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 68,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00003",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00004",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00005",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00006",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00007",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00008",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00003",
+          "start": 0,
+          "end": 136
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00004",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00005",
+          "start": 0,
+          "end": 100
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00006",
+          "start": 0,
+          "end": 57
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00007",
+          "start": 0,
+          "end": 35
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00008",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00009",
+          "start": 0,
+          "end": 56
+        }
+      ],
+      "section_path": [
+        "You may also like"
+      ],
+      "type": "text",
+      "text": "You may also like\n\nEffect of salt, sugar and water addition on consumer preferences of terasi F C Wulandari, H N A Sari, N A Desrianty -\n\nYou may also like\n\net al.\n\nYou may also like\n\nThe effect of sucrose addition on the sensory quality of \"terasi\" an Indonesian -\n\nYou may also like\n\nL Rianingsih, Sumardianto, Romadhon et\n\nYou may also like\n\nshrimp paste al.\n\nYou may also like\n\nSupplementation of Moringa oleifera leaves improves the safety and quality of fermented shrimp paste -\n\nYou may also like\n\nR Surya, E H Megumi, D Nugroho et al.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 148,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00010"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00010",
+          "start": 0,
+          "end": 207
+        }
+      ],
+      "section_path": [
+        "Clarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*"
+      ],
+      "type": "text",
+      "text": "Clarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*\n\nFood Technology Department, Faculty of Engineering, Bina Nusantara University, Jakarta, Indonesia 11480",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 55,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00011",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00012"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00011",
+          "start": 0,
+          "end": 134
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00012",
+          "start": 0,
+          "end": 942
+        }
+      ],
+      "section_path": [
+        "Clarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*"
+      ],
+      "type": "text",
+      "text": "Clarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*\n\n* E-mail: diana.lo@binus.ac.id\n\nClarissa Nathania Hosein, Justine Agasha Prayoga, Laura Arista Mariana, Oui Kurnia Morwarin, Diana Lo*\n\nAbstract. Terasi is a fermented shrimp paste from Indonesia made from shrimp or krill, with or without fish addition, that is made into a semi-moist paste. It is mainly used as a flavor enhancer. Known for its umami taste and strong, pungent smell, terasi is produced using two main methods: the dry technique and the semiwet technique. Terasi is not the only shrimp paste found in Southeast Asia, but there are also belacan in Malaysia and Brunei, kapi in Thailand and bagong alamang in Philiphines. In Southeast Asia, terasi shrimp paste typically has lower salt content, higher lightness value, and greater protein content, primarily consisting of glutamic acid. However, it has also been reported to have higher histamine levels, indicating that the handling and storage of both the ingredients and the final product need improvement.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 262,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00015",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00013",
+          "start": 0,
+          "end": 451
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00014",
+          "start": 0,
+          "end": 742
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00015",
+          "start": 0,
+          "end": 107
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00016",
+          "start": 0,
+          "end": 790
+        }
+      ],
+      "section_path": [
+        "1. Introduction"
+      ],
+      "type": "text",
+      "text": "1. Introduction\n\nTerasi is a fermented fishery product that is primarily used as a food flavor enhancer. The fermentation process occurs spontaneously with the help of bacteria derived from the raw materials, which is shrimp, and from the environment [1]. Terasi is widely known for its umami flavor and distinctive pungent aroma. The flavor of terasi comes from its glutamic acid content, while the aroma comes from volatile fatty acid compounds [2].\n\n1. Introduction\n\nHistorically, terasi in Indonesia was first created by Prince Walangsungsang Cakrabuana, the founder of the Sultanate of Cirebon, as a tribute to the King of Galuh, who was the ruler of the Sunda Kingdom. The terasi was so favored by the King of Galuh that it was named \"terasih.\" The word \"terasih\" is a combination of the word \"asih\" with the prefix \"ter-.\" The word \"asih\" in Sundanese means \"favored,\" and \"ter-\" means \"most,\" so the combination of the two means \"most favored\" [2]. Similar product of Terasi also can be found in Southeast Asia, China and Korea. In Thailand and Cambodia, it is known as Kapi; in Malaysia and Brunei, it is called Belacan; and in the Philippines, it is referred to as Bagoong Alamang [3].\n\n1. Introduction\n\nShrimp paste plays a crucial role in numerous dishes across Southeast Asia, reflecting the\n\n1. Introduction\n\nrich culinary traditions of each region. In Indonesia, terasi is often combined with sambal to create sambal terasi, a condiment paired with rice, vegetables, or fruit salads. Terasi is also used as a food additive in spinach soup and fried rice [2]. In Malaysian cuisines, belacan is used to create sambal belacan, laksa, belacan fried rice, sambal tumis, and kangkung goreng belacan. Meanwhile, in Thailand, Kapi is widely used in various condiments and to make a chili sauce called Nam-Prik Kapi. In the Philippines, bagoong alamang is a spice used in various traditional dishes [1]. The purpose of this article is to explore and analyze the position of terasi within Southeast Asian cuisine by comparing it with other variants such as belacan, bagong alamang, and kapi.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 511,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00017",
+          "start": 0,
+          "end": 409
+        }
+      ],
+      "section_path": [
+        "2. Production of terasi and other shrimp pastes"
+      ],
+      "type": "text",
+      "text": "2. Production of terasi and other shrimp pastes\n\nShrimp paste, a staple in Southeast Asian cuisine, has a long-standing tradition of production that has been perfected over centuries. While the methods vary slightly across different countries, they share common foundational steps, though the order may differ. The variations in production techniques among Southeast Asian nations are illustrated in Figure 1.",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 74,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0007"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0007"
+      ]
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00018"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00018",
+          "start": 0,
+          "end": 109
+        }
+      ],
+      "section_path": [
+        "2. Production of terasi and other shrimp pastes"
+      ],
+      "type": "caption",
+      "text": "2. Production of terasi and other shrimp pastes\n\nFigure 1. Production methodology from different shrimp paste",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 22,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0006"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00020",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00019",
+          "start": 0,
+          "end": 967
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00020",
+          "start": 0,
+          "end": 124
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00021",
+          "start": 0,
+          "end": 971
+        }
+      ],
+      "section_path": [
+        "2.1 Terasi"
+      ],
+      "type": "text",
+      "text": "2.1 Terasi\n\nTerasi is an Indonesian shrimp paste that follows a detailed process. The production of terasi can be divided into two techniques: the dry technique and the semi-wet technique. The subsequent steps outline the production process of terasi using the dry technique. The dry technique for producing shrimp paste begins with washing the shrimp, mostly acetes shrimp, to get rid of all the dirt and debris stuck to the skin of the shrimp, then drying it for a day in 70°C. After drying, the paste is grinded into a fine paste before brining occurs by adding it with salt and mixing it until smooth. Terasi typically ranges between 0%-30%, with common concentrations around 5% to 20%, and good quality concentrations around 10%-15% salt concentrations [4]. Then second drying process at 70 °C for another six hours. The mixture is subsequently moulded into a specific shape and left to undergo fermentation for 30 to 90 days [5]. Traditionally this fermentation\n\n2.1 Terasi\n\nprocess utilizes natural methods, relying on the microbial community present in the surrounding environment [1].\n\n2.1 Terasi\n\nIn the semi-wet technique, the first step taken is washing then grinding of the freshly harvested acetes shrimp. Then it undergoes brining. The mixture is dried for one day in 70°C. After drying, the shrimp paste is grinded and left to ferment for 30 to 90 days, enabling the last taste developments. The fermentation process uses lactic acid bacteria (LAB), specifically Lactobacillus sp., along with Staphyloccocus sp. and Bacillus sp. [5-6]. Both techniques share common steps of washing, grinding, and adding starch and brown sugar, however the key differences lie in the drying and fermentation steps. The dry technique incorporates an additional drying and moulding step before fermentation, whereas the semi-wet technique emphasizes pounding after drying and before fermentation. Moreover, the fermentation in the semi-wet process relies more on specific bacterial strains, while the dry technique relies on natural environmental microbial communities.",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "token_count": 437,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00022",
+          "start": 0,
+          "end": 671
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00023",
+          "start": 0,
+          "end": 588
+        }
+      ],
+      "section_path": [
+        "2.1 Terasi"
+      ],
+      "type": "text",
+      "text": "2.1 Terasi\n\nThere is another Indonesian shrimp paste called acan madura. Acan madura is produced through a detailed, multi-step process across several locations, including Kwanyar, Arosbaya, Tanjung Bumi, Tamberru, and Ambunten. Initially, the acetes shrimp undergo a pre-treatment process, where they are drained for one hour in Kwanyar and Arosbaya. In Tanjung Bumi, the shrimp are sun-dried for six hours, while in Ambunten, they are sun-dried for an additional three hours. The process then moves to Tamberru, where fresh shrimp are used and processed immediately. The purpose of of the pre-treatment process is to reduce the moisture content as much as possible [7].\n\n2.1 Terasi\n\nThe main production steps begin with grinding the shrimp, followed by brining to enhance flavor and preservation. This is followed by a second grinding, and then the mixture is fermented overnight. After fermentation, the paste undergoes a third grinding to achieve the desired consistency. The mixture is then dried again before a longer fermentation period of 2 to 7 days, allowing the flavors to develop further. Finally, the shrimp paste is lumped or moulded into shape, dried, and packaged, resulting in a traditional product rich in flavor and cultural significance [7].",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 283,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00024",
+          "start": 0,
+          "end": 880
+        }
+      ],
+      "section_path": [
+        "2.2 Belacan"
+      ],
+      "type": "text",
+      "text": "2.2 Belacan\n\nBelacan is a Malaysian shrimp paste dish that involves a traditional, artisanal production process. The production of belacan follows specific steps to ensure quality and flavor consistency. First, the acetes shrimp are thoroughly washed and salted with 13%-17% salt concentration to preserve them [4]. After salting, the shrimp are dried for 12 to 24 hours, either under the sun or in a drying facility. Once dried, the shrimps are grinded into a coarse paste. Finally, the paste undergoes fermentation for around 7 days, which helps develop the distinct, rich flavor and aroma characteristic of belacan [8]. The fermentation process undergoes spontaneous fermentation without the introduction of any microbial culture. The active bacteria involved are lactic acid bacteria (LAB), it includes Enterococcus faecium, Weissella confusa, and Lactobacillus fermentum [9].",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 192,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00025",
+          "start": 0,
+          "end": 582
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00026",
+          "start": 0,
+          "end": 495
+        }
+      ],
+      "section_path": [
+        "2.3 Kapi"
+      ],
+      "type": "text",
+      "text": "2.3 Kapi\n\nThe production of Kapi in Thailand follows a traditional process. The small shrimp are immediately mixed with 22.45-22.88% salt content [10], right after being harvested to preserve freshness. After salting, the mixture is sun-dried to reduce moisture content. Once dried, the shrimp are ground into a paste to ensure a uniform texture. The paste is then left to ferment for one to two months, allowing the flavors to deepen and develop, resulting in the characteristic taste and aroma of kapi [11]. Phewpan et al. [11] observed that Salimicrobium sp. and Salinicoccus sp.\n\n2.3 Kapi\n\nare dominant in the early stages of processing, with populations of 53.6% and 44.0%. As fermentation progressed, species such as Alkalibacterium, Macrococcus caseolyticus, Jeotgalicoccus psychophillus, and Staphylococcus sp. became more prominent. When the shrimp turned into paste, M. caseolyticus and J. psychrophilus were detected. After one month of fermentation, Lentibacillus sp. emerges at a level of 3.3%, eventually becoming the most abundant after two months of fermentation.",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "token_count": 263,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00027"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00027",
+          "start": 0,
+          "end": 804
+        }
+      ],
+      "section_path": [
+        "2.4 Bagoong alamang"
+      ],
+      "type": "text",
+      "text": "2.4 Bagoong alamang\n\nThe production of Bagoong alamang in the Philippines consists of several key steps. It begins with brine washing, where the krill or small shrimp are cleaned using a saline solution to remove impurities. Following this, the shrimp undergo brining, during which they are salted with 25-30% salt concentration and mixed thoroughly to enhance preservation and flavor [4]. The mixture is then left to ferment at room temperature, allowing the flavors to develop without any drying process. This traditional method results in a rich and flavorful shrimp paste that is a staple in Filipino cuisine [13]. The fermentation process undergoes spontaneous fermentation due to lactic acid bacteria (LAB), specifically Lactobacillus fermentum, Lactobacillus plantarum, and Weissella cibaria [14].",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 172,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00028"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00028",
+          "start": 0,
+          "end": 983
+        }
+      ],
+      "section_path": [
+        "2.5 Comparison"
+      ],
+      "type": "text",
+      "text": "2.5 Comparison\n\nThe production of shrimp paste, including terasi, belacan, kapi, and bagoong alamang, exhibits both similarities and differences in its methods. All types begin with washing and salting the shrimp, but they vary in salt concentrations: terasi ranges from 5% to 20%, belacan from 13% to 17%, kapi at about 22%, and bagoong alamang from 25% to 30% [4, 10]. In terms of fermentation, terasi relies on environmental microbes, while belacan and bagoong alamang use specific lactic acid bacteria (LAB) like Lactobacillus and Weissella [9, 14]. Kapi incorporates a diverse range of microorganisms, including Salimicrobium and Staphylococcus [11]. The drying process also varies; terasi and kapi include multiple drying stages, whereas bagoong alamang skips this step entirely. Despite these differences, the core steps of washing, salting, and fermentation remain consistent across all shrimp paste types, reflecting the shared cultural practices in Southeast Asian cuisine.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 240,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00029",
+          "start": 0,
+          "end": 747
+        }
+      ],
+      "section_path": [
+        "3. Physicochemical characteristic of terasi and other shrimp pastes"
+      ],
+      "type": "text",
+      "text": "3. Physicochemical characteristic of terasi and other shrimp pastes\n\nThe physicochemical characteristics of terasi can be seen in Table 1. The pH levels of fermented seafood products can significantly influence their flavor, texture, and microbial stability. For instance, Bagoong alamang, a fermented shrimp paste, exhibits a lower pH, indicating a more intense fermentation process. This lower pH contributes to a stronger, more pungent flavor profile, which is characteristic of this product. In contrast, terasi, another traditional fermented shrimp paste, has a higher pH, suggesting a less acidic environment. This higher pH results in a milder taste, reflecting the different fermentation processes and their impact on flavor profiles [15].",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 146,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0015"
+      ],
+      "table_refs": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0015"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00030",
+          "start": 0,
+          "end": 1446
+        }
+      ],
+      "section_path": [
+        "3. Physicochemical characteristic of terasi and other shrimp pastes"
+      ],
+      "type": "table",
+      "text": "3. Physicochemical characteristic of terasi and other shrimp pastes\n\nTable 1. Physicochemical characteristics of shrimp paste\n\n| Product                      | Salt (%)     | pH         | Aw         | L*           | a*          | b*          | References   |\n|------------------------------|--------------|------------|------------|--------------|-------------|-------------|--------------|\n| Terasi (Indonesia)           | 12.06- 15.56 | 6.46- 6.76 | ND         | 54.33- 61.61 | 3.11- 3.99  | 5.41- 6.46  | [15]         |\n| Terasi (Indonesia)           | 11.53- 14.85 | 7.35- 7.80 | ND         | 32.45- 41.07 | 1.62- 5.40  | 4.81- 8.29  | [16]         |\n| Terasi (Indonesia)           | 6.24-7.91    | 7.80- 7.84 | ND         | 43.52- 45.39 | 5.39- 6.41  | 5.51- 7.37  | [4]          |\n| Belacan (Malaysia)           | 20.00- 25.79 | 7.06- 7.46 | ND         | 31.93- 55.19 | 2.83- 7.93  | 9.84- 13.10 | [17]         |\n| Belacan (Malaysia)           | 25.00*       | 7.31       | 0.723      | 29.42        | 8.96        | 16.88       | [8]          |\n| Kapi (Thailand)              | 14.72- 22.93 | 7.01- 8.40 | 0.67- 0.78 | 34.13- 51.84 | 5.24- 15.39 | 4.56- 13.59 | [18]         |\n| Kapi (Thailand)              | 7.00- 10.85  | 6.94- 8.31 | 0.64- 0.72 | 28.56- 39.48 | 6.01- 9.15  | 8.33- 17.91 | [19]         |\n| Bagoong alamang (Philipines) | 13.90- 14.01 | 6.81- 7.75 | 0.70- 0.73 | ND           | ND          | ND          | [20]         |",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 610,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0014",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00031",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00031",
+          "start": 0,
+          "end": 110
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00032",
+          "start": 0,
+          "end": 923
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00033",
+          "start": 0,
+          "end": 801
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00034",
+          "start": 0,
+          "end": 539
+        }
+      ],
+      "section_path": [
+        "3. Physicochemical characteristic of terasi and other shrimp pastes"
+      ],
+      "type": "text",
+      "text": "3. Physicochemical characteristic of terasi and other shrimp pastes\n\nND: Not determined * from unit conversion\n\n3. Physicochemical characteristic of terasi and other shrimp pastes\n\nThe water activity (Aw) of these fermented shrimp pastes also plays a crucial role in their preservation and stability. Ali and Kusnadi [21] reported that the water activity of Acan Madura from Indonesia were 0.73-0.80, while Romawati et al. [22] reported that the water activity of terasi were 0.74-0.78. Water activity of shrimp paste is related with its drying process and salt content. Kapi, a fermented shrimp paste from Thailand, exhibits a slightly lower water activity than Terasi, Belacan, and Bagoong alamang. However, this higher water activity also contributes to the development of its distinct flavor and texture [4]. Lower pH values indicate a more acidic product, which may be due to the growth of lactic acid bacteria during fermentation. This acidity affects the flavor profile, as a lower pH typically results in a more intense flavor.\n\n3. Physicochemical characteristic of terasi and other shrimp pastes\n\nThe analysis of terasi, belacan, bagoong alamang, and kapi color reveals significant differences in their color characteristics, assessed through the CIELAB color space parameters of lightness (L*), redness (a*), and yellowness (b*). Terasi, originating from Indonesia, demonstrates the higher lightness color profile compared to other shrimp paste. The darker coloration can be attributed to the Maillard reaction and enzymatic processes during production, which contribute to the brown color development typical of shrimp pastes. The presence of carbonyl groups from aldehydes and ketones also plays a role, reacting with amino acids during hydrolysis and leading to the characteristic dark coloration of these shrimp pastes [18].\n\n3. Physicochemical characteristic of terasi and other shrimp pastes\n\nThe redness color found in shrimp paste is contributed by astaxanthin, a type of carotenoid, at some degree [18]. Comparison among different shrimp paste, it showed that all the shrimp paste has wide range of a* value. However, some products of terasi and bagoong alamang have been reported to use coloring agent to make the paste had pinkish color. Therefore, it is hard to compare the redness among different shrimp paste as some product has artificial coloring agent.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 519,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0015"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00035",
+          "start": 0,
+          "end": 743
+        }
+      ],
+      "section_path": [
+        "4. Nutritional value of shrimp paste"
+      ],
+      "type": "text",
+      "text": "4. Nutritional value of shrimp paste\n\nThere are considerable differences in the nutritional value of various fermented shrimp paste products from Southeast Asia. These significant variations are highlighted in Table 2. Terasi consist of high protein and ash content. The high ash content is related with salt used in the making of shrimp paste. Among shimp paste in Southeast Asia, terasi from Indonesia demonstrates the highest protein content. This higher protein content can be predicted from lower salt or ash content in the product. Glutamic acid is an amino acid that is dominant in Terasi which contributes to umami taste in shrimp paste products. Terasi has highest glutamic acid compared to another shrimp paste in Southeast Asia [3].",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 144,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0018"
+      ],
+      "table_refs": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0018"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00036",
+          "start": 0,
+          "end": 1320
+        }
+      ],
+      "section_path": [
+        "4. Nutritional value of shrimp paste"
+      ],
+      "type": "table",
+      "text": "4. Nutritional value of shrimp paste\n\nTable 2. Nutritional value (% wet weight) of shrimp paste\n\n| Product                      | Water content (%)   | Protein (%)   | Ash (%)       | Carbohydrate (%)   | Fat (%)     | Reference   |\n|------------------------------|---------------------|---------------|---------------|--------------------|-------------|-------------|\n| Terasi (Indonesia)           | 33.80               | 22.30         | 31.10         | 9.90               | 2.90        | [23]        |\n| Terasi (Indonesia)           | 28.35-29.31         | 48.69- 49.40* | 13.45- 13.74* | 3.61-3.49*         | 4.49- 5.02* | [24]        |\n| Belacan (Malaysia)           | 32.16               | 21.59*        | 38.09*        | 7.47*              | 0.69*       | [8]         |\n| Belacan (Malaysia)           | 31.93-40.27         | 32.60- 34.99  | 16.44- 21.68  | 7.71-11.87         | 0.36- 0.70  | [25]        |\n| Kapi (Thailand)              | 33.79-52.54         | 17.59- 29.77  | 17.18- 29.68  | 2.91-19.41         | 0.75- 1.76  | [18]        |\n| Klongkone (Thailand)         | 37.36-46.85         | 18.95- 25.14  | 20.95- 30.86  | 4.27-17.96         | 0.69- 2.05  | [26]        |\n| Bagoong alamang (Philipines) | 38.32-52.92         | 12.89- 15.11  | ND            | ND                 | 0.80- 1.56  | [20]        |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 492,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0017",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00037",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00037",
+          "start": 0,
+          "end": 79
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00038",
+          "start": 0,
+          "end": 1353
+        }
+      ],
+      "section_path": [
+        "4. Nutritional value of shrimp paste"
+      ],
+      "type": "text",
+      "text": "4. Nutritional value of shrimp paste\n\nND: Not determined * from unit conversion\n\n4. Nutritional value of shrimp paste\n\nThe nutritional content of shrimp paste varies significantly depending on its origin due to differences in raw materials, processing methods, and microbial composition. For instance, shrimp paste made from Litopenaeus vannamei heads has higher protein and amino acid levels compared to that produced from whole Acetes chinensis [27]. Processing techniques such as fermentation duration, salting, and drying play a critical role in shaping the paste's nutritional profile, influencing factors like protein breakdown and amino acid release [4]. Different regions in Southeast Asia employ distinct production methods, leading to variations in microbial compositions, with lactic acid bacteria commonly involved in the fermentation process. These microbial differences, along with environmental and cultural factors, affect both the nutritional content and the volatile compound profile, contributing to the unique flavors of shrimp pastes. For example, salt content can impact the production of volatile compounds like 2-heptanone and phenylethanol, which are responsible for specific aromatic characteristics [12]. Collectively, variations in raw materials, microbial communities, and production processes account for the diverse nutritional, microbial, and sensory properties of shrimp pastes from different origins.",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 253,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00039",
+          "start": 0,
+          "end": 991
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00040",
+          "start": 0,
+          "end": 795
+        }
+      ],
+      "section_path": [
+        "5. Histamine content in shrimp paste"
+      ],
+      "type": "text",
+      "text": "5. Histamine content in shrimp paste\n\nHistamine is a biogenic amine which is generally found in fish and fishery product such as terasi. Histamine is a compound resulting from the decarboxylation reaction of free histidine by the enzyme histidine decarboxylase derived from a group of histamine-producing bacteria such as Enterobacteriaceae [27]. Histamine is heat-stable, therefore it may not be reduced by heating or processing such as canning and cooling. Consumption of food contaminated with histamine can cause poisoning with symptoms such as flushing, headache, abdominal cramps, diarrhea, nausea, and vomiting [28]. The presence of histamine in terasi is influenced by the histidine content of the raw materials used and the type and number of histamine-producing bacteria [27]. Generally, histamine is rarely found in fresh fishery product, but histamine levels can increase over time due to incorrect handling and storage that lead to the decarboxylation process of histidine [28].\n\n5. Histamine content in shrimp paste\n\nTable 3 showed the histamine content of shrimp paste products. Terasi showed higher histamine content compared to other products. The U.S. Food and Drugs Administration (FDA) considers fish and fishery products with a histamine level of 35 ppm or more to be adulterated and those containing 200 ppm or more histamine to be injurious to human health [29]. From all the shrimp paste, some terasi exceed the limit. However, the impact of the histamine in human body is related with the amount consumed. Terasi is usually consumed in a low amount as food seasonings; thus, its concentration in the final food products is suggested to be low [24]. Precaution about histamin in terasi is still concerning as different people has different sensitivity to histamin.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 382,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0021"
+      ],
+      "table_refs": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0021"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00041",
+          "start": 0,
+          "end": 648
+        }
+      ],
+      "section_path": [
+        "5. Histamine content in shrimp paste"
+      ],
+      "type": "table",
+      "text": "5. Histamine content in shrimp paste\n\nTable 3. Histamine contents of shrimp paste in Southeast Asia\n\n| Product                      | Histamine content (ppm)   | Reference   |\n|------------------------------|---------------------------|-------------|\n| Terasi (Indonesia)           | 228.50-311.30*            | [22]        |\n| Terasi (Indonesia)           | 67.19-96.32               | [24]        |\n| Belacan (Malaysia)           | 5.00-143.00               | [30]        |\n| Kapi (Thailand)              | <20 - 53.85               | [19]        |\n| Bagoong alamang (Philipines) | 1.07-25.00                | [20]        |\n\n*From unit conversion",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 177,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0020",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0022"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00042",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00043"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00042",
+          "start": 0,
+          "end": 59
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00043",
+          "start": 0,
+          "end": 694
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00043",
+          "start": 694,
+          "end": 1323
+        }
+      ],
+      "section_path": [
+        "5. Histamine content in shrimp paste"
+      ],
+      "type": "text",
+      "text": "5. Histamine content in shrimp paste\n\n*From unit conversion\n\n5. Histamine content in shrimp paste\n\nExternal factors, such as moisture content, pH and aW, can also increase the reaction rate of histamine formation in fish and fishery products. Therefore, the selection of raw materials for making shrimp paste needs to be considered [22]. In addition, the use of salt in the fermentation process also needs to be considered. Histamine levels in terasi can be affected by the concentration of salt used in the fermentation process. This is because salt has hygroscopic properties, which can absorb the water content in food ingredients so that it can inhibit the growth of histamine-producing bacteria and eventually cause the death of these bacteria [22]. Research conducted by Romawati et al. [22] on histamine levels at varying salt concentrations (2%, 8.5%, and 15%) revealed that the highest histamine content was observed at a salt concentration of 2%, with a value of 31.13 mg/100g. Histamine levels decreased to 25.46 mg/100g at a concentration of 8.5%, while the lowest value, 22.85 mg/100g, was recorded at 15% salt concentration. However, the BNJ post-hoc test revealed no statistically significant difference in histamine levels between the 8.5% and 15% concentrations. Therefore, a salt concentration of 8.5% is the minimum required to significantly lower histamine levels.",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 310,
+      "related_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0021"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00044",
+          "start": 0,
+          "end": 277
+        }
+      ],
+      "section_path": [
+        "Open contribution"
+      ],
+      "type": "text",
+      "text": "Open contribution\n\nC.H. Hosein contributed the physicochemical subsection, J.A. Prayoga focused on the nutritional content subsection, L.A. Mariana wrote the processing subsection, O.K. Morwarin addressed the histamine subsection, and D. Lo reviewed and revised the manuscript.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 60,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00045"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00045",
+          "start": 0,
+          "end": 93
+        }
+      ],
+      "section_path": [
+        "Open data"
+      ],
+      "type": "text",
+      "text": "Open data\n\nAll data generated or supported for this study are fully included in this article.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 18,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00046",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00047",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00048",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00049",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00050",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00051",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00052",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00053",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00054",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00046",
+          "start": 0,
+          "end": 128
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00047",
+          "start": 0,
+          "end": 158
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00048",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00049",
+          "start": 0,
+          "end": 236
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00050",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00051",
+          "start": 0,
+          "end": 192
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00052",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00053",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00054",
+          "start": 0,
+          "end": 183
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00055",
+          "start": 0,
+          "end": 267
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nHerlina VT, Setiarto, RHB. Terasi, exploring the Indonesian ethnic fermented shrimp paste. J Ethn Foods. 2024;11(7).\n\nReferences\n\nPrihanto AA, Muyasyaroh H. The Indonesian fermented food product terasi: History and potential bioactivities. Syst Rev Pharm. 2021;12(2): 378-384.\n\nReferences\n\nRahman A, Atuti R, Sucipto S. Quality properties of indonesian traditional terasi: a review. Agrointek Jurnal Teknologi Industri Pertanian. 2023;17(1): 222-235.\n\nReferences\n\nHelmi H, Astuti DI, Putri SP, Sato A, Lavin a WA, Fukusaki E, Aditiawati P. Dynamic changes in the bacterial community and metabolic profile during fermentation of low-salt shrimp paste (terasi). Metabolites. 2022;12(2):118.\n\nReferences\n\nNenabais F, Fatimah F, Kamu VS. Karakteristik terasi jeroan ikan cakalang (Katsuwonus pelamis L) berdasarkan hasil uji organoleptik. Jurnal Ilmiah Sains. 2018;18(1):25-30.\n\nReferences\n\nSato A, Astuti DI, Putri SP, Fukusaki E. Quality Improvement of semi-wet Terasi by optimizing the starter culture ratio of controlled fermentation. Hayati J Biosci. 2020;27(4):320.\n\nReferences\n\nAli M, Yunianta N, Aulanni'am N, Kusnadi J. Characteristic of acan: a traditional shrimp paste of Maduranese, Indonesia. IOP Conference Series Earth and Environmental Science. 2019;230:012048.\n\nReferences\n\nIlyanie HY, Huda-Faujan N, Muryany MYI. Comparative proximate composition of malaysian fermented shrimp products. Malaysian Applied Biology. 2020;49(3):139-144.\n\nReferences\n\nHamid THTA, Fuzi NFAM. Lactic acid bacterium with antimicrobial properties from selected malay traditional fermented foods. Inter J Life Sci Biotechnol. 2020;4(1-2):11-34.\n\nReferences\n\nPongsetkul J, Benjakul S, Sumpavapol P, Vongkamjan K, Osako K. Chemical compositions, volatile compounds and sensory property of salted shrimp paste (Kapi) produced from Acetes vulgaris and Macrobrachium lanchesteri. Iran J Fish Sci. 2019;18(4):1101-1114.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 576,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00056",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00057",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00058",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00059",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00060",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00061",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00062",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00063",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00064"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00056",
+          "start": 0,
+          "end": 282
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00057",
+          "start": 0,
+          "end": 200
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00058",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00059",
+          "start": 0,
+          "end": 176
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00060",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00061",
+          "start": 0,
+          "end": 255
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00062",
+          "start": 0,
+          "end": 177
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00063",
+          "start": 0,
+          "end": 201
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00064",
+          "start": 0,
+          "end": 189
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPhewpan A, Phuwaprisirisan P, Takahashi H, Ohshima C, Lopetcharat K, Techaruvichit P, Keeratipibul S. Microbial diversity during processing of Thai traditional fermented shrimp paste, determined by Next Generation Sequencing. LWT - Food Sci Technol. 2019;122(15):108989.\n\nReferences\n\nStefanny, Pamungkaningtyas FH. Shrimp paste: different processing and microbial composition across Southeast Asia. IOP Conference Series: Earth and Environmental Science. 2023;1169(1):1-8.\n\nReferences\n\nDalmacio LM, Angeles AK, Larcia LL, Balolong M, Estacio R. Assessment of bacterial diversity in selected Philippine fermented food products through PCR-DGGE. Benef Microbes. 2011;2(4):273-281.\n\nReferences\n\nLeong QL, Karim SA, Selamat J, Adzahan NM, Karim R, Jamaluddin R. Perceptions and acceptance of \"belacan\" in Malaysian dishes. Inter Food Res J. 2009;16(1):539-546.\n\nReferences\n\nHudayati A, Sumardianto, Fahmi AS. Karakteristik terasi ikan kampung (Rastrelliger sp.) dengan penambahan serbuk bit merah (Beta vulgaris L.) sebagai pewarna alami. Jurnal Ilmu Dan Teknologi Perikanan. 2021;3(1):34-42.\n\nReferences\n\nSumardianto S, Azizi MQ, Purnamayati L. Characteristics of shrimp paste (Acetes sp.) with different concentration of purpel sweet potato (Ipomoea batatas L.) as natural coloring. Jurnal Pengolahan Hasil Perikanan Indonesia. 2022;25(3):494-503.\n\nReferences\n\nAnuar R. Physicochemical characteristics of shrimp paste (belacan) produced in selected area in Malacca, Penang and Terengganu. Universiti Malaysia Terengganu; 2018.\n\nReferences\n\nPongsetkul J, Benjakul S, Sampavapol P, Osako K, Faithong N. Chemical composition and physical properties of salted shrimp paste (Kapi) produced in Thailand. Inter Aqua Res. 2014;6:155-166.\n\nReferences\n\nDaroonpunt R, Uchino M, Tsujii Y, Kazami M, Oka D, Tanasupawat S. Chemical and physical properties of Thai traditional shrimp paste (Ka-pi). J Appl Pharm Sci. 2016;6(5):058-062.",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 572,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00065",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00066",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00067",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00068",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00069",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00070",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00071",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00072",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00073",
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00074"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00065",
+          "start": 0,
+          "end": 128
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00066",
+          "start": 0,
+          "end": 182
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00067",
+          "start": 0,
+          "end": 232
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00068",
+          "start": 0,
+          "end": 207
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00069",
+          "start": 0,
+          "end": 273
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00070",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00071",
+          "start": 0,
+          "end": 162
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00072",
+          "start": 0,
+          "end": 230
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00073",
+          "start": 0,
+          "end": 150
+        },
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00074",
+          "start": 0,
+          "end": 372
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nPilapil ARB. Characterization of Salt-fermented Shrimp Paste from the Philippines. Belgia: Universiteit Ghent; 2013.\n\nReferences\n\nAli M, Kusnadi J. Characteristic of acan: a traditional shrimp paste of Maduranese, Indonesia. IOP Conference Series: Earth and Environmental Science. 2019;230(1):012048.\n\nReferences\n\nRomawati MD, Ma'ruf WF, Romadhon R. Pengaruh kadar garam terhadap kandungan histamin, vitamin B12 dan nitrogen bebas terasi ikan teri (Stolephorus sp). Jurnal Pengolahan Dan Bioteknologi Hasil Perikanan. 2014;3(1):80-88.\n\nReferences\n\nSudaryanto A. Perlindungan hak indikasi geographis: terasi \"belacan\" Kabupaten Belitung. Prosiding Seminar Nasional Dan Workshop \"Peningkatan Inovasi Dalam Menanggulangi Kemiskinan. 2013;269-280.\n\nReferences\n\nSurya R, Nugroho D, Kamal N, Tedjakusuma F. Effects of fermentation time on chemical, microbiological, antioxidant, and organoleptic properties of Indonesian traditional shrimp paste, terasi. International Journal of Gastronomy and Food Science. 2023;31:100643.\n\nReferences\n\nMohammad NH, Yusoff NEM, Zulfakar SS, Sharif R. Evaluation of mutagenic profile of shrimp paste extracts by using Ames test. Pak J Nutri. 2016;15(2):170.\n\nReferences\n\nPrapasuwannakul N, Suwannahong K. Chemical composition and antioxidant activity of Klongkone shrimp paste. Procedia Soc Behav Sci. 2015;197:1095-1100.\n\nReferences\n\nLi X, Wang Y, Sun Y, Ji L, Liu T, Li H, Jiang X. Nutritional evaluation, flavor characteristics and microbial community of shrimp paste made from different materials and variance analysis. Food Chem Adv. 2023;2:100268.\n\nReferences\n\nVisciano P, Schirone M, Tofalo R, Suzzi G. Histamine poisoning and control measures in fish and fishery products. Front Microbiol. 2014;5.\n\nReferences\n\nFDA (Food and Drugs Administration). FDA Issues Draft Compliance Policy Guide for Decomposition and Histamine in Scombrotoxin (Histamine)-forming Fish and Fishery Products. 2022 [cited 1 Nov 2024]. Available: https://www.fda.gov/food/cfsan-constituent-updates/fda-issues-draft-compliance-policy-guidedecomposition-and-histamine-scombrotoxin-his tamine-forming.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 597,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00075"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_1088_1755_1315_1488_1_012109_a57c6e5ead7f:00075",
+          "start": 0,
+          "end": 268
+        }
+      ],
+      "section_path": [
+        "References"
+      ],
+      "type": "text",
+      "text": "References\n\nKhudair AJD, Mohd S, Jaafar AH, Anis, Abd W, Muhamad. Production, organoleptic, and biological activities of Belacan (shrimp paste) and pekasam (fermented freshwater fish), the ethnic food from the Malay Archipelago. Sains Malaysiana. 2023;52(4):1217-1230.",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 84,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

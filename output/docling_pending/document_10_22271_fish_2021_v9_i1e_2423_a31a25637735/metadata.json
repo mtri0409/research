@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.22271_fish.2021.v9.i1e.2423.pdf",
+  "journal": "International Journal of Fisheries and Aquatic Studies",
+  "doi": "10.22271/fish.2021.v9.i1e.2423",
+  "title": "Suckermouth armoured catfish (Pterygoplichthys spp.) menace in freshwater aquaculture and natural aquatic systems in Andhra Pradesh, India",
+  "keywords": "aquaculture feed",
+  "authors": "Bandla Seshagiri; Saroj Kumar Swain; Bindu R. Pillai; Chintada Satyavati; Y Sravanti; P. V. Rangacharyulu; Ramesh Rathod; V Ratnaprakash",
+  "year": 2021,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 56,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_22271_fish_2021_v9_i1e_2423_a31a25637735",
+  "pdf_sha256": "f351c45fc4d6e99aacdc0dbfd2d69d76b5d14ef74f225aa378e02098aa50a81b",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "5f5b0505f92c17ce274312002fddabb71eba46cb302cd9694e139d08daa0bb06"
+}

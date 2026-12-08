@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1371_journal.pone.0339620.pdf",
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0339620",
+  "title": "Bioaugmentation with native Bacillus strains enhance nitrate and nitrite removal and reshape microbiomes in low-salinity shrimp cultures: Elucidating genetic mechanisms.",
+  "keywords": "shrimp",
+  "authors": "Esquén Bayona DA; Ancajima DT; Cadena DA; Dominguez-Mendoza L; Leyva S; Somocurcio Zambrano MM; Saldarriaga Yacila DE; Rampelotto PH; Guzman Escudero FL; Diringer BM",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 25,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1371_journal_pone_0339620_14ba8d479bae",
+  "pdf_sha256": "a88f2397ec55b6524b519830008b1565993e2f8a496d0adf2e6d63177734a535",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "72af11267576230520d47ee07c9977f88c28c00d21060051b3fea99c9c5554ce"
+}

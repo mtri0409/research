@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.36481_jaiit.v21ino2.9xvb2375.pdf",
+  "journal": "Journal of Advanced Information and Intelligent Technology",
+  "doi": "10.36481/jaiit.v21ino2.9xvb2375",
+  "title": "Fresh Fish Disease Detection in Aquaculture: Leveraging CNN Models for Accurate Diagnosis",
+  "keywords": "fish aquaculture; fish disease detection; aquaculture; fresh fish; image-based disease classification; pre-trained convolutional neural networks; DenseNet; MobileNet; VGG16; VGG19; InceptionV3; vision transformer; freshwater fish diseases; image augmentation",
+  "authors": "Tapasy Rabeya; Sonia Nasrin; Lamia Rukhsara; Israt Jahan Mishu; Umme Habiba",
+  "year": 2026,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 49,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_36481_jaiit_v21ino2_9xvb2375_71841024b055",
+  "pdf_sha256": "d477954de1ecef6eb68b064ebd592b2053c251451995b4ab5bec7b777408b13b",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "6baf4ba2362e6a1280eb5e676f3d0e25a4732a31dd728f0db05a97206bc05fa8"
+}

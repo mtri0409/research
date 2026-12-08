@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1371_journal.pclm.0000017.pdf",
+  "journal": "PLOS Climate",
+  "doi": "10.1371/journal.pclm.0000017",
+  "title": "Insight into real-world complexities is required to enable effective response from the aquaculture sector to climate change",
+  "keywords": "aquaculture feed",
+  "authors": "Lynne Falconer; Trevor C. Telfer; Angus Garrett; Øystein Hermansen; Eirik Mikkelsen; Solfrid Sætre Hjøllo; Bruce J. McAdam; Elisabeth Ytteborg",
+  "year": 2022,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 43,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1371_journal_pclm_0000017_52dce30f18c9",
+  "pdf_sha256": "7c13f0b746664b6a6edccab8dc52726957841067f8bcddcdd9fa969e9c94da8d",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "04cc7aa21b2550a06840e73caf60a420108607614c6a06da6ae44c7c18c89307"
+}

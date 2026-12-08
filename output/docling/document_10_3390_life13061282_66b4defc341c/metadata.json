@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.3390_life13061282.pdf",
+  "journal": "Life (Basel, Switzerland)",
+  "doi": "10.3390/life13061282",
+  "title": "Comparative Study of Flesh Quality, Blood Profile, Antioxidant Status, and Intestinal Microbiota of European Catfish (<i>Silurus glanis</i>) Cultivated in a Recirculating Aquaculture System (RAS) and Earthen Pond System.",
+  "keywords": "\"Atlantic salmon\" AND (astaxanthin OR carotenoid OR pigmentation)",
+  "authors": "Barbacariu CA; Rimbu CM; Burducea M; Dirvariu L; Miron LD; Boiangiu RS; Dumitru G; Todirascu-Ciornea E",
+  "year": 2023,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 5,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_3390_life13061282_66b4defc341c",
+  "pdf_sha256": "dcb911072f4ea09df614ce7f8c093a14eb9e5e6bee87d541f01670f8cbe2a4f7",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "00f7c0975f2fcb1c1aea0cbc968f7a7bdd81d505957611900dd69297efa4daee"
+}

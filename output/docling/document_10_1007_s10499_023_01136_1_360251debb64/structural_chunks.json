@@ -1,0 +1,2390 @@
+[
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00001",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [],
+    "content_type": "text",
+    "text": "The effects of Bacillus species probiotics (Bacillus subtilis and B. licheniformis) on the water quality, immune responses, and resistance of whiteleg shrimp (Litopenaeus vannamei) against Fusarium solani infection",
+    "source_pages": [
+      1
+    ],
+    "token_count": 52
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00002",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [],
+    "content_type": "text",
+    "text": "Mohamed N. Monier 1 · Hoda Kabary 2 · Amal Elfeky 3 · Saadea Saadony 3 · Nadia N. B. Abd El-Hamed 4 · Moaheda E. H. Eissa 5 · El-Sayed Hemdan Eissa 6",
+    "source_pages": [
+      1
+    ],
+    "token_count": 67
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00003",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [],
+    "content_type": "text",
+    "text": "Received: 15 April 2023 / Accepted: 9 May 2023 / Published online: 6 July 2023 © The Author(s) 2023",
+    "source_pages": [
+      1
+    ],
+    "token_count": 35
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00004",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nThis study investigated the impacts of water application of a commercial Bacillus species probiotics, SANOLIFE®PRO-W (containing Bacillus subtilis and B. licheniformis), on water quality, digestive enzymes, growth performance, antioxidants, innate immunity, body composition, and resistance of whiteleg shrimp against Fusarium solani infection. A total of 240 animals (2.00 ± 0.07 g) were stocked into twelve 1-m 3 concrete ponds and divided into four triplicate treatments. For 56 days, the rearing water was supplemented with Bacillus species probiotic at 0, 0.01, 0.02, and 0.03 g/m 3 and defined as control, T1, T2, and T3 groups, respectively. Results revealed that Bacillus species probiotics increased dissolved oxygen and decreased total ammonia, nitrite, and unionized ammonia in the rearing ponds. However, adding probiotic Bacillus to rearing water significantly increased the digestive enzyme (chymotrypsin, trypsin, protease, lipase, and amylase) and growth performance parameters compared to the control. On the other hand, the antioxidant levels of superoxide dismutase, catalase, and glutathione peroxidase were increased significantly, while the malondialdehyde concentrations were decreased significantly compared to the control. Furthermore, Bacillus probiotics boosted the innate immunity of shrimp manifested by increased activities of lysozyme, prophenoloxidase, respiratory burst, and the total hemocyte count compared with the control treatment. Of interest, shrimp mortalities decreased after F. solani infection to 35% in the T3 group compared to 100% in the control group. In conclusion, water application of Bacillus species probiotics, especially at 0.02 and 0.03 g/m 3 , improved the water quality, welfare, and resistance of whiteleg shrimp to F. solani infection.",
+    "source_pages": [
+      1
+    ],
+    "token_count": 410
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00005",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nKeywords Bacillus · Litopenaeus vannamei · Innate immunity · Fusarium solani infection",
+    "source_pages": [
+      1
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00006",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nHandling Editor: Brian Austin",
+    "source_pages": [
+      1
+    ],
+    "token_count": 7
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00007",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nThe whiteleg shrimp, Litopenaeus vannamei, is among the commercially valuable penaeid shrimps cultured in several countries worldwide (FAO 2020; Islam et al. 2020). Nevertheless, owing to intensive cultivation and climate shifts (Byers 2021; Kibenge 2019), L. vannamei farming has been affected by several pathogens, which have devastated the business of the shrimp aquaculture industry (Khoa et al. 2004; Kibenge 2019; Zhang et al. 2014; Zou et al. 2020). Black spot disease (BSD) is among the diseases affecting shrimp production as it claimed numerous lives, particularly in the late rearing stages (Pazir et al. 2022). This disease was first reported in the kuruma prawn, Marsupenaeus japonicus, by Ishikawa (1968) and was caused by a fungal infection. Hatai and Egusa (1978) identified the causal agent of BSD as Fusarium solani, which was then regarded as one of the most severe infections of M. japonicus in Japan (Khoa et al. 2005; Yao et al. 2022). Fusarium species are ubiquitous fungal agents affecting plants, soil, freshwater, and brackish water (Lightner 1996; Palmero et al. 2009). These fungi may spread to various plants globally, causing agricultural losses (Figueroa et al. 2018; Moretti et al. 2017; Summerell 2019).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 333
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00008",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nProbiotics are solo or mixed cultures of microbial populations that, when supplied in sufficient quantities, may promote the development and health of the host (El-Saadony et al. 2021; Lara-Flores et al. 2010; Salminen et al. 1999; Yilmaz et al. 2022). Due to their unique advantages and health benefits, probiotics have been marketed and sold as an immediate water supplement and feed additive (Jahangiri and Esteban 2018; LaPatra et al. 2014). Applying probiotics directly to water is an effective method for improving water quality, but applications as feed supplements have also given positive outcomes (Jahangiri and Esteban 2018). Probiotics positively influenced the water quality parameters such as dissolved oxygen, hardness, pH, temperature, and osmotic pressure (Cha et al. 2013; Das et al. 2008).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 200
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00009",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nBacillus species are commonly used as effective probiotic supplements in aquaculture (Abdel-Tawwab et al. 2022; Liu et al. 2012). Bacillus can produce several extracellular enzymes and withstand extreme temperatures and dehydration (Yu et al. 2009). These probiotics have been extensively explored recently and may contribute greatly to aquatic organisms' physiological, morphological, hematological, and immunological conditions when administered at optimal levels in the rearing water (Rahman et al. 2021).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 112
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00010",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nThe primary target of this research was to examine the influence of applying three water supplementation levels of Bacillus species probiotic (SANOLIFE®PRO-W) on the water quality, growth performance, innate immunity, antioxidant activities, and disease resistance of whiteleg shrimp to F. solani infection.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00011",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Animals and experimental design"
+    ],
+    "content_type": "text",
+    "text": "Animals and experimental design\n\nApparent healthy 240 shrimps with an average initial body weight of 2.0 ± 0.07 g/shrimp were acquired from a special farm in Ismailia Governorate, Egypt. Shrimps were acclimatized for 14 days in an outdoor 2000-L fiberglass tank and were fed on a commercial diet of Skretting Company, Belbeis, Sharkia, Egypt. Nutritional ingredients of this diet composed of fishmeal (72% crude protein), soybean meal (48% crude protein), corn gluten (63% crude protein), wheat bran, yellow corn, soybean oil, starch, vitamin, and mineral premix. The proximate chemical composition for the diet was 89.59% dry matter, 40% crude protein, 8.5% ether extract, 3.34% fiber, 6.52% ash, 41.56% NFE, and 18.94 MJ/kg growth energy. Afterward, shrimps were randomly stocked at twelve 1-m 3 concrete ponds (20 individuals per each one) in a special farm in Ismailia Governorate, Egypt, to represent four triplicate experimental treatments. Bacillus species probiotics, which are commercially sold as SANOLIFE®PRO-W (a mixture of Bacillus subtilis and B. licheniformis at 5 × ­10 5 CFU/g; INVE Aquaculture, Belgium), were added to the rearing water at levels of 0, 0.01, 0.02, and 0.03 g/m 3 , representing T0 (control) , T1, T2, and T3 respectively. Five liters of clean water was mixed with those different levels of the probiotic, and water (5 L) was sprinkled over the pond's surface biweekly for 56 days. Water was changed daily at a rate of 5% for each pond. Shrimps were fed on the commercial diet at 7% in the first 28 days and 6% in the next 28 days of the shrimp biomass. The given feed was divided equally into three portions and offered to animals three times a day (8.00, 12.00, and 16.00 h). The total bacterial count in SANOLIFE®PRO-W was determined using the standard pour plate method (APHA 1998).",
+    "source_pages": [
+      2,
+      3
+    ],
+    "token_count": 502
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00012",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Water quality measurements"
+    ],
+    "content_type": "text",
+    "text": "Water quality measurements\n\nWater quality indices were determined daily at 9:00 h below 30 cm of the ponds' surface. The water temperature (T; °C) and dissolved oxygen (DO) were determined by an oxygen meter (970 portable DO meter, Jenway, London, UK). A pH meter determined the pH (Digital Mini-pH Meter, model 55, Fisher Scientific, Denver, CO, USA). The salinity was assessed by a refractometer (Erma, Japan). At the same time, the unionized ammonia ­(NH 3 ) was calculated utilizing the HACH comparison device according to Boyd (1982), and total ammonia nitrogen (TAN) of the pond water was determined by an ammonia test kit (Advance Pharma, Thailand).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 157
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00013",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Growth efficiency of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Growth efficiency of shrimp\n\nThe growth performance was evaluated biweekly via sampling and weighing ten animals from each pond. The body weight gain (WG), daily weight gain (DWG), specific growth rate (SGR), and survival % were calculated using the following equations:",
+    "source_pages": [
+      3
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00014",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Growth efficiency of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Growth efficiency of shrimp\n\nBody weight gain(WG) = Final weight(Wf (g)) - Initial weigh(Wi(g)). Body weight gain % (WG %) = [WG∕Initial weight ] × 100. Daily weight gain (g∕fish∕day) ∶ DWG = WG∕duration period (T) (56 days). Feed Intake (g∕fish) ∶ The quantity of feed given or offered during the trial duration∕shrimp (g). Feed conversion ratio (FCR) = Feed intake (g)∕Weight gain (g). Specific growth rate (SGR) = 100 × (ln Wf - ln Wi)∕T Shrimp biomass (g) = Wf × Final number of shrimps Survival rate (SR) = (Survival shrimp number∕Initial shrimp number) × 100.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 184
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00015",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Proximate chemical analysis of body"
+    ],
+    "content_type": "text",
+    "text": "Proximate chemical analysis of body\n\nWhen the experiment was ended, five shrimps from each pond were weighed and dried in a furnace at 105 °C for 180 min, and then crushed and tested according to AOAC (1995) for moisture, crude protein, crude fat, and ash.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00016",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Digestive enzyme activities"
+    ],
+    "content_type": "text",
+    "text": "Digestive enzyme activities\n\nHepatopancreases from shrimps were weighed, and 1.0 g was blended in 1.5 mL of distilled water. Before being examined, these samples were stored in 1-mL Eppendorf tubes at - 20 °C. Supernatants were obtained after centrifugation at 13,000 × g for 5 min at 4 °C. Triplicate tests were performed after diluting the homogenate with the appropriate buffers. Enzyme activity units were measured in milligrams of soluble protein (U ­mg -1 ).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 125
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00017",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Digestive enzyme activities"
+    ],
+    "content_type": "text",
+    "text": "Digestive enzyme activities\n\nTrypsin and chymotrypsin activities were measured kinetically (Geiger 1984; Tseng et al. 1982) using N-α-benzoyl-dl-arginine p-nitroanilide (BAPNA, Sigma, B4875) and N-succinyl-ala-ala-pro-phe (SAPPNA, Sigma, S7388) as substrates. A spectrophotometer recorded both reactions at 407 and 405 nm every 0.9 s for 3 min. Reaction and incubation temperatures were 25 °C. Trypsin and chymotrypsin activities produced 1 μmol of 4-nitroaniline per minute per milligram of protein. Calculations used an ε405 = 10.2 L ­mmol -1 ­cm -1 extinction coefficient (Geiger 1984; Geiger and Fritz 1981).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 202
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00018",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Digestive enzyme activities"
+    ],
+    "content_type": "text",
+    "text": "Digestive enzyme activities\n\nProtease enzyme activities were determined via azocasein (Sigma A2765, Sigma Chemical, St. Louis, USA) as a substrate, as Svåsand et al. (2007) described. Lipase enzyme activity was determined following the method of Versaw et al. (1989) using β-naphthyl caprylate (Sigma, N8875). A 0.001 U/min rise in absorbance at 440 nm and 540 nm was utilized to quantify protease and lipase activity.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 114
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00019",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Digestive enzyme activities"
+    ],
+    "content_type": "text",
+    "text": "Digestive enzyme activities\n\nUsing the method described by Rick and Stegbauer (1974), alpha-amylase activity was measured. Maltose generated a calibration curve (Kanto Chemical, Tokyo, Japan). At 550 nm, a spectrophotometer measured the concentration of the samples and the standards used to create the calibration curve (Jenway, Essex, UK). Amylase value was determined as mmol of maltose emitted per minute per µg of protein.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 98
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00020",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "The innate immunity induces"
+    ],
+    "content_type": "text",
+    "text": "The innate immunity induces\n\nHemolymph was collected from 10 animals from each treatment. Hemolymph was extracted from the cardio-coelom near the hindmost side of the carapace by a 1-mL medically disinfected needle and syringe. Anticoagulant (0.34 M NaCl, 0.01 M KCl, 0.01 M EDTA-Na 2 , and 0.01 M HEPES, pH 7.45 and 780 mOsm. ­kg -1 ) was included in the syringe (Vargas-Albores et al. 1993). Hemolymph was collected using a 1:1 anticoagulant ratio. After pipetting 1 mL of hemolymph into an Eppendorf tube and centrifugation at 3000 rpm for 15 min at 4 °C, the blue supernatant was packed into fresh tubes as a plasma sample at a temperature of 80 °C.",
+    "source_pages": [
+      4
+    ],
+    "token_count": 209
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00021",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "The innate immunity induces"
+    ],
+    "content_type": "text",
+    "text": "The innate immunity induces\n\nA total hemocyte count (THC) was determined by a hemocytometer and examined under a stereomicroscope (Supamattaya et al. 2000). The plasma lysozyme content was evaluated by lysis of the Gram-positive bacteria Micrococcus luteus solution (M3770-25G Lot 117K8707, Sigma-Aldrich), following Zanuzzo et al. (2017).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 97
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00022",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "The innate immunity induces"
+    ],
+    "content_type": "text",
+    "text": "The innate immunity induces\n\nThe respiratory burst (RB) activity was determined in a portion of the whole hemolymph with pre-cooling anticoagulant by the method described by Anderson and Siwicki (1995). Prophenoloxidase (PO) activity was assessed spectrophotometrically by measuring l-DOPA-derived dopachrome production (Liu et al. 2004). Phagocytosis (PP) and the phagocytic index were measured using the procedures outlined by Rengpipat et al. (2000).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 115
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00023",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Antioxidant activity and lipid peroxidation"
+    ],
+    "content_type": "text",
+    "text": "Antioxidant activity and lipid peroxidation\n\nEnzymatic antioxidant activities, including superoxide dismutase (SOD), catalase (CAT), and glutathione peroxidase (GPx) enzyme activities, were evaluated in the hepatopancreatic samples. CAT activity was measured using the auto-oxidation of pyrogallol described by Marklund and Marklund (1974). The CAT activity was detected after the ­H 2 O 2 reduction at 240 nm, as Claiborne (1985) described. The GPx activity was measured by tracking the rates of NADPH oxidation by the two-step reaction with glutathione reductase at 340 nm utilizing an extinction coefficient of 6.22 ­mM -1 ­cm -1 , following Gunzler and Flohe (1985). The units of enzyme activity were reported as specific activities (IU/mg protein). We employed the technique mentioned by Draper and Hadley (1990) for generating TBARS through an acid-heating reaction to measure lipid peroxidation using malondialdehyde. MDA equivalents are shown as nmol/mg protein.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 238
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00024",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Antioxidant activity and lipid peroxidation"
+    ],
+    "content_type": "text",
+    "text": "Antioxidant activity and lipid peroxidation\n\nResistance to F. solani infection.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 18
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00025",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Preparation of the fungal strain"
+    ],
+    "content_type": "text",
+    "text": "Preparation of the fungal strain\n\nF. solani was obtained from the Microbiological Unit, Fish Diseases Department, Animal Health Institute, Agricultural Research Center, Dokki, Giza, Egypt. F. solani was cultured on potato dextrose agar (PDA) for 7 days at 25 °C. Then, 20 mL of sterilized distilled water was inserted into each culture plate to collect the conidial material in 30-mL tubes. After that, the samples were filtered to confirm fungal conidia. Finally, enumeration was performed to evaluate the count of the conidia and then optimized to 5 × ­10 4 /mL in sterilized distilled water.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 142
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00026",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Experimental infection procedures"
+    ],
+    "content_type": "text",
+    "text": "Experimental infection procedures\n\nTreated shrimps were obtained and grouped at a rate of 10 individuals per 50-L tank; three replicates represented each treatment. Shrimps were artificially infected in the mid-lateral part of the carapace or the abdominal tergal and pleural plates, carapace, and gills, as described by Hose et al. (1984). Shrimp wounding was performed by removal of the trailing edge of the carapace or the abdominal tergal and pleural plates, carapace, and gills. A cotton swab dipped in a thick solution of F. solani conidiospores (5 × ­10 4 conidia/mL; obtained from a 7-day-old Sabouraud dextrose agar culture) was used to swab wounds quickly. Before returning the shrimp to their aquariums, the leaking hemolymph was permitted to clot and capture the spores. In addition, a cotton swab infected with F. solani was spun (under mild pressure) against the gills. The control treatment was not infected but injured like the other groups. Over 14 days, animals were given the same corresponding diets used from starting the experiment. Abnormal behaviors and shrimp mortalities were detected. Salinity, dissolved oxygen, and water temperature were preserved throughout the challenge tests under the same conditions as the feeding experiment. Every 2 days, leftover feed and waste were removed.",
+    "source_pages": [
+      5
+    ],
+    "token_count": 294
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00027",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Statistical analysis"
+    ],
+    "content_type": "text",
+    "text": "Statistical analysis\n\nShapiro-Wilk and Bartlett's tests verified data normality and variance homogeneity before statistical analysis. Each parameter's mean and SEM were determined. After a one-way analysis of variance (ANOVA) by IPM SPSS (Version 26), Duncan's test was applied to compare means at P < 0.05 (Dytham 2011).",
+    "source_pages": [
+      5
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00028",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Water quality parameters"
+    ],
+    "content_type": "text",
+    "text": "Water quality parameters\n\nAll water quality indices were suitable for shrimp culture (Table 1). Total ammonia nitrogen (TAN) and unionized ammonia were affected by Bacillus species probiotics as their values decreased by increasing the probiotic levels. The control treatment had a high level of TAN and ammonia, while its lowest levels were observed at T2 and T3, which received 0.02 and 0.03 g/ m 3 of Bacillus species probiotics. On the other hand, the DO levels were significantly increased with probiotic addition, while pH was reduced. In contrast, the probiotic addition to water did not significantly affect the water temperature and salinity levels (P > 0.05).",
+    "source_pages": [
+      6
+    ],
+    "token_count": 146
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00029",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Digestive enzyme activities"
+    ],
+    "content_type": "text",
+    "text": "Digestive enzyme activities\n\nThe hepatopancreatic digestive enzymes of shrimp were increased significantly by applying probiotics in the rearing water (P < 0.05; Table 2). The chymotrypsin, trypsin, proteases, lipase, and alpha-amylase enzyme activities were improved significantly with increasing probiotics levels than the control group. There was no substantial variance among T2 and T3 for all digestive enzymes except for chymotrypsin.",
+    "source_pages": [
+      6
+    ],
+    "token_count": 101
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00030",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Growth performance and feed utilization"
+    ],
+    "content_type": "text",
+    "text": "Growth performance and feed utilization\n\nWhen compared with the control group, the result showed that water application of the probiotics significantly enhanced (P < 0.05) the growth performance and the weight of shrimp (Table 3). Final weight, weight gain, weight gain %, ADG, SGR, and feed intake significantly increased with water application, without differences between T2 and T3 (P > 0.05). Conversely, FCR and survival rate were significantly enhanced in probiotic groups (P < 0.05) than the control, without any difference between T2 and T3.",
+    "source_pages": [
+      6
+    ],
+    "token_count": 124
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00031",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Whole-body chemical composition"
+    ],
+    "content_type": "text",
+    "text": "Whole-body chemical composition\n\nCompared with the control group, the total protein and ash contents of the probiotic-treated shrimp were improved. However, the lipid content was significantly reduced (Table 4). There was no substantial variance in moisture content among the different treatments (P > 0.05).",
+    "source_pages": [
+      6
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00032",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Whole-body chemical composition"
+    ],
+    "content_type": "table",
+    "text": "Whole-body chemical composition\n\nTable 1 Changes in water quality parameters of ponds treated with different levels of Bacillus species probiotic and stocked with whiteleg shrimp for 56 days\n\n| Treatments   | TAN (mg/L)     | NH 3 (mg/L)    | Dissolved oxy- gen (mg/L)   | pH            | Temperature °C   | Salinity (g/L)   |\n|--------------|----------------|----------------|-----------------------------|---------------|------------------|------------------|\n| Control      | 1.22 ± 0.01 a  | 0.13 ± 0.004 a | 7.75 ± 0.03 b               | 8.18 ± 0.01 a | 27.2 ± 0.03      | 30.52 ± 0.03     |\n| T1           | 0.70 ± 0.01 b  | 0.06 ± 0.001 b | 7.81 ± 0.02 b               | 8.17 ± 0.02 a | 27.3 ± 0.03      | 30.48 ± 0.03     |\n| T2           | 0.54 ± 0.004 c | 0.04 ± 0.001 c | 8.01 ± 0.08 a               | 8.13 ± 0.01 b | 27.2 ± 0.03      | 30.52 ± 0.03     |\n| T3           | 0.43 ± 0.004 d | 0.04 ± 0.001 c | 8.10 ± 0.03 a               | 8.12 ± 0.01 b | 27.3 ± 0.03      | 30.50 ± 0.03     |\n| P value      | 0.0001         | 0.0001         | 0.003                       | 0.023         | 0.142            | 0.792            |",
+    "source_pages": [
+      6
+    ],
+    "token_count": 435
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00033",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Whole-body chemical composition"
+    ],
+    "content_type": "text",
+    "text": "Whole-body chemical composition\n\nMeans with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      6
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00034",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Whole-body chemical composition"
+    ],
+    "content_type": "table",
+    "text": "Whole-body chemical composition\n\nTable 2 Digestive enzymes of whiteleg shrimp stocked at ponds treated with different levels of Bacillus species probiotic in water for 56 days\n\n| Treatments   | Chymotrypsin ­(Umg -1 )   | Trypsin ­(Umg -1 )   | Protease ­(Umg -1 )   | Lipase ­(Umg -1 )   | Amylase ­(Umg -1 )   |\n|--------------|---------------------------|----------------------|-----------------------|---------------------|----------------------|\n| Control      | 0.129 ± 0.002 c           | 0.146 ± 0.003 b      | 1.115 ± 0.015 c       | 0.027 ± 0.001 c     | 0.833 ± 0.035 c      |\n| T1           | 0.138 ± 0.001 b           | 0.151 ± 0.001 b      | 1.175 ± 0.005 b       | 0.041 ± 0.001 b     | 1.115 ± 0.015 b      |\n| T2           | 0.142 ± 0.002 b           | 0.157 ± 0.001 a      | 1.215 ± 0.005 a       | 0.054 ± 0.001 a     | 1.185 ± 0.015 ab     |\n| T3           | 0.151 ± 0.003 a           | 0.162 ± 0.002 a      | 1.223 ± 0.009 a       | 0.057 ± 0.001 a     | 1.217 ± 0.009 a      |\n| P value      | 0.003                     | 0.006                | 0.002                 | 0.0001              | 0.0001               |",
+    "source_pages": [
+      7
+    ],
+    "token_count": 415
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00035",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Whole-body chemical composition"
+    ],
+    "content_type": "text",
+    "text": "Whole-body chemical composition\n\nMeans with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      7
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00036",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Antioxidant status and lipid peroxidation"
+    ],
+    "content_type": "text",
+    "text": "Antioxidant status and lipid peroxidation\n\nThe activities of SOD, CAT, and GPx enzymes were significantly improved by adding probiotic Bacillus to water than the control treatment (P < 0.05; Table 5). Conversely, the MDA levels were decreased with increasing probiotic Bacillus levels in pond water than the control treatment (P < 0.05).",
+    "source_pages": [
+      7
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00037",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Innate immunity status"
+    ],
+    "content_type": "text",
+    "text": "Innate immunity status\n\nAll immunological parameters significantly improved by increasing the probiotic Bacillus than the control treatment (P < 0.05; Table 6). THC, PO activity, RB activity, lysozyme activity, and phagocytic index were significantly increased in shrimps reared in ponds with probiotic Bacillus than in the control group, particularly at T3 and T4.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00038",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Resistance to F. solani infection"
+    ],
+    "content_type": "text",
+    "text": "Resistance to F. solani infection\n\nShrimps reared in water containing Bacillus species probiotics were more resistant to F. solani infection than the control group, which displayed the highest mortality rates. When the probiotic doses increased in the rearing water, fatality rates dropped for each treatment (Fig. 1). The survival rate of shrimp in the T3 group was the highest (75%); however, it was 0% for the control group without probiotic addition (Fig. 2).",
+    "source_pages": [
+      7
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00039",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nIn the present study, the water quality parameters were within the levels approved for shrimp culture (Boyd and Tucker 1998). The water application of Bacillus species probiotics to pond water lowered TAN and ­NH 3 levels. This is owing to the presence of the Bacillus mixture, which plays essential functions in the nitrogen cycle via ammonification (Hui et al. 2019), nitrification (Rout et al. 2017), and denitrification (Verbaendert et al. 2011) as well as nitrogen fixation (Yousuf et al. 2017). Hence, Bacillus sp. can eliminate the various kinds of nitrogen from aquaculture wastewater. B. amyloliquefaciens DT, for instance, Means with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      7,
+      8
+    ],
+    "token_count": 178
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00040",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "table",
+    "text": "Discussion\n\nTable 3 Growth performance of whiteleg shrimp stocked at ponds treated with different levels of Bacillus species probiotic in water for 56 days\n\n| Treatments   | Initial weight (g)   | Final weight (g)   | Weight gain (g)   | Weight gain % (%)   | ADG (g/day)    | SGR (%/day)   | Feed intake, g/shrimp   | FCR           | Survival (%)    |\n|--------------|----------------------|--------------------|-------------------|---------------------|----------------|---------------|-------------------------|---------------|-----------------|\n| Control      | 2.07 ± 0.03          | 12.13 ± 0.35 c     | 10.07 ± 0.32 c    | 486.93 ± 9.10 c     | 0.18 ± 0.01 c  | 3.16 ± 0.03 c | 14.24 ± 0.35 b          | 1.41 ± 0.01 a | 76.67 ± 1.67 b  |\n| T1           | 2.00 ± 0.06          | 13.17 ± 0.15 b     | 11.17 ± 0.18 b    | 559.63 ± 23.32 b    | 0.20 ± 0.01 b  | 3.37 ± 0.06 b | 14.98 ± 0.13 b          | 1.34 ± 0.02 b | 81.67 ± 1.67 ab |\n| T2           | 2.00 ± 0.06          | 14.67 ± 0.20 a     | 12.67 ± 0.19 a    | 634.33 ± 19.68 a    | 0.23 ± 0.001 a | 3.56 ± 0.05 a | 16.24 ± 0.24 a          | 1.29 ± 0.01 c | 85.00 ± 2.89 a  |\n| T3           | 1.97 ± 0.07          | 15.13 ± 0.20 a     | 13.17 ± 0.22 a    | 671.23 ± 28.21 a    | 0.23 ± 0.001 a | 3.65 ± 0.07 a | 16.57 ± 0.20 a          | 1.26 ± 0.02 c | 88.33 ± 1.67 a  |\n| P value      | 0.647                | 0.0001             | 0.0001            | 0.001               | 0.0001         | 0.001         | 0.0001                  | 0.001         | 0.020           |",
+    "source_pages": [
+      8
+    ],
+    "token_count": 620
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00041",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "table",
+    "text": "Discussion\n\nTable 4 Proximate chemical analysis of whiteleg shrimp body composition stocked at ponds treated with different levels of Bacillus species probiotic in water for 56 days\n\n| Treatments   | Crude protein (%)   | Crude lipids (%)   | Crude ash (%)   | Moisture (%)   |\n|--------------|---------------------|--------------------|-----------------|----------------|\n| Control      | 15.87 ± 0.09 c      | 1.90 ± 0.01 a      | 3.06 ± 0.01 d   | 79.17 ± 0.03   |\n| T1           | 16.37 ± 0.15 b      | 1.80 ± 0.01 b      | 3.09 ± 0.001 c  | 79.13 ± 0.03   |\n| T2           | 16.70 ± 0.15 ab     | 1.77 ± 0.04 bc     | 3.12 ± 0.01 b   | 79.10 ± 0.06   |\n| T3           | 16.97 ± 0.13 a      | 1.71 ± 0.02 c      | 3.17 ± 0.01 a   | 79.27 ± 0.12   |\n| P value      | 0.002               | 0.003              | 0.0001          | 0.427          |",
+    "source_pages": [
+      9
+    ],
+    "token_count": 315
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00042",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nMeans with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      9
+    ],
+    "token_count": 20
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00043",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\ntransformed organic nitrogen to ammonium (Hui et al. 2019), while B. cereus PB8 eliminated NO-2 -N from wastewater (Barman et al. 2018).",
+    "source_pages": [
+      9
+    ],
+    "token_count": 44
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00044",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nThe most crucial water quality indicator for aquaculture activities is dissolved oxygen (DO) since the aquatic environment is rich with ammonia, phosphorus, organic waste, copper, and other elements that could reduce the DO levels (dos Santos Simoes et al. 2008). In the current study, DO increased markedly with the addition of Bacillus species probiotics in a dose-dependent manner compared to the control, and this is because Bacillus could optimize the decomposition of organic matter load (Hai 2015), thereby recycling nutrients in the water column and reducing sludge accumulation (Soltani et al. 2019). Furthermore, the decomposition of organic matter increases DO (Boyd and Gross 1998; Cha et al. 2013). Our study agrees with previous results which found that Bacillus sp. improved DO levels in rearing water, such as in the case of B. megaterium (Hura et al. 2018), a combination of Bacillus (Hainfellner et al. 2018), Bacillus species mixture (composed of B. subtilis, B. licheniformis, B. megaterium, and B. laterosporus) (Gomes et al. 2008; Zink et al. 2011).",
+    "source_pages": [
+      9
+    ],
+    "token_count": 266
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00045",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nIn the present study, it was noticed that the Bacillus mixture decreased pH values compared with the control group, based on the water application dose. These findings might be explained by the fact that Bacillus efficiently transforms organic matter to ­CO2 , which is then used as a carbon source by β- and γ-proteobacteria (Koops and Pommerening-Röser 2001), which convert most of the organic matter into slime or bacterial biomass (Mohapatra et al. 2013; Zorriehzahra et al. 2016). Moreover, ­CO 2 is known to lower pH levels. The basic character of rearing waters is preferable to acidic",
+    "source_pages": [
+      9
+    ],
+    "token_count": 143
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00046",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "table",
+    "text": "Discussion\n\nTable 5 Enzymatic antioxidant activities and lipid peroxidation (MDA concentrations) of whiteleg shrimp stocked at ponds treated with different levels of Bacillus species probiotic in water for 56 days\n\n| Treatments   | Lipid peroxidation MDA -1 - (nmol/mg protein)   | Enzymatic antioxidant activities - SOD (U ­mg -1 protein)   | Enzymatic antioxidant activities - CAT (U ­mg -1 protein)   | Enzymatic antioxidant activities - GPx (U ­mg -1 protein)   |\n|--------------|-------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|\n| Control      | 8.03 ± 0.03 a                                   | 36.47 ± 0.39 c                                              | 3.48 ± 0.001 c                                              | 55.76 ± 1.24 c                                              |\n| T1           | 6.28 ± 0.08 b                                   | 43.40 ± 0.58 b                                              | 4.35 ± 0.04 b                                               | 63.21 ± 1.10 b                                              |\n| T2           | 6.24 ± 0.05 b                                   | 43.90 ± 0.001 b                                             | 4.69 ± 0.005 a                                              | 66.20 ± 2.00 ab                                             |\n| T3           | 5.55 ± 0.30 c                                   | 49.60 ± 0.001 a                                             | 4.66 ± 0.027 a                                              | 71.30 ± 1.13 a                                              |\n| P value      | 0.0001                                          | 0.0001                                                      | 0.0001                                                      | 0.007                                                       |",
+    "source_pages": [
+      9
+    ],
+    "token_count": 379
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00047",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nMeans with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      9
+    ],
+    "token_count": 20
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00048",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "table",
+    "text": "Discussion\n\nTable 6 Immunological response of whiteleg shrimp stocked at ponds treated with different levels of Bacillus species probiotic in water for 56 days\n\n| Treatments   | Lysozyme (U/μg protein)   | P.O. activity (O.D. at 490 nm)   | Phagocytic activity (%)   | Phagocytic index   | RB activity (U/μg protein)   | THC (× ­10 7 cells/mL)   |\n|--------------|---------------------------|----------------------------------|---------------------------|--------------------|------------------------------|--------------------------|\n| Control      | 13.07 ± 0.59 d            | 1.01 ± 0.075 c                   | 24.85 ± 0.25 d            | 3.49 ± 0.12 d      | 0.272 ± 0.015 c              | 24.87 ± 0.13 c           |\n| T1           | 16.63 ± 0.41 c            | 2.14 ± 0.02 b                    | 26.25 ± 0.45 c            | 4.13 ± 0.14 c      | 0.517 ± 0.02 b               | 32.00 ± 0.70 b           |\n| T2           | 18.40 ± 0.46 b            | 2.15 ± 0.10 ab                   | 28.60 ± 0.30 b            | 5.28 ± 0.21 b      | 0.552 ± 0.009 b              | 34.80 ± 0.50 a           |\n| T3           | 20.23 ± 0.33 a            | 2.40 ± 0.03 a                    | 30.97 ± 0.120 a           | 6.02 ± 0.02 a      | 0.635 ± 0.013 a              | 35.50 ± 0.50 a           |\n| P value      | 0.0001                    | 0.0001                           | 0.0001                    | 0.0001             | 0.0001                       | 0.0001                   |",
+    "source_pages": [
+      10
+    ],
+    "token_count": 476
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00049",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nMeans with different letters in the same column are significantly different at P < 0.05",
+    "source_pages": [
+      10
+    ],
+    "token_count": 20
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00050",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "caption",
+    "text": "Discussion\n\nFig. 1 Cumulative mortality of whiteleg shrimp reared in ponds containing different levels of Bacillus species probiotics in the rearing water for 56 days and post-challenged by F. solani infection for 14 days",
+    "source_pages": [
+      11
+    ],
+    "token_count": 50
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00051",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nwaters, as Hura et al. (2018) found positive properties in carp culture due to the conservation of alkalinity by B. megaterium. In Bacillus-treated tilapia ponds, a rise in pH was also detected in the study performed by Elsabagh et al. (2018). In acidic circumstances, Bacillus may raise the pH of the water, making it ideal for fish production. Contrary to what was reported for pH, some reports showed that probiotic Bacillus lowered pH toward neutral (Gomes et al. 2008; Nimrat et al. 2012; Wu et al. 2016).",
+    "source_pages": [
+      11
+    ],
+    "token_count": 134
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00052",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nHerein, the Bacillus mixture did not affect the temperature, confirming prior studies that found no substantial temperature regulation by Bacillus sp. (Banerjee et al. 2010; Ghosh et al. 2008; Nimrat et al. 2012). As Velmurugan and Rajagopal (2009) noted, as a conservative measure, the temperature is unaffected by biological activities.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00053",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "caption",
+    "text": "Discussion\n\nFig. 2 The survival rate of whiteleg shrimp reared in ponds containing different levels of Bacillus species probiotics in the rearing water for 56 days and post-challenged by F. solani infection for 14 days. Bars having different letters are significantly different at P < 0.05",
+    "source_pages": [
+      11
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00054",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nIn the present investigation, the Bacillus sp. combination did not affect the water salinity levels. Aftabuddin et al. (2013) concluded that combining B. megaterium and Streptomyces fradiae did not noticeably impact water salinities. Furthermore, Velmurugan and Rajagopal (2009) found that biological processes do not readily influence salinity since it is a conservative water quality indicator. These authors further demonstrated that Bacillus is incapable of modulating salinity.",
+    "source_pages": [
+      12
+    ],
+    "token_count": 108
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00055",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nThere is a strong relationship between the kinds and amounts of nutrients in feed and the number and activity of digestive enzymes in aquatic animals. Herein, it was observed that water application of Bacillus enhanced digestive enzyme activities compared to the control group. Likewise, it was reported that B. licheniformis could boost the nutritional digestibility of aquatic animals by increasing enzymatic production, such as amylase, protease, and cellulase. Ziaei-Nejad et al. (2006) found that probiotic Bacillus strains increased such enzymes in Indian shrimp. Here, the increase of protease, amylase, and lipase enzymes may be the primary factor that led to improved growth performance. It seems that B. licheniformis could enhance the absorption, digestion, and availability of certain nutrients (Yaqub et al. 2022).",
+    "source_pages": [
+      12
+    ],
+    "token_count": 177
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00056",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nEnhancing the functioning of digestive enzymes may improve digestion and absorption of food, hence enhancing growth performance and feed efficiency (Xie et al. 2019). The current research findings indicate that adding a probiotic Bacillus mixture to rearing water increased the growth rate of shrimp. This may be due to their positive growth-promoting role (Yanbo and Zirong 2006). Chen et al. (2020) found that B. licheniformis considerably enhanced the weight gain and specific growth rates of prawns. Moreover, it was also found that Bacillus improved the growth performance of L. vannamei (Cao et al. 2022) and Indian shrimp (Ziaei-Nejad et al. 2006). On the other hand, Kewcharoen and Srisapoome (2019) found that the probiotic B. subtilis AQAHBS001 could enhance the histomorphology of the midgut of white shrimp, increasing intestinal villi height/width, which increased nutrient uptake and shrimp development. Verschuere et al. (2000) and Zokaeifar et al. (2012) demonstrated that the Bacillus secretes a vast array of enzymes that help in the nutritional improvement of the host, hence promoting growth. The improved feed digestion may be linked to higher digestive enzyme activity (Zokaeifar et al. 2012).",
+    "source_pages": [
+      12
+    ],
+    "token_count": 292
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00057",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nThe present research showed that probiotic Bacillus-added water increases crude protein and ash of shrimp compared to the control. These findings were consistent with those reported by Cao et al. (2022), who found that applying a particular concentration of probiotics may increase the crude muscle protein content of whiteleg shrimp compared to the control group. Seenivasan et al. (2014) declared that oral administration of a combination of Lactobacillus sporogenes, B. subtilis, and Saccharomyces cerevisiae enhanced the crude protein and ash contents of chicken carcasses. In contrast to our findings, Yu et al. (2009) and Heizhao et al. (2008) confirmed that dietary probiotics did not affect the body composition of whiteleg shrimp.",
+    "source_pages": [
+      12
+    ],
+    "token_count": 164
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00058",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nThe oxidative stress-related enzymes (SOD, CAT, and GPx) and lipid peroxidation (represented by MDA) are bioindicators of oxidative cell injury, which are implicated in pathological processes and the etiology of numerous fish diseases (Abdel-Tawwab and Wafeek 2017; Hermes-Lima 2004; Kehrer 1993; Storey 1996). In the current investigation, probiotic application enhanced the antioxidative properties, as evidenced by increased SOD, CAT, and GPx and decreased MDA levels in shrimp hepatopancreas. Such findings might be associated with the elevated Bacillus sp. counts in the water of the rearing ponds. Shen et al. (2010) concluded that probiotics added to water improved the antioxidant enzyme activity of L. vannamei (Shen et al. 2010). In comparison with the control group, Amoah et al. (2019) observed a substantial increase in SOD (serum) and GPx (serum and liver)",
+    "source_pages": [
+      12
+    ],
+    "token_count": 220
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00059",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nactivities in whiteleg shrimp treated with B. coagulans ATCC 7050. Such an antioxidant impact has been found in investigations on different commercial probiotics (Abdel-Tawwab et al. 2020; Župan et al. 2015).",
+    "source_pages": [
+      13
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00060",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nIn shrimp, lysozyme and polyphenol oxidase (PO) activities are essential immunological enzymes contributing to innate immune responses (Magnadóttir 2006; Whyte 2007). In the present investigation, lysozyme and PO activities were increased in shrimps reared in ponds treated with probiotics than in the control group. These results may be attributable to the B. subtilis probiotic in water, which helps to enhance the innate immunity of L. vannamei (Amoah et al. 2019; Wongsasak et al. 2015; Zokaeifar et al. 2012). Moreover, Kewcharoen and Srisapoome (2019) observed that probiotic B. subtilis AQAHBS001 induced lysozyme activity in L. vannamei.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 181
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00061",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nIn the current research, the probiotic administered to shrimp ponds increased phagocytosis, THC, and respiratory burst activities. Phagocytes are responsible for attacking foreign pathogens, activating T cells (Parham 2014), and producing antibody signals linked to innate immune system activation. Shrimps have three kinds of hemocyte cells: hemocytes, hyalinocytes, granulocytes, and semi-granulocytes (Martin and Graves 1985). Hemocytes are protective cells in the hemolymph, shared defense systems versus foreign particles. Hemocyte cells function in phagocytosis, encapsulation, nodule formation, wound healing, and coagulation (Aguirre-Guzman et al. 2015; Martínez 2007). These hemocytes are concerned with phagocytosis and engulfing pathogens and foreign substances. During phagocytosis, a molecular mechanism recognized as respiratory leukocyte burst increases oxygen uptake, producing oxygen reduction and superoxide anion (Biller-Takahashi and Urbinati 2014). The present investigation showed a substantial improvement in immunological markers compared to the control group, suggesting that a probiotic mixture may positively affect immunity in L. vannamei hemolymph.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 258
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00062",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nProbiotics are crucial in developing innate immunity in aquatic species, enabling them to combat pathogenic microorganisms and environmental stressors (Abdel-Latif et al. 2022; Abdel-Tawwab et al. 2022; El-Saadony et al. 2021; Rahman et al. 2021; Yilmaz et al. 2022). In the current investigation, F. solani infection resulted in significant mortality rates in the control group, but animals raised in ponds supplemented with probiotics had decreased mortality rates. B subtilis and B. licheniformis regulated the immune response when added to the water as probiotics, resulting in enhanced resistance to fungal infection. Hence, probiotic bacteria may compete with other invading microorganisms, reducing susceptibility and mortality rates (Yaqub et al. 2022). Similar findings were previously reported by Balcázar et al. (2006), who demonstrated the efficacy of dietary B. subtilis UTM 126 in preventing vibriosis in white shrimp. Furthermore, Zokaeifar et al. (2012) demonstrated that B. subtilis supplementation decreased mortalities following experimental challenge with Vibrio harveyi.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 250
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00063",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Conclusion"
+    ],
+    "content_type": "text",
+    "text": "Conclusion\n\nIn summary, the current research indicated that water application of Bacillus species probiotic composed of B. subtilis and B. licheniformis had a positive influence on growth performance, chemical composition, digestive enzymes, antioxidant status, immunological indices, and disease resistance in whiteleg shrimp, with the greatest results achieved in T2 and T3, which received 0.02 and 0.03 g/m 3 respectively.",
+    "source_pages": [
+      13
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00064",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Conclusion"
+    ],
+    "content_type": "text",
+    "text": "Conclusion\n\nAuthor contributions Mohamed N. Monier: Data curation, Writing - original draft, Writing - review & editing, Conceptualization, Software. Hoda Kabary: Visualization, Investigation, Microbiology, Software, Validation. Amal Elfeky: Visualization, Investigation, Software, Validation. Saadea Saadony: Visualization, Investigation, Physiology. Nadia N.B. Abd El-Hamed: Visualization, Investigation, Water quality measurements. Moaheda E.H. Eissa: Visualization, Investigation. El-Sayed Hemdan Eissa: Conceptualization, The experimental design, Methodology, Visualization, Investigation.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 128
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00065",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Conclusion"
+    ],
+    "content_type": "text",
+    "text": "Conclusion\n\nFunding Open access funding provided by The Science, Technology & Innovation Funding Authority (STDF) in cooperation with The Egyptian Knowledge Bank (EKB).",
+    "source_pages": [
+      14
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00066",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Conclusion"
+    ],
+    "content_type": "text",
+    "text": "Conclusion\n\nData availability Data generated or analyzed during this study are available from the corresponding author upon reasonable request.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 21
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00067",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nEthical approval All practical steps were carried out according to ARRIVE 2.0 guidelines and were approved by the Institutional Animal Care and Use Committee (IACUC) in the Faculty of Agriculture, Suez Canal University (Code: 71/2022).",
+    "source_pages": [
+      14
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00068",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nCompeting interests The authors declare no competing interests.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00069",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nOpen Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 162
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00070",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAbdel-Tawwab M, Adeshina I, Issa ZA (2020) Antioxidants and immune responses, resistance to Aspergilus flavus infection, and growth performance of Nile tilapia, Oreochromis niloticus, fed diets supplemented with yeast, Saccharomyces Serevisiae. Anim Feed Sci Technol 263:114484",
+    "source_pages": [
+      14
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00071",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAbdel-Tawwab M, Khalil RH, Nour AM, Elkhayat BK, Khalifa E, Abdel-Latif HMR (2022) Effects of Bacillus subtilis-fermented rice bran on water quality, performance, antioxidants/oxidants, and immunity biomarkers of white leg shrimp (Litopenaeus vannamei) reared at different salinities with zero water exchange. J Appl Aquac 34(2):332-357. https://doi.org/10.1080/10454438.2020.1844110",
+    "source_pages": [
+      14
+    ],
+    "token_count": 122
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00072",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAbdel-Tawwab M, Wafeek M (2017) Fluctuations in water temperature affected waterborne cadmium toxicity: hematology, anaerobic glucose pathway, and oxidative stress status of Nile tilapia, Oreochromis niloticus (L.). Aquaculture 477:106-111. https://doi.org/10.1016/j.aquaculture.2017.05.007",
+    "source_pages": [
+      14
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00073",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAbdel-Latif HMR, Yilmaz E, Dawood MAO, Ringø E, Ahmadifar E, Yilmaz S (2022) Shrimp vibriosis and possible control measures using probiotics, postbiotics, prebiotics, and synbiotics: a review. Aquaculture 737951. https://doi.org/10.1016/j.aquaculture.2022.737951",
+    "source_pages": [
+      14
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00074",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAftabuddin S, Kashem MA, Kader MA, Sikder MNA, Hakim MA (2013) Use of Streptomyces fradiae and Bacillus megaterium as probiotics in the experimental culture of tiger shrimp Penaeus monodon (Crustacea, Penaeidae). Aquac. Aquarium. Conserv Legis 6:253-267",
+    "source_pages": [
+      14
+    ],
+    "token_count": 83
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00075",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAguirre-Guzman G, Sanchez-Martinez JG, Campa-Cordova AI, Luna-Gonzalez A, Ascencio F (2015) Penaeid shrimp immune system. Thai J Vet Med 39:205-215",
+    "source_pages": [
+      14
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00076",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAmoah K, Huang Q-C, Tan B-P, Zhang S, Chi S-Y, Yang Q-H, Liu H-Y, Dong X-H (2019) Dietary supplementation of probiotic Bacillus coagulans ATCC 7050, improves the growth performance, intestinal morphology, microflora, immune response, and disease confrontation of Pacific white shrimp, Litopenaeus Vannamei. Fish Shellfish Immunol 87:796-808. https://doi.org/10.1016/j.fsi.2019.02.029",
+    "source_pages": [
+      14
+    ],
+    "token_count": 116
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00077",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAnderson DP, Siwicki AK (1995) Basic hematology and serology for fish health programs. In: Symposium; 2nd, Diseases in Asian aquaculture. Fish Health Section, Asian Fisheries Society, Phuket; Thailand, pp 185-202",
+    "source_pages": [
+      14
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00078",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAOAC (1995) Association of official methods of analytical chemist. Official Method Analysis, 16th edn. Arlington, VA",
+    "source_pages": [
+      15
+    ],
+    "token_count": 30
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00079",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAPHA (1998) Standard methods for the examination of the water and wastewater, 22nd edn. American Public Health Association, Washington, DC",
+    "source_pages": [
+      15
+    ],
+    "token_count": 33
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00080",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBalcázar JL, De Blas I, Ruiz-Zarzuela I, Cunningham D, Vendrell D, Múzquiz JL (2006) The role of probiotics in aquaculture. Vet Microbiol 114:173-186",
+    "source_pages": [
+      15
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00081",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBanerjee S, Khatoon H, Shariff M, Yusoff FM (2010) Enhancement of Penaeus monodon shrimp postlarvae growth and survival without water exchange using marine Bacillus pumilus and periphytic microalgae. Fish Sci 76:481-487. https://doi.org/10.1007/s12562-010-0230-x",
+    "source_pages": [
+      15
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00082",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBarman P, Bandyopadhyay P, Kati A, Paul T, Mandal AK, Mondal KC, Mohapatra PKD (2018) Characterization and strain improvement of aerobic denitrifying EPS producing bacterium Bacillus cereus PB88 for shrimp water quality management. Waste Biomass Valorization 9:1319-1330. https://doi.org/10.1007/ s12649-017-9912-2",
+    "source_pages": [
+      15
+    ],
+    "token_count": 97
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00083",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBiller-Takahashi JD, Urbinati EC (2014) Fish immunology. The modification and manipulation of the innate immune system: Brazilian studies. An Acad Bras Cienc 86:1484-1506",
+    "source_pages": [
+      15
+    ],
+    "token_count": 47
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00084",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoyd CE (1982) Water quality management for pond fish culture, 1st edn. Elsevier Scientific Publishing Co., Amsterdam, Netherlands",
+    "source_pages": [
+      15
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00085",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoyd CE, Gross A (1998) Use of probiotics for improving soil and water quality in aquaculture ponds. In: Flegel TW (ed) Advances in shrimp biotechnology. Citeseer, Chiengmai, Thailand, pp 101-105",
+    "source_pages": [
+      15
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00086",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoyd CE, Tucker CS (1998) Pond aquaculture water quality management. Springer Sci Busi Media. https://doi. org/10.1007/978-1-4615-5407-3",
+    "source_pages": [
+      15
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00087",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nByers JE (2021) Marine parasites and disease in the era of global climate change. Ann Rev Mar Sci 13:397-420",
+    "source_pages": [
+      15
+    ],
+    "token_count": 31
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00088",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCao H, Chen D, Guo L, Jv R, Xin Y, Mo W, Wang C, Li P, Wang H (2022) Effects of Bacillus subtilis on growth performance and intestinal flora of Penaeus vannamei. Aquac Reports 23:101070. https://doi.org/ 10.1016/j.aqrep.2022.101070",
+    "source_pages": [
+      15
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00089",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCha J-H, Rahimnejad S, Yang S-Y, Kim K-W, Lee K-J (2013) Evaluations of Bacillus spp. as dietary additives on growth performance, innate immunity and disease resistance of olive flounder (Paralichthys olivaceus) against Streptococcus iniae and as water additives. Aquaculture 402-403:50-57. https://doi.org/10.1016/j. aquaculture.2013.03.030",
+    "source_pages": [
+      15
+    ],
+    "token_count": 106
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00090",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nChen M, Chen X-Q, Tian L-X, Liu Y-J, Niu J (2020) Beneficial impacts on growth, intestinal health, immune responses and ammonia resistance of pacific white shrimp (Litopenaeus vannamei) fed dietary synbiotic (mannan oligosaccharide and Bacillus licheniformis). Aquac Reports 17:100408",
+    "source_pages": [
+      15
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00091",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nClaiborne A (1985) Catalase activity. In: Greenwald RA (ed) CRC handbook of methods for oxygen radical research. CRC Press, Boca Raton, pp 283-284",
+    "source_pages": [
+      15
+    ],
+    "token_count": 43
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00092",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDas S, Ward LR, Burke C (2008) Prospects of using marine actinobacteria as probiotics in aquaculture. Appl Microbiol Biotechnol 81:419-429. https://doi.org/10.1007/s00253-008-1731-8",
+    "source_pages": [
+      15
+    ],
+    "token_count": 64
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00093",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\ndos Santos Simoes F, Moreira AB, Bisinoti MC, Gimenez SMN, Yabe MJS (2008) Water quality index as a simple indicator of aquaculture effects on aquatic bodies. Ecol Indic 8:476-484",
+    "source_pages": [
+      15
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00094",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDraper HH, Hadley M (1990) [43] Malondialdehyde determination as index of lipid Peroxidation. In: Methods in Enzymology. Elsevier, pp. 421-431. https://doi.org/10.1016/0076-6879(90)86135-I",
+    "source_pages": [
+      15
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00095",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDytham C (2011) Choosing and using statistics: a biologist's guide. John Wiley & Sons",
+    "source_pages": [
+      15
+    ],
+    "token_count": 24
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00096",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nElsabagh M, Mohamed R, Moustafa EM, Hamza A, Farrag F, Decamp O, Dawood MAO, Eltholth M (2018) Assessing the impact of Bacillus strains mixture probiotic on water quality, growth performance, blood profile and intestinal morphology of Nile tilapia, Oreochromis niloticus. Aquac Nutr 24:1613-1622. https://doi.org/10.1111/anu.12797",
+    "source_pages": [
+      15
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00097",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nEl-Saadony MT, Alagawany M, Patra AK, Kar I, Tiwari R, Dawood MA, Dhama K, Abdel-Latif HM (2021) The functionality of probiotics in aquaculture: an overview. Fish Shellfish Immunol 117:36-52. https://doi.org/ 10.1016/j.fsi.2021.07.007",
+    "source_pages": [
+      15
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00098",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFAO (2020) Fishery and Aquaculture Statistics 2018. FAO Rome, Italy. https://doi.org/10.4060/cb1213t",
+    "source_pages": [
+      15
+    ],
+    "token_count": 39
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00099",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFigueroa M, Hammond-Kosack KE, Solomon PS (2018) A review of wheat diseases-a field perspective. Mol Plant Pathol 19:1523-1536. https://doi.org/10.1111/mpp.12618",
+    "source_pages": [
+      15
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00100",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGeiger R (1984) Chymotrypsin, pp 99-109. In: Bergmeyer HU (ed) Methods of enzymatic analysis, vol V, enzymes 3: peptidases, proteinases and their inhibitors, 3rd edn. Verlag Chemie, Weinheim - Deerfield Beach, Florida - Basel, pp 598",
+    "source_pages": [
+      15
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00101",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGeiger R, Fritz H (1981) [39] Human urinary kallikrein. Methods Enzymol 80:466-492",
+    "source_pages": [
+      15
+    ],
+    "token_count": 33
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00102",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGhosh S, Sinha A, Sahu C (2008) Bioaugmentation in the growth and water quality of livebearing ornamental fishes. Aquac Int 16:393-403. https://doi.org/10.1007/s10499-007-9152-8",
+    "source_pages": [
+      15
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00103",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGomes LC, Brinn RP, Marcon JL, Dantas LA, Brandão FR, Sampaio de Abreu J, McComb DM, Baldisserotto B (2008) Using Efinol®L during transportation of marbled hatchet fish, Carnegiella strigata (Günther). Aquac Res 39:1292-1298. https://doi.org/10.1111/j.1365-2109.2008.01993.x",
+    "source_pages": [
+      15
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00104",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\n1 3",
+    "source_pages": [
+      15
+    ],
+    "token_count": 5
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00105",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGunzler W, Flohe L (1985) Handbook methods for oxygen radical research (1st ed.) CRC Press. https://doi. org/10.1201/9781351072922",
+    "source_pages": [
+      16
+    ],
+    "token_count": 44
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00106",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHai NV (2015) The use of probiotics in aquaculture. J Appl Microbiol 119:917-935. https://doi.org/10.1111/ jam.12886",
+    "source_pages": [
+      16
+    ],
+    "token_count": 45
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00107",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHainfellner P, Cardozo MV, Borzi MM, Almeida CC, José L, Pizauro L, Schocken-Iturrino RP, Costa GN, de Ávila FA (2018) Commercial probiotic increases survival rate and water quality in aquariums with high density of Nile tilapia larvae (Oreochromis niloticus). Int J Probiotics & Prebiotics 13(4):193-142",
+    "source_pages": [
+      16
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00108",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHatai K, Egusa S (1978) Studies on the pathogenic fungus associated with black gill disease of kuruma prawn, Penaeus Japonicus-II. Fish Pathol 12:225-231. https://doi.org/10.3147/jsfp.12.225",
+    "source_pages": [
+      16
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00109",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHeizhao LIN, Zhuojia LI, Zhixun GUO, Juan F, Guoliang WEN, Xian D (2008) Effects of dietary probiotics on growth and biochemical composition of whole body of juvenile shrimp, Litopenaeus Vannamei. South China Fish Sci 4(6):95-100",
+    "source_pages": [
+      16
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00110",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHermes-Lima M (2004) Oxygen in biology and biochemistry: role of free radicals. Funct Metab Regul Adapt 1:319-366",
+    "source_pages": [
+      16
+    ],
+    "token_count": 37
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00111",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHose JE, Lightner DV, Redman RM, Danald DA (1984) Observations on the pathogenesis of the imperfect fungus, Fusarium solani, in the California brown shrimp, Penaeus californiensis. J Invertebr Pathol 44:292-303",
+    "source_pages": [
+      16
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00112",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHui C, Wei R, Jiang H, Zhao Y, Xu L (2019) Characterization of the ammonification, the relevant protease production and activity in a high-efficiency ammonifier Bacillus amyloliquefaciens DT. Int Biodeterior Biodegradation 142:11-17. https://doi.org/10.1016/j.ibiod.2019.04.009",
+    "source_pages": [
+      16
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00113",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHura MUD, Zafar T, Borana K, Prasad JR, Iqbal J (2018) Effect of commercial probiotic Bacillus megaterium on water quality in composite culture of major carps. Int J Curr Agric Sci 8:268-273",
+    "source_pages": [
+      16
+    ],
+    "token_count": 62
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00114",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nIshikawa Y (1968) Observations on the gill blackening of cultured kuruma-prawn, Penaeus japonicus BATE, parasitized by a fungus. Fish Pathol 3:34-38. https://doi.org/10.3147/jsfp.3.34",
+    "source_pages": [
+      16
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00115",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nIslam T, Hossain MI, Alam MM, Khalil SMI, Rahman MM, Abdullah-Al-Mamun M (2020) Status of shrimp diseases and their management practices at Satkhira in Bangladesh. J Entomol Zool Stud 8:1017-1026",
+    "source_pages": [
+      16
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00116",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nJahangiri L, Esteban MÁ (2018) Administration of probiotics in the water in finfish aquaculture systems: a review. Fishes 3(3):33. https://doi.org/10.3390/fishes3030033",
+    "source_pages": [
+      16
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00117",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKehrer JP (1993) Free radicals as mediators of tissue injury and disease. Crit Rev Toxicol 23:21-48. https:// doi.org/10.3109/10408449309104073",
+    "source_pages": [
+      16
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00118",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKewcharoen W, Srisapoome P (2019) Probiotic effects of Bacillus spp. from Pacific white shrimp (Litopenaeus vannamei) on water quality and shrimp growth, immune responses, and resistance to Vibrio parahaemolyticus (AHPND strains). Fish Shellfish Immunol 94:175-189. https://doi.org/10.1016/j.fsi. 2019.09.013",
+    "source_pages": [
+      16
+    ],
+    "token_count": 98
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00119",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKhoa LV, Hatai K, Aoki T (2004) Fusarium incarnatum isolated from black tiger shrimp, Penaeus monodon Fabricius, with black gill disease cultured in Vietnam. J Fish Dis 27:507-515. https://doi.org/10.1111/j. 1365-2761.2004.00562.x",
+    "source_pages": [
+      16
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00120",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKhoa LV, Hatai K, Yuasa A, Sawada K (2005) Morphology and molecular phylogeny of Fusarium solani isolated from kuruma prawn Penaeus japonicus with black gills. Fish Pathol 40:103-109. https://doi. org/10.3147/jsfp.40.103",
+    "source_pages": [
+      16
+    ],
+    "token_count": 76
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00121",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKibenge FSB (2019) Emerging viruses in aquaculture. Curr Opin Virol 34:97-103. https://doi.org/10.1016/j. coviro.2018.12.008",
+    "source_pages": [
+      16
+    ],
+    "token_count": 51
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00122",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKoops H-P, Pommerening-Röser A (2001) Distribution and ecophysiology of the nitrifying bacteria emphasizing cultured species. FEMS Microbiol Ecol 37:1-9. https://doi.org/10.1016/S0168-6496(01)00137-4",
+    "source_pages": [
+      16
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00123",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLaPatra SE, Fehringer TR, Cain KD (2014) A probiotic Enterobacter sp. provides significant protection against Flavobacterium psychrophilum in rainbow trout (Oncorhynchus mykiss) after injection by two different routes. Aquaculture 433:361-366. https://doi.org/10.1016/j.aquaculture.2014.06.022",
+    "source_pages": [
+      16
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00124",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLara-Flores M, Olivera-Castillo L, Olvera-Novoa MA (2010) Effect of the inclusion of a bacterial mix (Streptococcus faecium and Lactobacillus acidophilus), and the yeast (Saccharomyces cerevisiae) on growth, feed utilization and intestinal enzymatic activity of Nile tilapia (Oreochromis niloticus). Int J Fish Aquac 2:93-101",
+    "source_pages": [
+      16
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00125",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLightner DV (1996) A handbook of shrimp pathology and diagnostic procedures for diseases of cultured penaeid shrimp. World Aquaculture Society, Baton Rouge, LA",
+    "source_pages": [
+      16
+    ],
+    "token_count": 36
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00126",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLiu C-H, Chiu C-H, Wang S-W, Cheng W (2012) Dietary administration of the probiotic, Bacillus subtilis E20, enhances the growth, innate immune responses, and disease resistance of the grouper. Epinephelus Coioides Fish Shellfish Immunol 33:699-706",
+    "source_pages": [
+      16
+    ],
+    "token_count": 73
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00127",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLiu C-H, Yeh S-T, Cheng S-Y, Chen J-C (2004) The immune response of the white shrimp Litopenaeus vannamei and its susceptibility to Vibrio infection in relation with the moult cycle. Fish Shellfish Immunol 16:151-161",
+    "source_pages": [
+      16
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00128",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMagnadóttir B (2006) Innate immunity of fish (overview). Fish Shellfish Immunol 20:137-151. https://doi.org/ 10.1016/j.fsi.2004.09.006",
+    "source_pages": [
+      17
+    ],
+    "token_count": 52
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00129",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMarklund S, Marklund G (1974) Involvement of the superoxide anion radical in the autoxidation of pyrogallol and a convenient assay for superoxide dismutase. Eur J Biochem 47:469-474",
+    "source_pages": [
+      17
+    ],
+    "token_count": 55
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00130",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMartin GG, Graves BL (1985) Fine structure and classification of shrimp hemocytes. J Morphol 185:339-348. https://doi.org/10.1002/jmor.1051850306",
+    "source_pages": [
+      17
+    ],
+    "token_count": 46
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00131",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMartínez FS (2007) The immune system of shrimp. In Boletines Nicovita; Nicovita-ALICORP SAA Technical Service; SAA Technical: Johannesburg, South Africa, pp 1-6",
+    "source_pages": [
+      17
+    ],
+    "token_count": 51
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00132",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMohapatra S, Chakraborty T, Kumar V, Deboeck G, Mohanta KN (2013) Aquaculture and stress management: a review of probiotic intervention. J Anim Physiol Anim Nutr (berl). https://doi.org/10.1111/j.1439-0396. 2012.01301.x",
+    "source_pages": [
+      17
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00133",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMoretti A, Logrieco AF, Susca A (2017) Mycotoxins: an underhand food problem BT - mycotoxigenic fungi: methods and protocols. In: Moretti A, Susca A (eds) Springer. New York, NY, New York, pp 3-12. https:// doi.org/10.1007/978-1-4939-6707-0_1",
+    "source_pages": [
+      17
+    ],
+    "token_count": 94
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00134",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNimrat S, Suksawat S, Boonthai T, Vuthiphandchai V (2012) Potential Bacillus probiotics enhance bacterial numbers, water quality and growth during early development of white shrimp (Litopenaeus vannamei). Vet Microbiol 159:443-450. https://doi.org/10.1016/j.vetmic.2012.04.029",
+    "source_pages": [
+      17
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00135",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPalmero D, Iglesias C, De Cara M, Lomas T, Santos M, Tello JC (2009) Species of Fusarium isolated from river and sea water of southeastern Spain and pathogenicity on four plant species. Plant Dis 93:377-385. https:// doi.org/10.1094/PDIS-93-4-0377",
+    "source_pages": [
+      17
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00136",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nParham P (2014) The immune system, 4th edn. Garland Science, New York",
+    "source_pages": [
+      17
+    ],
+    "token_count": 24
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00137",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPazir MK, Pourmozaffar S, Mena IG, Shengjie R, Ahmadi A, Sharifpour I (2022) Black gill disease in Litopenaeus vannamei made by various agents. Aquaculture and Fisheries (in press)",
+    "source_pages": [
+      17
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00138",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRahman A, Shefat SHT, Chowdhury MA (2021) Effects of probiotic Bacillus on growth performance, immune response and disease resistance in aquaculture. Preprints.org 2021:2021030075. https://doi.org/10.20944/ preprints202103.0075.v1",
+    "source_pages": [
+      17
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00139",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRengpipat S, Rukpratanporn S, Piyatiratitivorakul S, Menasaveta P (2000) Immunity enhancement in black tiger shrimp (Penaeus monodon) by a probiont bacterium (Bacillus S11). Aquaculture 191:271-288. https://doi. org/10.1016/S0044-8486(00)00440-3",
+    "source_pages": [
+      17
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00140",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRick W, Stegbauer HP (1974) α-Amylase measurement of reducing groups. In Methods of enzymatic analysis. Bergmeyer HU (2nd edn, vol 2). Academic Press, pp 885-890",
+    "source_pages": [
+      17
+    ],
+    "token_count": 53
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00141",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRout PR, Bhunia P, Dash RR (2017) Simultaneous removal of nitrogen and phosphorous from domestic wastewater using Bacillus cereus GS-5 strain exhibiting heterotrophic nitrification, aerobic denitrification and denitrifying phosphorous removal. Bioresour Technol 244:484-495. https://doi.org/10.1016/j.biortech. 2017.07.186",
+    "source_pages": [
+      17
+    ],
+    "token_count": 91
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00142",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSalminen S, Ouwehand A, Benno Y, Lee YK (1999) Probiotics: how should they be defined? Trends food Sci. Technol 10:107-110",
+    "source_pages": [
+      17
+    ],
+    "token_count": 45
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00143",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSeenivasan C, Radhakrishnan S, Shanthi R, Muralisankar T, Saravana Bhavan P (2014) Effect of Lactobacillus sporogenes on survival, growth, biochemical constituents and energy utilization of freshwater prawn Macrobrachium rosenbergii post larvae. J Basic Appl Zool 67:19-24. https://doi.org/10.1016/j.jobaz.2013.12. 002",
+    "source_pages": [
+      17
+    ],
+    "token_count": 102
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00144",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nShen W-Y, Fu L-L, Li W-F, Zhu Y-R (2010) Effect of dietary supplementation with Bacillus subtilis on the growth, performance, immune response and antioxidant activities of the shrimp (Litopenaeus vannamei). Aquac Res 41:1691-1698. https://doi.org/10.1111/j.1365-2109.2010.02554.x",
+    "source_pages": [
+      17
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00145",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSoltani M, Ghosh K, Hoseinifar SH, Kumar V, Lymbery AJ, Roy S, Ringø E (2019) Genus Bacillus, promising probiotics in aquaculture: aquatic animal origin, bio-active components, bioremediation and efficacy in fish and shellfish. Rev Fish Sci Aquac 27:331-379",
+    "source_pages": [
+      17
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00146",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nStorey KB (1996) Oxidative stress: animal adaptations in nature. Brazilian J Med Biol Res 29:1715-1733",
+    "source_pages": [
+      17
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00147",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSummerell BA (2019) Resolving Fusarium: current status of the genus. Annu Rev Phytopathol 57:323-339. https://doi.org/10.1146/annurev-phyto-082718-100204",
+    "source_pages": [
+      17
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00148",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSupamattaya K, Ruangsri J, Kiriratnikom S, Songsrichan N (2000) Immune system in black tiger shrimp, Penaeus monodon, Fabricius: IV. Normal immuno-physiological values in black tiger shrimp, Penaeus monodon, Fabricius. Songklanakarin J Sci Technol 22(Suppl.):597-603",
+    "source_pages": [
+      17
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00149",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSvåsand T, Crosetti D, García-Vázquez E, Verspoor E (2007) Genimpact- evaluation of genetic impact of aquaculture activities on native populations. A European network (EU contract n. RICACT-2005-022802). Final scientific report",
+    "source_pages": [
+      17
+    ],
+    "token_count": 64
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00150",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nTseng HC, Grendell JH, Rothman SS (1982) Food, duodenal extracts, and enzyme secretion by the pancreas. Am J Physiol Liver Physiol 243:G304-G312",
+    "source_pages": [
+      17
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00151",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\n1 3",
+    "source_pages": [
+      17
+    ],
+    "token_count": 5
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00152",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVargas-Albores F, Guzmán M-A, Ochoa J-L (1993) An anticoagulant solution for haemolymph collection and prophenoloxidase studies of penaeid shrimp (Penaeus californiensis). Comp Biochem Physiol Part A Physiol 106:299-303. https://doi.org/10.1016/0300-9629(93)90516-7",
+    "source_pages": [
+      18
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00153",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVelmurugan S, Rajagopal S (2009) Beneficial uses of probiotics in mass scale production of marine ornamental fish. African J Microbiol Res 3:185-190",
+    "source_pages": [
+      18
+    ],
+    "token_count": 45
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00154",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVerbaendert I, Boon N, De Vos P, Heylen K (2011) Denitrification is a common feature among members of the genus Bacillus. Syst Appl Microbiol 34:385-391. https://doi.org/10.1016/j.syapm.2011.02.003",
+    "source_pages": [
+      18
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00155",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVersaw WK, Cuppett SL, Winters DD, Williams LE (1989) An improved colorimetric assay for bacterial lipase in nonfat dry milk. J Food Sci 54:1557-1558",
+    "source_pages": [
+      18
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00156",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nVerschuere L, Rombaut G, Sorgeloos P, Verstraete W (2000) Probiotic bacteria as biological control agents in aquaculture. Microbiol Mol Biol Rev 64:655-671",
+    "source_pages": [
+      18
+    ],
+    "token_count": 51
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00157",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWhyte SK (2007) The innate immune response of finfish - a review of current knowledge. Fish Shellfish Immunol 23:1127-1151. https://doi.org/10.1016/j.fsi.2007.06.005",
+    "source_pages": [
+      18
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00158",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWongsasak U, Chaijamrus S, Kumkhong S, Boonanuntanasarn S (2015) Effects of dietary supplementation with β-glucan and synbiotics on immune gene expression and immune parameters under ammonia stress in Pacific white shrimp. Aquaculture 436:179-187. https://doi.org/10.1016/j.aquaculture.2014. 10.028",
+    "source_pages": [
+      18
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00159",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWu DX, Zhao SM, Peng N, Xu CP, Wang J, Liang YX (2016) Effects of a probiotic (Bacillus subtilis FY99-01) on the bacterial community structure and composition of shrimp (Litopenaeus vannamei, Boone) culture water assessed by denaturing gradient gel electrophoresis and high-throughput sequencing. Aquac Res 47:857-869. https://doi.org/10.1111/are.12545",
+    "source_pages": [
+      18
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00160",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nXie J-J, Liu Q, Liao S, Fang H-H, Yin P, Xie S-W, Tian L-X, Liu Y-J, Niu J (2019) Effects of dietary mixed probiotics on growth, non-specific immunity, intestinal morphology and microbiota of juvenile pacific white shrimp, Litopenaeus Vannamei. Fish Shellfish Immunol 90:456-465",
+    "source_pages": [
+      18
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00161",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYanbo W, Zirong X (2006) Effect of probiotics for common carp (Cyprinus carpio) based on growth performance and digestive enzyme activities. Anim Feed Sci Technol 127:283-292",
+    "source_pages": [
+      18
+    ],
+    "token_count": 49
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00162",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYao L, Wang C, Li G, Xie G, Jia Y, Wang W, Liu S, Xu T, Luo K, Zhang Q, Kong J (2022) Identification of Fusarium solani as a causal agent of black spot disease (BSD) of Pacific white shrimp, Penaeus Vannamei. Aquaculture 548:737602",
+    "source_pages": [
+      18
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00163",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYaqub A, Awan MN, Kamran M, Majeed I (2022) Evaluation of potential applications of dietary probiotic (Bacillus licheniformis SB3086): effect on growth, digestive enzyme activity, hematological, biochemical, and immune response of Tilapia (Oreochromis mossambicus). Turkish J Fish Aquat Sci 22:TRJFAS19882. https://doi.org/10.4194/TRJFAS19882",
+    "source_pages": [
+      18
+    ],
+    "token_count": 103
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00164",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYousuf J, Thajudeen J, Rahiman M, Krishnankutty S, Alikunj AP, Abdulla MHA (2017) Nitrogen fixing potential of various heterotrophic Bacillus strains from a tropical estuary and adjacent coastal regions. J. Basic Microbiol. 57:922-932. https://doi.org/10.1002/jobm.201700072",
+    "source_pages": [
+      18
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00165",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYu M-C, Li Z-J, Lin H-Z, Wen G-L, Ma S (2009) Effects of dietary medicinal herbs and Bacillus on survival, growth, body composition, and digestive enzyme activity of the white shrimp Litopenaeus vannamei. Aquac Int 17:377-384",
+    "source_pages": [
+      18
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00166",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZanuzzo FS, Sabioni RE, Montoya LNF, Favero G, Urbinati EC (2017) Aloe vera enhances the innate immune response of pacu (Piaractus mesopotamicus) after transport stress and combined heat killed Aeromonas hydrophila infection. Fish Shellfish Immunol 65:198-205. https://doi.org/10.1016/j.fsi. 2017.04.013",
+    "source_pages": [
+      18
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00167",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZhang Q, Liu Q, Liu S, Yang H, Liu S, Zhu L, Yang B, Jin J, Ding L, Wang X, Liang Y, Wang Q, Huang J (2014) A new nodavirus is associated with covert mortality disease of shrimp. J Gen Virol 95:2700-2709. https://doi.org/10.1099/vir.0.070078-0",
+    "source_pages": [
+      18
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00168",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZiaei-Nejad S, Rezaei MH, Takami GA, Lovett DL, Mirvaghefi A-R, Shakouri M (2006) The effect of Bacillus spp. bacteria used as probiotics on digestive enzyme activity, survival and growth in the Indian white shrimp Fenneropenaeus indicus. Aquaculture 252:516-524",
+    "source_pages": [
+      18
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00169",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZink IC, Benetti DD, Douillet PA, Margulies D, Scholey VP (2011) Improvement of water chemistry with Bacillus probiotics inclusion during simulated transport of yellowfin tuna yolk sac larvae. N Am J Aquac 73:42-48. https://doi.org/10.1080/15222055.2011.544622",
+    "source_pages": [
+      18
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00170",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZokaeifar H, Balcázar JL, Saad CR, Kamarudin MS, Sijam K, Arshad A, Nejat N (2012) Effects of Bacillus subtilis on the growth performance, digestive enzymes, immune gene expression and disease resistance of white shrimp, Litopenaeus Vannamei. Fish Shellfish Immunol 33:683-689. https://doi.org/10.1016/j.fsi. 2012.05.027",
+    "source_pages": [
+      18
+    ],
+    "token_count": 107
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00171",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZorriehzahra MJ, Delshad ST, Adel M, Tiwari R, Karthik K, Dhama K, Lazado CC (2016) Probiotics as beneficial microbes in aquaculture: an update on their multiple modes of action: a review. Vet Quart 36:228-241. https://doi.org/10.1080/01652176.2016.1172132",
+    "source_pages": [
+      18
+    ],
+    "token_count": 93
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00172",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZou Y, Xie G, Jia T, Xu T, Wang C, Wan X, Li Y, Luo K, Bian X, Wang X, Kong J, Zhang Q (2020) Determination of the infectious agent of translucent post-larva disease (TPD) in Penaeus vannamei. Pathogens 9(9):741. https://doi.org/10.3390/pathogens9090741",
+    "source_pages": [
+      19
+    ],
+    "token_count": 92
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00173",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nŽupan I, Tkalčić S, Šarić T, Čož-Rakovac R, Strunjak-Perović I, Topić-Popović N, Kardum M, Kanski D, Ljubić BB, Matijatko V, Poljičak-Milas N (2015) Supplementation with imuno-2865® in gilthead sea bream (Sparus aurata Linnaeus, 1758): Effects on hematological and antioxidant parameters. Fish Shellfish Immunol 47:590-594. https://doi.org/10.1016/j.fsi.2015.09.049",
+    "source_pages": [
+      19
+    ],
+    "token_count": 149
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00174",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYilmaz S, Yilmaz E, Dawood MAO, Ringø E, Ahmadifar E, Abdel-Latif HMR (2022) Probiotics, prebiotics, and synbiotics used to control vibriosis in fish: a review. Aquaculture 547:737514. https://doi.org/10.1016/j. aquaculture.2021.737514",
+    "source_pages": [
+      19
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00175",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPublisher's note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00176",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\nMohamed N. Monier 1 · Hoda Kabary 2 · Amal Elfeky 3 · Saadea Saadony 3 · Nadia N. B. Abd El-Hamed 4 · Moaheda E. H. Eissa 5 · El-Sayed Hemdan Eissa 6",
+    "source_pages": [
+      19
+    ],
+    "token_count": 73
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00177",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\nMohamed N. Monier mohamed_nabil_clar@yahoo.com; Mohamed.Monier@arc.sci.eg",
+    "source_pages": [
+      19
+    ],
+    "token_count": 31
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00178",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n1 Department of Fish Biology and Ecology, Central Laboratory for Aquaculture Research, Agricultural Research Center, Abbassa, Abo-Hammad, Sharqia 44662, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 42
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00179",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n2 Agricultural Microbiology Department, National Research Centre, Cairo 12622, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 22
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00180",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n3 Department of Animal Production and Fish Resources, Faculty of Agriculture, Suez Canal University, Ismailia 41522, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00181",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n4 Department of Basic Science, Labor University, Kafr El-Sheikh, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 23
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00182",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n5 Department of Aquaculture, Faculty of Fish & Fisheries Technology, Aswan University, Aswan, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 28
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00183",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n6 Fish Research Centre, Arish University, Arish, Egypt",
+    "source_pages": [
+      19
+    ],
+    "token_count": 19
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_023_01136_1_360251debb64:00184",
+    "document_id": "document_10_1007_s10499_023_01136_1_360251debb64",
+    "section_path": [
+      "Authors and Affiliations"
+    ],
+    "content_type": "text",
+    "text": "Authors and Affiliations\n\n1 3",
+    "source_pages": [
+      19
+    ],
+    "token_count": 9
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "source_pdf": "10.1016_j.dib.2025.111553.pdf",
+  "journal": "Data in brief",
+  "doi": "10.1016/j.dib.2025.111553",
+  "title": "ShrimpDiseaseBD: An image dataset for detecting shrimp diseases in the aquaculture sector of Bangladesh.",
+  "keywords": "early mortality syndrome shrimp",
+  "authors": "Islam MM; Sarker A; Choudhury A; Ahmed N; Shafi AA; Niloy NT; Hossain MS; Ali MS; Chowdhury A; Ferdaus MH",
+  "year": 2025,
+  "field_sources": {
+    "title": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "Tiêu đề"
+    },
+    "doi": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "DOI"
+    },
+    "authors": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "Tác giả"
+    },
+    "year": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "Năm"
+    },
+    "journal": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "Tạp chí"
+    },
+    "keywords": {
+      "file": "raw_data\\papers.xlsx",
+      "sheet": "Papers",
+      "row": 60,
+      "column": "Từ khoá"
+    }
+  },
+  "document_id": "document_10_1016_j_dib_2025_111553_f2ffa4a9f02d",
+  "pdf_sha256": "a785a979bc91f6eec5ec1431a795d0f765f3a3dd57d3e8657518bb1de52d1235",
+  "papers_sha256": "f86c70e43079e5a99a67af8b36e5a759612e071ee13447de6c42732779682c93",
+  "chunk_schema": 3,
+  "normalized_pages": [],
+  "chunks_sha256": "c7f0b9703d160a6bc950ad2eaf20c037a673df33bbfa8e95218bd4cc4aa964c4"
+}

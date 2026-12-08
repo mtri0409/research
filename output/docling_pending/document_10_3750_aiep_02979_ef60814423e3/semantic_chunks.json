@@ -1,0 +1,2199 @@
+{
+  "semantic_schema": 1,
+  "document_id": "document_10_3750_aiep_02979_ef60814423e3",
+  "metadata_ref": "metadata.json",
+  "structural_chunks_ref": "structural_chunks.json",
+  "structural_chunks_sha256": "48b41f3d54975bb06f13fdf8a51b8b3eafa0ecc98df01fc3758708ea2cbe80f3",
+  "token_encoding": "cl100k_base",
+  "chunks": [
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0001",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00001",
+        "document_10_3750_aiep_02979_ef60814423e3:00002",
+        "document_10_3750_aiep_02979_ef60814423e3:00003",
+        "document_10_3750_aiep_02979_ef60814423e3:00004",
+        "document_10_3750_aiep_02979_ef60814423e3:00005",
+        "document_10_3750_aiep_02979_ef60814423e3:00006"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00001",
+          "start": 0,
+          "end": 236
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00002",
+          "start": 0,
+          "end": 237
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00003",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00004",
+          "start": 0,
+          "end": 240
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00005",
+          "start": 0,
+          "end": 400
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00006",
+          "start": 0,
+          "end": 650
+        }
+      ],
+      "section_path": [
+        "ASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE"
+      ],
+      "type": "text",
+      "text": "ASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nNataliia MATVIENKO 1 , Anna LEVCHENKO 2 , Oleksii DANCHUK 2 , and Yuriy KVACH* 2, 3\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\n1 Institute of Fisheries of the National Academy of Agrarian Sciences, Kyiv, Ukraine\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\n2 Odessa State Agrarian University, Odessa, Ukraine\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\n3 Institute of Marine Biology, National Academy of Sciences of Ukraine, Odessa, Ukraine\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nMatvienko N., Levchenko A., Danchuk O., Kvach Y. 2020. Assessment of the occurrence of microorganisms and other fish parasites in the freshwater aquaculture of Ukraine in relation to the ambient temperature. Acta Ichthyol. Piscat. 50 (3): 333-348.\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nBackground. The climate changes observed in the world over the past several decades strongly affect global aquaculture and fisheries. Ukraine is among the 24 countries, whose aquaculture and inland fisheries are currently facing medium stress, and will be potentially under higher stress in the future. The purpose of our work was to find a relation between air temperature and its impact on the spreading of infectious in freshwater aquaculture of Ukraine in the context of global climate change.",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 545,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0002",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00007",
+        "document_10_3750_aiep_02979_ef60814423e3:00008",
+        "document_10_3750_aiep_02979_ef60814423e3:00009"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00007",
+          "start": 0,
+          "end": 896
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00007",
+          "start": 896,
+          "end": 1850
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00008",
+          "start": 0,
+          "end": 416
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00009",
+          "start": 0,
+          "end": 231
+        }
+      ],
+      "section_path": [
+        "ASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE"
+      ],
+      "type": "text",
+      "text": "ASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nMaterial and methods. During 2011-2017, an epizootiological survey on experimental fishery farms of different patterns of ownership was conducted. The objects of research were the clinically healthy and diseased freshwater fish of different age groups, as well as parasites and bacteria of different etiological groups that affect aquatic organisms. A review of the clinical and parasitological study of different age groups and hybrids of silver carp, Hypophthalmichthys molitrix (Valenciennes, 1844) and bighead carp, Hypophthalmichthys nobilis (Richardson, 1845), common carp, Cyprinus carpio Linnaeus, 1758, and some cultured rainbow trout, Oncorhynchus mykiss (Walbaum, 1792), and brown trout, Salmo trutta Linnaeus, 1758 were conducted. Research methods common for ichthyopathology, microbiology, and fisheries were used. Results. The study on fish diseases was conducted both in aquaculture and natural waters, in particular in the reservoirs of the Dnieper Cascade. Not only the growth and development of fish but also the signs and the course of various diseases appeared to depend on water temperature. The resistance of the fish and other hydrobionts to the influence of threshold temperatures depends on their adaptation to particular factors. In the years with a relatively warm vegetation period, the infection rates significantly increased to 25% and above. A significant broadening of the spectrum of parasitic infections over the last decade has been noted. An ecological misbalance in the ecosystems, an increase in the level of organic pollution of water, and, as a result, in the number of pathogenic microorganisms that may be harmful to fish and human health were registered.\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nConclusion. Taking into account the results of the analytical studies regarding climate change in Ukraine, we can predict outbreaks of bacterial and parasitic diseases in fish in the years to come, which may cause significant economic damage to aquaculture farms.\n\nASSESSMENT OF THE OCCURRENCE OF MICROORGANISMS AND OTHER FISH PARASITES IN THE FRESHWATER AQUACULTURE OF UKRAINE IN RELATION TO THE AMBIENT TEMPERATURE\n\nKeywords: fish farms, pisciculture, aquaculture, inland waters, global warming",
+      "page_numbers": [
+        1
+      ],
+      "token_count": 576,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0003",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00010",
+        "document_10_3750_aiep_02979_ef60814423e3:00011"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00010",
+          "start": 0,
+          "end": 534
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00011",
+          "start": 0,
+          "end": 723
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "INTRODUCTION\n\nThe climate changes observed all over the world in the past several decades strongly affect global aquaculture and fisheries (Cochrane et al. 2009, Morgan and Wall 2009). This is caused by different factors, such as the degradation of habitats, changes in aquatic ecosystems, and the introduction of non-indigenous biota (Kriticos et al. 2003, Yazdi and Shakouri 2010). The influence of global warming on the risk of the development of some diseases in aquatic animals has already been registered (Karvonen et al. 2010).\n\nINTRODUCTION\n\nThere are 24 countries in the world, whose aquaculture and inland fisheries are facing medium, and will potentially be under higher stress in the future (Harrod et al. 2019). Among the European countries, there are Finland, Germany, Poland, Sweden, and Ukraine. At the current stage of the economic development of Ukraine, one of the most important tasks is to improve the living standards of the population, to provide necessary foods, and to ensure the safety of raw materials and food products (Andrûŝenko et al. 2014). The rising production and consumption of fish, which is currently two times lower compared to the level in 1990 (Matvienko et al. 2015), is of great importance in solving these problems.",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 284,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0004",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00012",
+        "document_10_3750_aiep_02979_ef60814423e3:00013",
+        "document_10_3750_aiep_02979_ef60814423e3:00014"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00012",
+          "start": 0,
+          "end": 366
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00013",
+          "start": 0,
+          "end": 962
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00014",
+          "start": 0,
+          "end": 575
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "INTRODUCTION\n\n* Correspondence: Dr Yuriy Kvach, Institute of Marine Biology, National Academy of Science of Ukraine, Vul. Pushkinska 37, 65048 Odessa, Ukraine, phone/fax: +38 (048) 725-09-18, e-mail: (YK) yuriy.kvach@gmail.com, (NM) mnarine73@ukr.net, (AL) annlevchenko22.12@gmail.com, (OD) olexdan@ukr.net, ORCID: (YK) 0000-0002-6122-4150, (NM) 0000-0001-8849-0099.\n\nINTRODUCTION\n\nIn terms of nutritional value, the fish flesh is inferior to the meat of domestic animals, but the assimilation rate in the human body far exceeds that of beef (Olìjnik unpublished * ). Increasing the volume of fish, fish products, and ensuring a high quality of fish as food depends on the animal health status of fish farms and on climatic conditions. However, in recent years a continued increase and conservation of commercial and pond fish stocks has been largely hindered by almost annual outbreaks of new and poorly known bacterial and parasitic fish diseases that caused mass mortalities (Davydov et al. 2012). The traditional aquaculture species in Ukraine is common carp, Cyprinus carpio Linnaeus, 1758, however, recently, rainbow trout, Oncorhynchus mykiss (Walbaum, 1792); sturgeons (fam. Acipenseridae); and Philippine catfish, Clarias batrachus (Linnaeus, 1758), are actively cultivated in closed water bodies (Matvienko et al. 2015).\n\nINTRODUCTION\n\nThe territory of Ukraine is rich with different types of water bodies. The human population which inhabits the river banks is commonly suffering from annual floods, with extremely abnormal ones in the Danube at 2005, in the Dniester and Transcarpathian rivers at August 2008, as well extreme snowing in the western and central Ukraine in December 2009 and March 2013, affecting the economy of the regions (Diduh 2014). Thus, Ukraine fully experiences the effects of climate changes, in particular, those recorded for the western and southern regions of Ukraine.",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "token_count": 495,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0005",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00015",
+        "document_10_3750_aiep_02979_ef60814423e3:00016",
+        "document_10_3750_aiep_02979_ef60814423e3:00017"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00015",
+          "start": 0,
+          "end": 1072
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00016",
+          "start": 0,
+          "end": 377
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00017",
+          "start": 0,
+          "end": 640
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "INTRODUCTION\n\nThe rapid growth of aquaculture is primarily driven by a significant decline in natural fish stock and the development of inland water resources, as well as the need to provide valuable food to the population (Mansfield 2010). Year after year, the epizootic situation in Ukraine in both specialized farms and natural water bodies has been worsening. Among the important factors for the emergence and spread of fish diseases under modern environmental conditions are changes in climatic conditions with relatively warm winters and hot summers with high water temperatures, which contribute to an accumulation of organic matter in water reservoirs; the development of pathogens of fish diseases; as well as the increase of anthropogenic load in aquatic ecosystems accompanied by the release of various contaminants into reservoirs (Evtušenko et al. 2015). Thus, the purpose of our work was to find a relation between the air temperature and its impact on the spreading of infectious in freshwater aquaculture of Ukraine in the context of global climate change.\n\nINTRODUCTION\n\n* Olìjnik [Oliynik] O.B. 2018. Krustaceozi koropodih rib: posirennâ, dìagnostika ta lìkuval′no-profìlaktičnì zahodi. [Carp fish Crustacean diseases: Spreading, diagnostics and medioprophylactic measures.] Abstract of PhD Thesis in Parasitology. National University of Life and Environmental Sciences of Ukraine, Kiïv, Ukraine. [In Ukrainian with English summary.]\n\nINTRODUCTION\n\n** Matvìênko [Matvienko] N.M., Vaŝenko [Vashchenko] A.V. 2015. Zvìt pro naukovo-doslìdnu robotu za zavdannâm 28.00.02.02F \"Doslìditi bìologìčnì ta ekologo-geografìčnì osoblivostì poširennâ zbudnikìv hvorob promislovih vidìv rib i vprovaditi molekulârnì metodi doslìdžennâ vidìlennih patogenìv (2011-2015 roki)\". [Report of Scientific Research Study on the task 28.00.02.02F \"To study the biological and eco-geographical traits of spread of pathogens of commercial fish species and to provide molecular methods of the study of isolated pathogens (2011-2015)\".] Institut rybnogo gospodarstva NAAN, Kiïv, Ukraine. [In Ukrainian.]",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 543,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0006",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00018",
+        "document_10_3750_aiep_02979_ef60814423e3:00019"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00018",
+          "start": 0,
+          "end": 249
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00018",
+          "start": 249,
+          "end": 786
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00019",
+          "start": 0,
+          "end": 249
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00019",
+          "start": 249,
+          "end": 789
+        }
+      ],
+      "section_path": [
+        "INTRODUCTION"
+      ],
+      "type": "text",
+      "text": "INTRODUCTION\n\nMatvìênko [Matvienko] N.M., Vaŝenko [Vashchenko] A.V. 2016. Zvìt pro naukovo-doslìdnu robotu za zavdannâm 33.00.00.04F \"Doslìditi mehanìzmi poširennâ ìnvazìjnih ta infekcìjnih zahvorûvan′ rib v umovah prìsnovodnoї akvakulturi Ukraїni. Etap 2016 roku: Doslìditi osoblivostì poširennâ ìnvazìjnih ta infekcìjnih zahvorûvan′ rib v umovah prìsnovodnoї akvakulturi Ukraїni\". [Report of Scientific Research Study on the task 33.00.00.04F \"To study the triggers of spread of parasitic and infection diseases of fish under conditions of freshwater aquaculture in Ukraine. Stage 2016: To study the traits of spread of parasitic and infection diseases of fish under conditions of freshwater aquaculture in Ukraine\".] Institut rybnogo gospodarstva NAAN, Kiïv, Ukraine. [In Ukrainian.]\n\nINTRODUCTION\n\nMatvìênko [Matvienko] N.M., Vaŝenko [Vashchenko] A.V. 2017. Zvìt pro naukovo-doslìdnu robotu za zavdannâm 33.00.00.04F \"Doslìditi mehanìzmi poširennâ ìnvazìjnih ta infekcìjnih zahvorûvan′ rib v umovah prìsnovodnoї akvakulturi Ukraїni. Etap 2017 roku: Ocìniti situacìû ščodo poširennâ ìnvazìjnih zahvorûvan′ osnovnih promislovih vidìv rib u vnutrìšnìh vodojmah Ukraїni\". [Report of Scientific Research Study on the task 33.00.00.04F \"To study the triggers of spread of parasitic and infection diseases of fish under conditions of freshwater aquaculture in Ukraine. Stage 2017: To evaluate the situation with the spread of parasitic diseases of main commercial fish species in inland water bodies of Ukraine\".] Institut rybnogo gospodarstva NAAN, Kiïv, Ukraine. [In Ukrainian.]",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 564,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0007",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00020"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00020",
+          "start": 0,
+          "end": 544
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00020",
+          "start": 544,
+          "end": 1191
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00020",
+          "start": 1191,
+          "end": 1522
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nThe epizootiological surveys in experimental fish farms with different ownership profiles were conducted in 12 administrative regions (oblasts) of Ukraine within 2011-2017 (Table 1). A total of 777 fish representing 14 species-level taxa and two hybrids were studied for parasites and pathogens in pond aquaculture. The study covered two species of sturgeons (Acipenseridae) and one hybrid, three species of salmonids (Salmonidae), 8 species and one hybrid of cyprinids (Cyprinidae), and one esocid (Esocidae) (Table 1). The following fish species were examined: Acipenser gueldenstaedtii Brandt et Ratzeburg, 1833; Acipenser ruthenus Linnaeus, 1758; Huso huso (Linnaeus, 1758) × Acipenser ruthenus; Carassius gibelio (Bloch, 1782); Ctenopharyngodon idella (Valenciennes, 1844); Cyprinus carpio; Hypophthalmichthys molitrix (Valenciennes, 1844); Hypophthalmichthys nobilis (Richardson, 1845); Hypophthalmichthys molitrix × Hypophthalmichthys nobilis; Hypophthalmichthys spp.; Rutilus rutilus (Linnaeus, 1758); Tinca tinca (Linnaeus, 1758); Esox lucius Linnaeus, 1758; Oncorhynchus mykiss; Salmo trutta Linnaeus, 1758; Salvelinus fontinalis (Mitchill, 1814) (Table 1). The fish were sampled in different aquaculture and fisheries farms monthly from April to September. The trout aquaculture farms were studied only in three regions of Ukraine (Chernivtsi, Lviv, and Zakarpattia oblasts), the sturgeon farms-in two regions (Chernihiv and Odessa oblasts), in all other regions, carp farms were studied.",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 457,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0009"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0009"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0008",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00021"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00021",
+          "start": 0,
+          "end": 645
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nThe data from the annual reports of the Institute of Fisheries, Kyiv (Matvìênko and Vaŝenko unpublished ** ) on studies of fish parasites in the reservoirs of the Dnieper River Cascade (Kamyanske, Kaniv, and Kyiv Reservoirs), in the Yavoriv Reservoir, and the Vistula River basin (Table 2) were used. These represent data on 440 fish related to 15 taxa, including 10 cyprinid taxa, one catfish (Siluridae), one esocid (Esocidae), one goby (Gobiidae), and two percids (Percidae): Abramis brama (Linnaeus, 1758); Blicca bjoerkna (Linnaeus, 1758); Carassius gibelio; Cyprinus carpio; Hypophthalmichthys spp.; Leuciscus aspius",
+      "page_numbers": [
+        2
+      ],
+      "token_count": 205,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0012"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0012"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0009",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00022"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00022",
+          "start": 0,
+          "end": 7028
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "table",
+      "text": "MATERIALS AND METHODS\n\nTable 1 The commercial fish species and their numbers (N), studied for parasite and pathogens in aquaculture farms in different regions of Ukraine\n\n| Administrative region   | Sampling coordinates                                      | Fish species                   |   N |\n|-------------------------|-----------------------------------------------------------|--------------------------------|-----|\n| Chernihiv Oblast        | 51°26′00.9′′N, 31°15′22.4′′E                              | Acipenser ruthenus             |   6 |\n|                         |                                                           | Cyprinus carpio                |  15 |\n| Chernivtsi Oblast       | 48°21′16.9′′N, 25°18′35.7′′E                              | Oncorhynchus mykiss            |  40 |\n|                         | 48°09′17.5′′N, 25°18′23.8′′E                              | Salmo trutta                   |  20 |\n|                         |                                                           | Salvelinus fontinalis          |  12 |\n|                         | 48°21′55.7′′N, 22°48′45.7′′E                              | Cyprinus carpio                |   6 |\n| Dnipropetrovsk Oblast   | 48°49′42.9′′N, 34°48′29.8′′E                              | Ctenopharyngodon idella        |  30 |\n|                         |                                                           | Cyprinus carpio                |  15 |\n|                         |                                                           | Hypophthalmichthys spp.        |  15 |\n| Donetsk Oblast          | 48°51′02.1′′N, 37°31′53.5′′E                              | Carassius gibelio              |  25 |\n|                         | 48°52′21.1′′N, 37°32′15.0′′E                              | Cyprinus carpio                |  30 |\n|                         | 48°56′39.4′′N, 37°26′26.3′′E                              | H. molitrix × H. nobilis       |  10 |\n| Kharkiv Oblast          | 48°58′59.9′′N, 37°26′20.9′′E 49°53′35.6′′N, 36°15′45.5′′E | Cyprinus carpio                |  10 |\n|                         |                                                           | Hypophthalmichthys molitrix    |  10 |\n| Kherson Oblast          | 46°27′10.2′′N, 32°22′45.6′′E                              | Cyprinus carpio                |  10 |\n|                         |                                                           | Ctenopharyngodon idella        |  10 |\n|                         |                                                           | Hypophthalmichthys molitrix    |  10 |\n|                         |                                                           | Hypophthalmichthys nobilis     |  10 |\n| Kyiv Oblast             | 50°06′11.9′′N, 29°56′00.9′′E                              | Carassius gibelio              |  25 |\n|                         | 50°18′08.7′′N, 30°27′09.7′′E                              | Ctenopharyngodon idella        |  10 |\n|                         | 50°28′40.5′′N, 30°04′55.2′′E                              | Cyprinus carpio                |  25 |\n|                         |                                                           | Hypophthalmichthys nobilis     |  10 |\n|                         |                                                           | Rutilus rutilus                |  10 |\n|                         |                                                           | Tinca tinca                    |   5 |\n|                         |                                                           | Esox lucius                    |   5 |\n| Lviv Oblast             | 49°23′28.8′′N, 23°38′39.6′′E                              | Oncorhynchus mykiss            |  40 |\n|                         | 49°53′33.9′′N, 23°45′23.9′′E 49°43′40.0′′N, 23°42′54.2′′E | Carassius gibelio              |  20 |\n|                         | 49°27′56.5′′N, 23°54′38.4′′E                              | Ctenopharyngodon idella        |  10 |\n|                         |                                                           | Cyprinus carpio                |  40 |\n|                         |                                                           | H. molitrix × H. nobilis       |  30 |\n|                         |                                                           | Tinca tinca                    |   6 |\n| Odessa Oblast           | 45°27′31.7′′N, 29°33′02.2′′E                              | Acipenser gueldenstaedtii      |   6 |\n|                         |                                                           | Acipenser ruthenus             |   6 |\n|                         |                                                           | Huso huso × Acipenser ruthenus |   6 |\n|                         |                                                           | Ctenopharyngodon idella        |  10 |\n|                         |                                                           | Cyprinus carpio                |  30 |\n|                         |                                                           | Hypophthalmichthys molitrix    |  10 |\n|                         |                                                           | Hypophthalmichthys nobilis     |  10 |\n| Rivne Oblast            | 50°18′32.7′′N, 26°08′11.3′′E                              | Oncorhynchus mykiss            |  25 |\n|                         | 50°12′08.2′′N, 25°41′19.7′′E                              | Carassius gibelio              |  16 |\n|                         | 50°12′31.1′′N, 25°19′36.5′′E                              | Ctenopharyngodon idella        |  15 |\n|                         |                                                           | Cyprinus carpio                |  12 |\n|                         |                                                           | H. molitrix × H. nobilis       |  10 |\n|                         |                                                           | Esox lucius                    |  15 |\n| Zakarpattia Oblast      | 48°43′44.3′′N, 22°49′59.5′′E                              | Oncorhynchus mykiss            |  30 |\n|                         | 48°21′55.7′′N, 22°48′45.7′′E                              | Cyprinus carpio                |  30 |\n|                         |                                                           | Hypophthalmichthys molitrix    |  30 |\n|                         |                                                           | Hypophthalmichthys nobilis     |  20 |\n| Zhytomyr Oblast         | 50°10′56.4′′N, 29°13′36.5′′E                              | Carassius gibelio              |  10 |\n|                         |                                                           | Ctenopharyngodon idella        |   5 |\n|                         |                                                           | Cyprinus carpio                |   6 |\n|                         |                                                           | H. molitrix × H. nobilis       |   5 |",
+      "page_numbers": [
+        3
+      ],
+      "token_count": 1629,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0007"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0010",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00023",
+        "document_10_3750_aiep_02979_ef60814423e3:00024",
+        "document_10_3750_aiep_02979_ef60814423e3:00025",
+        "document_10_3750_aiep_02979_ef60814423e3:00026",
+        "document_10_3750_aiep_02979_ef60814423e3:00027",
+        "document_10_3750_aiep_02979_ef60814423e3:00028",
+        "document_10_3750_aiep_02979_ef60814423e3:00029"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00023",
+          "start": 0,
+          "end": 310
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00024",
+          "start": 0,
+          "end": 494
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00025",
+          "start": 0,
+          "end": 113
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00026",
+          "start": 0,
+          "end": 111
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00027",
+          "start": 0,
+          "end": 94
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00028",
+          "start": 0,
+          "end": 432
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00029",
+          "start": 0,
+          "end": 650
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\n(Linnaeus 1758); Leuciscus idus (Linnaeus, 1758); Rutilus rutilus; Scardinius erythrophthalmus (Linnaeus, 1758); Tinca tinca; Silurus glanis Linnaeus, 1758; Esox lucius; Neogobius fluviatilis (Pallas, 1814); Perca fluviatilis Linnaeus, 1758; Sander lucioperca (Linnaeus, 1758) (Table 2).\n\nMATERIALS AND METHODS\n\nThe research methods used are common/established for ichthyopathology, microbiology, and fisheries domains (Pritchard and Kruse 1982, Bauer 1987, Davydov et al. 2012). The parasites were preserved as permanent slides and studied in light microscopy to identify species. The epizootic survey of the aquaculture farms was conducted as a planned inspection of fish farms adopted in ichthyopathology (Gaevs′ka 2004). The microbiological studies were provided in three stages:\n\nMATERIALS AND METHODS\n\nPreliminary sowing on tryptone-soya agar (TSA), which was then incubated at 26°C for 24 h.\n\nMATERIALS AND METHODS\n\nobtaining pure cultures of the microorganisms and study of their morphological features.\n\nMATERIALS AND METHODS\n\ndetermination of DNAse activity of obtained stains (Bauer et al. 1981).\n\nMATERIALS AND METHODS\n\nStandard examination for fish parasites was conducted according to Buchmann (2007). Fresh mucus smears were separately collected from gills, skin, and fins to identify protozoan parasites by microscopic examination (Lom and Dykova 1992). Morphological identification of the protozoan parasites was performed directly on wet mounts of gills, skin, and fins mucus under a microscope at 10× to 40× magnification.\n\nMATERIALS AND METHODS\n\nCollected parasites were fixed in 70% ethanol for subsequent identification. As regards the parasitic diseases, the infection levels were evaluated by the parasitological parameters, i.e., the prevalence (PR) [%] which is the number of infected hosts divided by the number of examined hosts (×100); the mean intensity of infection (MI) which is the total number of collected parasites divided by the number of infected hosts; and the intensity range (IR) which is the number of parasites in one infected host body, were calculated according to Bush et al. (1997). The standard deviation (SD) was calculated for mean parameters.",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 558,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0012"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0012"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0011",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00030"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00030",
+          "start": 0,
+          "end": 237
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nThe identification was carried out following the generally accepted recommendations by Bergey's manual of systematic bacteriology (Krieg and Holt 1984). The express identification of bacteria was made using API 20E",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 47,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0012"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0012",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00031"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00031",
+          "start": 0,
+          "end": 3229
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "table",
+      "text": "MATERIALS AND METHODS\n\nTable 2 Commercial fish species and its number (N) studied for parasites in different dam reservoirs in Ukraine\n\n| Reservoir           | Sampling coordinates         | Fish species                |   N |\n|---------------------|------------------------------|-----------------------------|-----|\n| Kamyanske Reservoir | 48°33′06.6′′N, 34°29′38.1′′E | Abramis brama               |  23 |\n|                     |                              | Rutilus rutilus             |  20 |\n|                     |                              | Sander lucioperca           |  10 |\n|                     |                              | Esox lucius                 |  10 |\n|                     |                              | Perca fluviatilis           |  25 |\n| Kaniv Reservoir     | 49°58′33.7′′N, 31°03′32.3′′E | Abramis brama               |  35 |\n|                     |                              | Blicca bjoerkna             |  15 |\n|                     |                              | Leuciscus aspius            |  15 |\n|                     |                              | Rutilus rutilus             |  25 |\n|                     |                              | Sander lucioperca           |  10 |\n|                     |                              | Scardinius erythrophthalmus |  10 |\n|                     |                              | Tinca tinca                 |  10 |\n|                     |                              | Silurus glanis              |   6 |\n|                     |                              | Esox lucius                 |   6 |\n|                     |                              | Perca fluviatilis           |  15 |\n| Kyiv Reservoir      | 50°52′11.3′′N, 30°33′59.8′′E | Abramis brama               |  20 |\n|                     |                              | Blicca bjoerkna             |  10 |\n|                     |                              | Leuciscus aspius            |  10 |\n|                     |                              | Leuciscus idus              |  10 |\n|                     |                              | Rutilus rutilus             |  25 |\n|                     |                              | Sander lucioperca           |  10 |\n|                     |                              | Scardinius erythrophthalmus |  10 |\n|                     |                              | Esox lucius                 |   6 |\n|                     |                              | Perca fluviatilis           |  12 |\n|                     |                              | Neogobius fluviatilis       |  30 |\n| Yavoriv Reservoir   | 49°56′43.9′′N, 23°28′18.7′′E | Carassius gibelio           |  10 |\n|                     |                              | Cyprinus carpio             |  12 |\n|                     |                              | Hypophthalmichthys spp.     |  10 |\n|                     |                              | Rutilus rutilus             |   8 |\n|                     |                              | Tinca tinca                 |   6 |\n|                     |                              | Esox lucius                 |   6 |\n|                     |                              | Perca fluviatilis           |  10 |",
+      "page_numbers": [
+        4
+      ],
+      "token_count": 698,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0008",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0010",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0011"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0013",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00032"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00032",
+          "start": 0,
+          "end": 309
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nstandardized test system (BioMerieux, France) based on 21 biochemical tests. The cultures were incubated for 18-24 h. The results were analyzed visually and assessed using the color key table. The mean air temperatures for the growing season (April-September) were used in the analysis.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 69,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0014",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00033",
+        "document_10_3750_aiep_02979_ef60814423e3:00034"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00033",
+          "start": 0,
+          "end": 457
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00034",
+          "start": 0,
+          "end": 600
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00034",
+          "start": 600,
+          "end": 1193
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nThe temperature regime is one of the most important factors among the climatic and meteorological conditions affecting the formation of the natural food base, development, and growth of fish. Based on the number of days in the year with the effective aquaculture air temperature above 15°C, the territory of Ukraine was divided into 4 aquaculture (fisheries) zones (Table 3). The pond aquaculture areas in Ukraine are shown in Fig. 1.\n\nMATERIALS AND METHODS\n\nAll the zones are characterized by a temporary continental climate. Then, we provide the characteristics of individual zones in accordance with Osipčuk (2008). The zone A (Polesie) has a relatively high level of precipitation, 500-600 mm per year. Droughts are rare, the warmest month (July) features air temperatures from 17 to 19°C. Zone B (Forest steppe and Carpathians) compose up to 34% of Ukraine territory. The January air temperatures are from -5 to -8°C, the July ones from 18 to 22°C. The precipitation values range from 550-750 mm in the west to 450 mm in the east. In the Carpathians, the precipitation is 800-2000 mm and more. The vegetation period is 200-210 days per year. The steppe zone in Ukraine comprises 39.7% of the territory and is divided into two parts: Zone C (Northern Steppe) and Zone D (Southern Steppe). The precipitation is about 300-450 mm per year and droughts are frequent. The period without frosts comprises 160-220 days while the active vegetation from 160 to 195 days. The mean annual air temperatures increase from the northerneast (Zone C; +7.5°C at summer and -7°C at winter) to the south-west (Zone D; +11°C at summer and 0°C at",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 406,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0015",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0017"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0015"
+      ],
+      "figure_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0017"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0015",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00035"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00035",
+          "start": 0,
+          "end": 1509
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "table",
+      "text": "MATERIALS AND METHODS\n\nTable 3 The aquaculture/fisheries zones of Ukraine in relation to the number of warm days per year (the zones shown on the map, Fig. 1)\n\n| Code   | Aquaculture/fisheries zone    | Warm days number   | Administrative regions of Ukraine                                                                                                                              |\n|--------|-------------------------------|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| A      | Polesie                       | 91-105             | Khmelnytskyi Oblast, Kyiv Oblast (northern part), Lviv Oblast, Rivne Oblast, Sumy Oblast, Ternopil Oblast, Volyn Oblast, Zhytomyr Oblast                       |\n| B      | Forest steppe and Carpathians | 106-120            | Cherkassy Oblast, Chernivtsi Oblast, Ivano-Frankivsk Oblast, Kharkiv Oblast, Kyiv Oblast (southern part), Poltava Oblast, Vinnytsia Oblast, Zakarpattia Oblast |\n| C      | Northern Steppe               | 121-135            | Dnipropetrovsk Oblast, Donetsk Oblast, Kirovohrad Oblast, Luhansk Oblast, Zaporizhzhia Oblast (northern part)                                                  |\n| D      | Southern Steppe               | 136-150            | Crimea, Kherson Oblast, Mykolaiv Oblast, Odessa Oblast, Zaporizhzhia Oblast (southern part)                                                                    |",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 329,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0014",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0016",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0016",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00036"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00036",
+          "start": 0,
+          "end": 107
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nWarm days number = number of days per year with an air temperature higher than 15°C.",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 25,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0015",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0017"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0017",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00037"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00037",
+          "start": 0,
+          "end": 119
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "caption",
+      "text": "MATERIALS AND METHODS\n\nFig. 1. The map of aquaculture/fisheries zones of Ukraine territory. See Table 3 for zones codes",
+      "page_numbers": [
+        5
+      ],
+      "token_count": 32,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0014",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0016",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0018"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0018",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00038",
+        "document_10_3750_aiep_02979_ef60814423e3:00039"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00038",
+          "start": 0,
+          "end": 121
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00039",
+          "start": 0,
+          "end": 772
+        }
+      ],
+      "section_path": [
+        "MATERIALS AND METHODS"
+      ],
+      "type": "text",
+      "text": "MATERIALS AND METHODS\n\nwinter). Mean diel air temperatures in July increased in a spectacular way from +21.5°C to +23°C).\n\nMATERIALS AND METHODS\n\nThe analysis of the dependence of the cases of parasitic and bacterial diseases on the mean air temperature in different years was carried out in four different aquaculture/fisheries zones (Table 3, Fig. 1). The air temperature data by months were provided by the Ukrainian Hydrometeorological Center and used in the analysis for each related zone of fisheries. Two regions were chosen as representative samples for each zone, except for Zone C (where only Dnipropetrovsk oblast was representative). For Zone A Kyiv and Lviv oblasts were used, for Zone B, Kharkiv and Zakarpattia oblasts, and for Zone D, Kherson and Odessa oblasts. All statistical analyses were conducted using the Quantitative Parasitology 3.0 web application (Rózsa et al. 2000).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 214,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0015",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0017"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0015"
+      ],
+      "figure_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0017"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0019",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00040",
+        "document_10_3750_aiep_02979_ef60814423e3:00041"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00040",
+          "start": 0,
+          "end": 538
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00040",
+          "start": 538,
+          "end": 1109
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00041",
+          "start": 0,
+          "end": 401
+        }
+      ],
+      "section_path": [
+        "RESULTS"
+      ],
+      "type": "text",
+      "text": "RESULTS\n\nA total of 19 parasite species was found in pond aquaculture in Ukraine (Table 4). 24% of the present parasites were ciliates Apiosoma piscicola (Blanchard, 1885), Chilodonella cyprini (Moroff, 1902), Ichthyophthirius multifiliis Fouquet, 1876, Trichodina spp. (Fig. 2). Four parasite taxa were presented by crustaceans, namely Argulus sp., Ergasilus sp., Lernaea cyprinacea Linnaeus, 1758, Sinergasilus major (Markevich, 1940), Sinergasilus polycolpus (Markevich, 1940), which in total accounted for 23% of the infection cases. The digeneans (17%) are presented by Diplostomum spp., Posthodiplostomum cuticola (von Nordmann, 1832), the cestodes (15%) by Caryophyllaeus fimbriceps AnnenkovaChlopina, 1919, Khawia sinensis Hsü, 1935, Ligula intestinalis (Linnaeus, 1758), Schyzocotyle acheilognathi (Yamaguti, 1934), Triaenophorus nodulosus (Pallas, 1781), and the monogeneans (15%) represented by Dactylogyrus vastator Nybelin, 1924, and Gуrodactylus spp. The remining parasitic infections (8%) were caused by the nematodes Philometroides sp. and leeches Piscicola geometra (Linnaeus, 1761) (Fig. 2).\n\nRESULTS\n\nFurthermore, the epizootic situation in aquaculture farms involved in the artificial reproduction of salmonid fish was studied. We registered the mortality of the trout fry caused by the infection with saprogenic fungi and the ciliate Ichthyophthirius multifiliis; in the older age groups of the trout. A detailed study revealed the infection with metacercariae of Diplostomum spp. (Table 4).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 468,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0027"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0027"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0020",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00042"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00042",
+          "start": 0,
+          "end": 384
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00042",
+          "start": 384,
+          "end": 812
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00042",
+          "start": 812,
+          "end": 1234
+        }
+      ],
+      "section_path": [
+        "RESULTS"
+      ],
+      "type": "text",
+      "text": "RESULTS\n\nThe highest number of parasite taxa (9) occurred in the fish from the Kyiv Reservoir, where 8 fish species (Abramis brama, Leuciscus idus, Rutilus rutilus, Sander lucioperca, Esox lucius, Perca fluviatilis, Neogobius fluviatilis) were found to be infected, but three other species (Blicca bjoerkna, Leuciscus aspius, Scardinius erythrophthalmus) were not infected (Table 5). The most prevalent parasite was the ciliate Ichthyophthirius multifiliis (PR = 85.7%), found in skin and fins of Abramis brama and the nematode Eustrongylides excisus Jägerskiöld, 1909 (PR up to 85%), found in the viscera and mesenteries of Sander lucioperca, Perca fluviatilis, and Neogobius fluviatilis. In the Kamyanske Reservoir and the Kaniv Reservoir, we registered 5 and 4 taxa of disease agents, respectively (Table 5). Diplostomum spp. was found to be the most prevalent in both water bodies. Metacercariae of the opistorchid Pseudamphistomum truncatum (Rudolphi, 1819) from the muscles of Abramis brama only in the Kamyanske Reservoir with low prevalence. Only three taxa of the disease agents infecting three different fishes (Carassius gibelio, Cyprinus carpio, Hypophthalmichthys spp.) were registered in the Yavoriv Reservoir (Table 5).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 371,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0033"
+      ],
+      "table_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0033"
+      ],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0021",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00043",
+        "document_10_3750_aiep_02979_ef60814423e3:00044",
+        "document_10_3750_aiep_02979_ef60814423e3:00045",
+        "document_10_3750_aiep_02979_ef60814423e3:00046"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00043",
+          "start": 0,
+          "end": 672
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00044",
+          "start": 0,
+          "end": 529
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00045",
+          "start": 0,
+          "end": 688
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00046",
+          "start": 0,
+          "end": 468
+        }
+      ],
+      "section_path": [
+        "RESULTS"
+      ],
+      "type": "text",
+      "text": "RESULTS\n\nWith regards to bacterial diseases, the microbiological study of both water and fish showed a wide species spectrum of microorganisms: Aeromonas (PR = 40%), Pseudomonas (PR = 28%), and less frequently Edwardsiella, Proteus, Yersinia, Flavobacterium, and Micrococcus (Table 6). In particular, the bacteria of genera Aeromonas and Flavobacterium were isolated mainly from fry and fingerlings of rainbow trout (Oncorhynchus mykiss), while Pseudomonas, Aeromonas were detected in cyprinids, i.e., common carp (Cyprinus carpio), and Yersinia recovered from sturgeons (Table 6). The general situation with the presence of fish bacterial diseases is shown in and Fig. 3.\n\nRESULTS\n\nPsychrophilic bacteria belonging to the genera Pseudomonas, Aeromonas, and Flavobacterium prevailed in fish studied in the cold season. In the warm season, the microflora of the skin and internal organs was represented by mesophilic microorganisms, i.e., various types of bacteria of the genus Micrococcus, and Corynebacterium. The representatives of the genus Proteus (i.e. Proteus morganii) and the Enterobacteriaceae family (i.e., Escherichia coli) were also identified as indicators of pollution of the water bodies.\n\nRESULTS\n\nAmong bacterial diseases of fish, the erythrodermalike disease of carp (caused by Aeromonas, Pseudomonas) and the bacterial disease of trout (caused by Аеromonas, Flavobacterium, Yersinia, and Renibacterium) were recorded in fish farms under consideration. In young sturgeons, diseases associated with an unbalanced diet and bacterial infections were reported. The erythroderma-like disease of carp was registered in examined fish from Lviv, Sumy, and Kyiv oblasts (Table 6). Also, we registered the necrosis of gills (Lviv Oblast), the chronic form of swim bladder inflammation in carp (Rivne Oblast), and a bacterial disease in young trout (Chernivtsi and Zakarpattia oblasts).\n\nRESULTS\n\nThe analysis of parasitic and bacterial disease cases revealed a dependence on the mean air temperature in all representative regions for each of the four aquaculture zones of Ukraine (Fig. 4-7). Having analyzed the situation from both the quantitative and species viewpoints, we confirmed a trend to increase of parasites numbers and their species composition during the observation period, i.e., from 11 main groups in 2006-2010 to 17 in 2011-2017 (Fig. 8).",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 579,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0031",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0029",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0031",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0029",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0042"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0022",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00047"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00047",
+          "start": 0,
+          "end": 353
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nThe fish production obtained from the natural forage base depends on the condition of the water body and consumption by the fish (Eggers et al. 1978). The material and energy basis of all subsequent stages of the production process in the water body implies the forming of organic matter using minerals in the course of the producents' life.",
+      "page_numbers": [
+        6
+      ],
+      "token_count": 73,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0023",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00048"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00048",
+          "start": 0,
+          "end": 6803
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "table",
+      "text": "DISCUSSION\n\nTable 4 Parasites registered in aquaculture fish in different regions of Ukraine\n\n| Fish species                | Parasite species               | PR               | IR               | MI               |\n|-----------------------------|--------------------------------|------------------|------------------|------------------|\n| Chernihiv Oblast            | Chernihiv Oblast               | Chernihiv Oblast | Chernihiv Oblast | Chernihiv Oblast |\n| Acipenser ruthenus          | Lernaea cyprinacea             | 60               | 3-5              | 2.6±1.9          |\n| Cyprinus carpio             | Schyzocotyle acheilognathi     | 10               | 1-3              | 1.7 ± 0.8        |\n|                             | Piscicola geometra             | 10               | 2-3              | 2.2 ± 0.4        |\n|                             | Chernivtsi Oblast              |                  |                  |                  |\n| Oncorhynchus mykiss         | Apiosoma piscicola             | 7                | 1-2              | 1.4 ± 0.5        |\n|                             | Dactylogyrus vastator          | 40               | 10-15            | 12.5 ± 1.8       |\n|                             | Gyrodactylus sp. 1             | 60               | 10-12            | 11.0 ± 0.8       |\n| Salmo trutta                | Gyrodactylus sp. 2             | 25               | 5-7              | 6.0 ± 0.8        |\n| Salvelinus fontinalis       | Argulus sp.                    | 30               | 3-5              | 4.0 ± 0.9        |\n| Cyprinus carpio             | Caryophyllaeus fimbriceps      | 40               | 6-15             | 10.2 ± 3.6       |\n|                             | Khawia sinensis                | 20               | 3-5              | 4.0 ± 0.8        |\n|                             | Dnipropetrovsk Oblast          |                  |                  |                  |\n| Ctenopharyngodon idella     | Ligula intestinalis            | 8                | 1-2              | 1.5 ± 0.5        |\n|                             | Sinergasilus major             | 40               | 1-5              | 2.5 ± 1.6        |\n| Cyprinus carpio             | Khawia sinensis                | 30               | 1-4              | 2.1 ± 1.3        |\n|                             | Schyzocotyle acheilognathi     | 10               | 1-2              | 1.4 ± 0.5        |\n| Hypophthalmichthys molitrix | Posthodiplostomum cuticola     | 20               | 1-3              | 1.6 ± 0.8        |\n| Donetsk Oblast              | Donetsk Oblast                 | Donetsk Oblast   | Donetsk Oblast   | Donetsk Oblast   |\n| Carassius gibelio           | Ichthyophthirius multifiliis   | 60               | 5-30             | 13.5 ± 8.8       |\n| Cyprinuscarpio              | Ichthyophthirius multifiliis   | 65               | 15-40            | 23.8 ± 9.0       |\n|                             | Schyzocotyle acheilognathi     | 10               | 1-4              | 2.1 ± 1.3        |\n| H. molitrix× H. nobilis     | Posthodiplostomum cuticola     | 50               | 5-13             | 9.2 ± 2.9        |\n|                             | Kharkiv Oblast                 |                  |                  |                  |\n| Cyprinus carpio             | Ichthyophthirius multifiliis   | 60               | 3-15             | 8.8 ± 4.5        |\n|                             | Lernaea cyprinacea             | 50               | 5-7              | 5.8 ± 0.8        |\n| Hypophthalmichthys molitrix | Posthodiplostomum cuticola     | 50               | 5-8              | 6.4 ± 1.3        |\n| Kherson Oblast              | Kherson Oblast                 | Kherson Oblast   | Kherson Oblast   | Kherson Oblast   |\n| Cyprinus carpio             | Trichodina spp.                | 20               | 3-15             | 8.0 ± 4.4        |\n| Ctenopharyngodon idella     | Sinergasilus major             | 60               | 10-25            | 15.7 ± 5.2       |\n| Hypophthalmichthys molitrix | Posthodiplostomum cuticola     | 50               | 7-11             | 9.0 ± 1.5        |\n| Hypophthalmichthys nobilis  | Diplostomum spp.               | 60               | 2-6              | 3.3 ± 1.4        |\n| Kyiv Oblast                 | Kyiv Oblast                    | Kyiv Oblast      | Kyiv Oblast      | Kyiv Oblast      |\n| Carassius gibelio           | Schyzocotyle acheilognathi     | 30               | 1-2              | 1.4 ± 0.5        |\n| Ctenopharyngodon idella     | Sinergasilus major             | 25               | 10-15            | 11.8 ± 1.8       |\n| Cyprinus carpio             | Chilodonella cyprini           | 30               | 1-10             | 4.5 ± 3.0        |\n|                             | Ichthyophthirius multifiliis   | 80               | 5-17             | 10.2 ± 4.9       |\n|                             | Dactylogyrus vastator          | 70               | 5-25             | 11.6 ± 6.4       |\n|                             | Khawia sinensis                | 25               | 3-12             | 6.5 ± 3.5        |\n|                             | Philometroides sp.             | 7                | 2-5              | 3.0 ± 1.0        |\n|                             | Argulus sp.                    | 70               | 8-10             | 8.7 ± 0.8        |\n|                             | Lernaea cyprinacea             | 40               | 6-10             | 7.4 ± 1.5        |\n| Hypophthalmichthys nobilis  | Sinergasilus major             | 20               | 7-12             | 8.7 ± 1.8        |\n|                             | Posthodiplostomum cuticola     | 40               | 7-30             | 15.7 ± 9.9       |\n| Rutilus rutilus             | Khawia sinensis                | 30               | 3-5              | 3.8 ± 0.8        |\n| Tinca tinca                 | Lernaea cyprinacea             | 50               | 1-5              | 2.8 ± 1.7        |\n| Esox lucius                 | Not found                      |                  |                  |                  |\n| Carassius gibelio           | Lviv Oblast Lernaea cyprinacea | 70               | 7-11             | 8.3 ± 1.4        |\n| Ctenopharyngodon idella     | Argulus sp.                    | 30               | 2-7              | 4.0 ± 1.6        |\n| Cyprinus carpio             | Ichthyophthirius multifiliis   | 70               | 5-18             | 10.1 ± 4.0       |\n|                             | Dactylogyrus vastator          | 60               | 3-15             | 6.7 ± 3.8        |\n|                             | Caryophyllaeus fimbriceps      | 40               | 7-15             | 9.6 ± 2.5        |\n|                             | Lernaea cyprinacea             | 90               | 5-24             | 11.0 ± 5.5       |",
+      "page_numbers": [
+        7
+      ],
+      "token_count": 1916,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0024",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00049"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00049",
+          "start": 0,
+          "end": 4030
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "table",
+      "text": "DISCUSSION\n\nTable 4 cont.\n\n| Fish species                | Parasite species             |   PR | IR    | MI         |\n|-----------------------------|------------------------------|------|-------|------------|\n| H. molitrix × H. nobilis    | Posthodiplostomum cuticola   |   40 | 5-12  | 8.0 ± 2.4  |\n| Tinca tinca                 | Not found                    |      |       |            |\n| Oncorhynchus mykiss         | Ichthyophthirius multifiliis |   60 | 7-21  | 11.6 ± 2.5 |\n|                             | Diplostomum spp.             |   70 | 10-12 | 10.6 ± 0.9 |\n|                             | Gyrodactylus sp.             |   60 | 7-20  | 13.3 ± 4.3 |\n|                             | Odessa Oblast                |      |       |            |\n| Acipenser gueldenstaedtii   | Not found                    |      |       |            |\n| A. ruthenus                 | Not found                    |      |       |            |\n| Huso huso × A. ruthenus     | Argulus sp.                  |    7 | 1-3   | 1.7 ± 0.8  |\n| Ctenopharyngodon idella     | Argulus sp.                  |   20 | 1-3   | 2.3 ± 0.8  |\n|                             | Sinergasilus major           |   80 | 7-30  | 15.7 ± 7.3 |\n| Cyprinus carpio             | Ichthyophthirius multifiliis |   80 | 20-40 | 26.8 ± 7.1 |\n|                             | Caryophyllaeus fimbriceps    |   45 | 7-17  | 10.9 ± 3.1 |\n|                             | Khawia sinensis              |   30 | 3-6   | 4.8 ± 1.0  |\n|                             | Lernaea cyprinacea           |   90 | 15-30 | 20.2 ± 4.8 |\n| Hypophthalmichthys molitrix | Posthodiplostomum cuticola   |   40 | 5-12  | 8.5 ± 2.3  |\n| Hypophthalmichthys nobilis  | Diplostomum spp.             |   30 | 3-4   | 3.5 ± 0.52 |\n| Rivne                       | Oblast                       |      |       |            |\n| Carassius gibelio           | Argulus sp.                  |   35 | 3-5   | 4.0 ± 0.8  |\n| Ctenopharyngodon idella     | Sinergasilus polycolpus      |   30 | 5-10  | 7.5 ± 1.8  |\n| Cyprinus carpio             | Ichthyophthirius multifiliis |   40 | 11-17 | 12.8 ± 2.2 |\n|                             | Lernaea cyprinacea           |   30 | 5-7   | 5.7 ± 0.8  |\n| Esox lucius                 | Not found                    |      |       |            |\n| H. molitrix× H. nobilis     | Diplostomum spp.             |   15 | 2-4   | 3.1 ± 0.9  |\n| Oncorhynchus mykiss         | Apiosoma piscicola           |   12 | 5-20  | 11.4 ± 5.3 |\n|                             | Trichodina spp.              |   80 | 5-20  | 9.8 ± 4.9  |\n|                             | Gуrodactilus sp.             |   30 | 5-15  | 8.8 ± 3.3  |\n|                             | Zakarpattia Oblast           |      |       |            |\n| Oncorhynchus mykiss         | Ichthyophthirius multifiliis |   30 | 7-25  | 11.5 ± 5.5 |\n|                             | Gyrodactylus sp.             |   60 | 7-20  | 12.7 ± 4.2 |\n|                             | Diplostomum spp.             |   40 | 10-12 | 10.4 ± 0.6 |\n| Cyprinus carpio             | Caryophyllaeus fimbriceps    |   30 | 10-12 | 10.3 ± 0.6 |\n|                             | Khawia sinensis              |   15 | 1-2   | 1.4 ± 0.5  |\n| Hypophthalmichthys molitrix | Posthodiplostomum cuticola   |   40 | 5-8   | 5.9 ± 0.9  |\n| Hypophthalmichthys nobilis  | Lernaea cyprinacea           |   50 | 7-15  | 9.4 ± 2.6  |\n|                             | Zhytomyr Oblast              |      |       |            |\n| Carassius gibelio           | Trichodina spp.              |   60 | 8-17  | 11.1 ± 2.9 |\n| Ctenopharyngodon idella     | Sinergasilus polycolpus      |   60 | 8-10  | 8.9 ± 0.9  |\n| Cyprinus carpio             | Ichthyophthirius multifiliis |   40 | 7-12  | 9.0 ± 1.6  |\n|                             | Khawia sinensis              |   30 | 3-7   | 4.4 ± 1.6  |\n|                             | Ergasilus sp.                |   18 | 3-10  | 5.5 ± 2.4  |\n| H. molitrix × H. nobilis    | Diplostomum spp.             |   20 | 3-5   | 3.6 ± 0.9  |",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 1426,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0025"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0025",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00050"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00050",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nPR = prevalence (%), IR = intensity range, MI = mean intensity (± standard deviation).",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0024"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0026",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00051",
+        "document_10_3750_aiep_02979_ef60814423e3:00052"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00051",
+          "start": 0,
+          "end": 190
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00052",
+          "start": 0,
+          "end": 1202
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nIn Ukraine, fisheries-related calculations are based on the mean value of natural productivity, which is determined by fish and the biological standards (Andrûŝenko et al. 2014).\n\nDISCUSSION\n\nGrowth and development of fish depend not only on water temperature but also on the nature and course of various diseases. The resistance of fish and other aquatic organisms to threshold temperatures depends on their adaptation to particular temperatures. Different fish species and their life stages (eggs, larvae, fries, and juveniles) require certain temperatures for development. Abrupt temperature fluctuations can cause severe stress, resulting in a decrease in fish resistance to diseases. Temperature not only influences fish condition, but also the development of parasites and the occurrence of various diseases. Some infectious diseases in fish, including the viral ones, occur in relatively cold water (around 10-12°C), while bacterial diseases are more acute at higher water temperatures (18-25°C and higher) (Matvienko et al. 2015). Besides, depending on water temperature, pathogens accumulate some concomitant parasitic diseases (ichthyophthyriosis, dactylogyrosis) (Khan et al. 2003, Davydov et al. 2012). The increase in the water temperature contributes to the acceleration of the parasites' development cycles and consequently increases the number of generations (Morgan",
+      "page_numbers": [
+        8
+      ],
+      "token_count": 283,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0027",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00053"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00053",
+          "start": 0,
+          "end": 99
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 2. Parasite occurrence in fish in inland waters of Ukraine during period 2011-2017",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 27,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0019",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0028"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0028",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00054"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00054",
+          "start": 0,
+          "end": 13
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nB",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 5,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0027",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0029"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0029",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00055"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00055",
+          "start": 0,
+          "end": 174
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 4. Dependence of bacterial and parasitic diseases of fish in Ukraine on the air temperature in Aquaculture Zone A (Polesie); (A) Kyiv Oblast; (B) Lviv Oblast",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 51,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0021",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0028",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0030"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0030",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00056",
+        "document_10_3750_aiep_02979_ef60814423e3:00057"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00056",
+          "start": 0,
+          "end": 897
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00057",
+          "start": 0,
+          "end": 566
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nand Wall 2009). Also, the physiological state of the fish is deteriorating, which also makes the fish prone to infection. Simultaneously, fish parasites are the most sensitive indicators of the state of the aquatic ecosystems. Their abundance and possible structural anomalies objectively reflect the trophic level of the particular water body and the degree of its anthropogenic pollution (Valtonen et al. 2003). High infection of fish with ciliates and microsporidians indicates higher biogenic contamination of waters. A significant level of fish infection with myxozoans is characterized by the high density of the populations of oligochaetes in the water reservoir. The absence of parasitic crustaceans that are usually resistant to external toxicants indicates that industrial water contamination is limiting their number (Morozińska-Gogol et al. 1998, MoralesSerna et al. 2019).\n\nDISCUSSION\n\nWhile analyzing the information presented in the graphs (Fig. 4) we can ascertain the relation between the rate of disease incidence and the temperature regime. Thus, in the years with hot summers there were outbreaks of infectious diseases mainly of bacterial nature (2012, 2015, 2016). This is expected because the rate of bacterial reproduction depends primarily on temperature, as the bacteria divide faster if they encounter favorable conditions. Increased water temperature causes a rapid spread of diseases, and the absence of abrupt day and night",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 297,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0029",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0029"
+      ]
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0031",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00058"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00058",
+          "start": 0,
+          "end": 79
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 3. Bacterial diseases of fish from pond aquaculture in Ukraine",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 21,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0021",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0030",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0032"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0032",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00059",
+        "document_10_3750_aiep_02979_ef60814423e3:00060",
+        "document_10_3750_aiep_02979_ef60814423e3:00061",
+        "document_10_3750_aiep_02979_ef60814423e3:00062",
+        "document_10_3750_aiep_02979_ef60814423e3:00063",
+        "document_10_3750_aiep_02979_ef60814423e3:00064",
+        "document_10_3750_aiep_02979_ef60814423e3:00065",
+        "document_10_3750_aiep_02979_ef60814423e3:00066",
+        "document_10_3750_aiep_02979_ef60814423e3:00067",
+        "document_10_3750_aiep_02979_ef60814423e3:00068",
+        "document_10_3750_aiep_02979_ef60814423e3:00069",
+        "document_10_3750_aiep_02979_ef60814423e3:00070",
+        "document_10_3750_aiep_02979_ef60814423e3:00071",
+        "document_10_3750_aiep_02979_ef60814423e3:00072",
+        "document_10_3750_aiep_02979_ef60814423e3:00073",
+        "document_10_3750_aiep_02979_ef60814423e3:00074",
+        "document_10_3750_aiep_02979_ef60814423e3:00075"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00059",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00060",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00061",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00062",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00063",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00064",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00065",
+          "start": 0,
+          "end": 31
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00066",
+          "start": 0,
+          "end": 26
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00067",
+          "start": 0,
+          "end": 25
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00068",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00069",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00070",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00071",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00072",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00073",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00074",
+          "start": 0,
+          "end": 30
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00075",
+          "start": 0,
+          "end": 26
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\n25\n\nDISCUSSION\n\n20\n\nDISCUSSION\n\n15\n\nDISCUSSION\n\n10\n\nDISCUSSION\n\n5\n\nDISCUSSION\n\n0\n\nDISCUSSION\n\n2011 2012 2013 2014\n\nDISCUSSION\n\n2015 2016 2017\n\nDISCUSSION\n\nYear of study\n\nDISCUSSION\n\n25\n\nDISCUSSION\n\n20\n\nDISCUSSION\n\n15\n\nDISCUSSION\n\n10\n\nDISCUSSION\n\n5\n\nDISCUSSION\n\n0\n\nDISCUSSION\n\nTemperature [ 0 C]\n\nDISCUSSION\n\nPrevalence [%]",
+      "page_numbers": [
+        9
+      ],
+      "token_count": 128,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0031"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0033",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00076"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00076",
+          "start": 0,
+          "end": 10599
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "table",
+      "text": "DISCUSSION\n\nTable 5 Parasites registered in commercial fish in different reservoirs in Ukraine\n\n| Fish species                          | Parasite species                      | PR[%]                                 | IR                                    | MI                                    |\n|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|---------------------------------------|\n| Kamyanske Reservoir                   | Kamyanske Reservoir                   | Kamyanske Reservoir                   | Kamyanske Reservoir                   | Kamyanske Reservoir                   |\n| Abramis brama                         | Ligula intestinalis                   | 21.9                                  | 1-2                                   | 1.8 ± 0.4                             |\n|                                       | Diplostomum spp.                      | 90.6                                  | 11-36                                 | 21.6 ± 8.8                            |\n|                                       | Posthodiplostomum cuticola            | 20.0                                  | 2-7                                   | 4.1 ± 2.02                            |\n|                                       | Pseudamphistomum truncatum            | 1.6                                   | 7-13                                  | 9.2 ± 2.2                             |\n| Rutilus rutilus Not found             | Rutilus rutilus Not found             |                                       |                                       |                                       |\n| Sander lucioperca                     | Eustrongylides excisus                | 20.0                                  | 3-5                                   | 4.4 ± 0.9                             |\n| Esox lucius                           | Not found                             |                                       |                                       |                                       |\n| Perca fluviatilis                     | Eustrongylides excisus                | 30.0                                  | 7-12                                  | 8.6 ± 1.6                             |\n| Kaniv Reservoir                       | Kaniv Reservoir                       | Kaniv Reservoir                       | Kaniv Reservoir                       | Kaniv Reservoir                       |\n| Abramis brama                         | Diplostomum spp.                      | 87.0                                  | 2-4                                   | 2.8 ± 0.7                             |\n| Leuciscus aspius                      | Not found                             |                                       |                                       |                                       |\n| Blicca bjoerkna                       | Not found                             |                                       |                                       |                                       |\n| Rutilus rutilus                       | Diplostomum spp.                      | 22.0                                  | 1-7                                   | 4.6 ± 2.0                             |\n|                                       | Posthodiplostomum cuticola            | 25.0                                  | 2-15                                  | 6.4 ± 4.5                             |\n| Sander lucioperca                     | Dermocystidium sp.                    | 7.0                                   | 1-3                                   | 2.0 ± 1.0                             |\n|                                       | Eustrongylides excisus                | 25.0                                  | 3-5                                   | 4.0 ± 0.9                             |\n| Scardinius erythrophthalmus Not found | Scardinius erythrophthalmus Not found | Scardinius erythrophthalmus Not found | Scardinius erythrophthalmus Not found | Scardinius erythrophthalmus Not found |\n| Tinca tinca Silurus glanis            | Not found Eustrongylides excisus      | 15.0                                  | 3-7                                   | 5.0 ± 1.6                             |\n| Esox lucius                           | Not found                             |                                       |                                       |                                       |\n| Perca fluviatilis                     | Ergasilus sp.                         | 10.0                                  | 2-5                                   | 3.5 ± 1.3                             |\n|                                       | Diplostomum spp.                      | 15.0                                  | 1-3                                   | 1.8 ± 0.9                             |\n|                                       | Sanguinicola sp.                      | 1.3.0                                 | 1-2                                   | 1.4 ± 0.5                             |\n|                                       | Eustrongylides excisus                | 43.0                                  | 10-12                                 | 10.7 ± 0.9                            |\n| Kyiv Reservoir                        | Kyiv Reservoir                        | Kyiv Reservoir                        | Kyiv Reservoir                        | Kyiv Reservoir                        |\n| Abramis brama                         | Ichthyophthirius multifiliis          | 85.7                                  | 1-30                                  | 14.4 ± 8.3                            |\n|                                       | Diplostomum spp.                      | 76.2                                  | 7-12                                  | 8.2 ± 1.6                             |\n|                                       | Posthodiplostomum cuticola            | 40.0                                  | 2-4                                   | 3.0 ± 0.9                             |\n|                                       | Philometroides sp.                    | 10.0                                  | 1-3                                   | 1.9 ± 0.9                             |\n| Blicca bjorkna Not found              | Blicca bjorkna Not found              | Blicca bjorkna Not found              | Blicca bjorkna Not found              | Blicca bjorkna Not found              |\n| Leuciscus aspius                      | Not found                             |                                       |                                       |                                       |\n| Leuciscus idus                        | Diplostomum spp.                      | 55.0                                  | 1-31                                  | 8.2 ± 8.6                             |\n|                                       | Posthodiplostomum cuticola            | 30.0                                  | 2-12                                  | 6.7 ± 3.7                             |\n|                                       | Triaenophorus nodulosus               | 5.0                                   | 1-3                                   | 1.8 ± 0.9                             |\n| Rutilus rutilus                       | Caryophyllaeus fimbriceps             | 40.0                                  | 3-7                                   | 4.3 ± 1.5                             |\n| Sander lucioperca                     | Dermocystidium sp.                    | 15.0                                  | 3-10                                  | 6.9 ± 2.4                             |\n|                                       | Ichthyophthirius multifiliis          | 10.0                                  | 10-40                                 | 24.8 ± 8.9                            |\n| Scardinius erythrophthalmus           | Eustrongylides excisus                | 45.0                                  | 7-10                                  | 8.2 ± 1.2                             |\n| Not found                             | Not found                             | Not found                             | Not found                             | Not found                             |\n| Esox lucius                           | Triaenophorus nodulosus               | 60.0                                  | 3-5                                   | 3.7 ± 0.8                             |\n| Perca fluviatilis                     | Eustrongylides excisus                | 85.0                                  | 10-12                                 | 10.8 ± 0.9                            |\n| Neogobius fluviatilis                 | Eustrongylides excisus                | 10.0                                  | 1-5                                   | 4.3 ± 1.2                             |\n| Yavoriv Reservoir                     | Yavoriv Reservoir                     | Yavoriv Reservoir                     | Yavoriv Reservoir                     | Yavoriv Reservoir                     |\n| Carassius gibelio                     | Caryophyllaeus fimbriceps             | 20.0                                  | 6-8                                   | 7.1 ± 0.9                             |\n| Cyprinus carpio                       | Khawia sinensis                       | 15.0                                  | 2-10                                  | 5.5 ± 2.7                             |\n| Hypophthalmichthys spp.               | Sinergasilus polycolpus               | 23.0                                  | 3-8                                   | 5.5 ± 1.6                             |\n| Rutilus rutilus                       | Not found                             |                                       |                                       |                                       |\n| Tinca tinca                           | Not found                             |                                       |                                       |                                       |\n| Esox lucius                           | Not found                             |                                       |                                       |                                       |\n| Perca fluviatilis                     | Not found                             |                                       |                                       |                                       |",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 1805,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0020",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0034"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0034",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00077"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00077",
+          "start": 0,
+          "end": 98
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nPR = prevalence (%), IR = intensity range, MI = mean intensity (± standard deviation).",
+      "page_numbers": [
+        10
+      ],
+      "token_count": 23,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0033"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0035",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00078"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00078",
+          "start": 0,
+          "end": 25803
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "table",
+      "text": "DISCUSSION\n\n| Bacterial pathogens registered in aquaculture fish in different regions of Ukraine - Fish species   | Bacterial pathogens registered in aquaculture fish in different regions of Ukraine - AE   | Bacterial pathogens registered in aquaculture fish in different regions of Ukraine - PS   | Bacterial pathogens registered in aquaculture fish in different regions of Ukraine - FL   | Bacterial pathogens registered in aquaculture fish in different regions of Ukraine - EN   | Table 6 - Other       |\n|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-----------------------|\n| Chernihiv Oblast                                                                                    | Chernihiv Oblast                                                                          | Chernihiv Oblast                                                                          | Chernihiv Oblast                                                                          | Chernihiv Oblast                                                                          | Chernihiv Oblast      |\n| Acipenser ruthenus Cyprinus carpio                                                                  | + +                                                                                       | +                                                                                         |                                                                                           | +                                                                                         |                       |\n|                                                                                                     | Chernivtsi Oblast                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Cyprinus carpio                                                                                     | +                                                                                         | +                                                                                         | +                                                                                         |                                                                                           |                       |\n| Salvelinus fontinalis                                                                               | +                                                                                         |                                                                                           |                                                                                           | +                                                                                         |                       |\n| Oncorhynchus mykiss                                                                                 | +                                                                                         |                                                                                           |                                                                                           | +                                                                                         |                       |\n| Dnipropetrovsk Oblast                                                                               | Dnipropetrovsk Oblast                                                                     | Dnipropetrovsk Oblast                                                                     | Dnipropetrovsk Oblast                                                                     | Dnipropetrovsk Oblast                                                                     | Dnipropetrovsk Oblast |\n| Ctenopharyngodon idella                                                                             | +                                                                                         |                                                                                           | +                                                                                         |                                                                                           |                       |\n| Cyprinus carpio                                                                                     | +                                                                                         | +                                                                                         |                                                                                           | +                                                                                         |                       |\n| Hypophthalmichthys molitrix                                                                         | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Carassius gibelio Cyprinus carpio                                                                   | Donetsk Oblast                                                                            |                                                                                           | +                                                                                         | +                                                                                         | +                     |\n| H. molitrix × H. nobilis                                                                            | +                                                                                         | + +                                                                                       |                                                                                           |                                                                                           |                       |\n| Cyprinus carpio                                                                                     | Kharkiv Oblast                                                                            |                                                                                           |                                                                                           | +                                                                                         |                       |\n| Hypophthalmichthys molitrix                                                                         | +                                                                                         | +                                                                                         |                                                                                           |                                                                                           |                       |\n|                                                                                                     | Kherson Oblast                                                                            |                                                                                           |                                                                                           |                                                                                           |                       |\n| Ctenopharyngodon idella                                                                             |                                                                                           | +                                                                                         | +                                                                                         |                                                                                           | +                     |\n| Cyprinus carpio Hypophthalmichthys molitrix                                                         | +                                                                                         | +                                                                                         |                                                                                           |                                                                                           |                       |\n| Hypophthalmichthys nobilis                                                                          | +                                                                                         | +                                                                                         |                                                                                           |                                                                                           |                       |\n|                                                                                                     | Kyiv Oblast                                                                               |                                                                                           |                                                                                           |                                                                                           |                       |\n| Carassius gibelio                                                                                   | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Ctenopharyngodon idella Cyprinus carpio                                                             | +                                                                                         | + +                                                                                       | +                                                                                         |                                                                                           | +                     |\n| Hypophthalmichthys nobilis                                                                          | +                                                                                         | +                                                                                         |                                                                                           |                                                                                           |                       |\n| Rutilus rutilus                                                                                     | +                                                                                         |                                                                                           |                                                                                           | +                                                                                         |                       |\n| Tinca tinca Esox lucius                                                                             | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n|                                                                                                     | Lviv Oblast                                                                               |                                                                                           |                                                                                           |                                                                                           |                       |\n| Carassius gibelio Ctenopharyngodon idella                                                           |                                                                                           |                                                                                           |                                                                                           |                                                                                           |                       |\n| Cyprinus carpio                                                                                     | +                                                                                         | +                                                                                         | +                                                                                         |                                                                                           |                       |\n| nobilis                                                                                             | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| H. molitrix × H.                                                                                    |                                                                                           | +                                                                                         | Not found                                                                                 |                                                                                           |                       |\n| Tinca tinca Oncorhynchus mykiss                                                                     | +                                                                                         |                                                                                           |                                                                                           | +                                                                                         | +                     |\n|                                                                                                     | Odessa Oblast                                                                             |                                                                                           |                                                                                           |                                                                                           |                       |\n| Acipenser ruthenus                                                                                  | +                                                                                         | +                                                                                         |                                                                                           | +                                                                                         | +                     |\n| Acipenser gueldenstaedtii Huso huso × Acipenser ruthenus                                            | + +                                                                                       |                                                                                           | +                                                                                         |                                                                                           |                       |\n| Ctenopharyngodon idella                                                                             | +                                                                                         |                                                                                           | +                                                                                         |                                                                                           |                       |\n| Cyprinus carpio                                                                                     |                                                                                           | +                                                                                         |                                                                                           |                                                                                           |                       |\n| Hypophthalmichthys molitrix                                                                         |                                                                                           | +                                                                                         |                                                                                           |                                                                                           |                       |\n|                                                                                                     |                                                                                           | +                                                                                         |                                                                                           |                                                                                           |                       |\n| Hypophthalmichthys nobilis Carassius gibelio Cyprinus carpio                                        | Rivne Oblast +                                                                            | +                                                                                         | +                                                                                         | +                                                                                         |                       |\n| H. molitrix × H. nobilis                                                                            | +                                                                                         | +                                                                                         |                                                                                           |                                                                                           |                       |\n|                                                                                                     | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Oncorhynchus mykiss                                                                                 |                                                                                           |                                                                                           |                                                                                           | +                                                                                         |                       |\n|                                                                                                     | Zakarpattia Oblast                                                                        |                                                                                           |                                                                                           |                                                                                           |                       |\n| Cyprinus carpio                                                                                     | +                                                                                         |                                                                                           | +                                                                                         |                                                                                           |                       |\n| Hypophthalmichthys molitrix                                                                         |                                                                                           | +                                                                                         |                                                                                           |                                                                                           |                       |\n| Hypophthalmichthys nobilis                                                                          |                                                                                           |                                                                                           |                                                                                           |                                                                                           |                       |\n| Oncorhynchus mykiss                                                                                 | +                                                                                         |                                                                                           |                                                                                           | +                                                                                         |                       |\n|                                                                                                     | + Zhytomyr Oblast                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Carassius gibelio                                                                                   | +                                                                                         |                                                                                           |                                                                                           |                                                                                           |                       |\n| Cyprinus carpio H. molitrix × H. nobilis                                                            | + +                                                                                       | + +                                                                                       |                                                                                           |                                                                                           |                       |\n| Ctenopharyngodon idella                                                                             |                                                                                           |                                                                                           | +                                                                                         |                                                                                           |                       |",
+      "page_numbers": [
+        11
+      ],
+      "token_count": 1529,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0036",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00079",
+        "document_10_3750_aiep_02979_ef60814423e3:00080",
+        "document_10_3750_aiep_02979_ef60814423e3:00081",
+        "document_10_3750_aiep_02979_ef60814423e3:00082",
+        "document_10_3750_aiep_02979_ef60814423e3:00083"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00079",
+          "start": 0,
+          "end": 127
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00080",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00081",
+          "start": 0,
+          "end": 31
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00082",
+          "start": 0,
+          "end": 26
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00083",
+          "start": 0,
+          "end": 26
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nAE = Aeromonas, PS = Pseudomonas, FL = Flavobacterium, EN = Enterobacteriacea Parasitic diseases Temperature [ 0 C]\n\nDISCUSSION\n\nB\n\nDISCUSSION\n\n2011 2012 2013 2014\n\nDISCUSSION\n\n2015 2016 2017\n\nDISCUSSION\n\nYears of study",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "token_count": 83,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0035",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0037"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0037",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00084"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00084",
+          "start": 0,
+          "end": 207
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 5. Dependence of bacterial and parasitic diseases of fish in Ukraine on the air temperature in Aquaculture Zone B (Forest Steppes and Carpathians); (A) Kharkiv Oblast; (B) Zakarpattia Oblast",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 59,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0036"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0038",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00085"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00085",
+          "start": 0,
+          "end": 185
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 6. Dependence of bacterial and parasitic diseases of fish in Ukraine on the air temperature in Aquaculture Zone C (Northern Steppe) in the case of Dnipropetrovsk Oblast",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 48,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0039"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0039",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00086",
+        "document_10_3750_aiep_02979_ef60814423e3:00087",
+        "document_10_3750_aiep_02979_ef60814423e3:00088"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00086",
+          "start": 0,
+          "end": 605
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00087",
+          "start": 0,
+          "end": 1181
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00088",
+          "start": 0,
+          "end": 381
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nfluctuations is an additional favorable factor. The highest indicators of the quantitative composition of the microflora were observed in June and July when the pathogenic (vibrioflora) and opportunistic pathogenic microflora (aeromonads, pseudomonads, and enterobacteria) were active. The opportunistic pathogenic bacteria of the genera Pseudomonas, Aeromonas, and Flavobacterium were dominant. At the same time, the representatives of the family Enterobacteriaceae were identified in lower quantity and bacteria of genera Staphylococcus, Proteus, and Streptococcus were sporadically present.\n\nDISCUSSION\n\nIn general, the maximum temperatures are not critical for the bacterial accumulation and growth rate, but the daily fluctuations within 3-5°C are important and should be considered as environmental optimum (Pękala-Safińska 2018). With daily fluctuations of the ambient water temperature over 5ºC, the rates of culture development and bacterial mass accumulation are considerably lower. During the warm period, instability of the temperature does not act as a limiting factor for the development of pathogenic bacteria. On the contrary, under certain conditions, their population density may increase markedly. This can explain the different incidence rates of infectious diseases in fish in different regions. Thus, in the fisheries of Zone A (Kyiv and Lviv oblasts), the incidence of diseases, even in rather hot years, was much lower than in Zones C and D, where abrupt daily fluctuations in air temperature were absent. When the temperature falls significantly in winter, most of the bacteria remain alive and the following year they cause disease outbreaks because of the significant number of environmental blowouts that remained (Austin 2016, Kousar et al. 2019).\n\nDISCUSSION\n\nOne of the main concerns of sustainable development is to ensure adequate water quality. The hydrobiont status affects the bacteriological contamination of the surface water. Taking the high level of anthropogenic impact into account, it can be predicted that the negative impact of global climate change will further impact on the quality of Ukraine's major waterways.",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 444,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0038"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0040",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00089",
+        "document_10_3750_aiep_02979_ef60814423e3:00090",
+        "document_10_3750_aiep_02979_ef60814423e3:00091",
+        "document_10_3750_aiep_02979_ef60814423e3:00092",
+        "document_10_3750_aiep_02979_ef60814423e3:00093",
+        "document_10_3750_aiep_02979_ef60814423e3:00094",
+        "document_10_3750_aiep_02979_ef60814423e3:00095",
+        "document_10_3750_aiep_02979_ef60814423e3:00096",
+        "document_10_3750_aiep_02979_ef60814423e3:00097",
+        "document_10_3750_aiep_02979_ef60814423e3:00098",
+        "document_10_3750_aiep_02979_ef60814423e3:00099",
+        "document_10_3750_aiep_02979_ef60814423e3:00100",
+        "document_10_3750_aiep_02979_ef60814423e3:00101",
+        "document_10_3750_aiep_02979_ef60814423e3:00102",
+        "document_10_3750_aiep_02979_ef60814423e3:00103",
+        "document_10_3750_aiep_02979_ef60814423e3:00104",
+        "document_10_3750_aiep_02979_ef60814423e3:00105",
+        "document_10_3750_aiep_02979_ef60814423e3:00106",
+        "document_10_3750_aiep_02979_ef60814423e3:00107",
+        "document_10_3750_aiep_02979_ef60814423e3:00108",
+        "document_10_3750_aiep_02979_ef60814423e3:00109",
+        "document_10_3750_aiep_02979_ef60814423e3:00110",
+        "document_10_3750_aiep_02979_ef60814423e3:00111",
+        "document_10_3750_aiep_02979_ef60814423e3:00112",
+        "document_10_3750_aiep_02979_ef60814423e3:00113",
+        "document_10_3750_aiep_02979_ef60814423e3:00114"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00089",
+          "start": 0,
+          "end": 365
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00090",
+          "start": 0,
+          "end": 461
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00091",
+          "start": 0,
+          "end": 466
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00092",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00093",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00094",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00095",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00096",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00097",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00098",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00099",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00100",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00101",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00102",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00103",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00104",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00105",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00106",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00107",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00108",
+          "start": 0,
+          "end": 14
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00109",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00110",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00111",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00112",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00113",
+          "start": 0,
+          "end": 13
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00114",
+          "start": 0,
+          "end": 26
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nThe infectious agents are a real threat to the life and health of the fish, and they cause significant economic losses at specialized farms (Davydov et al. 2012, Matvienko et al. 2015). Among the parasitic agents, we registered only one species, the opistorchid Pseudamphistomum truncatum, which poses minimal risk to human health (Simpson et al. 2005).\n\nDISCUSSION\n\nOne of the negative consequences of the intensification of agricultural production, including aquaculture, is the pollution of the environment not only by various chemicals but also by pathogenic and opportunistic pathogenic microorganisms. By getting into the environment (soils, waters), some of them can maintain their viability for a long time, while individual species can even form sustainable natural foci that pose a constant threat to fish.\n\nDISCUSSION\n\nThere is a certain relation between the air temperature and the intensity of parasitic diseases. Also, there is an increase in the rate of the parasitic infection of fish during the hot growing season (2012, 2016). Some of the parasites in fish, i.e., ciliates Ichthyophthirius multifiliis and monogenean Dactylogyrus vastator, forming 43% of the total spectrum of parasitic infection, have a simple life cycle, which strongly depends on the temperature.\n\nDISCUSSION\n\n20\n\nDISCUSSION\n\n18\n\nDISCUSSION\n\n16\n\nDISCUSSION\n\n14\n\nDISCUSSION\n\n12\n\nDISCUSSION\n\n10\n\nDISCUSSION\n\n8\n\nDISCUSSION\n\n6\n\nDISCUSSION\n\n4\n\nDISCUSSION\n\n2\n\nDISCUSSION\n\n0\n\nDISCUSSION\n\n20\n\nDISCUSSION\n\n18\n\nDISCUSSION\n\n16\n\nDISCUSSION\n\n14\n\nDISCUSSION\n\n12\n\nDISCUSSION\n\n10\n\nDISCUSSION\n\n8\n\nDISCUSSION\n\n6\n\nDISCUSSION\n\n4\n\nDISCUSSION\n\n2\n\nDISCUSSION\n\n0\n\nDISCUSSION\n\nPrevalence [%]",
+      "page_numbers": [
+        12
+      ],
+      "token_count": 436,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0041",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00115"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00115",
+          "start": 0,
+          "end": 187
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 7. Dependence of bacterial and parasitic diseases of fish in Ukraine on the air temperature in Aquaculture Zone C (Southern Steppe); (A) Kherson Oblast; (B) Odessa Oblast",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 51,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0042",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00116"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00116",
+          "start": 0,
+          "end": 144
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "caption",
+      "text": "DISCUSSION\n\nFig. 8. The intensity of infection of pond fish in Ukraine with different parasite species (percent range) in different time periods",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 30,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0021",
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0043"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0043",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00117",
+        "document_10_3750_aiep_02979_ef60814423e3:00118"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00117",
+          "start": 0,
+          "end": 800
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00118",
+          "start": 0,
+          "end": 394
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\nThe temperature most favorable for their reproduction is 21-26°C. At higher temperatures, the development of the parasites accelerates, but at lower temperatures, it becomes slow (Olìjnik unpublished * ). This explains the outbreak of fish damage in Dnipropetrovsk Oblast in 2012. The temperature changes explain the spread of the parasitic disease, lernaeosis, on the territory of Ukraine. It was caused by parasitic crustaceans of the genus Lernaea. The optimum water temperature for the development of this parasite is 23-30°C. Until now, this parasite was characteristic for 4-6 aquaculture farms, but nowadays, this copepod is widely registered in different fish farms in Lviv Oblast. This can be explained by the change in the temperature and the adaptive mechanism of the parasite.\n\nDISCUSSION\n\nIn the natural ecosystems formed under the conditions of intensive anthropogenic load, an unpredictable change of components is observed. The most expressed transformation occurs at the sites of accumulation with the heaviest anthropogenic impact. As a result, there is a violation of the balanced structure of their assemblages, which affects all members of the aquatic communities",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 247,
+      "related_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:SEM_0042"
+      ],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0044",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00119",
+        "document_10_3750_aiep_02979_ef60814423e3:00120",
+        "document_10_3750_aiep_02979_ef60814423e3:00121"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00119",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00120",
+          "start": 0,
+          "end": 663
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00120",
+          "start": 663,
+          "end": 1521
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00121",
+          "start": 0,
+          "end": 580
+        }
+      ],
+      "section_path": [
+        "DISCUSSION"
+      ],
+      "type": "text",
+      "text": "DISCUSSION\n\n* See footnote on page 334.\n\nDISCUSSION\n\n(Buzevìč 2012). Parasites being an integral part of the assemblages and able to act as an indicator of the ecosystem's status are not exceptions (Abbas et al. 2014). The observed relative well-being of the reservoir from a parasitological point of view is unstable, and with an increase in the supply of the biogenic load caused by anthropogenic factors, the changes in water temperature may cause mass outbreaks of fish diseases (ligulosis, diplostomosis, eustrongylosis). Due to the eutrophication in reservoirs of the Dnieper Cascade, another problem arises, the expansion of species spectrum of invasive diseases (Koop et al. 2011, Esipova 2013). The data of the parasitological study of the main industrial carnivorous fish of the Dnieper reservoirs (Kyiv, Kaniv, Kamyanske) proves the detection of the genus Eustrongylides larvae in pike-perch and perch. The adults of this parasite live in the stomachs of cormorants and pelicans, but the intermediate hosts are oligochaetes and the paratenic hosts are different species of fish (Moravec 2013). The most pathogenic species is Eustrongylides excisus, recorded in the body cavity of sturgeon, carp, pike, and perch. The third stage larvae can encapsulate in the body cavity or migrate into the muscles or liver. In this case, there is a capsule around the parasite formed by the tissues of the host (Moravec 2013). When infected with this parasite, the fish becomes unapt for food and may also become unfit for reproduction (Measures 1987, Hoffman 1999).\n\nDISCUSSION\n\nThe infection of fish with helminth species is characteristic of the general trends in the parasitefauna changes in the eutrophic reservoirs (Jurišinec′ et al. 2012). Monitoring of the aquatic ecosystems, including the fish and parasite faunas, is an important direction in the development of the applied and theoretical aspects of veterinary science and biology as well as the development of conservation measures. The protection of human and animal health as well as providing the population with biologically and epidemiologically safe products is a paramount task.",
+      "page_numbers": [
+        13
+      ],
+      "token_count": 492,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0045",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00122",
+        "document_10_3750_aiep_02979_ef60814423e3:00123",
+        "document_10_3750_aiep_02979_ef60814423e3:00124",
+        "document_10_3750_aiep_02979_ef60814423e3:00125",
+        "document_10_3750_aiep_02979_ef60814423e3:00126"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00122",
+          "start": 0,
+          "end": 307
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00123",
+          "start": 0,
+          "end": 591
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00124",
+          "start": 0,
+          "end": 444
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00125",
+          "start": 0,
+          "end": 188
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00126",
+          "start": 0,
+          "end": 303
+        }
+      ],
+      "section_path": [
+        "CONCLUSIONS"
+      ],
+      "type": "text",
+      "text": "CONCLUSIONS\n\nAnalysis of the results of monitoring studies in fish diseases in the period of 2011-2017 in different geographical areas of Ukraine showed the existence of a relation between the disease level and the air temperature regime. This pattern can be traced both in bacterial and parasitic diseases.\n\nCONCLUSIONS\n\nIt is noted that in the years with relatively warm vegetation period, the pathogen infection extent increased significantly to 25% and above. A significant expansion of the range of parasitic infections over the last decade was observed in Apiosoma piscicola, Ichthyophthirius multifiliis, Trichodina spp., Dactylogyrus sp., Gуrodactylus sp., Caryophyllaeus fimbriceps, Khawia sinensis, Ligula intestinalis, Schyzocotyle acheilognathi, Diplostomum spp., Philometroides sp., Piscicola geometra, Lernaea cyprinacea, Sinergasilus polycolpus, Ergasilus sp., Argulus sp., and others.\n\nCONCLUSIONS\n\nThe study identified the disturbances of ecological balance in the ecosystems and, as a result, there is an increase in the number of pathogens detrimental to fish and human health. Accumulation of the opportunistic pathogenic bacteria leads to outbreaks of bacterial epizootics and mass mortality of fish the surviving fish is often damaged and has no nutritional value. The diseases are caused by associated bacterial infections.\n\nCONCLUSIONS\n\nIncreased water temperature causes the rapid spread of bacterial diseases in the fish, while the absence of sharp fluctuations day and night is an additional favorable factor.\n\nCONCLUSIONS\n\nTo prevent\\adverse impacts of increased temperature due to climate change on disease outbreaks in the freshwater aquaculture in Ukraine, it is necessary to constantly monitor, develop, and implement preventive measures with due regard for the fisheries and the specific nature of the farms.",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 393,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0046",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00127"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00127",
+          "start": 0,
+          "end": 267
+        }
+      ],
+      "section_path": [
+        "ACKNOWLEDGMENTS"
+      ],
+      "type": "text",
+      "text": "ACKNOWLEDGMENTS\n\nThis study was conducted under the Food and Agriculture Organization of the United Nations (FAO) project TCP/UKR/3603/C2 \"Support to Improve Technical and Institutional Capacities for Climate Change Adaptation and Mitigation in Agricultural Sectors\".",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 55,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0047",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00128",
+        "document_10_3750_aiep_02979_ef60814423e3:00129",
+        "document_10_3750_aiep_02979_ef60814423e3:00130",
+        "document_10_3750_aiep_02979_ef60814423e3:00131",
+        "document_10_3750_aiep_02979_ef60814423e3:00132",
+        "document_10_3750_aiep_02979_ef60814423e3:00133",
+        "document_10_3750_aiep_02979_ef60814423e3:00134"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00128",
+          "start": 0,
+          "end": 262
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00129",
+          "start": 0,
+          "end": 504
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00130",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00131",
+          "start": 0,
+          "end": 292
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00132",
+          "start": 0,
+          "end": 169
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00133",
+          "start": 0,
+          "end": 164
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00134",
+          "start": 0,
+          "end": 201
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nAbbas F., Ashraf M., Hafeez-ur-Rehman M., Iqbal K.J., Abbas S., Javid A. 2014. Lernaea susceptibility, infestation and its treatment in indigenous major and exotic Chinese carps under polyculture system. Pakistan Journal of Zoology 46 (5): 1215-1222.\n\nREFERENCES\n\nAndrûŝenko [Andriushchenko] A.Ì., Vovk N.Ì., Bazajeva [Bazaieva] A.V. 2014. Metodičnij posìbnik: Tehnologìї virobnictva ribi v stavovìj akvakulturì ta shemi osnovnih lanok tehnologìčnih procesìv. [Methodological guide: Technologies of fish production in pond aquaculture and schemes of main chains of technological process.] Nacìonal'nij unìversitet bìoresursìv ì prirodokoristuvannâ Ukraïni. [National University of Life and Environmental Sciences of Ukraine.] Kiïv, Ukraine. [In Ukrainian.]\n\nREFERENCES\n\nAustin B. 2016. The value of bacterial cultures to modern fish diseases microbiology. Bulletin of European Association of Fish Pathologists 36 (1): 2-10.\n\nREFERENCES\n\nBauer O.N. 1987. Opredelitel′ parazitov presnovodnyh ryb fauny SSSR. Tom 3. Parazitičeskie Mnogokletočnye (Vtoraâ čast′). [Key to the parasites of the freshwater fish fauna of the USSR. Volume 3. Parasitic Metazoa (Second part).] Izdatel′stvo Nauka, Leningrad, USSR. [In Russian.]\n\nREFERENCES\n\nBauer O.N., Musselius V.A., Strelkov Û.A. 1981. Bolezni prudovyh ryb. [Diseases of pond fishes.] Legkaâ i piŝevaâ promyšlennost′, Moskva, USSR. [In Russian.]\n\nREFERENCES\n\nBuchmann K. 2007. An introduction to practical methods in fish parasitology. Classical and molecular techniques. Biofolia Press, Frederiksberg, Denmark.\n\nREFERENCES\n\nBush A.O., Lafferty K.D., Lotz J.M., Shostak A.W. 1997. Parasitology meets ecology on its own terms: Margolis et al. revisited. Journal of Parasitology 83 (4): 575-583. DOI: 10.2307/3284227",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 574,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0048",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00135",
+        "document_10_3750_aiep_02979_ef60814423e3:00136",
+        "document_10_3750_aiep_02979_ef60814423e3:00137",
+        "document_10_3750_aiep_02979_ef60814423e3:00138",
+        "document_10_3750_aiep_02979_ef60814423e3:00139"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00135",
+          "start": 0,
+          "end": 362
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00136",
+          "start": 0,
+          "end": 172
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00137",
+          "start": 0,
+          "end": 206
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00138",
+          "start": 0,
+          "end": 308
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00139",
+          "start": 0,
+          "end": 299
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nBuzevìč Ì. [Buzevich I.] 2012. Pokazniki bìorìznomanìttâ ìhtìofauni Dnìprovskih vodoshovišč jak činniki vplivu na veličinu promislovih ulovìv ribi. [Indices of biodiversity of ichthyofauna of the Dnieper reservoirs as factors affecting the amount of commercial fish catches.] Ribogospodarska Nauka Ukrainy 1: 4-8. [In Ukrainian with English summary.]\n\nREFERENCES\n\nCochrane K., De Young C., Soto D., Bahri T. 2009. Climate change implications for fisheries and aquaculture-Overview of current scientific knowledge. FAO, Rome.\n\nREFERENCES\n\nDavydov O.N., Kurovskaya L.Y., Temnikhanov Y.D., Neborachek S.I. 2012. Parasites of some invasive fishes of the fresh water. Hydrobiological Journal 48 (2): 72-84. DOI: 10.1615/hydrobj.v48.i2.80\n\nREFERENCES\n\nDiduh Â.P. [Didukh Ya.P.] 2014. Novij pìdhìd do ocìnki stìjkostì ta rizikìvvtrati ekosistem. [A novel approach to the assessment of the stability and the risks of losses in ecosystems.] Dopovìdì NAN Ukraïni 2014 (8): 149-155. [In Ukrainian with English summary.] DOI: 10.15407/dopovidi2014.08.149\n\nREFERENCES\n\nEggers D.M., Bartoo N.W., Rickard N.A., Nelson R.E., Wissmar R.C., Burgner R.L., Devol A.H. 1978. The Lake Washington ecosystem: The perspective from the fish community production and forage base. Journal of the Fisheries Research Board of Canada 35 (12): 1553-1571. DOI: 10.1139/f78-246",
+      "page_numbers": [
+        14
+      ],
+      "token_count": 453,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0049",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00140",
+        "document_10_3750_aiep_02979_ef60814423e3:00141",
+        "document_10_3750_aiep_02979_ef60814423e3:00142",
+        "document_10_3750_aiep_02979_ef60814423e3:00143"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00140",
+          "start": 0,
+          "end": 552
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00141",
+          "start": 0,
+          "end": 479
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00142",
+          "start": 0,
+          "end": 216
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00143",
+          "start": 0,
+          "end": 472
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nEsipova [Yesipova] N.B. 2013. Rasprostranenie parazitičeskoj nematody Eustrongylides excisus u ryb Zaporožskogo (Dneprovskogo) vodohranilišča. [The spread of parasitic nematodes Eustrongylides excisus in fish of Zaporozhye (Dnipro) Reservoir.] Pp. 86-88. In: Grubenko V.V. (ed.) Sučasnì problemi teoretičnoї ta praktičnoї ìhtìologìї. [Modern issues of theoretical and applied ichthyology.] Pp. 86-88. In: Abstracts of 6th International Conference (October 9-11, 2013, Ternopil, Ukraine). Vektor, Ternopil. [In Russian with English summary.]\n\nREFERENCES\n\nEvtušenko A.V. [Yevtushenko A.V.], Evtušenko Ì.D. [Yevtushenko I.D.], Volovik T.P., Zbožinska [Zboghinska] O.V. 2015. Osoblivostì citrkulâcìï zbudnikìv osnovnih parazitarnih zahvorûvan′ rib u vodojmah z rìznimi gìdrologìčnimi režimami. [Features of circulation of causative agents of basic parasitogenic illnesses of Pisces in reservoirs with different hydrological modes.] Veterinarna medicina (Veterinary Medicine) 100: 167-169. [In Ukrainian with English summary.]\n\nREFERENCES\n\nGaevs′ka [Gayevska] A.V. 2004. Parazitologìâ ta patologìâ rib. Enciklopedičnij slovnik-dovìvdik [Parasitology and pathology of fish. Encyclopedic dictionary]. Naukova Dumka, Kiïv, Ukraine. [In Ukrainian.]\n\nREFERENCES\n\nHarrod C., Ramírez A., Valbo-Jørgensen J., FungeSmith S. 2019. [Chapter 19] Current anthropogenic stress and projected effect of climate change on global inland fisheries. Pp. 86-88. In: Barange M., Bahri T., Beveridge M.C.M., Cochrane K.L., FungeSmith S., Florence P. (eds.) Impacts of climate change on fisheries and aquaculture: Synthesis of current knowledge, adaptation and mitigation options. FAO Fisheries and Aquaculture Technical Paper 627. FAO, Rome.",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "token_count": 586,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0050",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00144",
+        "document_10_3750_aiep_02979_ef60814423e3:00145",
+        "document_10_3750_aiep_02979_ef60814423e3:00146",
+        "document_10_3750_aiep_02979_ef60814423e3:00147",
+        "document_10_3750_aiep_02979_ef60814423e3:00148",
+        "document_10_3750_aiep_02979_ef60814423e3:00149",
+        "document_10_3750_aiep_02979_ef60814423e3:00150",
+        "document_10_3750_aiep_02979_ef60814423e3:00151"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00144",
+          "start": 0,
+          "end": 135
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00145",
+          "start": 0,
+          "end": 269
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00146",
+          "start": 0,
+          "end": 296
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00147",
+          "start": 0,
+          "end": 226
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00148",
+          "start": 0,
+          "end": 229
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00149",
+          "start": 0,
+          "end": 263
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00150",
+          "start": 0,
+          "end": 128
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00151",
+          "start": 0,
+          "end": 229
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nHoffman G.L. 1999. Parasites of North American freshwater fishes. 2nd edn. Comstock Publishing Associates, Ithaca, NY, USA.\n\nREFERENCES\n\nJurišinec′ V.I., Zaìčenko N.V., Ribka T.S. 2012. Ocìnka ekologìčnogo stanu vodnih ob′êktiv ìz zastosuvannâm parazitologìčnih pokaznikìv. Naukovì Zapiski Ternopils′kogo nacional′nogo pedagogìčnogo universitetu, Serìâ Bìologìâ 51 (2): 315-318. [In Ukrainian.]\n\nREFERENCES\n\nKarvonen A., Rintamäki P., Jokela J., Valtonen E.T. 2010. Increasing water temperature and disease risks in aquatic systems: Climate change increases the risk of some, but not all, diseases. International Journal for Parasitology 40 (13): 1483-1488. DOI: 10.1016/j. ijpara.2010.04.015\n\nREFERENCES\n\nKhan T.A., Wilson M.E., Khan M.T. 2003. Evidence for invasive carp mediated trophic cascade in shallow lakes of western Victoria, Australia. Hydrobiologia 506 (1-3): 465-472. DOI: 10.1023/B:HYDR.0000008558.48008.63\n\nREFERENCES\n\nKoop J.A.H., Huber S.K., Laverty S.M., Clayton D.H. 2011. Experimental demonstration of the fitness consequences of an introduced parasite of Darwin's finches. PlosOne 6 (5): e19706. DOI: 10.1371/journal. pone.0019706\n\nREFERENCES\n\nKousar R., Shafi N., Andleeb S., Mazhar Ali N., Akhtar T., Khalid S. 2019. Assessment and incidence of fish associated bacterial pathogens at hatcheries of Azad Kashmir, Pakistan. Brazilian Journal of Biology 21 (3): 1-8. DOI: 10.1590/1519-6984.217435\n\nREFERENCES\n\nKrieg N.R., Holt J.G. (eds.) 1984. Bergey's manual of systematic bacteriology. Williams and Wilkins, Baltimore, USA.\n\nREFERENCES\n\nKriticos D.J., Sutherst R.W., Brown J.R., Adkins S.W., Maywald G.F. 2003. Climate change and biotic invasions: A case history of a tropical woody vine. Biological Invasions 5 (3): 147-165. DOI: 10.1023/A:1026193424587",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 589,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0051",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00152",
+        "document_10_3750_aiep_02979_ef60814423e3:00153",
+        "document_10_3750_aiep_02979_ef60814423e3:00154",
+        "document_10_3750_aiep_02979_ef60814423e3:00155",
+        "document_10_3750_aiep_02979_ef60814423e3:00156",
+        "document_10_3750_aiep_02979_ef60814423e3:00157",
+        "document_10_3750_aiep_02979_ef60814423e3:00158",
+        "document_10_3750_aiep_02979_ef60814423e3:00159",
+        "document_10_3750_aiep_02979_ef60814423e3:00160"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00152",
+          "start": 0,
+          "end": 102
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00153",
+          "start": 0,
+          "end": 204
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00154",
+          "start": 0,
+          "end": 255
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00155",
+          "start": 0,
+          "end": 207
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00156",
+          "start": 0,
+          "end": 266
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00157",
+          "start": 0,
+          "end": 123
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00158",
+          "start": 0,
+          "end": 165
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00159",
+          "start": 0,
+          "end": 193
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00160",
+          "start": 0,
+          "end": 166
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nLom J., Dykova I. 1992. Protozoan parasites of fish. Elsevier, Amsterdam, the Netherlands.\n\nREFERENCES\n\nMansfield B. 2010. [Chapter 4] \"Modern\" industrial fisheries and the crisis of overfishing. Pp. 84-99. In: Peet R., Robbins P., Watts M. (eds.) Global political ecology. Routledge, London, UK.\n\nREFERENCES\n\nMatvienko N.M., Vasсhenko A.V., Tsiganok І.O., Buchatsky L.P. 2015. Results of surveillance studies of infectious fish diseases in freshwater aquaculture of Ukraine. Agricultural Science and Practice 2 (2): 32-38. DOI: 10.15407/ agrisp2.02.032\n\nREFERENCES\n\nMeasures L.N. 1987. Epizootiology, pathology, and description of Eustrongylides tubifex (Nematoda: Dioctophymatoidea) in fish. Canadian Journal of Zoology 66 (10): 2212-2222. DOI: 10.1139/z88-329\n\nREFERENCES\n\nMorales-Serna F.N., Rodríguez-Santiago M.A., Gelabert R., Flores-Morales L.M. 2019. Parasites of fish Poecilia velifera and their potential as bioindicators of wetland restoration progress. Helgoland Marine Research 73: e1. DOI: 10.1186/s10152-019-0522-1\n\nREFERENCES\n\nMoravec F. 2013. Parasitic nematodes of freshwater fishes of Europe (2nd ed.). Academia, Praha, Czech Republic.\n\nREFERENCES\n\nMorgan E.R., Wall R. 2009. Climate change and parasitic disease: Farmer mitigation? Trends in Parasitology 25 (7): 308-313. DOI: 10.1016/j.pt.2009.03.012\n\nREFERENCES\n\nMorozińska-Gogol J., Rokicki J., Frelek K., Szefer P. 1998. Trace metals in Gasterosteus aculeatus L. and its parasites from the Gulf of Gdańsk. Oceanological Studies 27 (3): 71-75.\n\nREFERENCES\n\nOsipčuk S.O. 2008. Pripodno-sil′skogospodars′ke rajonuvannâ Ukraїni. [Natural and agricultural zoning of Ukraine.] Urozhay, Kiïv, Ukraine. [In Ukrainian.]",
+      "page_numbers": [
+        15
+      ],
+      "token_count": 550,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0052",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00161",
+        "document_10_3750_aiep_02979_ef60814423e3:00162",
+        "document_10_3750_aiep_02979_ef60814423e3:00163",
+        "document_10_3750_aiep_02979_ef60814423e3:00164",
+        "document_10_3750_aiep_02979_ef60814423e3:00165",
+        "document_10_3750_aiep_02979_ef60814423e3:00166",
+        "document_10_3750_aiep_02979_ef60814423e3:00167"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00161",
+          "start": 0,
+          "end": 181
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00162",
+          "start": 0,
+          "end": 199
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00163",
+          "start": 0,
+          "end": 189
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00164",
+          "start": 0,
+          "end": 244
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00165",
+          "start": 0,
+          "end": 174
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00166",
+          "start": 0,
+          "end": 115
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00167",
+          "start": 0,
+          "end": 196
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nPękala-Safińska A. 2018. Contemporary threats of bacterial infections in freshwater fish. Journal of Veterinary Research 62 (3): 261-267. DOI: 10.2478/ jvetres-2018-0037\n\nREFERENCES\n\nPritchard M.H., Kruse G.O. 1982. The collection and preservation of animal parasites. Technical Bulletin 1. The Harold W Manter Laboratory, University of Nebraska Press, Lincoln, NE, USA.\n\nREFERENCES\n\nRózsa L., Reiczigel J., Majoros G. 2000. Quantifying parasites in samples of hosts. Journal of Parasitology 86 (2): 228-232. DOI: 10.1645/0022-3395(2000)086[0228:QPISOH]2.0.CO;2\n\nREFERENCES\n\nSimpson V.R., Gibbons L.M., Khalil L.F., Williams J.L.R. 2005. Cholecystitis in otters (Lutra lutra) and mink (Mustela vison) caused by the fluke Pseudamphistomum truncatum. Veterinary Record 157 (2): 49-52. DOI: 10.1136/vr.157.2.49\n\nREFERENCES\n\nValtonen E.T., Holmes J.C., Aronen J., Rautalahti I. 2003. Parasite communities as indicators of recovery from pollution: Parasites of roach (Rutilus rutilus) and\n\nREFERENCES\n\nperch (Perca fluviatilis) in central Finland. Parasitology 126: S43-S52. DOI: 10.1017/S0031182003003494\n\nREFERENCES\n\nYazdi S.K., Shakouri B. 2010. The effects of climate change on aquaculture. International Journal of Environmental Science and Development 1 (5): 378-382. DOI: 10.7763/IJESD.2010.V1.73",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "token_count": 428,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    },
+    {
+      "chunk_id": "document_10_3750_aiep_02979_ef60814423e3:SEM_0053",
+      "source_chunk_ids": [
+        "document_10_3750_aiep_02979_ef60814423e3:00168",
+        "document_10_3750_aiep_02979_ef60814423e3:00169",
+        "document_10_3750_aiep_02979_ef60814423e3:00170"
+      ],
+      "source_spans": [
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00168",
+          "start": 0,
+          "end": 33
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00169",
+          "start": 0,
+          "end": 36
+        },
+        {
+          "source_chunk_id": "document_10_3750_aiep_02979_ef60814423e3:00170",
+          "start": 0,
+          "end": 54
+        }
+      ],
+      "section_path": [
+        "REFERENCES"
+      ],
+      "type": "text",
+      "text": "REFERENCES\n\nReceived: 25 May 2020\n\nREFERENCES\n\nAccepted: 18 August 2020\n\nREFERENCES\n\nPublished electronically: 4 September 2020",
+      "page_numbers": [
+        16
+      ],
+      "token_count": 33,
+      "related_chunk_ids": [],
+      "table_refs": [],
+      "figure_refs": []
+    }
+  ]
+}

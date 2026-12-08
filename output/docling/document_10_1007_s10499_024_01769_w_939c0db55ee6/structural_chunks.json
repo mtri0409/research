@@ -1,0 +1,2272 @@
+[
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00001",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Broad acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research"
+    ],
+    "content_type": "text",
+    "text": "Broad acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research\n\nAnnalena Barth 1 · Björn Stelbrink 1 · Patrick Klüber 2 · Patrick Schubert 1 · Slim Bendag 1 · Thomas Wilke 1,2",
+    "source_pages": [
+      1
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00002",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Broad acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research"
+    ],
+    "content_type": "text",
+    "text": "Broad acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research\n\nReceived: 15 September 2024 / Accepted: 13 November 2024 / Published online: 2 January 2025 © The Author(s) 2024",
+    "source_pages": [
+      1
+    ],
+    "token_count": 50
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00003",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nThe black soldier fly (BSF) has great potential as a sustainable aquaculture feed. However, for shrimp aquaculture, research on BSF-based feeds has only recently started and the few available studies show a heterogeneous picture in terms of growth parameters of shrimp. While some of these varying results may be explained by the properties of the insect feed used, it is likely that yet unknown parameters also play a role. Moreover, pre-treatment, experimental design, and statistical analyses performed may influence the outcome of feeding experiments. Therefore, the general goal of this study is to establish basic reporting guidelines for BSF-based feeding trials in Pacific white shrimp (PWS), building on literature data and a best-practice study. Here, we (i) identify several contributing parameters that may influence life-history parameters of shrimp fed with BSF, including the genetic composition or strain of BSF used; (ii) show that the partial substitution of fishmeal-based compounds with BSF larvae could be a sustainable alternative to fishmeal-based feeds for PWS as the production index did not differ significantly between treatment and control groups in our best-practice study; and (iii) propose reporting guidelines with 39 parameters to be considered in future insect-based feeding studies in PWS to facilitate comparability and reproducibility. Overall, our study may contribute to improving the ecological, economic, and social sustainability of shrimp aquaculture through insect-based feeds.",
+    "source_pages": [
+      1
+    ],
+    "token_count": 288
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00004",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nKeywords Shrimp aquaculture · Pacific white shrimp · Black soldier fly · Aquaculture feed · Reporting guidelines",
+    "source_pages": [
+      1
+    ],
+    "token_count": 24
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00005",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Abstract"
+    ],
+    "content_type": "text",
+    "text": "Abstract\n\nHandling Editor: Brian Austin",
+    "source_pages": [
+      1
+    ],
+    "token_count": 7
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00006",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nAquaculture is one of the fastest-growing food production sectors (Ahmad et al. 2021) and a potential sustainable alternative to fisheries (Naylor et al. 2009). However, aquaculture intensification may also have negative impacts on sustainability, such as increased greenhouse gas emissions (Cao et al. 2019; Yuan et al. 2019; Marín-Riffo et al. 2021), massive habitat destruction, overfishing of feed species (Pauly et al. 2002), and social problems such as increasing inequalities and injustice (Brugere et al. 2023).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 132
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00007",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nThis conflict between the three pillars of sustainability-economy, ecology, and society-is particularly evident in shrimp aquaculture, which is dominated by the Pacific white shrimp (PWS; Penaeus vannamei Boone, 1931). While this species accounts for 50% of all crustacean aquaculture with an annual production of 6.3 million tons in 2021 (FAO 2023), the conversion of valuable coastal ecosystems to farmland, the high carbon footprint, the spread of foodborne marine pathogens, and increasing overfishing associated with fishmeal-based shrimp feeds remain important issues (Boyd et al. 2020). The key to improving the sustainability of shrimp aquaculture could be a locally produced insect-based feed (Röthig et al. 2023). This might help to reduce overfishing of feed species, transportationrelated carbon footprints, and the use of antibiotics to control marine pathogens.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 195
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00008",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nCurrently, the black soldier fly (BSF; Hermetia illucens Linnaeus, 1758) has a particularly high potential as a shrimp feed, mainly due to its rapid reproduction rate, low risk as a disease vector, and its ability to be reared on a variety of substrates, including by-products from agriculture (Müller et al. 2017; Wang and Shelomi 2017; Klüber et al. 2022; Röthig et al. 2023). Furthermore, its protein content is relatively high (i.e., 50-70%; Richardson et al. 2021), and the amino acid profile is largely comparable to that of fishmeal (Barroso et al. 2014). Therefore, the BSF is increasingly becoming a sustainable source of protein in pond culture in tropical and subtropical regions.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 181
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00009",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nAlthough insect-based shrimp feeds are of great ecological, economic, and social interest, systematic application-oriented research has only recently started and the few available studies show a heterogeneous picture (see review by Röthig et al. 2023). Despite the paucity of data, several trends seem to emerge from these studies: (i) substantial portions of commercial PWS feed may be replaced by BSF without adverse effects on PWS growth and survival rates (Cummins et al. 2017; Chen et al. 2021; Wang et al. 2021; He et al. 2022a, b); (ii) both fresh BSF larvae and processed BSF meal may be used as a replacement (Röthig et al. 2023); (iii) the fatty acid composition of BSF feeds, particularly the content of omega-3 and omega-6 fatty acids, may have significant effects on PWS growth and survival rates (Cummins et al. 2017; Chen et al. 2021, 2022; Wang et al. 2021; He et al. 2022a, b); (iv) defatted BSF meal appears to allow higher replacement rates (up to 60%; 19 Wang et al. 2021) than non-defatted BSF meal (25-30%; Cummins et al. 2017; Chen et al. 2022); and (v) even replacement rates of < 50% may have negative effects on PWS health (Cummins et al. 2017; Chen et al. 2021).",
+    "source_pages": [
+      2
+    ],
+    "token_count": 336
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00010",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nDespite these general findings, there is no consensus on optimal BSF replacement rates. In particular, the inferred health effects in PWS associated with BSF feeding vary widely between studies (Röthig et al. 2023). For example, some authors (He et al. 2022a, b) found that as little as 25% BSF feed content led to a significant increase in antioxidant enzymes in PWS, indicating oxidative stress. In contrast, other studies (Wang et al. 2021) inferred an increase in the total antioxidant capacity of PWS only at a BSF replacement rate of 80%.",
+    "source_pages": [
+      2
+    ],
+    "token_count": 131
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00011",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nWhile some of these widely varying results in growth and survival rates as well as health effects may be explained by the proportion of insect feed used, its fat content, the fatty acid composition, or the manner in which the BSF are processed (see also Röthig et al. 2023), it is very likely that other unknown parameters, such as the (genetic) strain of the BSF used, also play a role. Ignoring such factors may also limit the applicability of the results and explain the lack of reproducibility in some cases (Wang 2018).",
+    "source_pages": [
+      2,
+      3
+    ],
+    "token_count": 122
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00012",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nFor example, the BSF is a genetically highly diverse taxon with a complex phylogeographical structure and increasing regional domestication across the globe (Kaya et al. 2021). At the same time, introgression of genetic clusters into domesticated strains is accelerating due to international trade (Kaya et al. 2021; Guilliet et al. 2022). This high genetic diversity of commercial BSF strains used globally may therefore also influence their lifehistory, physiological, and behavioral traits (Kaya et al. 2021; Klüber et al. 2024). Such effects of the genetic structure on growth-related traits could also play a role in domesticated PWS, although baseline genetic data are still scarce (but see Casado et al. 2022).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 163
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00013",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nStudies of farmed aquatic animals have also shown that the pre-experimental treatment of organisms, experimental design, statistical analyses performed, and reporting of results influence our understanding of how animals respond to experimental treatments (Wang 2018; McDonald et al. 2021).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00014",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nIn addition, experimental methods in aquatic research are often poorly described, and researchers are increasingly raising concerns about a potential lack of comparability and reproducibility (Wang 2018; Cowger et al. 2020; see also Bosch et al. 2020). At the same time, complex experimental designs and statistical models may increase the risk of data misinterpretation (McDonald et al. 2021).",
+    "source_pages": [
+      3
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00015",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nApplying these general findings to sustainable insect-based shrimp aquaculture, further advancement of this emerging field and stakeholder acceptance could be facilitated by conducting comparable and reproducible experimental studies, identifying unknown contributing factors that influence shrimp life-history traits, and establishing reporting guidelines that support the dissemination, interpretation, and synthesis of research findings.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00016",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nOur general goal is therefore to combine literature data and data from a randomized controlled trial to establish baseline reporting guidelines. We also aim to raise awareness of the need for reproducible and comparable feeding research to increase stakeholder acceptance of sustainable insect-based shrimp feeds.",
+    "source_pages": [
+      3
+    ],
+    "token_count": 52
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00017",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nThe specific goals are:",
+    "source_pages": [
+      3
+    ],
+    "token_count": 7
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00018",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nTo perform a literature review to identify contributing parameters that may affect lifehistory parameters of shrimp fed with BSF meal or larvae",
+    "source_pages": [
+      3
+    ],
+    "token_count": 26
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00019",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nTo evaluate the genetic barcodes of captive BSF and PWS populations as a hitherto neglected contributing parameter",
+    "source_pages": [
+      3
+    ],
+    "token_count": 24
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00020",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nTo conduct a comparable and reproducible best-practice study to assess the effects of BSF-based feed on life-history and physiological traits of PWS, incorporating previously unstudied contributing parameters",
+    "source_pages": [
+      3
+    ],
+    "token_count": 39
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00021",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Introduction"
+    ],
+    "content_type": "text",
+    "text": "Introduction\n\nTo establish reporting guidelines for reproducible and comparable studies of insectbased feeds in shrimp aquaculture",
+    "source_pages": [
+      3
+    ],
+    "token_count": 21
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00022",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Literature review"
+    ],
+    "content_type": "text",
+    "text": "Literature review\n\nThe literature search systematically evaluated all publications listed in Web of Science (Clarivate, Chandler, USA) and Google Scholar (Dublin, Ireland) as of August 6, 2024, that dealt with the use of insects as shrimp feed or the comparability of aquaculture studies. Combinations of terms from the following keyword groups were used: (\"black soldier fly,\" \"H. illucens,\" and \"Hermetia illucens\") and (\"Litopenaeus vannamei,\" \"Penaeus vannamei,\" and \"shrimp\") and (\"aquaculture,\" \"comparability,\" \"feed,\" and \"reproducibility\"). The publication date was set between 2017 and 2024. The articles retrieved were then screened to determine whether they met at least one of the following criteria: (i) contained original studies on the use of insects as shrimp feed; (ii) addressed contributing parameters that affect the life-history parameters of shrimp fed BSF meal or larvae; (iii) reported comparability or reproducibility of aquaculture or aquatic studies; and (iv) provided guidelines for aquatic studies. In particular, the following information was extracted: species involved, pre-experimental treatment, and experimental conditions.",
+    "source_pages": [
+      3,
+      4
+    ],
+    "token_count": 258
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00023",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Species studied and DNA barcoding"
+    ],
+    "content_type": "text",
+    "text": "Species studied and DNA barcoding\n\nThe main characteristics of the BSF and PWS studied are shown in Table 1. For the genetic barcoding, DNA was isolated from two randomly selected BSF and two randomly selected PWS individuals stored in 80% ethanol, using a DNeasy Blood and Tissue kit (QIAGEN, Hilden, Germany) according to the manufacturer's instructions. A fragment of the mitochondrial barcoding gene, cytochrome c oxidase subunit I (COI), was amplified using the primers from Folmer et al. (1994). Purification of the PCR fragments and bidirectional Sanger sequencing were performed by LGC Ltd. (Berlin, Germany). The sequences were deposited in the NCBI GenBank under the following accession numbers: BSF (PQ187607-PQ187608) and PWS (PQ187640-PQ187641).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 185
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00024",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Species studied and DNA barcoding"
+    ],
+    "content_type": "text",
+    "text": "Species studied and DNA barcoding\n\nFor comparison, all available COI sequences for BSF (463 sequences; e.g., Khamis et al. 2020; Ståhls et al. 2020; Nguyen et al. 2023; Pazmiño et al. 2023) and PWS (189 sequences; e.g., Shen et al. 2016; Günther et al. 2017; Korzik et al. 2020) as of February 7, 2023, were retrieved from GenBank and aligned with the newly generated sequences. The alignment was performed using the MAFFT web server (Katoh and Standley 2013). Sequences with more than 200 ambiguous positions (N) were removed from the datasets, resulting in a final alignment of 275 and 122 sequences for the BSF and the PWS, respectively. Haplotype networks (TCS algorithm; Clement et al. 2000) were then generated in PopART v1.7 (Leigh and Bryant 2015).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 221
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00025",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Pre-treatments of BSF and PWS"
+    ],
+    "content_type": "text",
+    "text": "Pre-treatments of BSF and PWS\n\nInformation on the pre-treatment of the investigated BSF and PWS is given in Table 2. The water parameters for the PWS during the acclimation period were the same as in the main experiment (see following section).",
+    "source_pages": [
+      4
+    ],
+    "token_count": 58
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00026",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nThe feeding trial was conducted at the animal facility of the Natural Sciences Campus of the Justus Liebig University Giessen, Germany. The main information for the experimental setup and water parameters are provided in Table 3. The parameters for salinity, temperature, and pH were monitored daily using an aquarium computer (ProfiLux 4, GHL Advanced Technology GmbH & Co. KG, Kaiserslautern, Germany). The values for ­NO 2 - , ­NO 3 - (test strips QUANTOFIX Peroxid 25, Macherey-Nagel GmbH & Co. KG, Düren, Germany), and ­PO 4 3- (Spectroquant test kit, Merck KGaA, Darmstadt, Germany) were measured weekly (Table 3). The water parameters corresponded to ideal standards proposed by Pedrazzani et al. (2023).",
+    "source_pages": [
+      4,
+      7
+    ],
+    "token_count": 198
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00027",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "table",
+    "text": "Experimental design of the best-practice feeding study\n\nTable 1 Characteristics of the black soldier fly (BSF) and Pacific white shrimp (PWS) studied\n\n| Characteristic              | BSF                                                 | PWS                                                                                                                                                 |\n|-----------------------------|-----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|\n| Species name Origin Genetic | Black soldier fly, Hermetia illucens Linnaeus, 1758 | Pacific white shrimp, Penaeus vannamei Boone, 1931 White Panther Produktion GmbH, Rottenmann, Austria For DNA barcoding data, see \"Results\" section |\n|                             | Illucens GmbH, Ahaus, Germany                       |                                                                                                                                                     |\n| strain                      | For DNA barcoding data, see \"Results\" section       |                                                                                                                                                     |\n| Life stage                  | 5th larval instar                                   | Juvenile shrimp (ca. 8 weeks)                                                                                                                       |\n| Weight                      | 0.06 ± 0.02 g                                       | 0.4 ± 0.2 g                                                                                                                                         |\n| Length                      | 1.4 ± 0.1 cm                                        | 2.0 ± 0.3 cm                                                                                                                                        |",
+    "source_pages": [
+      5
+    ],
+    "token_count": 242
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00028",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "table",
+    "text": "Experimental design of the best-practice feeding study\n\nTable 2 Pre-treatment of the black soldier fly (BSF) and the Pacific white shrimp (PWS)\n\n| Characteristic                            | BSF                                                                                                                                                                                                                          | PWS                                                                                                                                                                                                |\n|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Acclimation time to experi- mental system | N/A                                                                                                                                                                                                                          | 20 days                                                                                                                                                                                            |\n| Rearing system                            | Vertical farming using a high-rack warehouse with fixed shafts                                                                                                                                                               | Indoor clear water recirculation system                                                                                                                                                            |\n| Rearing container                         | 4.3 × 0.5 m                                                                                                                                                                                                                  | 680 L fiberglass tank (green)                                                                                                                                                                      |\n| Water filtration system                   | N/A                                                                                                                                                                                                                          | Filter system TMC 5000 M (filter bags, protein skimmer, sand filter, trickle filter, ozone and UV system)                                                                                          |\n| Photoperiod                               | 0 h light/24 h dark                                                                                                                                                                                                          | Defined by daylight (ca. 14 h light/10 h dark)                                                                                                                                                     |\n| Stocking density                          | 6.0 larvae ­cm -2                                                                                                                                                                                                            | 5000 post-larvae, 7.4 specimens ­L -1                                                                                                                                                              |\n| Feed                                      | Until day 3 before experiment: mixture of rye (90%) and wheat bran (10%) (Illucens GmbH) Last 2 days: apple pomace (to reduced ammonia odor and increased feed acceptance by the PWS); conditions as in (Klüber et al. 2023) | 1 × per hour: compound feed (Grower 1, Le Gouessant Aquaculture) 1 × per day: a portion of compound feed enriched with omega-3 fatty acids 1 × per day for days 1-3: supplement of Artemia nauplii |\n| Method of processing                      | Cleaned and stored in a freezer (-20 °C) until use                                                                                                                                                                           | N/A                                                                                                                                                                                                |",
+    "source_pages": [
+      6
+    ],
+    "token_count": 420
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00029",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nOur randomized controlled trial follows the CONSORT (Consolidated Standards of Reporting Trials) guidelines (Moher et al. 2010). First, 162 juvenile specimens from the shrimp stock were assessed for trial eligibility based on phenotypic criteria (no malformations or injuries and natural body coloration). All 162 specimens met these criteria and were randomly allocated into 8 parallel groups-4 treatment (21, 21, 20, and 20 specimens) and 4 control groups (20, 20, 20, and 20 specimens)-by placing them in the respective tanks one at a time to rule out group effects. With a coefficient of determination of R 2 = 0.13 (medium effect), a statistical power of 0.9, and a significance level of α = 0.05, a sample size of n = 73 would be required for a significant overall model with 1 predictor (sensu Cohen 1988). Thus, our 80 and 82 specimens should have a sufficient power to assess differences between the two groups.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 231
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00030",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nIn the experiment, the fishmeal-based shrimp compound feed \"Grower 1\" (Le Gouessant Aquaculture, Lamballe-Armor, France) was used for the control group. For the treatment group, 24% of this compound feed was replaced with BSF larvae (on a dry matter basis). The total amount of feed supplied daily (dry matter basis) was approximately 4% of the PWS biomass.",
+    "source_pages": [
+      7
+    ],
+    "token_count": 100
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00031",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nFor the feeding regime, we followed the approach of He et al. (2022a, b). Accordingly, feed was offered four times a day: 8.00 a.m. compound feed for the control groups and BSF larvae for the treatment groups, 11.00 a.m. compound feed for both control and treatment groups, 2.00 p.m. compound feed for both control and treatment groups, and 6.00 p.m. compound feed for both control and treatment groups.",
+    "source_pages": [
+      7,
+      8
+    ],
+    "token_count": 112
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00032",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "table",
+    "text": "Experimental design of the best-practice feeding study\n\nTable 3 Experimental conditions and water parameters (mean values ± standard deviations) for the Pacific white shrimp (PWS) feeding study\n\n| Characteristic                       | Information/value                                                                                                                                                                             |\n|--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|\n| Duration of experiment               | 42 days                                                                                                                                                                                       |\n| Rearing system                       | Indoor clear water recirculation system                                                                                                                                                       |\n| Rearing tanks                        | Glass aquaria, 80 L, 50 × 45 × 37 cm (length × width × height), covered with transparent light-grid panels, sides and the bottom covered with gray foil from outside, except for front window |\n| Replications                         | 4 replications for control (fishmeal-based diet), 4 replications for treat- ment (BSF-based diet)                                                                                             |\n| Water filtration                     | Mechanical and biological filtration (filter system TMC 5000 M: filter bags, protein skimmer, sand filter, trickle filter, ozone and UV system)                                               |\n| Aeration                             | Each tank equipped with an air supply                                                                                                                                                         |\n| Photoperiod                          | Defined by daylight (ca. 14 h light/10 h dark)                                                                                                                                                |\n| Water parameters                     |                                                                                                                                                                                               |\n| Salinity                             | 17.0 ± 0.9                                                                                                                                                                                    |\n| Temperature (°C)                     | 28.0 ± 0.9                                                                                                                                                                                    |\n| pH                                   | 8.10 ± 0.04                                                                                                                                                                                   |\n| Dissolved oxygen content (mg ­L -1 ) | 6.72 ± 0.09                                                                                                                                                                                   |\n| Nitrite content (mg ­L -1 )          | 0 ± 0                                                                                                                                                                                         |\n| Nitrate content (mg ­L -1 )          | 120 ± 10                                                                                                                                                                                      |\n| Phosphate content (mg ­L -1 )        | 2.5 ± 0.5                                                                                                                                                                                     |\n| Stocking density                     | 20/21 shrimp per tank                                                                                                                                                                         |",
+    "source_pages": [
+      7
+    ],
+    "token_count": 418
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00033",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nBSF larvae were fed to the treatment group after thawing and cutting the larvae into 3-4 pieces of approximately 2-3 mm each. This size is comparable to the compound feed with a diameter of approximately 1.7 mm. Both the compound feed and the BSF larvae met the ideal standards of Pedrazzani et al. (2023) for nutrition indicators.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 89
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00034",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nResidual feed, shells, and feces were siphoned off daily. Stocking densities in both preexperimental and experimental setups met the ideal standards proposed by Pedrazzani et al. (2023).",
+    "source_pages": [
+      8
+    ],
+    "token_count": 53
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00035",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nAfter the trial, the PWS specimens were collected, chill-killed in an ice water bath to drastically reduce the body temperature, and then placed in plastic storage bags and frozen at -20 °C. All PWS specimens were weighed, measured, and photographed at the beginning and end of the experiment.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00036",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Experimental design of the best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Experimental design of the best-practice feeding study\n\nFor the intention-to-treat survival analysis, information from all 80 and 82 specimens in the control and treatment groups, respectively, was used. For the physiological and growth analyses, we used the 62 and 68 surviving individuals from the control and treatment groups, respectively.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00037",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Nutritional analyses of fishmeal- and BSF-based diets used in best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "Nutritional analyses of fishmeal- and BSF-based diets used in best-practice feeding study\n\nFor the nutritional analyses, 200 g of the fishmeal-based feed substrate and 200 g of randomly selected BSF larvae were lyophilized for 72 h and then ground in a mortar. Prior to lyophilization, the moisture content of the diets was determined thermogravimetrically using an M35 Moisture Analyzer (Sartorius, Göttingen, Germany). For crude ash determination, the diets were pre-ashed in a quartz crucible over a Bunsen burner, incinerated twice at 550 °C for 6 h in a muffle furnace (L 9/11, Nabertherm, Lilienthal, Germany), and the content calculated by differential weighing. The total nitrogen content was determined by the Kjeldahl method (Matissek et al. 2010). Samples were subjected to sulfuric acid digestion (Kjeldatherm, C. Gerhardt GmbH & Co. KG, Königswinter, Germany), followed by automated steam distillation and titration using the Vapodest 500 (Vapodest 500, Gerhardt, Königswinter, Germany) and TitroLine 5000 (SI Analytics, Mainz, Germany) systems. A conversion factor of 6.25 was used to calculate the crude protein content (Yi et al. 2013). For the determination of crude fat content according to WeibullStoldt, samples were first disintegrated manually in 150 mL of boiling 4 mol⋅L -1 HCl for 30 min. They were then filtered, washed neutrally with hot demineralized water, and dried at 105 °C for 2 h. Crude fat extraction was performed automatically with n-hexane in a Soxtherm system (Gerhardt, Königswinter, Germany). The content was determined gravimetrically.",
+    "source_pages": [
+      8
+    ],
+    "token_count": 415
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00038",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Amino acid analyses of PWS and PWS feeds"
+    ],
+    "content_type": "text",
+    "text": "Amino acid analyses of PWS and PWS feeds\n\nFor the amino acid analyses, 2 samples were taken for each fishmeal-based and BSF-based diets. Additionally, 2 PWS individuals were randomly selected from each tank",
+    "source_pages": [
+      8
+    ],
+    "token_count": 47
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00039",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Amino acid analyses of PWS and PWS feeds"
+    ],
+    "content_type": "text",
+    "text": "Amino acid analyses of PWS and PWS feeds\n\n(i.e., 8 individuals fed the fishmeal-based diet and 8 individuals fed the BSF-based diet). The samples were hydrolyzed and the amino acid analyses performed according to a standard protocol (Bickel Haase et al. 2024). Briefly, total hydrolysis included all amino acids except tryptophan, cysteine, and methionine. For tryptophan and the sulfur-containing amino acids (cysteine and methionine), alkaline or oxidative digestion was performed. The amino acids were then separated on a cation exchange column, derivatized with ninhydrin, and detected at 570 nm or 440 nm (proline) in the SYKAM S433 amino acid analyzer (SYKAM Chromatographie Vertriebs GmbH, Fürstenfeldbruck, Germany). Note that we also analyzed the amino acid composition of the fishmeal-based diet and the BSF larvae used for the feeding study. The data are available at https://doi.org/https://doi. org/10.22029/jlupub-18753.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 240
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00040",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Statistical analyses"
+    ],
+    "content_type": "text",
+    "text": "Statistical analyses\n\nAll statistical analyses and data visualizations were performed in the R statistical environment version 4.3.1. Data were tested for normality using the Shapiro-Wilk test. In addition, homogeneity of variance was confirmed using the Levene test to ensure that the assumptions of the model tests were met. Data on the growth parameters, including (a) final weight in g, (b) length gain in cm, (c) weight gain ((WG, %) = 100 × (final body weight-initial body weight) / initial body weight)), and (d) specific growth rate ((SGR, % per day) = 100 × (Ln final body weight - Ln initial body weight) / t (where \"t\" is time in days)), were analyzed using linear mixed effects models (lmer). In these models, treatment was dealt with as a fixed effect, and tank were included as random effect.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 190
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00041",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Statistical analyses"
+    ],
+    "content_type": "text",
+    "text": "Statistical analyses\n\nA post hoc contrast analysis (cftest) was then performed to test for significant differences (p < 0.05) between treatment groups using the R package multcomp v1.4-16 (Hothorn et al. 2008). Differences in (e) survival ((%) = 100 × (final number of shrimp) / (initial number of shrimp)), (f) production index in g (total weight of surviving shrimp / number of shrimp stocked), (g) crude protein, and (h) crude fat between treatment groups were analyzed by a two-sample t-test. Boxplots were generated for each parameter to visually compare the distributions between the treatments. These plots were supplemented with jittered scatter points to display individual data points and significance annotations derived from the statistical tests. All plots were created with the R package ggplot2 v3.5.1. (Wickham 2016) with adjustments for aesthetic presentation.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 195
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00042",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Reporting guidelines"
+    ],
+    "content_type": "text",
+    "text": "Reporting guidelines\n\nOur reporting guidelines follow the suggestions of Pedrazzani et al. (2023) and Wang (2018) and the implications of our best-practice study (see \"Results\" section). Specifically, we have considered the following six categories: information on insect species, shrimp species, shrimp feed, shrimp water parameters, pre-treatment of shrimp, and experimental design of shrimp feeding trial.",
+    "source_pages": [
+      9
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00043",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nThe literature search yielded 16 studies investigating the use of BSF as a protein substitute for fishmeal in PWS (summary available at https://doi.org/https://doi.org/10.22029/jlupub-18753). Despite significant variation in methodology, materials, and other details across the studies, several potential modulating factors were identified:",
+    "source_pages": [
+      10
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00044",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nInsect species (Cummins et al. 2017; Hu et al. 2019; Chen et al. 2021, 2022; Richardson et al. 2021; Shin and Lee 2021; Terrey et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Chen et al. 2023; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 150
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00045",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nSubstrate used for rearing insects (Richardson et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 57
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00046",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nLife stage of insects (Richardson et al. 2021)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 24
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00047",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nShrimp species (Cummins et al. 2017; Hu et al. 2019; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Shin and Lee 2021; Terrey et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 146
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00048",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nLife stage of shrimp (Cummins et al. 2017; Chen et al. 2021, 2022; Richardson et al. 2021; Terrey et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 128
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00049",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nProportion of insect in feed (Cummins et al. 2017; Hu et al. 2019; Chen et al. 2021, 2022; Richardson et al. 2021; Terrey et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 112
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00050",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nFishmeal replacement rate (Cummins et al. 2017; Hu et al. 2019; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 131
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00051",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nAdditional feed compounds (Cummins et al. 2017; Hu et al. 2019; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Usman et al. 2021; Wang et al. 2021)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00052",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nProcessing of insects (Cummins et al. 2017; Chen et al. 2021; Richardson et al. 2021; Terrey et al. 2021)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 48
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00053",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nExperimental design of feeding trials (Cummins et al. 2017; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 124
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00054",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nFrequencies of shrimp feeding (Cummins et al. 2017; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 124
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00055",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nDuration of trials (Cummins et al. 2017; Chen et al. 2021, 2022, 2023; Richardson et al. 2021; Usman et al. 2021; Wang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Li et al. 2022; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      10
+    ],
+    "token_count": 122
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00056",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nWater parameters during feeding trials (Cummins et al. 2017; Chen et al. 2021, 2022, 2023; Li et al. 2022; Richardson et al. 2021; Terrey et al. 2021; Usman et al. 2021;",
+    "source_pages": [
+      10
+    ],
+    "token_count": 75
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00057",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nWang et al. 2021; He et al. 2022a, b; He et al. 2022a, b; Novriadi et al. 2023; Nunes et al. 2023; Keetanon et al. 2024)",
+    "source_pages": [
+      11
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00058",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nPhotoperiod during feeding trials (Cummins et al. 2017; Richardson et al. 2021; Terrey et al. 2021; Wang et al. 2021; Nunes et al. 2023)",
+    "source_pages": [
+      11
+    ],
+    "token_count": 59
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00059",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Modulating parameters affecting life-history traits of shrimp"
+    ],
+    "content_type": "text",
+    "text": "Modulating parameters affecting life-history traits of shrimp\n\nNone of the studies indicated the strain or the genotype of the insects used as protein source nor the strain or the genotype of the shrimp species as modulating parameter in feeding studies.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 45
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00060",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS used in best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS used in best-practice feeding study\n\nBecause different genetic strains of commercial BSF and PWS may have different life histories and physiological or behavioral traits (Kaya et al. 2021; Casado et al. 2022; Klüber et al. 2024), we performed COI-barcoding and haplotype network analyses for the strains used in our experiment.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00061",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS used in best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS used in best-practice feeding study\n\nThe haplotype networks for the BSF and the PWS are provided in Fig. 1A and B, respectively. They include both wild and cultured strains found worldwide (see also Table S1). The network structure shows that the global genetic diversity of BSF is much higher than that of PWS, reflected in 44 and 14 unique haplotypes, respectively (Fig. 1).",
+    "source_pages": [
+      11
+    ],
+    "token_count": 99
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00062",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS used in best-practice feeding study"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS used in best-practice feeding study\n\nThe BSF and PWS individuals used in our trials had each genetically identical COI sequences. The BSF shared a common haplotype with 17 other sequences deposited in GenBank. The PWS were genetically identical with 74 other GenBank sequences.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00063",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Proximate composition of fishmeal- and BSF-based feeds"
+    ],
+    "content_type": "text",
+    "text": "Proximate composition of fishmeal- and BSF-based feeds\n\nThe proximate composition of the two diets is shown in Table 4. Both the moisture and crude fat of the BSF larvae were higher and the ash content was lower compared to the fishmeal-based diet. Protein contents were similar.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 61
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00064",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Amino acid composition of PWS and PWS feeds"
+    ],
+    "content_type": "text",
+    "text": "Amino acid composition of PWS and PWS feeds\n\nA comparison of the amino acid composition of the fishmeal-based feed and the BSF (see https://doi.org/https://doi.org/10.22029/jlupub-18753) shows several differences in the content of individual amino acids, particularly for arginine, glutamic acid, histidine, leucine, methionine, phenylalanine, and tryptophan.",
+    "source_pages": [
+      11
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00065",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Amino acid composition of PWS and PWS feeds"
+    ],
+    "content_type": "text",
+    "text": "Amino acid composition of PWS and PWS feeds\n\nRegarding the amino acid composition of the PWS raised on the fishmeal- and BSF-based diets, there were small but significant differences in the content of 4 of the 16 amino acids analyzed (i.e., alanine, histidine, serine, and tyrosine; Table S2).",
+    "source_pages": [
+      11
+    ],
+    "token_count": 74
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00066",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS"
+    ],
+    "content_type": "text",
+    "text": "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS\n\nA comparative analysis of the fishmeal- and BSF-based diets revealed significant differences in several growth parameters of the PWS (Fig. 2, Table S3). PWS fed the fishmealbased diet had a significantly higher weight (p < 0.001), weight gain (p < 0.001), and specific growth rate (p < 0.001) than PWS fed the BSF-based diet. Moreover, PWS fed the BSF-based diet had a significantly higher crude fat content (p = 0.029) and a significantly lower crude protein content (p = 0.003). However, PWS fed the BSF-based diet had a slightly higher survival rate than their counterparts fed the fishmeal-based diet, although the difference was not statistically significant (p = 0.513). Consequently, the differences between the control and treatment groups are not significant when considering the production index of PWS (p = 0.375).",
+    "source_pages": [
+      11,
+      12,
+      14
+    ],
+    "token_count": 217
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00067",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS"
+    ],
+    "content_type": "caption",
+    "text": "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS\n\nFig. 1 Cytochrome c oxidase subunit I (COI) haplotype networks for A the black soldier fly (BSF) and B the Pacific white shrimp (PWS). Each circle represents a unique haplotype separated by mutational steps (hatch marks). The size of the circles is proportional to the number of sequences with that haplotype (see also the legend on the bottom left of the respective haplotype network). Numbers in circles indicate the haplotype number according to Table S1. Haplotypes of the individuals used in the present study are marked with an asterisk (*). Gray-shaded circles indicate haplotypes found in cultured species. Note that many literature studies or GenBank data entries do not provide information on the origin of the specimens (wild caught vs. cultured). Therefore, the number of haplotypes found in cultured PWS may be higher",
+    "source_pages": [
+      12
+    ],
+    "token_count": 204
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00068",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS"
+    ],
+    "content_type": "table",
+    "text": "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS\n\nTable 4 Proximate compositions (mean values ± standard deviations) of fishmeal-based compound feed and black soldier fly (BSF) larvae (DM, dry matter; FM, fresh matter; *according to manufacturer)\n\n| Proximate                         | Composition of PWS feed - Fishmeal-based feed   | Composition of PWS feed - BSF larvae   |\n|-----------------------------------|-------------------------------------------------|----------------------------------------|\n| Moisture (% FM)                   | 6.69 ± 0.40 (n = 2)                             | 64.28 ± 0.03 (n = 3)                   |\n| Crude protein (% DM)              | 39.61 ± 0.53 (n = 2)                            | 39.28 ± 0.03 (n = 2)                   |\n| Crude fat (% DM)                  | 7.70 ± 0.01 (n = 2)                             | 25.23 ± 0.75 (n = 2)                   |\n| Omega-3 fatty acids (% total fat) | 18.5*                                           | 0.8*                                   |\n| Omega-6 fatty acids (% total fat) | 22.7*                                           | 7.6*                                   |\n| Crude ash (% DM)                  | 7.96 ± 0.03 (n = 3)                             | 5.66 ± 0.01 (n = 3)                    |",
+    "source_pages": [
+      13
+    ],
+    "token_count": 325
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00069",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS"
+    ],
+    "content_type": "caption",
+    "text": "Effects of fishmeal- and BSF-based feeds on life-history and physiological traits of PWS\n\nFig. 2 Differential effects of fishmeal (FM) and black soldier fly (BSF) based diets on life-history and physiological traits of Pacific white shrimp (PWS). Data are presented as box-and-whisker plots, with raw data points for replicates of each treatment colored (tanks 1, 4, 7, and 10: FM-based diet; tanks 2, 5, 8, and 11: BSF-based diet). Lines indicate medians and boxes indicate the first and third quartiles. Asterisks indicate significant differences between treatments (*** = p < 0.001, ** = p < 0.01, ns, not significant; p ≥ 0.05)",
+    "source_pages": [
+      13
+    ],
+    "token_count": 169
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00070",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Reporting guidelines"
+    ],
+    "content_type": "text",
+    "text": "Reporting guidelines\n\nBased on the literature review of potential modulating factors in studies using insects as shrimp feed and on the results of our best-practice feeding study, a list of basic and supplementary information on these parameters was compiled (Table 5) to improve the comparability and reproducibility of future studies. The list consists of six categories: insect species, shrimp species, shrimp feed, shrimp water parameters, shrimp pre-treatment, and experimental design of the shrimp feeding trial.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 96
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00071",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Discussion"
+    ],
+    "content_type": "text",
+    "text": "Discussion\n\nThe overarching goal of this study was to enhance awareness of the necessity for reproducible and comparable feeding research and to facilitate the acceptance of sustainable insectbased shrimp feeds among stakeholders. Specifically, we have identified potential factors in the literature that have been demonstrated to influence the life history of the black soldier fly (BSF) and the Pacific white shrimp (PWS), which are pertinent to feeding studies. We then investigated the effects of a BSF-based diet, in which 24% (on a dry matter basis) of the fishmeal-based compound feed was replaced with fresh BSF larvae, on life-history and physiological traits of the PWS. Finally, we devised a set of parameters that facilitate reproducibility and comparability of research on insect-based diets in shrimp farming.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 156
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00072",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Previous studies suggest that several modulating parameters influence shrimp traits"
+    ],
+    "content_type": "text",
+    "text": "Previous studies suggest that several modulating parameters influence shrimp traits\n\nOur literature review has identified 15 general factors that potentially affect the outcomes of insect-based feeding trials (see \"Results\" section). These factors include the characteristics of the insect (i.e., species, rearing substrate, and life stage) and shrimp species (i.e., species and life stage) and characteristics of the insect-based shrimp feed (i.e., proportion of insects in feed, fishmeal replacement rate, feed supplements, and processing of insects). In addition, water parameters during the trials, the pre-treatment of shrimp (i.e., acclimation of shrimp to the experimental system), and properties of the experimental design (i.e., experimental setup, photoperiod during trial, frequencies of shrimp feeding, and duration of trial) are considered.",
+    "source_pages": [
+      14
+    ],
+    "token_count": 164
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00073",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Previous studies suggest that several modulating parameters influence shrimp traits"
+    ],
+    "content_type": "text",
+    "text": "Previous studies suggest that several modulating parameters influence shrimp traits\n\nWhile some of these parameters, such as the photoperiod, appear to have only a minor influence on shrimp feeding studies, other parameters are of greater importance and may partly explain the lack of consensus among researchers on the optimal BSF replacement rate in shrimp feed (see \"Introduction\"). These include, for example, the life stage and processing of the BSF, the life stage of the PWS under investigation, the processing and composition of feed (e.g., fat and protein content), the acclimation period of the shrimp, the experimental design and duration of the experiment, and the stocking density. All of these parameters were taken into account and/or reported in our best-practice feeding study (see \"Materials and methods\").",
+    "source_pages": [
+      14
+    ],
+    "token_count": 157
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00074",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Previous studies suggest that several modulating parameters influence shrimp traits"
+    ],
+    "content_type": "text",
+    "text": "Previous studies suggest that several modulating parameters influence shrimp traits\n\nNotably, neither the (genetic) strain of the BSF nor of the PWS was proposed as a potential modulating factor. This is surprising because the strain and genetic diversity of cultured species can significantly affect the productivity and sustainability of aquaculture (Zenger et al. 2019), and impact disease resistance (Dunham and Su 2020).",
+    "source_pages": [
+      14,
+      16
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00075",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Previous studies suggest that several modulating parameters influence shrimp traits"
+    ],
+    "content_type": "table",
+    "text": "Previous studies suggest that several modulating parameters influence shrimp traits\n\n| Table 5 Recommended reporting items for future trials using   | Categories and parameters                   | Basic   | Supplementary   |\n|---------------------------------------------------------------|---------------------------------------------|---------|-----------------|\n| insects as alternative feed for                               | Insect species                              |         |                 |\n| shrimp aquaculture. The table includes basic (minimum)        | Species name                                | ●       |                 |\n| and supplementary (optimal)                                   | Origin of individuals                       |         | ●               |\n| reporting parameters in six                                   | Genetic strain of individuals               |         | ●               |\n| categories. It should be noted that the information presented | Life stage of individuals                   | ●       |                 |\n| below represents a preliminary                                | Rearing substrate                           | ●       |                 |\n| baseline. As research continues,                              | Insect processing                           | ●       |                 |\n| the importance of certain                                     | Shrimp species                              |         |                 |\n| parameters may change and the need to include additional      | Species name                                | ●       |                 |\n| parameters may arise                                          | Origin of individuals                       | ●       |                 |\n|                                                               | Genetic strain of individuals               |         | ●               |\n|                                                               | Life stage of individuals                   | ●       |                 |\n|                                                               | Weight of individuals                       |         | ●               |\n|                                                               | Length of individuals                       |         | ●               |\n|                                                               | Shrimp feed                                 |         |                 |\n|                                                               | Feed composition                            | ●       |                 |\n|                                                               | Feed processing                             | ●       |                 |\n|                                                               | Feed supplements                            | ●       |                 |\n|                                                               | Feeding frequency                           | ●       |                 |\n|                                                               | Feeding method                              |         | ●               |\n|                                                               | Shrimp water parameters                     |         |                 |\n|                                                               | Temperature                                 | ●       |                 |\n|                                                               | Salinity                                    | ●       |                 |\n|                                                               | pH                                          | ●       |                 |\n|                                                               | Dissolved oxygen content                    | ●       |                 |\n|                                                               | Phosphate content                           |         | ●               |\n|                                                               | Nitrite content                             | ●       |                 |\n|                                                               | Nitrate content                             | ●       |                 |\n|                                                               | Pre-treatment of shrimp                     |         |                 |\n|                                                               | Acclimation time                            | ●       |                 |\n|                                                               | Rearing system                              |         | ●               |\n|                                                               | Filtration system                           |         | ●               |\n|                                                               | Photoperiod                                 |         | ●               |\n|                                                               | Stocking density                            |         | ●               |\n|                                                               | Experimental design of shrimp feeding trial |         |                 |\n|                                                               | Type of experimental system                 | ●       |                 |\n|                                                               | Tank dimension                              |         | ●               |\n|                                                               | Tank material                               |         | ●               |\n|                                                               | Filtration system                           | ●       |                 |\n|                                                               | Aeration system                             | ●       |                 |\n|                                                               | Light source                                |         | ●               |\n|                                                               | Photoperiod                                 |         | ●               |\n|                                                               | Stocking density                            | ●       |                 |\n|                                                               | Duration of experiment                      | ●       |                 |\n|                                                               | Sampling of individuals                     | ●       |                 |",
+    "source_pages": [
+      15
+    ],
+    "token_count": 690
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00076",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Previous studies suggest that several modulating parameters influence shrimp traits"
+    ],
+    "content_type": "text",
+    "text": "Previous studies suggest that several modulating parameters influence shrimp traits\n\nConsequently, we conducted DNA barcoding of the BSF and PWS individuals used in our experiments.",
+    "source_pages": [
+      16
+    ],
+    "token_count": 33
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00077",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS indicate highly different genetic structures"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS indicate highly different genetic structures\n\nOur haplotype network for the BSF (Fig. 1A), based on the barcoding gene COI, corroborates the high diversity and complex genetic structure of this species. A total of 44 haplotypes was identified in the dataset obtained from GenBank. This is consistent with the results of a previous microsatellite study (Kaya et al. 2021), which reported 16 genetic clusters in 150 wild and captive populations from 57 countries. Moreover, our network also illustrates that haplotypes from captive populations cluster throughout the network, thereby demonstrating their high genetic diversity. This finding is also consistent with previous studies, suggesting regional domestication across the globe (Kaya et al. 2021) and increasing introgression of genetic clusters into domesticated strains due to international trade (Ståhls et al. 2020; Guilliet et al. 2022).",
+    "source_pages": [
+      16
+    ],
+    "token_count": 199
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00078",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS indicate highly different genetic structures"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS indicate highly different genetic structures\n\nAlthough the data are not conclusive as to whether the BSF represents a highly polymorphic species or even a (cryptic) species complex, it is probable that the various genetic clusters of the BSF (both wild and cultured) also exhibit disparate physiological traits that may influence the nutrition of PWS (Sukmak et al. 2024). We therefore recommend that the strain of the BSF used in feeding studies be recorded, ideally complemented by DNA barcoding information.",
+    "source_pages": [
+      16
+    ],
+    "token_count": 111
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00079",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "DNA barcoding of BSF and PWS indicate highly different genetic structures"
+    ],
+    "content_type": "text",
+    "text": "DNA barcoding of BSF and PWS indicate highly different genetic structures\n\nIn contrast, our COI haplotype network for wild and captive populations of the PWS (Fig. 1B) is less diverse (only 11 haplotypes) and exhibits a simple star-shaped structure. Thus, the presence of a cryptic species complex in the PWS is less likely (but see the highly distinct haplotype #7 in Fig. 1B). However, previous genetic studies on farmed PWS (Casado et al. 2022) showed that some stocks were genetically moderately distinct and that these stocks differed in certain growth parameters. We therefore recommend that the respective strain be recorded in feeding studies on PWS. A DNA barcoding seems not necessary at present.",
+    "source_pages": [
+      16
+    ],
+    "token_count": 159
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00080",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Nutritional analyses revealed important differences between fishmealand BSF-based diets"
+    ],
+    "content_type": "text",
+    "text": "Nutritional analyses revealed important differences between fishmealand BSF-based diets\n\nComparing the proximate composition of the fishmeal-based diet and BSF larvae (Table 4), the protein contents were very similar. Thus, BSF larvae are as good as commercial fishmeal-based diets in terms of crude protein content.",
+    "source_pages": [
+      16
+    ],
+    "token_count": 64
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00081",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Nutritional analyses revealed important differences between fishmealand BSF-based diets"
+    ],
+    "content_type": "text",
+    "text": "Nutritional analyses revealed important differences between fishmealand BSF-based diets\n\nIn contrast, the moisture content of the BSF larvae was considerably higher and the ash content lower than that of the fishmeal-based feed. More importantly, the fat content of our BSF larvae was also much higher by a factor of > 3. High fat contents in BSF-based diets have been reported previously (Cummins et al. 2017; Chen et al. 2022) and may have adverse effects on PWS growth parameters (Chen et al. 2022), as also seen in our study (see following section). Therefore, some authors suggest the use of defatted BSF meal in shrimp diets to enhance growth performance (Wang et al. 2021). Our preliminary studies (Barth et al. unpublished data) also show that a plant-based diet for the BSF may significantly reduce their fat content, thus improving their ability to be used (directly) as PWS feed (see also He et al. 2022a, b).",
+    "source_pages": [
+      16
+    ],
+    "token_count": 216
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00082",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Nutritional analyses revealed important differences between fishmealand BSF-based diets"
+    ],
+    "content_type": "text",
+    "text": "Nutritional analyses revealed important differences between fishmealand BSF-based diets\n\nWe also found slightly more differences in the amino acid composition of the fishmeal-based compound feed and the BSF larvae than previously suggested for insect meal compared to fishmeal (Barroso et al. 2014). In addition, the content of the amino acid methionine in both fishmeal-based diet and BSF larvae (0.24% and 0.09% of the diet, respectively) is much lower than the methionine requirement of PWS feeds (i.e., 0.7-0.9% of the diet) proposed by the National Research Council (2011). However, the amino acid composition of the two PWS groups fed these diets differed less, especially with respect to methionine (i.e., 0.16% in the PWS fed the fishmeal-based diet and 0.15% in the PWS fed with the BSF-based diet). Therefore, at this stage, it is difficult to say whether these aspects contributed to the low growth rates of the PWS fed the BSF-based diet (see following section).",
+    "source_pages": [
+      17
+    ],
+    "token_count": 235
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00083",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture"
+    ],
+    "content_type": "text",
+    "text": "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture\n\nOur best-practice feeding study was prompted by the fact that previous studies with insect-based diets showed very different results in terms of growth and survival rates of the PWS. This could be largely due to the complexity of the parameters to be considered, highlighting the need to provide standardized information to promote comparability and reproducibility.",
+    "source_pages": [
+      17
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00084",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture"
+    ],
+    "content_type": "text",
+    "text": "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture\n\nThe results of our study emphasize the multiple effects of feed choice on shrimp growth characteristics. Partial substitution of fishmeal-based compounds with BSF larvae in PWS diets, as done in the current study, had both positive and negative effects on shrimp growth characteristics. PWS fed with the BSF-based diet had a slightly (but not significantly) higher survival rate than those fed a traditional fishmeal-based diet. However, the individuals in the former group had a significantly lower growth rate. Nonetheless, when the production index was considered, the groups were not significantly different. The slightly lower survival rate of PWS in the control group, however, is mainly due to increased mortality in one of the four tanks (see https://doi.org/https:// doi.org/10.22029/jlupub-18753). This, of course, also affects the production index and could contribute to it being similar in the control and treatment groups.",
+    "source_pages": [
+      17
+    ],
+    "token_count": 210
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00085",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture"
+    ],
+    "content_type": "text",
+    "text": "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture\n\nDespite this limitation, our study shows that supplementing fishmeal-based diets in shrimp culture with fresh BSF larvae could be an ecologically and economically sustainable approach to improve PWS aquaculture, especially in low-tech pond cultures.",
+    "source_pages": [
+      17
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00086",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture"
+    ],
+    "content_type": "text",
+    "text": "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture\n\nOur comparison of the amino acid composition of PWS raised on fishmeal- and BSF-based diets revealed only minor differences in the content of the 16 amino acids analyzed (see Table S2). This finding suggests that a BSF-based diet is unlikely to result in deficiency of specific essential amino acids and therefore does not require amino acid supplementation, at least when the proportion of BSF remains relatively low, as in our study (i.e., 24%).",
+    "source_pages": [
+      17
+    ],
+    "token_count": 115
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00087",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture"
+    ],
+    "content_type": "text",
+    "text": "Best-practice study indicates BSF-based diet as sustainable alternative to fishmeal-based diet in shrimp aquaculture\n\nAlthough our results are not directly comparable with the few previous PWS feeding studies with insect-based diets (e.g., Cummins et al. 2017; Usman et al. 2021) due to the different experimental conditions and feed compositions, they add to the body of evidence that the fat content of the BSF could be the key to further improve insectbased feeds, especially for high-end recirculating aquaculture systems (see also Cummins et al. 2017; Chen et al. 2021, 2022; Wang et al. 2021; He et al. 2022a, b).",
+    "source_pages": [
+      17
+    ],
+    "token_count": 154
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00088",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Standardized reporting information facilitate reproducible research"
+    ],
+    "content_type": "text",
+    "text": "Standardized reporting information facilitate reproducible research\n\nThe fact that the results of our best-practice study are not directly comparable to other studies is partly due to the lack of standardized reporting guidelines in shrimp feeding research and highlights the need to establish a set of basic criteria to be reported in PWS feeding studies. Our list (see Table 4) comprises 39 recommended reporting items from 6 categories (i.e., information on insect species, shrimp species, shrimp feed, shrimp water parameters, pre-treatment of shrimp, and experimental design of shrimp feeding trial). The table includes the minimum parameters that should be reported in feeding trials as well as a number of additional parameters that may further improve reproducibility and comparability. In particular, our study emphasizes the need to specify the strains of the BSF and PWS used in the trials, the substrate and processing of the insects, and the fat content of the PWS feed (see also Kaya et al. 2021; Röthig et al. 2023). However, the items listed in Table 4 should be considered as a preliminary framework based on only a small number of experimental studies. As research progresses, the importance of certain parameters may change and there may be a need to include additional parameters or eliminate existing ones. Moreover, in the young field of insect-based shrimp feeds, the effects of the identified reporting parameters on PWS life-history and physiological traits are often not well understood. The list therefore differs from reporting guidelines for fish (Wang 2018), where the potential effects are relatively well understood.",
+    "source_pages": [
+      18
+    ],
+    "token_count": 318
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00089",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Standardized reporting information facilitate reproducible research"
+    ],
+    "content_type": "text",
+    "text": "Standardized reporting information facilitate reproducible research\n\nNevertheless, our reporting guidelines aim not only to increase reproducibility and comparability (see also Wang 2018) but also to reduce the risk of misinterpretation of data in complex experimental studies with aquatic animals (McDonald et al. 2021). This may ultimately lead to greater acceptance of insect-based shrimp feeds among stakeholders.",
+    "source_pages": [
+      18
+    ],
+    "token_count": 77
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00090",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Limitations and outlook"
+    ],
+    "content_type": "text",
+    "text": "Limitations and outlook\n\nIn our study, we performed DNA barcoding of BSF and PWS specimens using the COI gene. This helped us to better characterize the BSF and PWS strains used in our study and to understand the degree of diversity of domestic strains, especially in the BSF. However, COI is a mitochondrial gene with a relatively low substitution rate (Wilke et al. 2009). It is therefore well suited to characterize past demographic processes, including regional domestication in the population under study. However, for a better understanding of the genetic basis of life-history and physiological traits, genome-wide genetic or even epigenetic analyses in feeding studies are necessary.",
+    "source_pages": [
+      18
+    ],
+    "token_count": 138
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00091",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Limitations and outlook"
+    ],
+    "content_type": "text",
+    "text": "Limitations and outlook\n\nAnother limitation of our study may be that our experimental design did not allow us to acclimate the PWS to a BSF-based diet. This probably did not have a strong effect on the main implications of our study, as the production index of the control and treatment groups did not differ significantly. However, there is increasing evidence for \"nutritional programming\" in aquaculture, i.e., programming effects related to growth, survival, and nutrient metabolism caused by endogenous (e.g., parental feeding) or exogenous (e.g., larval feeding) stimuli (Hou and Fuiman 2020). In other words, feeding an insect-based diet to parental individuals could in principle increase the acceptance of insect-based feeds in the offspring via epigenetic mechanisms (Piferrer 2023). Therefore, we recommend future feeding studies with \"nutritionally programmed\" offspring of parents reared on insectbased diets.",
+    "source_pages": [
+      18
+    ],
+    "token_count": 189
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00092",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Limitations and outlook"
+    ],
+    "content_type": "text",
+    "text": "Limitations and outlook\n\nWhile defatting BSF meal is already a proven approach to reduce the typically high fat content of BSF larvae, which limits high replacement rates in fishmeal-based feeds for shrimp (Wang et al. 2021), we also encourage future nutritional studies with plant-based feeds in BSF to reduce their body fat content through diet selection. In particular, underutilized agricultural by-products, such as apple pomace or potato peelings, have great potential to increase the sustainability of shrimp aquaculture in the context of a circular bioeconomy (Röthig et al. 2023).",
+    "source_pages": [
+      19
+    ],
+    "token_count": 127
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00093",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Limitations and outlook"
+    ],
+    "content_type": "text",
+    "text": "Limitations and outlook\n\nWe therefore recommend future studies to further improve the sustainability of insectbased shrimp farming by focusing on (i) the selection of local feeds for BSF; (ii) animal welfare in BSF and PWS; (iii) the use of sustainable materials in shrimp farming such as wood or bamboo; (iv) the reduction of energy consumption in shrimp farming, for example, by using excess heat from insect rearing to heat shrimp tanks; and (v) local business models and campaigns to further increase consumer acceptance of insect-based shrimp farming. This would also help to minimize conflicts between the three pillars of sustainability-economy, ecology, and society.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 133
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00094",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nOur barcoding analyses show that the BSF is a diverse taxon with a complex genetic structure. Haplotypes from captive populations cluster throughout the network. As the genetic clusters of the BSF may also exhibit different life-history and physiological traits, they may represent an important modulating factor. We therefore recommend DNA barcoding for future feeding studies with the BSF. In contrast, the PWS haplotype network is less diverse and star-shaped. Due to this relatively limited genetic diversity, DNA barcoding of PWS may not be necessary in feeding studies.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 116
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00095",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nA comparison of the proximate composition of the fishmeal-based diet and BSF larvae shows that they have a similar protein content, but the fat content of the BSF larvae is considerably higher. This suggests that BSF larvae are well suited as a shrimp feed in terms of protein content, but the high fat content may be a major problem.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00096",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nIn line with this observation, the results of our best-practice feeding study demonstrate that the partial substitution of fishmeal-based compounds with BSF larvae in PWS diets resulted in a significantly lower growth rate but a non-significantly higher survival rate. When these two parameters were combined, the production index between treatments was not significantly different. This shows that supplementing fishmeal-based diets in shrimp farming with fresh BSF larvae could be an ecologically and economically sustainable approach to improve PWS aquaculture.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 103
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00097",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nBased on literature data and the results of our best-practice study, we recommend that 39 items from 6 categories be considered in future BSF-based feeding studies to improve comparability and reproducibility. Of particular importance are the strains of the BSF used in the trials, the substrate and processing of the insects, and the fat content of the PWS feed.",
+    "source_pages": [
+      19
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00098",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nGiven the high genetic diversity of the BSF, we recommend genome-wide genetic or even epigenetic analyses in feeding studies to better understand the genetic basis of lifehistory and physiological traits. With regard to the emerging field of \"nutritional programming,\" we recommend future feeding studies with nutritionally programmed PWS individuals. We also encourage nutritional studies with plant-based feeds in BSF to reduce the body fat content of the insects through diet selection. Finally, we recommend future studies to further improve the sustainability of insect-based shrimp farming.",
+    "source_pages": [
+      19,
+      20
+    ],
+    "token_count": 107
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00099",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nOverall, this study supports the notion that widespread acceptance of sustainable insect-based shrimp feeds requires reproducible and comparable research.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 26
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00100",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nSupplementary Information The online version contains supplementary material available at https://doi. org/10.1007/s10499-024-01769-w.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 34
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00101",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nAuthor contribution AB and TW designed the study. AB performed the experiments with assistance from PK, SB, and PS. BS conducted the genetic analyses. AB collected and analyzed the data and prepared drafts of the figures and tables. TW and AB drafted the manuscript. All authors contributed to writing, reviewing, and editing of the final manuscript.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00102",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nFunding Open Access funding enabled and organized by Projekt DEAL. The study was funded by the German Ministry of Higher Education and Research (BMBF), funding numbers 031B0938A, 031B0938B, 031B0938C, 031B1291A, 031B1291B, and 01DU20004A. The funder had no role in the study design, data collection and interpretation, or the decision to submit the work for publication.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 104
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00103",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Conclusions"
+    ],
+    "content_type": "text",
+    "text": "Conclusions\n\nData availability The Supplementary information of this paper lists GenBank accession numbers and haplotype information for the BSF and PWS individuals studied (Table S1), the amino acid contents of the PWS (Table S2), and the effects of the feeds on life-history and physiological traits of the PWS (Table S3). The raw data from this study are publicly available on JLUpub at https://doi.org/https://doi.org/10.22029/ jlupub-18753.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 105
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00104",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nEthics approval In Hesse, Germany, experiments with shrimps (order Decapoda) and flies (order Diptera) are not subject to authorization. All applicable legal requirements have been complied with.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 46
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00105",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nConsent for publication The six authors agree for the submission to the \"Aquaculture International\" and to nominate Thomas Wilke as corresponding author.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 32
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00106",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nCompeting interests The authors declare no competing interests.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 13
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00107",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "Declarations"
+    ],
+    "content_type": "text",
+    "text": "Declarations\n\nOpen Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made. The images or other third party material in this article are included in the article's Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article's Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by/4.0/.",
+    "source_pages": [
+      20
+    ],
+    "token_count": 162
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00108",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nAhmad A, Rozaimah Sheikh Abdullah S, Abu Hasan H, Razi Othman A, Ismail I (2021) Aquaculture industry: supply and demand, best practices, effluent and its current issues and treatment technology. J Environ Manage 287:112271. https://doi.org/10.1016/j.jenvman.2021.112271",
+    "source_pages": [
+      20
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00109",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBarroso FG, de Haro C, Sánchez-Muros MJ, Venegas E, Martínez-Sánchez A, Pérez-Bañón C (2014) The potential of various insect species for use as food for fish. Aquaculture 422-423:193-201. https://doi.org/10.1016/J.AQUACULTURE.2013.12.024",
+    "source_pages": [
+      20
+    ],
+    "token_count": 86
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00110",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBickel Haase T, Klis V, Hammer AK, Pinto Lopez C, Verheyen C, Naumann-Gola S, Zorn H (2024) Fermentation of cocoa pod husks with Pleurotus salmoneo-stramineus for food applications. Food Sci Nutr 12:2551-2566. https://doi.org/10.1002/fsn3.3937",
+    "source_pages": [
+      20
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00111",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBosch G, Oonincx DGAB, Jordan HR, Zhang J, van Loon JJA, van Huis A, Tomberlin JK (2020) Standardisation of quantitative resource conversion studies with black soldier fly larvae. J Insects Food Feed 6:95-110. https://doi.org/10.3920/JIFF2019.0004",
+    "source_pages": [
+      21
+    ],
+    "token_count": 80
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00112",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBoyd CE, D'Abramo LR, Glencross BD, Huyben DC, Juarez LM, Lockwood GS, McNevin AA, Tacon AGJ, Teletchea F, Tomasso JR, Tucker CS, Valenti WC (2020) Achieving sustainable aquaculture: historical and current perspectives and future needs and challenges. J World Aquacult Soc 51:578-633. https://doi.org/10.1111/JWAS.12714",
+    "source_pages": [
+      21
+    ],
+    "token_count": 104
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00113",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nBrugere C, Bansal T, Kruijssen F, Williams M (2023) Humanizing aquaculture development: putting social and human concerns at the center of future aquaculture development. J World Aquacult Soc 54:482-526. https://doi.org/10.1111/JWAS.12959",
+    "source_pages": [
+      21
+    ],
+    "token_count": 74
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00114",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCao H, Wang H, Yu J, An J, Chen J (2019) Encapsulated Bdellovibrio powder as a potential bio-disinfectant against whiteleg shrimp-pathogenic vibrios. Microorganisms 7:244. https://doi.org/10.3390/ microorganisms7080244",
+    "source_pages": [
+      21
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00115",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCasado E, Cabrera H, González M, Espinosa G, Reyes Y, Artiles A, Vanrompay D, Bossier P, Arenal A (2022) Genetic diversity and growth-related traits in Penaeus vannamei after ten years without introducing new stocks into Cuba. Aquaculture 554:738097. https://doi.org/10.1016/J.AQUAC ULTURE.2022.738097",
+    "source_pages": [
+      21
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00116",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nChen Y, Chi S, Zhang S, Dong X, Yang Q, Liu H, Tan B, Xie S (2021) Evaluation of the dietary black soldier fly larvae meal (Hermetia illucens) on growth performance, intestinal health, and disease resistance to Vibrio parahaemolyticus of the Pacific white shrimp (Litopenaeus vannamei). Front Mar Sci 8:1072. https://doi.org/10.3389/fmars.2021.706463",
+    "source_pages": [
+      21
+    ],
+    "token_count": 107
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00117",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nChen Y, Chi S, Zhang S, Dong X, Yang Q, Liu H, Tan B, Xie S (2022) Effect of black soldier fly (Hermetia illucens) larvae meal on lipid and glucose metabolism of Pacific white shrimp Litopenaeus vannamei. Br J Nutr 128:1674-1688. https://doi.org/10.1017/S0007114521004670",
+    "source_pages": [
+      21
+    ],
+    "token_count": 92
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00118",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nChen Y, Zhuang Z, Liu J, Wang Z, Guo Y, Chen A, Chen B, Zhao W, Niu J (2023) Effects of Hermetia illucens larvae meal on the Pacific white shrimp (Litopenaeus vannamei) revealed by innate immunity and 16S rRNA gene sequencing analysis. Comp Biochem Physiol d: Genomics Proteomics 46:101080. https://doi.org/10.1016/J.CBD.2023.101080",
+    "source_pages": [
+      21
+    ],
+    "token_count": 109
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00119",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nClement M, Posada D, Crandall KA (2000) TCS: a computer program to estimate gene genealogies. Mol Ecol 9:1657-1659. https://doi.org/10.1046/J.1365-294X.2000.01020.X",
+    "source_pages": [
+      21
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00120",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCohen J (1988) Statistical power analysis for the behavioral sciences. Lawrence Erlbaum Associates, Hillsdale, New Jersey",
+    "source_pages": [
+      21
+    ],
+    "token_count": 27
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00121",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCowger W, Booth AM, Hamilton BM, Thaysen C, Primpke S et al (2020) Reporting guidelines to increase the reproducibility and comparability of research on microplastics. Appl Spectrosc 74:1066-1077. https://doi.org/10.1177/0003702820930292",
+    "source_pages": [
+      21
+    ],
+    "token_count": 74
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00122",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nCummins VC, Rawles SD, Thompson KR, Velasquez A, Kobayashi Y, Hager J, Webster CD (2017) Evaluation of black soldier fly (Hermetia illucens) larvae meal as partial or total replacement of marine fish meal in practical diets for Pacific white shrimp (Litopenaeus vannamei). Aquaculture 473:337-344. https://doi.org/10.1016/j.aquaculture.2017.02.022",
+    "source_pages": [
+      21
+    ],
+    "token_count": 104
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00123",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nDunham RA, Su B (2020) Genetically engineered fish: potential impacts on aquaculture, biodiversity, and the environment. In: Chaurasia A, Hawksworth DL, Pessoa de Miranda M (eds) GMOs. Topics in Biodiversity and Conservation, vol 19. Springer, Cham. https://doi.org/10.1007/978-3-030-53183-6_11",
+    "source_pages": [
+      21
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00124",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFAO (2023) Fishery and aquaculture statistics. Global aquaculture production 1950-2021 (FishStatJ). In: FAO Fisheries and Aquaculture Division (online). Rome. Updated 2023.",
+    "source_pages": [
+      21
+    ],
+    "token_count": 52
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00125",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nFolmer O, Black M, Hoeh W, Lutz R, Vrijenhoek R (1994) DNA primers for amplification of mitochondrial cytochrome c oxidase subunit I from diverse metazoan invertebrates. Mol Mar Biol Biotech 3:294-299",
+    "source_pages": [
+      21
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00126",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGuilliet J, Baudouin G, Pollet N, Filée J (2022) What complete mitochondrial genomes tell us about the evolutionary history of the black soldier fly Hermetia illucens. BMC Ecol Evol 22:72. https://doi. org/10.1186/s12862-022-02025-6",
+    "source_pages": [
+      21
+    ],
+    "token_count": 76
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00127",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nGünther B, Raupach MJ, Knebelsberger T (2017) Full-length and mini-length DNA barcoding for the identification of seafood commercially traded in Germany. Food Control 73:922-929. https://doi. org/10.1016/j.foodcont.2016.10.016",
+    "source_pages": [
+      21
+    ],
+    "token_count": 69
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00128",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHe Y, Liu X, Zhang N, Wang S, Wang A, Zuo R, Jiang Y (2022a) Replacement of commercial feed with fresh black soldier fly (Hermetia illucens) larvae in Pacific white shrimp (Litopenaeus vannamei). Aquacult Nutr 2022:9130400. https://doi.org/10.1155/2022/9130400",
+    "source_pages": [
+      21
+    ],
+    "token_count": 88
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00129",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHe Y, Zhang N, Wang A, Wang S, Che Y, Huang S, Yi Q, Ma Y, Jiang Y (2022b) Positive effects of replacing commercial feeds by fresh black soldier fly (Hermetia illucens) larvae in the diets of Pacific white shrimp (Litopenaeus vannamei): immune enzyme, water quality, and intestinal microbiota. Front Mar Sci 9:987363. https://doi.org/10.3389/fmars.2022.987363",
+    "source_pages": [
+      21
+    ],
+    "token_count": 106
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00130",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHothorn T, Bretz F, Westfall P (2008) Simultaneous inference in general parametric models. Biom J 50:346-363. https://doi.org/10.1002/bimj.200810425",
+    "source_pages": [
+      22
+    ],
+    "token_count": 53
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00131",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHou Z, Fuiman LA (2020) Nutritional programming in fishes: insights from mammalian studies. Rev Fish Biol Fish 30:67-92. https://doi.org/10.1007/s11160-019-09590-y",
+    "source_pages": [
+      22
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00132",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nHu JR, Wang GX, Huang WQ, Zhao HX, Mo WY, Huang YH (2019) Effects of fish meal replacement by black soldier fly (Hermetia illucens) larvae meal on growth performance, body composition, serum biochemical indexes and antioxidant ability of juvenile Litopenaeus vannamei. Chinese J Anim Nutr 31:5292-5300",
+    "source_pages": [
+      22
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00133",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKatoh K, Standley DM (2013) MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Mol Biol Evol 30:772-780. https://doi.org/10.1093/MOLBEV/MST010",
+    "source_pages": [
+      22
+    ],
+    "token_count": 56
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00134",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKaya C, Generalovic TN, Ståhls G, Hauser M, Samayoa AC, Nunes-Silva CG, Roxburgh H et al (2021) Global population genetic structure and demographic trajectories of the black soldier fly Hermetia illucens. BMC Biol 19:94. https://doi.org/10.1186/s12915-021-01029-w",
+    "source_pages": [
+      22
+    ],
+    "token_count": 84
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00135",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKeetanon A, Chuchird N, Phansawat P, Kitsanayanyong L, Chou CC, Verstraete P, Ménard R, Richards CS, Ducharne F, Rairat T (2024) Effects of black soldier fly larval meal on the growth performance, survival, immune responses, and resistance to Vibrio parahaemolyticus infection of Pacific white shrimp (Litopenaeus vannamei). Aquacult Int 32:2233-2248. https://doi.org/10.1007/s10499-023-01267-5",
+    "source_pages": [
+      22
+    ],
+    "token_count": 130
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00136",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKhamis FM, Ombura FLO, Akutse KS, Subramanian S, Mohamed SA, Fiaboe KKM, Saijuntha W, Van Loon JJA, Dicke M, Dubois T, Ekesi S, Tanga CM (2020) Insights in the global genetics and gut microbiome of black soldier fly, Hermetia illucens: implications for animal feed safety control. Front Microbiol 11:1538. https://doi.org/10.3389/fmicb.2020.01538",
+    "source_pages": [
+      22
+    ],
+    "token_count": 120
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00137",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKlüber P, Tegtmeier D, Hurka S, Pfeiffer J, Vilcinskas A, Rühl M, Zorn H (2022) Diet fermentation leads to microbial adaptation in black soldier fly (Hermetia illucens; Linnaeus, 1758) larvae reared on palm oil side streams. Sustainability 14:5626. https://doi.org/10.3390/su14095626",
+    "source_pages": [
+      22
+    ],
+    "token_count": 95
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00138",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKlüber P, Arous E, Zorn H, Rühl M (2023) Protein- and carbohydrate-rich supplements in feeding adult black soldier flies (Hermetia illucens) affect life history traits and egg productivity. Life 13:355. https:// doi.org/10.3390/LIFE13020355",
+    "source_pages": [
+      22
+    ],
+    "token_count": 70
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00139",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKlüber P, Arous E, Jerschow J, Fraatz M, Bakonyi D, Rühl M, Zorn H (2024) Fatty acids derived from oviposition systems guide female black soldier flies (Hermetia illucens) toward egg deposition sites. Insect Sci 31:1231-1248. https://doi.org/10.1111/1744-7917.13287",
+    "source_pages": [
+      22
+    ],
+    "token_count": 94
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00140",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nKorzik ML, Austin HM, Cooper B, Jasperse C, Tan G, Richards E et al (2020) Marketplace shrimp mislabeling in North Carolina. PLoS ONE 15:e0229512. https://doi.org/10.1371/journal.pone.0229512",
+    "source_pages": [
+      22
+    ],
+    "token_count": 65
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00141",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLeigh JW, Bryant D (2015) POPART: full-feature software for haplotype network construction. Methods Ecol Evol 6:1110-1116. https://doi.org/10.1111/2041-210X.12410",
+    "source_pages": [
+      22
+    ],
+    "token_count": 57
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00142",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nLi X, Chen Y, Zheng C, Chi S, Zhang S, Tan B, Xie S (2022) Evaluation of six novel protein sources on apparent digestibility in Pacific white shrimp, Litopenaeus vannamei. Aquacult Nutr 2022:8225273. https://doi.org/10.1155/2022/8225273",
+    "source_pages": [
+      22
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00143",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMarín-Riffo MC, Raadsma HW, Jerry DR, Coman GJ, Khatkar MS (2021) Bioeconomic modelling of hatchery, grow-out and combined business of Australian black tiger shrimp Penaeus monodon farming. Rev Aquacult 13:1695-1708. https://doi.org/10.1111/raq.12541",
+    "source_pages": [
+      22
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00144",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMatissek R, Steiner G, Fischer M (2010) Aminosäuren, Peptide, Proteine und Nucleinsäuren. Lebensmittelanalytik. Springer, Berlin, Heidelberg, pp 85-126S. https://doi.org/10.1007/978-3-540-92205-6_3",
+    "source_pages": [
+      22
+    ],
+    "token_count": 77
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00145",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMcDonald S, Cresswell T, Hassell K, Keough M (2021) Experimental design and statistical analysis in aquatic live animal radiotracing studies: a systematic review. Crit Rev Environ Sci Technol 52(15):2772-2801. https://doi.org/10.1080/10643389.2021.1899551",
+    "source_pages": [
+      22
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00146",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMoher D, Hopewell S, Schulz KF, Montori V, Gøtzsche PC, Devereaux PJ, Elbourne D, Egger M, Altman DG (2010) CONSORT 2010 explanation and elaboration: updated guidelines for reporting parallel group randomised trials. BMJ 340:c869. https://doi.org/10.1136/bmj.c869",
+    "source_pages": [
+      22
+    ],
+    "token_count": 87
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00147",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nMüller A, Wolf D, Gutzeit HO (2017) The black soldier fly, Hermetia illucens - a promising source for sustainable production of proteins, lipids and bioactive substances. Z Naturforsch C 72:351-363. https:// doi.org/10.1515/znc-2017-0030",
+    "source_pages": [
+      22
+    ],
+    "token_count": 74
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00148",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNational Research Council (2011) Nutrient requirements of fish and shrimp. Editorial National Academics Press, Washington, D.C., p 392. https://doi.org/10.17226/13039",
+    "source_pages": [
+      22
+    ],
+    "token_count": 44
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00149",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNaylor RL, Hardy RW, Bureau DP, Chiu A, Elliott M, Farrell AP, Forster I, Gatlin DM, Goldburg RJ, Hua K, Nichols PD (2009) Feeding aquaculture in an era of finite resources. PNAS 106:15103. https://doi. org/10.1073/PNAS.0905235106",
+    "source_pages": [
+      22
+    ],
+    "token_count": 81
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00150",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNguyen TN, Nguyen Tran TB, Tran HN (2023) Genetic diversity of black soldier flies in Vietnam based on DNA COI sequence. Biodiversitas 12:6727-6732. https://doi.org/10.13057/biodiv/d241235",
+    "source_pages": [
+      22
+    ],
+    "token_count": 60
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00151",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNovriadi R, Davies S, Triatmaja KIK, Hermawan M, Kontara EKM, Tanaka B, Rinaldy A, Nugroho JE (2023) Black soldier fly (Hermetia illucens) as an alternative to marine ingredients elicits superior",
+    "source_pages": [
+      22
+    ],
+    "token_count": 63
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00152",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\ngrowth performance and resistance to Vibrio harveyi infection for Pacific white shrimp (Litopenaeus vannamei). Turk J Fish Aquat Sci 24:24343. https://doi.org/10.4194/TRJFAS24343",
+    "source_pages": [
+      23
+    ],
+    "token_count": 53
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00153",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nNunes AJP, Yamamoto H, Simões JP, Pisa JL, Miyamoto N, Leite JS (2023) The black soldier fly (Hermetia illucens) larvae meal can cost-effectively replace fish meal in practical nursery diets for post-larval Penaeus vannamei under high-density culture. Fishes 8:605. https://doi.org/10.3390/FISHES8120605",
+    "source_pages": [
+      23
+    ],
+    "token_count": 93
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00154",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPauly D, Christensen V, Guénette S, Pitcher TJ, Sumaila UR, Walters CJ, Watson R, Zeller D (2002) Towards sustainability in world fisheries. Nature 418:689-695. https://doi.org/10.1038/nature01017",
+    "source_pages": [
+      23
+    ],
+    "token_count": 64
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00155",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPazmiño MF, Del Hierro AG, Flores FJ (2023) Genetic diversity and organic waste degrading capacity of Hermetia illucens from the evergreen forest of the Equatorial Choco lowland. PeerJ 11:e14798. https:// doi.org/10.7717/peerj.14798",
+    "source_pages": [
+      23
+    ],
+    "token_count": 72
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00156",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPedrazzani AS, Cozer N, Quintiliano MH, dos Santos Tavares CP, da Silva UD, Ostrensky A (2023) Noninvasive methods for assessing the welfare of farmed white-leg shrimp (Penaeus vannamei). Animals 13:807. https://doi.org/10.3390/ani13050807",
+    "source_pages": [
+      23
+    ],
+    "token_count": 78
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00157",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPiferrer F (2023) Epigenetics in aquaculture: knowledge gaps, challenges, and future prospects. Epigenetics in aquaculture. Wiley, pp 451-463",
+    "source_pages": [
+      23
+    ],
+    "token_count": 42
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00158",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRichardson A, Dantas-Lima J, Lefranc M, Walraven M, Phillips CJC, Saitoh K (2021) Effect of a black soldier fly ingredient on the growth performance and disease resistance of juvenile Pacific white shrimp (Litopenaeus vannamei). Animals 11:1450. https://doi.org/10.3390/ani11051450",
+    "source_pages": [
+      23
+    ],
+    "token_count": 84
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00159",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nRöthig T, Barth A, Tschirner M, Schubert P, Wenning M, Billion A, Wilke T, Vilcinskas A (2023) Insect feed in sustainable crustacean aquaculture. J Insects Food Feed 9:1115-1138. https://doi.org/10.3920/ JIFF2022.0117",
+    "source_pages": [
+      23
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00160",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nShen Y, Kang J, Chen W, He S (2016) DNA barcoding for the identification of common economic aquatic products in Central China and its application for the supervision of the market trade. Food Control 61:79-91. https://doi.org/10.1016/j.foodcont.2015.08.038",
+    "source_pages": [
+      23
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00161",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nShin J, Lee K-J (2021) Digestibility of insect meals for Pacific white shrimp (Litopenaeus vannamei) and their performance for growth, feed utilization and immune responses. PLoS ONE 16:e0260305. https:// doi.org/10.1371/journal.pone.0260305",
+    "source_pages": [
+      23
+    ],
+    "token_count": 71
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00162",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nStåhls G, Meier R, Sandrock C, Hauser M et al (2020) The puzzling mitochondrial phylogeography of the black soldier fly (Hermetia illucens), the commercially most important insect protein species. BMC Ecol Evol 20:60. https://doi.org/10.1186/s12862-020-01627-2",
+    "source_pages": [
+      23
+    ],
+    "token_count": 83
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00163",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nSukmak R, Suttinun C, Kovitvadhi U, Kovitvadhi A, Vongsangnak W (2024) Uncovering nutrients and energy related gene functions of black soldier fly Hermetia illucens strain KUP. Gene 896:148045. https://doi.org/10.1016/j.gene.2023.148045",
+    "source_pages": [
+      23
+    ],
+    "token_count": 83
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00164",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nTerrey D, James J, Tankovski I, Dalim M, van Spankeren M, Chakraborty A, Schmitt E, Paul A (2021) Palatability enhancement potential of Hermetia illucens larvae protein hydrolysate in Litopenaeus vannamei diets. Molecules 26:1582. https://doi.org/10.3390/molecules26061582",
+    "source_pages": [
+      23
+    ],
+    "token_count": 90
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00165",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nUsman FM, Kamaruddin IJ, Asaad A, Rini Fahmi M (2021) The utilization of black soldier fly larvae meal as a substitution of fish meal in diet for white shrimp, Litopenaeus vannamei, grow-out. IOP Conf Ser: Earth Environ Sci 860:012023. https://doi.org/10.1088/1755-1315/860/1/012023",
+    "source_pages": [
+      23
+    ],
+    "token_count": 94
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00166",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWang N (2018) Increasing the reliability and reproducibility of aquatic ecotoxicology: learn lessons from aquaculture research. Ecotoxicol Environ Safety 161:785-794. https://doi.org/10.1016/j.ecoenv.2018. 06.044",
+    "source_pages": [
+      23
+    ],
+    "token_count": 64
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00167",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWang Y-S, Shelomi M (2017) Review of black soldier fly (Hermetia illucens) as animal feed and human food. Foods 6:91. https://doi.org/10.3390/foods6100091",
+    "source_pages": [
+      23
+    ],
+    "token_count": 54
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00168",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWang G, Peng K, Hu J, Mo W, Wei Z, Huang Y (2021) Evaluation of defatted Hermetia illucens larvae meal for Litopenaeus vannamei: effects on growth performance, nutrition retention, antioxidant and immune response, digestive enzyme activity and hepatic morphology. Aquacult Nutr 27:986-997. https://doi.org/10.1111/anu.13240",
+    "source_pages": [
+      23
+    ],
+    "token_count": 92
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00169",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWickham H (2016) ggplot2. Elegant graphics for data analysis. Springer. https://doi.org/10.1007/ 978-3-319-24277-4",
+    "source_pages": [
+      23
+    ],
+    "token_count": 43
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00170",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nWilke T, Schultheiß R, Albrecht C (2009) As time goes by: a simple fool's guide to molecular clock approaches in invertebrates. Am Malacol Bull 27:25-45. https://doi.org/10.4003/006.027.0203",
+    "source_pages": [
+      23
+    ],
+    "token_count": 66
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00171",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYi L, Lakemond CMM, Sagis LMC, Eisner-Schadler V, Van Huis A, Boekel MAJSV (2013) Extraction and characterisation of protein fractions from five insect species. Food Chem 141:3341-3348. https://doi. org/10.1016/J.FOODCHEM.2013.05.115",
+    "source_pages": [
+      23
+    ],
+    "token_count": 85
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00172",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nYuan J, Xiang J, Liu D, Kang H, He T, Kim S, Lin Y, Freeman C, Ding W (2019) Rapid growth in greenhouse gas emissions from the adoption of industrial-scale aquaculture. Nat Clim Change 9:318-322. https://doi.org/10.1038/s41558-019-0425-9",
+    "source_pages": [
+      23
+    ],
+    "token_count": 79
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00173",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nZenger KR, Khatkar MS, Jones DB, Khalilisamani N, Jerry DR, Raadsma HW (2019) Genomic selection in aquaculture: application, limitations and opportunities with special reference to marine shrimp and pearl oysters. Front Genet 9:693. https://doi.org/10.3389/fgene.2018.00693",
+    "source_pages": [
+      24
+    ],
+    "token_count": 82
+  },
+  {
+    "chunk_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6:00174",
+    "document_id": "document_10_1007_s10499_024_01769_w_939c0db55ee6",
+    "section_path": [
+      "References"
+    ],
+    "content_type": "text",
+    "text": "References\n\nPublisher's Note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.",
+    "source_pages": [
+      24
+    ],
+    "token_count": 23
+  }
+]
