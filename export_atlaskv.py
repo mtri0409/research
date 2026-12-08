@@ -1,9 +1,10 @@
-"""Export a Phase 3 knowledge graph as AtlasKV rows and a provenance map."""
+"""Export Phase 3 knowledge graphs as AtlasKV rows and provenance maps."""
 
 import argparse
 import json
 from pathlib import Path
 import re
+import sys
 
 from knowledge_extraction import ADMIN_TEXT, METADATA_LABELS, write_json
 
@@ -96,17 +97,36 @@ def export_graph(graph):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("graph", type=Path)
-    parser.add_argument("--output", type=Path)
+    parser.add_argument("graph", type=Path, nargs="?",
+                        help="Export one graph (default: all graphs in output/docling)")
+    parser.add_argument("--output", type=Path, help="Output path for a single graph")
     args = parser.parse_args()
-    output = args.output or args.graph.with_name("atlaskv_qkv.json")
-    mapping = output.with_name(output.stem + ".mapping.json")
-    if args.graph.resolve() in (output.resolve(), mapping.resolve()):
-        parser.error("Output cannot replace the input graph")
-    rows, provenance = export_graph(json.loads(args.graph.read_bytes()))
-    write_json(output, rows)
-    write_json(mapping, provenance)
-    print(f"{len(rows)} rows written to {output}; provenance in {mapping}")
+    if args.output is not None and args.graph is None:
+        parser.error("--output requires a single graph path")
+    docling = Path(__file__).resolve().parent / "output" / "docling"
+    graphs = [args.graph] if args.graph is not None else sorted(
+        path for path in docling.glob("document_*/knowledge_graph.json") if path.is_file()
+    )
+    if not graphs:
+        parser.error(f"No knowledge_graph.json files found in {docling}")
+
+    failed = 0
+    for graph in graphs:
+        output = args.output or graph.with_name("atlaskv_qkv.json")
+        mapping = output.with_name(output.stem + ".mapping.json")
+        if graph.resolve() in (output.resolve(), mapping.resolve()):
+            parser.error("Output cannot replace the input graph")
+        try:
+            rows, provenance = export_graph(json.loads(graph.read_bytes()))
+            write_json(output, rows)
+            write_json(mapping, provenance)
+        except (OSError, ValueError, KeyError, TypeError, IndexError) as error:
+            failed += 1
+            print(f"{graph}: {error}", file=sys.stderr)
+            continue
+        print(f"{len(rows)} rows written to {output}; provenance in {mapping}")
+    if failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

@@ -97,9 +97,15 @@ Chỉ dùng khi muốn thay danh sách DOI mặc định cho lượt chạy nhi�
 py knowledge_extraction.py --papers "raw_data\papers.xlsx"
 ```
 
-## Xuất JSON AtlasKV cho một bài
+## Xuất JSON AtlasKV
 
-Sau Phase 3, nếu bài đã có `knowledge_graph.json`, truyền **đúng file đó** cho exporter:
+Sau Phase 3, chạy lệnh sau để xuất tất cả bài đã có `knowledge_graph.json` trong `output\docling`:
+
+```bat
+py export_atlaskv.py
+```
+
+Để xuất riêng một bài, truyền đường dẫn tới file graph của bài đó:
 
 ```bat
 py export_atlaskv.py "output\docling\document_10_1007_s10499_023_01136_1_360251debb64\knowledge_graph.json"
